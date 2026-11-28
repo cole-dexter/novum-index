@@ -3614,4 +3614,192 @@ a.icon-btn:hover {
   }
 }
 
+/* ==========================================================================
+   Chart Share Graphic Button & Modal
+   ========================================================================== */
+
+.viz-share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.36rem 0.7rem;
+  font-size: 0.77rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  transition:
+    background var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.viz-share-btn:hover {
+  background: var(--accent-primary-soft);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+.chart-share-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: var(--bg-backdrop);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  animation: fadeIn 150ms ease-out;
+}
+
+.chart-share-modal {
+  width: min(820px, 100%);
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: clamp(1rem, 2.2vw, 1.45rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  animation: slideDown 190ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.chart-share-modal__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.chart-share-modal__title {
+  font-family: var(--font-serif);
+  font-size: 1.32rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--ink-primary);
+}
+
+.chart-share-modal__sub {
+  font-size: 0.83rem;
+  color: var(--ink-muted);
+  margin-top: 0.22rem;
+}
+
+.chart-share-modal__preview {
+  background: var(--bg-inset);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.65rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+}
+
+.chart-share-modal__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 440px;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+
+.chart-share-modal__loading {
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.chart-share-modal__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.chart-share-modal__actions .nav-btn {
+  padding: 0.48rem 0.9rem;
+  font-size: 0.82rem;
+}
+
+.chart-share-modal__actions .nav-btn:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.chart-share-modal__link-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.chart-share-modal__link-label {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+.chart-share-modal__link-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.chart-share-modal__url-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0.45rem 0.7rem;
+  font-size: 0.77rem;
+  color: var(--ink-secondary);
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.chart-share-modal__hint {
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+.chart-share-modal__hint code {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.05rem 0.3rem;
+  background: var(--bg-surface-alt);
+  border-radius: 3px;
+}
+
+@media (max-width: 600px) {
+  .chart-share-modal__actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .chart-share-modal__actions .nav-btn {
+    justify-content: center;
+  }
+
+  .chart-share-modal__link-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+
 

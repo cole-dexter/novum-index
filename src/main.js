@@ -16,6 +16,11 @@ import { renderRubricTuner } from './components/RubricTuner.js';
 import { renderLeaderboard } from './components/Leaderboard.js';
 import { renderDossierModal } from './components/DossierModal.js';
 import {
+  openChartShareModal,
+  closeChartShareModal,
+} from './components/ChartShareModal.js';
+import {
+  SCATTER_Y_METRICS,
   renderTimelineScatter,
   bindScatterInteractions,
 } from './visualizations/TimelineScatter.js';
@@ -141,10 +146,58 @@ function hydrateStateFromUrl() {
     state.openOnly = true;
   }
 
+  const qParam = params.get('q');
+  if (qParam) state.search = qParam;
+
   const sortParam = params.get('sort');
   if (['impact', 'newest', 'oldest', 'unsolved'].includes(sortParam)) {
     state.sortBy = sortParam;
   }
+
+  // Velocity chart config
+  const vg = params.get('vg');
+  if (['paradigm', 'aiRole', 'discipline'].includes(vg)) state.velocity.groupBy = vg;
+  const vgr = params.get('vgr');
+  if (['default', 'annual', 'quarterly', 'monthly2026'].includes(vgr)) state.velocity.granularity = vgr;
+  const vb = params.get('vb');
+  if (['rate', 'count'].includes(vb)) state.velocity.barMode = vb;
+  const vc = params.get('vc');
+  if (['count', 'years', 'impact'].includes(vc)) state.velocity.curveMetric = vc;
+  const vs = params.get('vs');
+  if (['linear', 'log'].includes(vs)) state.velocity.yScale = vs;
+
+  // Timeline scatter config
+  const sp = params.get('sp');
+  if (['all', '2013-2026', '2024-2026', '2026', 'q4-2026'].includes(sp)) state.scatter.preset = sp;
+  const st = params.get('st');
+  if (['split', 'linear'].includes(st)) state.scatter.timeScale = st;
+  const sy = params.get('sy');
+  if (['auto', 'full'].includes(sy)) state.scatter.yMode = sy;
+  const sm = params.get('sm');
+  if (sm && SCATTER_Y_METRICS[sm]) state.scatter.yMetric = sm;
+  const sz = params.get('sz');
+  if (sz) {
+    const zParts = sz.split(',').map((n) => (n === '' ? undefined : Number(n)));
+    if (
+      zParts.length >= 2 &&
+      Number.isFinite(zParts[0]) &&
+      Number.isFinite(zParts[1]) &&
+      zParts[1] > zParts[0]
+    ) {
+      state.scatter.customZoom = {
+        tMin: zParts[0],
+        tMax: zParts[1],
+        yMin: Number.isFinite(zParts[2]) ? zParts[2] : undefined,
+        yMax: Number.isFinite(zParts[3]) ? zParts[3] : undefined,
+      };
+    }
+  }
+
+  // Lineage graph config
+  const ls = params.get('ls');
+  if (['hubs', 'all'].includes(ls)) state.lineage.scope = ls;
+  const ld = params.get('ld');
+  if (['full', 'direct'].includes(ld)) state.lineage.chainDepth = ld;
 
   const hash = window.location.hash;
   if (hash.startsWith('#breakthrough/')) {
@@ -178,7 +231,47 @@ function syncUrl() {
   setOrDelete('year', state.year, 'all');
   if (state.openOnly) url.searchParams.set('open', '1');
   else url.searchParams.delete('open');
+  setOrDelete('q', state.search.trim(), '');
   setOrDelete('sort', state.sortBy, 'impact');
+
+  // Sync active chart configuration params only for the active chart view
+  if (state.view === 'velocity') {
+    setOrDelete('vg', state.velocity.groupBy, 'paradigm');
+    setOrDelete('vgr', state.velocity.granularity, 'default');
+    setOrDelete('vb', state.velocity.barMode, 'rate');
+    setOrDelete('vc', state.velocity.curveMetric, 'count');
+    setOrDelete('vs', state.velocity.yScale, 'linear');
+  } else {
+    ['vg', 'vgr', 'vb', 'vc', 'vs'].forEach((k) => url.searchParams.delete(k));
+  }
+
+  if (state.view === 'timeline') {
+    setOrDelete('sp', state.scatter.preset, 'all');
+    setOrDelete('st', state.scatter.timeScale, 'split');
+    setOrDelete('sy', state.scatter.yMode, 'auto');
+    setOrDelete('sm', state.scatter.yMetric, 'composite');
+    if (state.scatter.customZoom) {
+      const z = state.scatter.customZoom;
+      const zStr = [
+        Math.round(z.tMin),
+        Math.round(z.tMax),
+        typeof z.yMin === 'number' ? Math.round(z.yMin * 10) / 10 : '',
+        typeof z.yMax === 'number' ? Math.round(z.yMax * 10) / 10 : '',
+      ].join(',');
+      url.searchParams.set('sz', zStr);
+    } else {
+      url.searchParams.delete('sz');
+    }
+  } else {
+    ['sp', 'st', 'sy', 'sm', 'sz'].forEach((k) => url.searchParams.delete(k));
+  }
+
+  if (state.view === 'lineage') {
+    setOrDelete('ls', state.lineage.scope, 'hubs');
+    setOrDelete('ld', state.lineage.chainDepth, 'full');
+  } else {
+    ['ls', 'ld'].forEach((k) => url.searchParams.delete(k));
+  }
 
   if (state.activeDossierId) {
     url.hash = `#breakthrough/${encodeURIComponent(state.activeDossierId)}`;
@@ -831,6 +924,99 @@ function attachGlobalListeners(signal) {
       return;
     }
 
+    const shareChartBtn = e.target.closest('[data-share-chart]');
+    if (shareChartBtn) {
+      syncUrl();
+      const chartType = shareChartBtn.dataset.shareChart;
+      const allRanked = rankBreakthroughs(dataset.breakthroughs, state.weights);
+      const filtered = filterBreakthroughs(allRanked);
+
+      const filterBits = [];
+      if (state.discipline !== 'all') filterBits.push(state.discipline);
+      if (state.openOnly) filterBits.push('Open Problems Solved');
+      if (state.paradigm !== 'all') {
+        filterBits.push(state.paradigm === 'modern' ? 'Neural & Hybrid (2020+)' : state.paradigm);
+      }
+      if (state.aiRole !== 'all') filterBits.push(state.aiRole);
+      if (state.status !== 'all') {
+        filterBits.push(state.status === 'Preprint / Active Review' ? 'Active Review' : state.status);
+      }
+      if (state.year !== 'all') filterBits.push(state.year);
+      if (state.search.trim()) filterBits.push(`“${state.search.trim()}”`);
+      filterBits.push(`${filtered.length} breakthroughs`);
+
+      let svgId = 'velocity-chart-svg';
+      let title = 'AI Scientific Acceleration Curve';
+      let configBits = [];
+      let filenameSlug = 'acceleration-curve';
+
+      if (chartType === 'velocity') {
+        svgId = 'velocity-chart-svg';
+        title = 'AI Scientific Acceleration Curve';
+        const grpLabel =
+          state.velocity.groupBy === 'aiRole'
+            ? 'By AI Role'
+            : state.velocity.groupBy === 'discipline'
+              ? 'By Discipline'
+              : 'By Paradigm';
+        const granLabel =
+          state.velocity.granularity === 'annual'
+            ? 'Annual'
+            : state.velocity.granularity === 'quarterly'
+              ? '2024–26 Quarterly'
+              : state.velocity.granularity === 'monthly2026'
+                ? '2026 Monthly'
+                : 'Era + Quarterly';
+        const barLabel = state.velocity.barMode === 'count' ? 'Raw Count' : 'Pace (/yr)';
+        const curveLabel =
+          state.velocity.curveMetric === 'years'
+            ? 'Cumulative Human Yrs'
+            : state.velocity.curveMetric === 'impact'
+              ? 'Cumulative Impact'
+              : 'Cumulative Count';
+        const scaleLabel = state.velocity.yScale === 'log' ? 'Log Scale' : 'Linear Scale';
+        configBits = [grpLabel, granLabel, barLabel, `${curveLabel} (${scaleLabel})`];
+        filenameSlug = `acceleration-${state.velocity.groupBy}-${state.velocity.granularity}`;
+      } else if (chartType === 'timeline') {
+        svgId = 'timeline-scatter-svg';
+        const metricLabel = SCATTER_Y_METRICS[state.scatter.yMetric]?.label || 'Composite Impact';
+        title = `AI Impact × Time Landscape (${metricLabel})`;
+        const spanLabel = state.scatter.customZoom
+          ? 'Custom Zoom'
+          : state.scatter.preset === 'all'
+            ? state.scatter.timeScale === 'linear'
+              ? '1969–2026 Linear'
+              : '1969–2026 Split Scale'
+            : state.scatter.preset.toUpperCase();
+        configBits = [spanLabel, state.scatter.yMode === 'full' ? 'Y: 0–100' : 'Y: Auto'];
+        filenameSlug = `timeline-${state.scatter.yMetric}`;
+      } else if (chartType === 'lineage') {
+        svgId = 'lineage-graph-svg';
+        title = 'AI-for-Science Catalyst & Influence Network';
+        configBits = [
+          state.lineage.scope === 'all' ? 'Full Graph' : 'Key Hubs',
+          state.lineage.chainDepth === 'direct' ? '1-Hop Links' : 'Full Causal Chain',
+        ];
+        filenameSlug = `influence-graph-${state.lineage.scope}`;
+      }
+
+      const svgEl = document.getElementById(svgId);
+      const vizCardEl = svgEl?.closest('.viz-card');
+      const subtitle = [...configBits, ...filterBits].join(' · ');
+
+      openChartShareModal({
+        svgEl,
+        vizCardEl,
+        title,
+        subtitle,
+        shareText: `${title} (${subtitle})`,
+        filenameSlug,
+        editionDate: dataset.meta.lastUpdated,
+        onToast: showToast,
+      });
+      return;
+    }
+
     const shareBtn = e.target.closest('#dossier-share-btn');
     if (shareBtn) {
       const id = shareBtn.dataset.shareId;
@@ -933,7 +1119,7 @@ function attachGlobalListeners(signal) {
   document.addEventListener(
     'keydown',
     (e) => {
-      if (e.key === 'Escape' && state.activeDossierId) {
+      if (e.key === 'Escape' && state.activeDossierId && !document.getElementById('chart-share-dialog')) {
         state.activeDossierId = null;
         renderApp();
         return;
@@ -966,6 +1152,7 @@ function attachGlobalListeners(signal) {
       if (
         e.key === '/' &&
         !state.activeDossierId &&
+        !document.getElementById('chart-share-dialog') &&
         document.activeElement?.tagName !== 'INPUT' &&
         document.activeElement?.tagName !== 'TEXTAREA'
       ) {
@@ -1026,6 +1213,25 @@ function resetStateForMount() {
   resetAllFilters();
   state.weights = { ...DEFAULT_WEIGHTS };
   state.activeDossierId = null;
+  state.velocity = {
+    groupBy: 'paradigm',
+    granularity: 'default',
+    barMode: 'rate',
+    yScale: 'linear',
+    curveMetric: 'count',
+  };
+  state.scatter = {
+    preset: 'all',
+    timeScale: 'split',
+    yMode: 'auto',
+    yMetric: 'composite',
+    interactionMode: 'zoom',
+    customZoom: null,
+  };
+  state.lineage = {
+    chainDepth: 'full',
+    scope: 'hubs',
+  };
 }
 
 export function mountIndexPage(loadedDataset) {
@@ -1041,6 +1247,7 @@ export function mountIndexPage(loadedDataset) {
 
   return () => {
     controller.abort();
+    closeChartShareModal();
     if (toastTimer) {
       clearTimeout(toastTimer);
       toastTimer = null;

@@ -322,25 +322,37 @@ export function renderVelocityChart(items, opts = {}) {
           </p>
         </div>
 
-        <div class="segmented-ctrl" role="group" aria-label="Group acceleration bars by">
+        <div class="viz-toolbar" aria-label="Acceleration chart controls">
+          <div class="segmented-ctrl" role="group" aria-label="Group acceleration bars by">
+            <button
+              type="button"
+              id="vel-group-paradigm"
+              data-velocity-group="paradigm"
+              aria-pressed="${groupBy === 'paradigm' ? 'true' : 'false'}"
+            >By Paradigm</button>
+            <button
+              type="button"
+              id="vel-group-ai"
+              data-velocity-group="aiRole"
+              aria-pressed="${groupBy === 'aiRole' ? 'true' : 'false'}"
+            >By AI Role</button>
+            <button
+              type="button"
+              id="vel-group-disc"
+              data-velocity-group="discipline"
+              aria-pressed="${groupBy === 'discipline' ? 'true' : 'false'}"
+            >By Discipline</button>
+          </div>
           <button
             type="button"
-            id="vel-group-paradigm"
-            data-velocity-group="paradigm"
-            aria-pressed="${groupBy === 'paradigm' ? 'true' : 'false'}"
-          >By Paradigm</button>
-          <button
-            type="button"
-            id="vel-group-ai"
-            data-velocity-group="aiRole"
-            aria-pressed="${groupBy === 'aiRole' ? 'true' : 'false'}"
-          >By AI Role</button>
-          <button
-            type="button"
-            id="vel-group-disc"
-            data-velocity-group="discipline"
-            aria-pressed="${groupBy === 'discipline' ? 'true' : 'false'}"
-          >By Discipline</button>
+            class="viz-share-btn"
+            id="share-chart-btn"
+            data-share-chart="velocity"
+            title="Share this chart as a social graphic with link"
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <span>Share Graphic</span>
+          </button>
         </div>
       </div>
 

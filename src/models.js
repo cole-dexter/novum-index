@@ -23,6 +23,10 @@ import {
 import { renderStatusBadge } from './components/Leaderboard.js';
 import { renderNavbar } from './components/Navbar.js';
 import {
+  openChartShareModal,
+  closeChartShareModal,
+} from './components/ChartShareModal.js';
+import {
   loadInitialTheme,
   applyTheme,
   subscribeThemeSync,
@@ -30,6 +34,25 @@ import {
 
 const REPO_URL = 'https://github.com/cole-dexter/novum-index';
 const MODELS_PAGE_SIZE = 40;
+let modelsToastTimer = null;
+
+function showModelsToast(message) {
+  let el = document.getElementById('novum-toast');
+  if (!el) {
+    el = document.createElement('div');
+    el.id = 'novum-toast';
+    el.className = 'toast';
+    el.setAttribute('role', 'status');
+    el.setAttribute('aria-live', 'polite');
+    document.body.appendChild(el);
+  }
+  el.textContent = message;
+  el.classList.add('toast--visible');
+  clearTimeout(modelsToastTimer);
+  modelsToastTimer = setTimeout(() => {
+    el.classList.remove('toast--visible');
+  }, 2600);
+}
 
 const state = {
   theme: loadInitialTheme(),
@@ -80,6 +103,12 @@ function hydrateStateFromUrl() {
 
   const searchParam = params.get('search');
   if (searchParam) state.search = searchParam;
+
+  const chartParam = params.get('chart');
+  if (chartParam === 'quadrant' || chartParam === 'bars') state.chartView = chartParam;
+
+  const qyParam = params.get('qy');
+  if (qyParam === 'avgImpact' || qyParam === 'peakImpact') state.quadrantY = qyParam;
 }
 
 function syncUrl() {
@@ -97,6 +126,8 @@ function syncUrl() {
   setOrDelete('preset', state.rubricPreset, 'balanced');
   setOrDelete('min', state.minBreakthroughs, 1);
   setOrDelete('search', state.search.trim(), '');
+  setOrDelete('chart', state.chartView, 'quadrant');
+  setOrDelete('qy', state.quadrantY, 'avgImpact');
 
   try {
     window.history.replaceState(null, '', url.toString());
@@ -494,6 +525,16 @@ function renderChartsCard(rows) {
               `
               : ''
           }
+          <button
+            type="button"
+            class="viz-share-btn"
+            id="share-models-chart-btn"
+            data-share-chart="models"
+            title="Share this chart as a social graphic with link"
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <span>Share Graphic</span>
+          </button>
         </div>
       </div>
 
@@ -987,6 +1028,7 @@ function attachListeners(signal) {
       const chartBtn = e.target.closest('[data-chart-view]');
       if (chartBtn) {
         state.chartView = chartBtn.dataset.chartView;
+        syncUrl();
         renderResultsRegion();
         return;
       }
@@ -994,7 +1036,50 @@ function attachListeners(signal) {
       const quadYBtn = e.target.closest('[data-quadrant-y]');
       if (quadYBtn) {
         state.quadrantY = quadYBtn.dataset.quadrantY;
+        syncUrl();
         renderResultsRegion();
+        return;
+      }
+
+      const shareModelsChartBtn = e.target.closest('[data-share-chart="models"]');
+      if (shareModelsChartBtn) {
+        syncUrl();
+        const svgEl = document.getElementById('models-chart-svg');
+        const vizCardEl = svgEl?.closest('.viz-card');
+        const isQuad = state.chartView === 'quadrant';
+        const groupLabel =
+          GROUP_BY_OPTIONS.find((g) => g.id === state.groupBy)?.label || 'AI Systems';
+        const rankLabel =
+          RANK_BY_OPTIONS.find((r) => r.id === state.sortBy)?.label || 'Cumulative Impact';
+        const title = isQuad
+          ? `Volume × Impact Landscape (${groupLabel})`
+          : `Top 15 ${groupLabel} by ${rankLabel}`;
+
+        const bits = [
+          isQuad
+            ? state.quadrantY === 'peakImpact'
+              ? 'Y: Peak Breakthrough'
+              : 'Y: Average Impact'
+            : `Ranked by ${rankLabel}`,
+          state.attribution === 'fractional' ? 'Fractional (1/k) Credit' : 'Full Co-Credit',
+        ];
+        if (state.discipline !== 'all') bits.push(state.discipline);
+        if (state.paradigm !== 'all') bits.push(state.paradigm);
+        if (state.era !== 'all') bits.push(state.era);
+        if (state.minBreakthroughs >= 2) bits.push('2+ Results Only');
+        if (state.search.trim()) bits.push(`“${state.search.trim()}”`);
+        const subtitle = bits.join(' · ');
+
+        openChartShareModal({
+          svgEl,
+          vizCardEl,
+          title,
+          subtitle,
+          shareText: `${title} (${subtitle})`,
+          filenameSlug: `ai-systems-${state.groupBy}-${state.chartView}`,
+          editionDate: dataset.meta.lastUpdated,
+          onToast: showModelsToast,
+        });
         return;
       }
 
@@ -1136,6 +1221,11 @@ export function mountModelsPage(loadedDataset) {
 
   return () => {
     controller.abort();
+    closeChartShareModal();
+    if (modelsToastTimer) {
+      clearTimeout(modelsToastTimer);
+      modelsToastTimer = null;
+    }
     hideTooltip();
   };
 }
