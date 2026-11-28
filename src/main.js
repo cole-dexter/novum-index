@@ -34,21 +34,24 @@ import {
 } from './theme.js';
 
 const REPO_URL = 'https://github.com/bob138/novum-index';
+const PAGE_SIZE = 50;
 let dataset = null;
-let DEFAULT_WEIGHTS = { foundational: 35, ripple: 30, verification: 20, velocity: 15 };
+let DEFAULT_WEIGHTS = { foundational: 35, ripple: 25, verification: 20, velocity: 20 };
 
 const state = {
   theme: loadInitialTheme(),
   view: 'leaderboard',
   tunerOpen: false,
-  mobileFiltersOpen: false,
+  filtersOpen: false,
   discipline: 'all',
   paradigm: 'all',
   aiRole: 'all',
   status: 'all',
   year: 'all',
+  openOnly: false,
   sortBy: 'impact',
   search: '',
+  visibleLimit: PAGE_SIZE,
   weights: { ...DEFAULT_WEIGHTS },
   activeDossierId: null,
   scatter: {
@@ -115,8 +118,31 @@ function hydrateStateFromUrl() {
     state.paradigm = paradigmParam;
   }
 
+  const roleParam = params.get('role');
+  if (['Autonomous AI', 'AI-Assisted'].includes(roleParam)) {
+    state.aiRole = roleParam;
+  }
+
+  const statusParam = params.get('status');
+  if (
+    ['Formally Verified', 'Peer-Reviewed', 'Preprint / Active Review', 'Contested / Partial'].includes(
+      statusParam
+    )
+  ) {
+    state.status = statusParam;
+  }
+
+  const yearParam = params.get('year');
+  if (['2024-2026', 'anchors', 'pre-2020', '2026', '2025', '2024'].includes(yearParam)) {
+    state.year = yearParam;
+  }
+
+  if (params.get('open') === '1') {
+    state.openOnly = true;
+  }
+
   const sortParam = params.get('sort');
-  if (['impact', 'newest', 'oldest'].includes(sortParam)) {
+  if (['impact', 'newest', 'oldest', 'unsolved'].includes(sortParam)) {
     state.sortBy = sortParam;
   }
 
@@ -131,12 +157,12 @@ function hydrateStateFromUrl() {
 
 function syncUrl() {
   const url = new URL(window.location.href);
-  if (state.view !== 'leaderboard') {
-    url.searchParams.set('view', state.view);
-  } else {
-    url.searchParams.delete('view');
-  }
+  const setOrDelete = (key, val, defVal) => {
+    if (val !== defVal) url.searchParams.set(key, String(val));
+    else url.searchParams.delete(key);
+  };
 
+  setOrDelete('view', state.view, 'leaderboard');
   if (isCustomWeights(state.weights)) {
     url.searchParams.set(
       'w',
@@ -145,24 +171,14 @@ function syncUrl() {
   } else {
     url.searchParams.delete('w');
   }
-
-  if (state.discipline !== 'all') {
-    url.searchParams.set('discipline', state.discipline);
-  } else {
-    url.searchParams.delete('discipline');
-  }
-
-  if (state.paradigm !== 'all') {
-    url.searchParams.set('paradigm', state.paradigm);
-  } else {
-    url.searchParams.delete('paradigm');
-  }
-
-  if (state.sortBy !== 'impact') {
-    url.searchParams.set('sort', state.sortBy);
-  } else {
-    url.searchParams.delete('sort');
-  }
+  setOrDelete('discipline', state.discipline, 'all');
+  setOrDelete('paradigm', state.paradigm, 'all');
+  setOrDelete('role', state.aiRole, 'all');
+  setOrDelete('status', state.status, 'all');
+  setOrDelete('year', state.year, 'all');
+  if (state.openOnly) url.searchParams.set('open', '1');
+  else url.searchParams.delete('open');
+  setOrDelete('sort', state.sortBy, 'impact');
 
   if (state.activeDossierId) {
     url.hash = `#breakthrough/${encodeURIComponent(state.activeDossierId)}`;
@@ -181,6 +197,9 @@ function filterBreakthroughs(ranked) {
   const q = state.search.trim().toLowerCase();
   const filtered = ranked.filter((item) => {
     if (state.discipline !== 'all' && item.discipline !== state.discipline) return false;
+    if (state.openOnly && !(typeof item.yearsUnsolved === 'number' && item.yearsUnsolved > 0)) {
+      return false;
+    }
     if (state.paradigm === 'modern' && item.aiParadigm === 'Symbolic / Classical') return false;
     if (
       state.paradigm !== 'all' &&
@@ -237,6 +256,13 @@ function filterBreakthroughs(ranked) {
       (a, b) => a.date.localeCompare(b.date) || b.compositeScore - a.compositeScore
     );
   }
+  if (state.sortBy === 'unsolved') {
+    return [...filtered].sort(
+      (a, b) =>
+        (b.yearsUnsolved || 0) - (a.yearsUnsolved || 0) ||
+        b.compositeScore - a.compositeScore
+    );
+  }
   return filtered;
 }
 
@@ -244,13 +270,13 @@ function renderMethodologyFooter() {
   return `
     <section class="methodology-callout" aria-labelledby="methodology-callout-heading">
       <div>
-        <p class="hero__kicker" style="margin-bottom: 0.25rem;">Open Methodology &amp; Epistemic Rigor</p>
-        <h2 id="methodology-callout-heading" class="methodology-callout__title">How breakthroughs are vetted, classified by AI paradigm, and scored</h2>
+        <p class="hero__kicker" style="margin-bottom: 0.25rem;">Open Methodology</p>
+        <h2 id="methodology-callout-heading" class="methodology-callout__title">How breakthroughs are vetted, verified, and scored</h2>
         <p class="methodology-callout__desc">
-          Inspect the full 4-axis impact rubric, verification tiers, Symbolic vs. Neural vs. Neuro-Symbolic taxonomy, Human Years Unsolved accounting, and calibration anchors.
+          Inspect the 4-axis impact rubric, verification tiers, AI paradigm taxonomy, and human-vs-AI time accounting behind every entry.
         </p>
       </div>
-      <a href="./methodology.html" class="nav-btn nav-btn--primary methodology-callout__cta">Read Full Methodology →</a>
+      <a href="./methodology.html" class="nav-btn nav-btn--primary methodology-callout__cta">Read Methodology →</a>
     </section>
 
     <footer class="site-footer">
@@ -378,8 +404,22 @@ function renderActiveView(filtered, allRanked) {
       return renderLineageGraph(filtered, allRanked, state.lineage);
     case 'leaderboard':
     default:
-      return renderLeaderboard(filtered, allRanked.length, state.sortBy);
+      return renderLeaderboard(filtered, allRanked.length, state.sortBy, state.visibleLimit);
   }
+}
+
+function resetAllFilters() {
+  state.discipline = 'all';
+  state.paradigm = 'all';
+  state.aiRole = 'all';
+  state.status = 'all';
+  state.year = 'all';
+  state.openOnly = false;
+  state.sortBy = 'impact';
+  state.search = '';
+  state.visibleLimit = PAGE_SIZE;
+  state.scatter.customZoom = null;
+  state.scatter.preset = 'all';
 }
 
 function renderApp({ preserveSearchFocus = false } = {}) {
@@ -399,7 +439,7 @@ function renderApp({ preserveSearchFocus = false } = {}) {
 
   const app = document.getElementById('app');
   app.innerHTML = `
-    ${renderHeader(dataset.meta, allRanked, state.theme)}
+    ${renderHeader(dataset.meta, allRanked, state.theme, state)}
 
     <main class="workspace">
       <div class="container">
@@ -413,6 +453,14 @@ function renderApp({ preserveSearchFocus = false } = {}) {
         ${renderMethodologyFooter()}
       </div>
     </main>
+
+    <button
+      type="button"
+      class="back-to-top ${window.scrollY > 650 ? 'back-to-top--visible' : ''}"
+      id="back-to-top-btn"
+      aria-label="Back to top"
+      title="Back to top"
+    >↑ Top</button>
 
     ${renderDossierModal(activeDossier, allRanked, state.weights, filtered, activeDetail)}
   `;
@@ -472,6 +520,17 @@ function renderResultsOnly() {
 function attachGlobalListeners(signal) {
   const app = document.getElementById('app');
 
+  window.addEventListener(
+    'scroll',
+    () => {
+      const btn = document.getElementById('back-to-top-btn');
+      if (btn) {
+        btn.classList.toggle('back-to-top--visible', window.scrollY > 650);
+      }
+    },
+    { passive: true, signal }
+  );
+
   app.addEventListener(
     'click',
     (e) => {
@@ -479,6 +538,42 @@ function attachGlobalListeners(signal) {
     if (themeBtn) {
       state.theme = state.theme === 'dark' ? 'light' : 'dark';
       applyTheme(state.theme, { persist: true });
+      renderApp();
+      return;
+    }
+
+    const backTopBtn = e.target.closest('#back-to-top-btn');
+    if (backTopBtn) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+
+    const pulseBtn = e.target.closest('[data-pulse-action]');
+    if (pulseBtn) {
+      const action = pulseBtn.dataset.pulseAction;
+      state.visibleLimit = PAGE_SIZE;
+      if (action === 'all') {
+        resetAllFilters();
+        state.view = 'leaderboard';
+      } else if (action === 'open') {
+        const nextOpen = !state.openOnly;
+        resetAllFilters();
+        state.openOnly = nextOpen;
+        state.sortBy = nextOpen ? 'unsolved' : 'impact';
+        state.view = 'leaderboard';
+      } else if (action === 'verified') {
+        const nextStatus = state.status === 'Formally Verified' ? 'all' : 'Formally Verified';
+        resetAllFilters();
+        state.status = nextStatus;
+        state.view = 'leaderboard';
+      } else if (action === 'autonomous') {
+        const nextRole = state.aiRole === 'Autonomous AI' ? 'all' : 'Autonomous AI';
+        resetAllFilters();
+        state.aiRole = nextRole;
+        state.view = 'leaderboard';
+      } else if (action === 'velocity') {
+        state.view = state.view === 'velocity' ? 'leaderboard' : 'velocity';
+      }
       renderApp();
       return;
     }
@@ -497,31 +592,85 @@ function attachGlobalListeners(signal) {
       return;
     }
 
-    const mobileFiltersBtn = e.target.closest('#mobile-filters-toggle-btn');
-    if (mobileFiltersBtn) {
-      state.mobileFiltersOpen = !state.mobileFiltersOpen;
+    const advFiltersBtn = e.target.closest('#advanced-filters-toggle-btn');
+    if (advFiltersBtn) {
+      state.filtersOpen = !state.filtersOpen;
       renderApp();
+      return;
+    }
+
+    const quickPresetBtn = e.target.closest('[data-quick-preset]');
+    if (quickPresetBtn) {
+      const preset = quickPresetBtn.dataset.quickPreset;
+      state.visibleLimit = PAGE_SIZE;
+      if (preset === 'latest2026') {
+        const isAlready = state.year === '2026' && state.sortBy === 'newest';
+        resetAllFilters();
+        if (!isAlready) {
+          state.year = '2026';
+          state.sortBy = 'newest';
+        }
+        state.view = 'leaderboard';
+      } else if (preset === 'open') {
+        state.openOnly = !state.openOnly;
+        if (state.openOnly) state.sortBy = 'unsolved';
+        else if (state.sortBy === 'unsolved') state.sortBy = 'impact';
+      } else if (preset === 'verified') {
+        state.status = state.status === 'Formally Verified' ? 'all' : 'Formally Verified';
+      } else if (preset === 'autonomous') {
+        state.aiRole = state.aiRole === 'Autonomous AI' ? 'all' : 'Autonomous AI';
+      } else if (preset === 'pioneers') {
+        state.year = state.year === 'pre-2020' ? 'all' : 'pre-2020';
+      }
+      renderApp();
+      return;
+    }
+
+    const clearSingleChip = e.target.closest('[data-clear-filter]');
+    if (clearSingleChip) {
+      const key = clearSingleChip.dataset.clearFilter;
+      state.visibleLimit = PAGE_SIZE;
+      if (key === 'discipline') state.discipline = 'all';
+      else if (key === 'paradigm') state.paradigm = 'all';
+      else if (key === 'aiRole') state.aiRole = 'all';
+      else if (key === 'status') state.status = 'all';
+      else if (key === 'year') state.year = 'all';
+      else if (key === 'openOnly') {
+        state.openOnly = false;
+        if (state.sortBy === 'unsolved') state.sortBy = 'impact';
+      } else if (key === 'search') state.search = '';
+      renderApp();
+      return;
+    }
+
+    const searchClearBtn = e.target.closest('#search-clear-btn');
+    if (searchClearBtn) {
+      state.search = '';
+      state.visibleLimit = PAGE_SIZE;
+      renderApp({ preserveSearchFocus: true });
+      return;
+    }
+
+    const loadMoreBtn = e.target.closest('[data-load-more]');
+    if (loadMoreBtn) {
+      const mode = loadMoreBtn.dataset.loadMore;
+      if (mode === 'all') state.visibleLimit = Number.MAX_SAFE_INTEGER;
+      else state.visibleLimit += Number(mode) || PAGE_SIZE;
+      renderResultsOnly();
       return;
     }
 
     const discBtn = e.target.closest('[data-discipline]');
     if (discBtn) {
       state.discipline = discBtn.dataset.discipline;
+      state.visibleLimit = PAGE_SIZE;
       renderApp();
       return;
     }
 
-    const clearBtn = e.target.closest('#clear-filters-btn');
+    const clearBtn = e.target.closest('#clear-filters-btn, #empty-reset-btn');
     if (clearBtn) {
-      state.discipline = 'all';
-      state.paradigm = 'all';
-      state.aiRole = 'all';
-      state.status = 'all';
-      state.year = 'all';
-      state.sortBy = 'impact';
-      state.search = '';
-      state.scatter.customZoom = null;
-      state.scatter.preset = 'all';
+      resetAllFilters();
       renderApp();
       return;
     }
@@ -719,18 +868,23 @@ function attachGlobalListeners(signal) {
     (e) => {
       if (e.target.id === 'filter-paradigm') {
         state.paradigm = e.target.value;
+        state.visibleLimit = PAGE_SIZE;
         renderApp();
       } else if (e.target.id === 'filter-ai-role') {
         state.aiRole = e.target.value;
+        state.visibleLimit = PAGE_SIZE;
         renderApp();
       } else if (e.target.id === 'filter-status') {
         state.status = e.target.value;
+        state.visibleLimit = PAGE_SIZE;
         renderApp();
       } else if (e.target.id === 'filter-year') {
         state.year = e.target.value;
+        state.visibleLimit = PAGE_SIZE;
         renderApp();
       } else if (e.target.id === 'sort-by') {
         state.sortBy = e.target.value;
+        state.visibleLimit = PAGE_SIZE;
         renderApp();
       } else if (e.target.id === 'scatter-y-metric') {
         state.scatter.yMetric = e.target.value;
@@ -751,6 +905,7 @@ function attachGlobalListeners(signal) {
     (e) => {
       if (e.target.id === 'search-input') {
         state.search = e.target.value;
+        state.visibleLimit = PAGE_SIZE;
         renderApp({ preserveSearchFocus: true });
         return;
       }
@@ -867,18 +1022,10 @@ function resetStateForMount() {
   state.theme = loadInitialTheme();
   state.view = 'leaderboard';
   state.tunerOpen = false;
-  state.mobileFiltersOpen = false;
-  state.discipline = 'all';
-  state.paradigm = 'all';
-  state.aiRole = 'all';
-  state.status = 'all';
-  state.year = 'all';
-  state.sortBy = 'impact';
-  state.search = '';
+  state.filtersOpen = false;
+  resetAllFilters();
   state.weights = { ...DEFAULT_WEIGHTS };
   state.activeDossierId = null;
-  state.scatter.customZoom = null;
-  state.scatter.preset = 'all';
 }
 
 export function mountIndexPage(loadedDataset) {

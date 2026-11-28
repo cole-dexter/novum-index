@@ -36,6 +36,20 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
         ? '2020–23 ANCHOR'
         : '';
 
+  const shareUrl = `https://novumindex.org/#breakthrough/${encodeURIComponent(merged.id)}`;
+  const timeFeat =
+    merged.yearsUnsolved && merged.aiTimeToSolve
+      ? ` (${merged.yearsUnsolved}y unsolved → ${merged.aiTimeToSolve} with AI)`
+      : merged.yearsUnsolved
+        ? ` (${merged.yearsUnsolved} years unsolved)`
+        : '';
+  const xText = `${merged.title}${timeFeat} — tracked on Novum Index`;
+  const xIntentUrl = `https://x.com/intent/tweet?text=${encodeURIComponent(xText)}&url=${encodeURIComponent(shareUrl)}`;
+  const primarySystemQuery = (merged.aiSystem || '')
+    .split(/[+,]/)[0]
+    .replace(/\s*\([^)]*\)/g, '')
+    .trim();
+
   return `
     <div class="dossier-backdrop" id="dossier-backdrop" role="presentation">
       <aside
@@ -66,23 +80,37 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
                 aria-label="Next breakthrough"
               >→</button>
             </div>
+            <a
+              href="${xIntentUrl}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="icon-btn"
+              id="dossier-x-share-btn"
+              title="Post this breakthrough on X"
+              aria-label="Post this breakthrough on X"
+            >
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <span class="dossier-btn-label">Post</span>
+            </a>
             <button
               type="button"
               class="icon-btn"
               id="dossier-share-btn"
               data-share-id="${escapeHtml(merged.id)}"
+              title="Copy link & summary"
             >
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-              <span>Share</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              <span class="dossier-btn-label">Copy</span>
             </button>
             <button
               type="button"
               class="icon-btn"
               id="dossier-close-btn"
               aria-label="Close breakthrough dossier"
+              title="Close (Esc)"
             >
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-              <span>Close</span>
+              <span class="dossier-btn-label">Close</span>
             </button>
           </div>
         </div>
@@ -98,9 +126,9 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
               <span class="ai-tag">${escapeHtml(merged.aiParadigm)} · ${escapeHtml(merged.aiRole)}</span>
               ${
                 merged.yearsUnsolved && merged.aiTimeToSolve
-                  ? `<span class="time-tag">${merged.yearsUnsolved}y open → ${escapeHtml(merged.aiTimeToSolve)} AI</span>`
+                  ? `<span class="time-tag time-tag--solved">${merged.yearsUnsolved}y open → ${escapeHtml(merged.aiTimeToSolve)} AI</span>`
                   : merged.yearsUnsolved
-                    ? `<span class="time-tag">${merged.yearsUnsolved} years open</span>`
+                    ? `<span class="time-tag time-tag--solved">${merged.yearsUnsolved} years open</span>`
                     : merged.aiTimeToSolve
                       ? `<span class="time-tag">AI: ${escapeHtml(merged.aiTimeToSolve)}</span>`
                       : ''
@@ -117,7 +145,14 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
             </div>
             <div>
               <dt class="dossier__meta-label">AI System &amp; Paradigm</dt>
-              <dd class="dossier__meta-value" style="margin: 0;">${escapeHtml(merged.aiSystem || merged.aiRole)} <span style="color: var(--ink-muted);">(${escapeHtml(merged.aiParadigm)})</span></dd>
+              <dd class="dossier__meta-value" style="margin: 0;">
+                ${
+                  primarySystemQuery
+                    ? `<a href="./models.html?search=${encodeURIComponent(primarySystemQuery)}" class="dossier__system-link" title="Inspect this AI system on the AI Systems page">${escapeHtml(merged.aiSystem || merged.aiRole)} ↗</a>`
+                    : escapeHtml(merged.aiSystem || merged.aiRole)
+                }
+                <span style="color: var(--ink-muted);">(${escapeHtml(merged.aiParadigm)})</span>
+              </dd>
             </div>
             ${
               merged.yearsUnsolved || merged.aiTimeToSolve

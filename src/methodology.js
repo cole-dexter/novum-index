@@ -16,7 +16,7 @@ import {
 
 const REPO_URL = 'https://github.com/bob138/novum-index';
 let dataset = null;
-let DEFAULT_WEIGHTS = { foundational: 35, ripple: 30, verification: 20, velocity: 15 };
+let DEFAULT_WEIGHTS = { foundational: 35, ripple: 25, verification: 20, velocity: 20 };
 
 let currentTheme = loadInitialTheme();
 
@@ -131,12 +131,12 @@ function renderMethodologyPage() {
 
     <section class="hero meth-hero">
       <div class="container">
-        <p class="hero__kicker">Open Methodology &amp; Epistemic Framework · Edition ${escapeHtml(dataset.meta.lastUpdated)}</p>
+        <p class="hero__kicker">Open Methodology · Edition ${escapeHtml(dataset.meta.lastUpdated)}</p>
         <h1 class="hero__title meth-hero__title">
-          How Novum Index curates, verifies, and <em>transparently</em> ranks AI-driven science.
+          How Novum Index vets, verifies, and <em>transparently</em> ranks AI science.
         </h1>
         <p class="hero__lead meth-hero__lead">
-          Named after <em>novum</em>—Latin for “the genuinely new thing,” honoring Francis Bacon’s 1620 <em>Novum Organum</em> as artificial intelligence becomes science’s new instrument—Novum Index governs every score, verification tier, paradigm tag, and time-compression figure with an explicit, auditable rubric that readers can override live.
+          Named after <em>novum</em>—Latin for “the genuinely new thing,” echoing Francis Bacon’s 1620 <em>Novum Organum</em>—Novum Index scores every breakthrough with an explicit, auditable rubric you can re-weight live.
         </p>
 
         <nav class="meth-toc" aria-label="Methodology sections">
@@ -457,7 +457,7 @@ function renderMethodologyPage() {
             </div>
             <div class="meth-card">
               <h3>Influence Graph (Catalyst DAG)</h3>
-              <p class="meth-prose-sm">Maps documented causal dependencies (<code>enables</code> edges) across five chronological columns with smooth pan &amp; zoom and <code>Full Chain</code> vs. <code>1-Hop</code> highlighting, tracing how earlier architectures and provers unlocked downstream breakthroughs.</p>
+              <p class="meth-prose-sm">Maps documented causal dependencies (<code>enables</code> edges) across six chronological columns with smooth pan &amp; zoom and <code>Full Chain</code> vs. <code>1-Hop</code> highlighting, tracing how earlier architectures and provers unlocked downstream breakthroughs.</p>
               <a class="meth-link" href="./?view=lineage">Open Influence Graph →</a>
             </div>
           </div>

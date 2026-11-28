@@ -8,17 +8,30 @@ let indexPromise = null;
 const dossierCache = new Map();
 const dossierInFlight = new Map();
 
+async function fetchJsonWithFallback(relPath, rootPath, errorLabel) {
+  let lastErr = null;
+  for (const url of [relPath, rootPath]) {
+    try {
+      const res = await fetch(url);
+      if (res.ok) return await res.json();
+      lastErr = new Error(`${errorLabel} (HTTP ${res.status})`);
+    } catch (err) {
+      lastErr = err;
+    }
+  }
+  throw lastErr || new Error(errorLabel);
+}
+
 export function loadIndexDataset() {
   if (!indexPromise) {
-    indexPromise = fetch('./data/index.json')
-      .then((res) => {
-        if (!res.ok) throw new Error(`Failed to load index dataset (HTTP ${res.status})`);
-        return res.json();
-      })
-      .catch((err) => {
-        indexPromise = null;
-        throw err;
-      });
+    indexPromise = fetchJsonWithFallback(
+      './data/index.json',
+      '/data/index.json',
+      'Failed to load index dataset'
+    ).catch((err) => {
+      indexPromise = null;
+      throw err;
+    });
   }
   return indexPromise;
 }
@@ -32,11 +45,12 @@ export function loadDossierDetail(id) {
   if (dossierCache.has(id)) return Promise.resolve(dossierCache.get(id));
   if (dossierInFlight.has(id)) return dossierInFlight.get(id);
 
-  const req = fetch(`./data/dossiers/${encodeURIComponent(id)}.json`)
-    .then((res) => {
-      if (!res.ok) throw new Error(`Failed to load dossier "${id}" (HTTP ${res.status})`);
-      return res.json();
-    })
+  const encoded = encodeURIComponent(id);
+  const req = fetchJsonWithFallback(
+    `./data/dossiers/${encoded}.json`,
+    `/data/dossiers/${encoded}.json`,
+    `Failed to load dossier "${id}"`
+  )
     .then((detail) => {
       dossierCache.set(id, detail);
       dossierInFlight.delete(id);

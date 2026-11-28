@@ -33,13 +33,14 @@ export function renderStatusBadge(status) {
   `;
 }
 
-export function renderLeaderboard(items, totalCount, sortBy = 'impact') {
+export function renderLeaderboard(items, totalCount, sortBy = 'impact', visibleLimit = 50) {
   if (items.length === 0) {
     return `
       <div class="leaderboard">
         <div class="empty-state">
           <h3>No breakthroughs match your current filters</h3>
-          <p>Try broadening the discipline, verification tier, or search query.</p>
+          <p>Try broadening the field, verification tier, or search query.</p>
+          <button type="button" class="nav-btn" id="empty-reset-btn" style="margin-top: 0.9rem;">Reset all filters</button>
         </div>
       </div>
     `;
@@ -47,15 +48,30 @@ export function renderLeaderboard(items, totalCount, sortBy = 'impact') {
 
   const sortLabel =
     sortBy === 'newest'
-      ? 'Sorted by most recent'
+      ? 'Newest first'
       : sortBy === 'oldest'
-        ? 'Sorted chronologically'
-        : 'Ranked by composite Impact Index';
+        ? 'Oldest first'
+        : sortBy === 'unsolved'
+          ? 'Longest unsolved first'
+          : 'Ranked by Impact Score';
+
+  const visibleItems = items.slice(0, visibleLimit);
+  const remaining = Math.max(0, items.length - visibleItems.length);
+  const nextChunk = Math.min(50, remaining);
+
+  const countText =
+    items.length === totalCount
+      ? visibleItems.length < items.length
+        ? `Showing <strong class="mono">1–${visibleItems.length}</strong> of <strong class="mono">${totalCount}</strong> breakthroughs`
+        : `Showing all <strong class="mono">${totalCount}</strong> breakthroughs`
+      : visibleItems.length < items.length
+        ? `Showing <strong class="mono">1–${visibleItems.length}</strong> of <strong class="mono">${items.length}</strong> matching (<span class="mono">${totalCount}</span> total)`
+        : `Showing <strong class="mono">${items.length}</strong> matching breakthroughs (<span class="mono">${totalCount}</span> total)`;
 
   return `
     <div class="results-meta">
-      <span>Showing <strong class="mono">${items.length}</strong> of <span class="mono">${totalCount}</span> AI-enabled breakthroughs · ${sortLabel}</span>
-      <span>Click any entry to inspect its dossier, score rationale &amp; primary sources</span>
+      <span>${countText} · ${sortLabel}</span>
+      <span class="results-meta__hint">Click any row for sources &amp; rubric · <abbr title="Foundational Depth · Cross-Field Ripple · Verification & Rigor · Discovery Velocity">D·R·V·A</abbr> = Depth, Ripple, Rigor, Velocity</span>
     </div>
 
     <div class="leaderboard" role="region" aria-label="Ranked AI-enabled breakthroughs leaderboard">
@@ -63,11 +79,11 @@ export function renderLeaderboard(items, totalCount, sortBy = 'impact') {
         <span>Rank</span>
         <span>Breakthrough &amp; Significance</span>
         <span>Verification</span>
-        <span class="col-breakdown">D · R · V · A</span>
+        <span class="col-breakdown" title="Foundational Depth · Cross-Field Ripple · Verification & Rigor · Discovery Velocity">D · R · V · A</span>
         <span style="text-align: right;">Impact Score</span>
       </div>
 
-      ${items
+      ${visibleItems
         .map((item) => {
           const disc = DISCIPLINE_META[item.discipline];
           const rankPad = String(item.rank).padStart(2, '0');
@@ -94,9 +110,9 @@ export function renderLeaderboard(items, totalCount, sortBy = 'impact') {
                 <span class="ai-tag">${escapeHtml(item.aiParadigm === 'Neuro-Symbolic' ? 'Neuro-Symbolic' : item.aiParadigm === 'Symbolic / Classical' ? 'Symbolic' : 'Neural')} · ${escapeHtml(item.aiRole === 'Autonomous AI' ? 'Autonomous' : 'AI-Assisted')}</span>
                 ${
                   item.yearsUnsolved && item.aiTimeToSolve
-                    ? `<span class="time-tag" title="${item.yearsUnsolved} human years unsolved vs. ${escapeHtml(item.aiTimeToSolve)} with AI">${item.yearsUnsolved}y → ${escapeHtml(item.aiTimeToSolve)}</span>`
+                    ? `<span class="time-tag time-tag--solved" title="${item.yearsUnsolved} human years unsolved vs. ${escapeHtml(item.aiTimeToSolve)} with AI">${item.yearsUnsolved}y → ${escapeHtml(item.aiTimeToSolve)}</span>`
                     : item.yearsUnsolved
-                      ? `<span class="time-tag" title="${item.yearsUnsolved} human years unsolved">${item.yearsUnsolved}y open</span>`
+                      ? `<span class="time-tag time-tag--solved" title="${item.yearsUnsolved} human years unsolved">${item.yearsUnsolved}y open</span>`
                       : item.aiTimeToSolve
                         ? `<span class="time-tag" title="Documented AI time to solution">${escapeHtml(item.aiTimeToSolve)}</span>`
                         : ''
@@ -146,5 +162,25 @@ export function renderLeaderboard(items, totalCount, sortBy = 'impact') {
         })
         .join('')}
     </div>
+
+    ${
+      remaining > 0
+        ? `
+      <div class="leaderboard-pagination">
+        <span class="leaderboard-pagination__info">Showing <strong class="mono">${visibleItems.length}</strong> of <strong class="mono">${items.length}</strong> breakthroughs</span>
+        <div class="leaderboard-pagination__actions">
+          <button type="button" class="nav-btn nav-btn--primary" id="load-more-btn" data-load-more="50">
+            Show ${nextChunk} more
+          </button>
+          ${
+            remaining > nextChunk
+              ? `<button type="button" class="nav-btn" id="load-all-btn" data-load-more="all">Show all ${items.length}</button>`
+              : ''
+          }
+        </div>
+      </div>
+    `
+        : ''
+    }
   `;
 }

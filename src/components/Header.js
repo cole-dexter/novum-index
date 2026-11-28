@@ -2,7 +2,7 @@ import { escapeHtml } from '../scoring.js';
 import { renderNavbar } from './Navbar.js';
 import { PLATE_I_SVG } from './plateSvg.js';
 
-export function renderHeader(meta, allItems, theme) {
+export function renderHeader(meta, allItems, theme, state = null) {
   const totalCount = allItems.length;
   const pioneerCount = allItems.filter((b) => b.date < '2020-01-01').length;
   const earlyNeuralCount = allItems.filter((b) => b.date >= '2020-01-01' && b.date < '2024-01-01').length;
@@ -20,19 +20,24 @@ export function renderHeader(meta, allItems, theme) {
   const totalOpenYears = openProblems.reduce((sum, b) => sum + b.yearsUnsolved, 0);
   const openProblemCount = openProblems.length;
 
+  const isOpenActive = Boolean(state?.openOnly);
+  const isVerifiedActive = state?.status === 'Formally Verified';
+  const isAutoActive = state?.aiRole === 'Autonomous AI';
+  const isVelocityActive = state?.view === 'velocity';
+
   return `
-    ${renderNavbar({ activePage: 'index', theme, editionLabel: `Edition ${meta.lastUpdated}` })}
+    ${renderNavbar({ activePage: 'index', theme, editionLabel: `Updated ${meta.lastUpdated}` })}
 
     <section class="hero" id="top">
       <div class="container">
         <div class="hero__grid">
           <div>
-            <p class="hero__kicker">Open-Source AI-for-Science Ledger · 1969–2026 Paradigm &amp; Acceleration Tracker</p>
+            <p class="hero__kicker">Open Scientific Ledger · 1969–2026</p>
             <h1 class="hero__title">
               Tracking the <em>exponential</em> rise of AI in scientific discovery.
             </h1>
             <p class="hero__lead">
-              From five decades of pre-2020 symbolic provers and early neural pioneers (1969–2019) through AlphaFold 2 and today’s surge of autonomous neuro-symbolic discoveries—transparently verified, paradigm-tagged, and impact-ranked.
+              ${totalCount} verified AI-assisted and autonomous breakthroughs across math, CS, physics, biology, and chemistry—transparently scored with primary sources.
             </p>
           </div>
           <figure class="hero__artwork">
@@ -40,38 +45,71 @@ export function renderHeader(meta, allItems, theme) {
               ${PLATE_I_SVG}
             </div>
             <figcaption class="hero__artwork-caption">
-              <a class="hero__artwork-link" href="./plate-i.svg" target="_blank" rel="noopener noreferrer" title="Open full-resolution vector SVG">PLATE I · NOVUM INDEX (SVG ↗)</a>
-              <span>MIT LICENSE</span>
+              <a class="hero__artwork-link" href="./plate-i.svg" target="_blank" rel="noopener noreferrer" title="Open full-resolution vector SVG">PLATE I · NOVUM INDEX ↗</a>
+              <span>MIT</span>
             </figcaption>
           </figure>
         </div>
 
-        <div class="pulse-strip" aria-label="Index overview metrics">
-          <div class="pulse-stat">
+        <div class="pulse-strip" role="group" aria-label="Interactive index highlights — click any metric to filter">
+          <button
+            type="button"
+            class="pulse-stat pulse-stat--btn"
+            data-pulse-action="all"
+            title="Show all ${totalCount} breakthroughs"
+          >
             <div class="pulse-stat__value">${totalCount}</div>
-            <div class="pulse-stat__label">AI-Enabled Breakthroughs</div>
-            <div class="pulse-stat__note">${waveCount} wave · ${earlyNeuralCount} early neural · ${pioneerCount} pre-2020</div>
-          </div>
-          <div class="pulse-stat">
+            <div class="pulse-stat__label">AI Breakthroughs</div>
+            <div class="pulse-stat__note">${waveCount} in 2024–26 · ${earlyNeuralCount} in 2020–23 · ${pioneerCount} pre-2020</div>
+          </button>
+
+          <button
+            type="button"
+            class="pulse-stat pulse-stat--btn ${isOpenActive ? 'pulse-stat--active' : ''}"
+            data-pulse-action="open"
+            aria-pressed="${isOpenActive ? 'true' : 'false'}"
+            title="Filter to the ${openProblemCount} solved open problems ranked by years unsolved"
+          >
             <div class="pulse-stat__value">${totalOpenYears.toLocaleString('en-US')}+ yrs</div>
-            <div class="pulse-stat__label">Human Years Unsolved</div>
-            <div class="pulse-stat__note">${openProblemCount} open problems · hrs–wks via AI</div>
-          </div>
-          <div class="pulse-stat">
+            <div class="pulse-stat__label">Years Unsolved <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
+            <div class="pulse-stat__note">${openProblemCount} open problems cracked with AI</div>
+          </button>
+
+          <button
+            type="button"
+            class="pulse-stat pulse-stat--btn ${isVerifiedActive ? 'pulse-stat--active' : ''}"
+            data-pulse-action="verified"
+            aria-pressed="${isVerifiedActive ? 'true' : 'false'}"
+            title="Filter to ${formallyVerifiedCount} formally verified machine-checked proofs"
+          >
             <div class="pulse-stat__value">${formallyVerifiedCount}</div>
-            <div class="pulse-stat__label">Formally Verified</div>
-            <div class="pulse-stat__note">Machine-checked in Lean / proofs</div>
-          </div>
-          <div class="pulse-stat">
+            <div class="pulse-stat__label">Formally Verified <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
+            <div class="pulse-stat__note">Machine-checked in Lean / Rocq</div>
+          </button>
+
+          <button
+            type="button"
+            class="pulse-stat pulse-stat--btn ${isAutoActive ? 'pulse-stat--active' : ''}"
+            data-pulse-action="autonomous"
+            aria-pressed="${isAutoActive ? 'true' : 'false'}"
+            title="Filter to ${autonomousCount} autonomous AI-led discoveries"
+          >
             <div class="pulse-stat__value">${autonomousPct}%</div>
-            <div class="pulse-stat__label">Autonomous AI-Led</div>
-            <div class="pulse-stat__note">${autonomousCount} autonomous · ${assistedCount} AI-assisted</div>
-          </div>
-          <div class="pulse-stat">
+            <div class="pulse-stat__label">Autonomous AI <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
+            <div class="pulse-stat__note">${autonomousCount} autonomous · ${assistedCount} assisted</div>
+          </button>
+
+          <button
+            type="button"
+            class="pulse-stat pulse-stat--btn pulse-stat--wide-mobile ${isVelocityActive ? 'pulse-stat--active' : ''}"
+            data-pulse-action="velocity"
+            aria-pressed="${isVelocityActive ? 'true' : 'false'}"
+            title="Open the Acceleration Curve chart"
+          >
             <div class="pulse-stat__value">${accelFactor}</div>
-            <div class="pulse-stat__label">2026 vs. 2024 Pace</div>
+            <div class="pulse-stat__label">2026 vs. 2024 Pace <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
             <div class="pulse-stat__note">${count2026} in 2026 vs. ${count2024} in 2024</div>
-          </div>
+          </button>
         </div>
       </div>
     </section>

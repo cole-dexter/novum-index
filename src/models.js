@@ -29,6 +29,7 @@ import {
 } from './theme.js';
 
 const REPO_URL = 'https://github.com/bob138/novum-index';
+const MODELS_PAGE_SIZE = 40;
 
 const state = {
   theme: loadInitialTheme(),
@@ -44,6 +45,7 @@ const state = {
   quadrantY: 'avgImpact',
   paradigmBarMetric: 'impact',
   search: '',
+  visibleLimit: MODELS_PAGE_SIZE,
   expandedIds: new Set(),
 };
 
@@ -75,6 +77,9 @@ function hydrateStateFromUrl() {
   if (WEIGHT_PRESETS.some((p) => p.id === preset)) state.rubricPreset = preset;
 
   if (params.get('min') === '2') state.minBreakthroughs = 2;
+
+  const searchParam = params.get('search');
+  if (searchParam) state.search = searchParam;
 }
 
 function syncUrl() {
@@ -91,6 +96,7 @@ function syncUrl() {
   setOrDelete('era', state.era, 'all');
   setOrDelete('preset', state.rubricPreset, 'balanced');
   setOrDelete('min', state.minBreakthroughs, 1);
+  setOrDelete('search', state.search.trim(), '');
 
   try {
     window.history.replaceState(null, '', url.toString());
@@ -174,16 +180,15 @@ function renderPulseStrip(allRows, filteredBreakthroughs, allRanked) {
     .sort((a, b) => b.avgImpact - a.avgImpact || b.volume - a.volume);
   const topAvgMulti = byAvgMulti[0] || allRows[0] || null;
 
-  const short = (str, n = 18) => {
+  const cleanName = (str) => {
     if (!str) return '—';
-    const clean = str
+    return str
       .replace(/^RoseTTAFold\s*&\s*RFdiffusion.*$/i, 'RoseTTAFold Suite')
       .replace(/\s*\([^)]*\)$/, '')
       .replace(/\s+Lineage$/, '')
       .replace(/\s+Structural Suite$/, ' Suite')
       .replace(/\s+Regulatory Suite$/, '')
       .replace(/\s+& Research$/, '');
-    return clean.length > n ? `${clean.slice(0, n - 1).trimEnd()}…` : clean;
   };
 
   return `
@@ -193,26 +198,50 @@ function renderPulseStrip(allRows, filteredBreakthroughs, allRanked) {
         <div class="pulse-stat__label">${escapeHtml(GROUP_BY_OPTIONS.find((g) => g.id === state.groupBy)?.label || 'Entries')} Ranked</div>
         <div class="pulse-stat__note">${famCount} families · ${modCount} systems · ${filteredBreakthroughs.length} results</div>
       </div>
-      <div class="pulse-stat">
-        <div class="pulse-stat__value models-stat-title" title="${escapeHtml(topCum?.name || '')}">${escapeHtml(short(topCum?.name, 18))}</div>
-        <div class="pulse-stat__label">#1 Cumulative Impact</div>
+
+      <button
+        type="button"
+        class="pulse-stat pulse-stat--btn"
+        ${topCum ? `data-jump-model="${escapeHtml(topCum.id)}"` : 'disabled'}
+        title="${topCum ? `Inspect ${escapeHtml(topCum.name)}` : ''}"
+      >
+        <div class="pulse-stat__value models-stat-title">${escapeHtml(cleanName(topCum?.name))}</div>
+        <div class="pulse-stat__label">#1 Cumulative Impact <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
         <div class="pulse-stat__note">${topCum ? `${Math.round(topCum.cumulativeImpact).toLocaleString('en-US')} pts · ${formatVolume(topCum.volume)} vol` : 'No matching systems'}</div>
-      </div>
-      <div class="pulse-stat">
-        <div class="pulse-stat__value models-stat-title" title="${escapeHtml(topPeak?.name || '')}">${escapeHtml(short(topPeak?.name, 18))}</div>
-        <div class="pulse-stat__label">#1 Peak Breakthrough</div>
-        <div class="pulse-stat__note">${topPeak ? `${topPeak.peakImpact.toFixed(1)}/100 · ${escapeHtml(short(topPeak.peakBreakthrough?.shortTitle, 22))}` : '—'}</div>
-      </div>
-      <div class="pulse-stat">
-        <div class="pulse-stat__value models-stat-title" title="${escapeHtml(topVerified?.name || '')}">${escapeHtml(short(topVerified?.name, 18))}</div>
-        <div class="pulse-stat__label">#1 Formal Verification</div>
-        <div class="pulse-stat__note">${topVerified ? `${formatVolume(topVerified.verifiedCount)} Lean/Coq/SAT proofs (${topVerified.verifiedRate}%)` : '0 formal proofs in filter'}</div>
-      </div>
-      <div class="pulse-stat">
-        <div class="pulse-stat__value models-stat-title" title="${escapeHtml(topAvgMulti?.name || '')}">${escapeHtml(short(topAvgMulti?.name, 18))}</div>
-        <div class="pulse-stat__label">Top Avg Impact (2+ Hits)</div>
+      </button>
+
+      <button
+        type="button"
+        class="pulse-stat pulse-stat--btn"
+        ${topPeak ? `data-jump-model="${escapeHtml(topPeak.id)}"` : 'disabled'}
+        title="${topPeak ? `Inspect ${escapeHtml(topPeak.name)}` : ''}"
+      >
+        <div class="pulse-stat__value models-stat-title">${escapeHtml(cleanName(topPeak?.name))}</div>
+        <div class="pulse-stat__label">#1 Peak Breakthrough <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
+        <div class="pulse-stat__note">${topPeak ? `${topPeak.peakImpact.toFixed(1)}/100 · ${escapeHtml(cleanName(topPeak.peakBreakthrough?.shortTitle))}` : '—'}</div>
+      </button>
+
+      <button
+        type="button"
+        class="pulse-stat pulse-stat--btn"
+        ${topVerified ? `data-jump-model="${escapeHtml(topVerified.id)}"` : 'disabled'}
+        title="${topVerified ? `Inspect ${escapeHtml(topVerified.name)}` : ''}"
+      >
+        <div class="pulse-stat__value models-stat-title">${escapeHtml(cleanName(topVerified?.name))}</div>
+        <div class="pulse-stat__label">#1 Formal Verification <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
+        <div class="pulse-stat__note">${topVerified ? `${formatVolume(topVerified.verifiedCount)} formal proofs (${topVerified.verifiedRate}%)` : '0 formal proofs in filter'}</div>
+      </button>
+
+      <button
+        type="button"
+        class="pulse-stat pulse-stat--btn pulse-stat--wide-mobile"
+        ${topAvgMulti ? `data-jump-model="${escapeHtml(topAvgMulti.id)}"` : 'disabled'}
+        title="${topAvgMulti ? `Inspect ${escapeHtml(topAvgMulti.name)}` : ''}"
+      >
+        <div class="pulse-stat__value models-stat-title">${escapeHtml(cleanName(topAvgMulti?.name))}</div>
+        <div class="pulse-stat__label">Top Avg Impact (2+ Hits) <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
         <div class="pulse-stat__note">${topAvgMulti ? `${topAvgMulti.avgImpact.toFixed(1)} avg across ${formatVolume(topAvgMulti.volume)} results` : '—'}</div>
-      </div>
+      </button>
     </div>
   `;
 }
@@ -486,12 +515,16 @@ function renderModelLeaderboard(rows) {
       <div class="empty-state">
         <h3 class="empty-state__title">No matching AI systems</h3>
         <p class="empty-state__text">Try clearing search or relaxing the paradigm, discipline, era, or 2+ results filter.</p>
+        <button type="button" class="nav-btn" id="models-empty-reset" style="margin-top: 0.85rem;">Reset all filters</button>
       </div>
     `;
   }
 
   const maxCum = Math.max(1, ...rows.map((r) => r.cumulativeImpact));
   const activeRankMeta = RANK_BY_OPTIONS.find((o) => o.id === state.sortBy) || RANK_BY_OPTIONS[0];
+  const visibleRows = rows.slice(0, state.visibleLimit);
+  const remaining = Math.max(0, rows.length - visibleRows.length);
+  const nextChunk = Math.min(MODELS_PAGE_SIZE, remaining);
 
   return `
     <section class="models-ledger" aria-labelledby="models-ledger-heading">
@@ -501,7 +534,7 @@ function renderModelLeaderboard(rows) {
             Ranked Ledger · ${rows.length} ${rows.length === 1 ? 'Entry' : 'Entries'} by ${escapeHtml(activeRankMeta.label)}
           </h2>
           <p class="models-section-sub">
-            Click any row to expand its complete breakthrough audit trail and open individual dossiers on the main Index.
+            Click any row to inspect its breakthroughs and open full dossiers on the main Index.
           </p>
         </div>
         <div class="models-expand-actions">
@@ -526,7 +559,7 @@ function renderModelLeaderboard(rows) {
         </div>
 
         <div class="models-rows">
-          ${rows
+          ${visibleRows
             .map((row) => {
               const isExpanded = state.expandedIds.has(row.id);
               const archMeta =
@@ -706,6 +739,26 @@ function renderModelLeaderboard(rows) {
             .join('')}
         </div>
       </div>
+
+      ${
+        remaining > 0
+          ? `
+        <div class="leaderboard-pagination">
+          <span class="leaderboard-pagination__info">Showing <strong class="mono">${visibleRows.length}</strong> of <strong class="mono">${rows.length}</strong> entries</span>
+          <div class="leaderboard-pagination__actions">
+            <button type="button" class="nav-btn nav-btn--primary" id="models-load-more-btn" data-models-load-more="${MODELS_PAGE_SIZE}">
+              Show ${nextChunk} more
+            </button>
+            ${
+              remaining > nextChunk
+                ? `<button type="button" class="nav-btn" id="models-load-all-btn" data-models-load-more="all">Show all ${rows.length}</button>`
+                : ''
+            }
+          </div>
+        </div>
+      `
+          : ''
+      }
     </section>
   `;
 }
@@ -741,6 +794,8 @@ function renderResultsRegion() {
       showTooltip,
       hideTooltip,
       onSelectModel: (id) => {
+        const idx = rows.findIndex((r) => r.id === id);
+        if (idx >= state.visibleLimit) state.visibleLimit = idx + 10;
         state.expandedIds.add(id);
         renderResultsRegion();
         const targetEl = document.getElementById(`model-row-${id}`);
@@ -773,12 +828,12 @@ function renderPage() {
 
     <section class="hero meth-hero">
       <div class="container">
-        <p class="hero__kicker">AI Systems, Neural Nets &amp; Symbolic Provers · 1969–2026 Attribution Ledger</p>
+        <p class="hero__kicker">AI Systems &amp; Models · 1969–2026</p>
         <h1 class="hero__title meth-hero__title">
-          Which AI models and systems are driving the <em>largest</em> scientific impact?
+          Which AI systems drive the <em>largest</em> scientific impact?
         </h1>
         <p class="hero__lead meth-hero__lead">
-          Compare cumulative impact, volume, quality, formal verification, and autonomy across model families, specific systems, labs, and classical provers—defaulting to Nature Index–style fractional (<code>1/k</code>) credit.
+          Compare model families, specific systems, labs, and classical provers by total impact, breakthrough count, verification rate, and autonomy—using fair fractional (<code>1/k</code>) credit on joint discoveries.
         </p>
 
         <div id="models-pulse-wrap">
@@ -854,6 +909,7 @@ function resetStateForMount() {
   state.minBreakthroughs = 1;
   state.rubricPreset = 'balanced';
   state.search = '';
+  state.visibleLimit = MODELS_PAGE_SIZE;
   state.expandedIds.clear();
 }
 
@@ -870,9 +926,44 @@ function attachListeners(signal) {
         return;
       }
 
+      const jumpBtn = e.target.closest('[data-jump-model]');
+      if (jumpBtn) {
+        const id = jumpBtn.dataset.jumpModel;
+        const weights = getActiveWeights();
+        const filtered = filterBreakthroughsForModels(
+          rankBreakthroughs(dataset.breakthroughs, weights)
+        );
+        const rows = aggregateModelRankings(filtered, {
+          groupBy: state.groupBy,
+          attribution: state.attribution,
+          sortBy: state.sortBy,
+          minBreakthroughs: state.minBreakthroughs,
+          search: state.search,
+        });
+        const idx = rows.findIndex((r) => r.id === id);
+        if (idx >= state.visibleLimit) state.visibleLimit = idx + 10;
+        state.expandedIds.add(id);
+        renderResultsRegion();
+        const targetEl = document.getElementById(`model-row-${id}`);
+        if (targetEl) {
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+        return;
+      }
+
+      const loadMoreBtn = e.target.closest('[data-models-load-more]');
+      if (loadMoreBtn) {
+        const mode = loadMoreBtn.dataset.modelsLoadMore;
+        if (mode === 'all') state.visibleLimit = Number.MAX_SAFE_INTEGER;
+        else state.visibleLimit += Number(mode) || MODELS_PAGE_SIZE;
+        renderResultsRegion();
+        return;
+      }
+
       const groupBtn = e.target.closest('[data-group-by]');
       if (groupBtn) {
         state.groupBy = groupBtn.dataset.groupBy;
+        state.visibleLimit = MODELS_PAGE_SIZE;
         state.expandedIds.clear();
         renderPage();
         return;
@@ -888,6 +979,7 @@ function attachListeners(signal) {
       const sortBtn = e.target.closest('[data-sort-by]');
       if (sortBtn) {
         state.sortBy = sortBtn.dataset.sortBy;
+        state.visibleLimit = MODELS_PAGE_SIZE;
         renderPage();
         return;
       }
@@ -917,23 +1009,26 @@ function attachListeners(signal) {
       if (toggleParadigmBtn) {
         const p = toggleParadigmBtn.dataset.toggleParadigm;
         state.paradigm = state.paradigm === p ? 'all' : p;
+        state.visibleLimit = MODELS_PAGE_SIZE;
         renderPage();
         return;
       }
 
       if (e.target.closest('#models-min-toggle')) {
         state.minBreakthroughs = state.minBreakthroughs >= 2 ? 1 : 2;
+        state.visibleLimit = MODELS_PAGE_SIZE;
         renderPage();
         return;
       }
 
-      if (e.target.closest('#models-clear-filters')) {
+      if (e.target.closest('#models-clear-filters, #models-empty-reset')) {
         state.paradigm = 'all';
         state.discipline = 'all';
         state.era = 'all';
         state.minBreakthroughs = 1;
         state.rubricPreset = 'balanced';
         state.search = '';
+        state.visibleLimit = MODELS_PAGE_SIZE;
         renderPage();
         return;
       }
@@ -977,12 +1072,15 @@ function attachListeners(signal) {
     (e) => {
       if (e.target.id === 'models-filter-discipline') {
         state.discipline = e.target.value;
+        state.visibleLimit = MODELS_PAGE_SIZE;
         renderPage();
       } else if (e.target.id === 'models-filter-paradigm') {
         state.paradigm = e.target.value;
+        state.visibleLimit = MODELS_PAGE_SIZE;
         renderPage();
       } else if (e.target.id === 'models-filter-era') {
         state.era = e.target.value;
+        state.visibleLimit = MODELS_PAGE_SIZE;
         renderPage();
       } else if (e.target.id === 'models-rubric-preset') {
         state.rubricPreset = e.target.value;
@@ -997,6 +1095,7 @@ function attachListeners(signal) {
     (e) => {
       if (e.target.id === 'models-search-input') {
         state.search = e.target.value;
+        state.visibleLimit = MODELS_PAGE_SIZE;
         const clearBtn = document.getElementById('models-clear-filters');
         if (clearBtn) {
           const hasFilters =
