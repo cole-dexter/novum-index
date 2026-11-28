@@ -53,5 +53,5 @@ To anchor the exponential acceleration curve and prevent recency inflation acros
 - **5 Pre-2020 Symbolic Pioneers (1976–2016)**: **Meta-DENDRAL (1976)**, **Graffiti (1986)**, **Robbins Conjecture (`EQP`, 1996)**, **Robot Scientist "Adam" (2009)**, and **Boolean Pythagorean Triples (`SAT`, 2016)**.
 - **8 Early Neural Anchors (2020–2023)**: **Halicin Antibiotic Discovery (Feb 2020)**, **AlphaFold 2 (Nov 2020)**, **DeepMind Knot Theory (2021)**, **Tokamak RL Plasma Control (2022)**, **AlphaTensor (2022)**, **AlphaDev (2023)**, **GNoME (2023)**, and **FunSearch (2023)**.
 
-See the interactive methodology page at [`https://bob138.github.io/novum-index/methodology.html`](https://bob138.github.io/novum-index/methodology.html) for live index distributions, anchor tables, and clickable weight-preset links.
+See the interactive methodology page at [`https://novumindex.org/methodology`](https://novumindex.org/methodology) for live index distributions, anchor tables, and clickable weight-preset links.
 

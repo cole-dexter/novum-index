@@ -1,7 +1,7 @@
 import { escapeHtml } from '../scoring.js';
 import { BRAND_MARK_SVG } from './brandMarkSvg.js';
 
-const REPO_URL = 'https://github.com/bob138/novum-index';
+const REPO_URL = 'https://github.com/cole-dexter/novum-index';
 
 /**
  * Stationary top editorial navigation bar shared across Index, AI Systems, and Methodology.
