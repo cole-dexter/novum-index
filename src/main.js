@@ -33,7 +33,7 @@ import {
   subscribeThemeSync,
 } from './theme.js';
 
-const REPO_URL = 'https://github.com/bob138/novum-index';
+const REPO_URL = 'https://github.com/cole-dexter/novum-index';
 const PAGE_SIZE = 50;
 let dataset = null;
 let DEFAULT_WEIGHTS = { foundational: 35, ripple: 25, verification: 20, velocity: 20 };
