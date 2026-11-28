@@ -51,7 +51,8 @@
     "velocity": "Compressed an estimated ~50,000 person-years of impossible manual tracing into a feasible multi-year human–AI collaboration."
   },
   "enables": [
-    "microns-mouse-cortex-connectome-2025"
+    "microns-mouse-cortex-connectome-2025",
+    "malecns-complete-fly-connectome-2026"
   ],
   "sources": [
     {

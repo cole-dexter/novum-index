@@ -1,0 +1,67 @@
+{
+  "id": "superc-kagome-superconductors-ml-2026",
+  "title": "Machine Learning & Quantum Geometry Guide Experimental Discovery of Bulk Kagome Superconductors YRu₃B₂ and LuRu₃B₂",
+  "shortTitle": "ML-Discovered Kagome Superconductors",
+  "date": "2026-06-17",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Superconductivity",
+    "Condensed Matter Physics",
+    "Quantum Materials"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "SuperC ML Superconductor Pre-Screening Pipeline + DFT",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Peer-reviewed in Physical Review Research, the SuperC ML + quantum-geometry workflow predicted two new kagome superconductors (YRu₃B₂, LuRu₃B₂) subsequently synthesized and confirmed at ~100% bulk volume fraction.",
+  "summary": "Published in Physical Review Research (June 17, 2026), the international SuperC consortium (Aalto University, Rice University, Princeton, Ruhr University Bochum, DIPC) coupled machine-learning pre-screening with first-principles electron–phonon and quantum-geometry calculations to predict two previously uncharacterized hexagonal kagome-lattice superconductors, YRu₃B₂ and LuRu₃B₂. Experimentalists at Rice University synthesized both compounds and confirmed bulk superconductivity (~100% superconducting volume fraction) via magnetization, specific heat, and transport measurements at Tc = 0.81 K and 0.95 K, validating a scalable ML-first superconductor discovery pipeline.",
+  "technicalHighlights": [
+    "ML pre-screening + first-principles quantum-geometry calculations predicted two new hexagonal kagome superconductors, YRu₃B₂ and LuRu₃B₂.",
+    "Synthesized at Rice University and experimentally confirmed as ~100% bulk-volume superconductors (Tc = 0.81 K and 0.95 K).",
+    "Peer-reviewed in Physical Review Research, validating an end-to-end ML-to-lab discovery workflow for quantum materials."
+  ],
+  "caveats": "Both materials are low-Tc (< 1 K) conventional electron–phonon superconductors rather than high-Tc breakthroughs; the core advance is experimental validation of the scalable ML discovery pipeline.",
+  "contributors": [
+    "Rose Albu Mustaf",
+    "Sajilesh K. P.",
+    "Päivi Törmä",
+    "Miguel A. L. Marques",
+    "B. Andrei Bernevig",
+    "Emilia Morosan"
+  ],
+  "institutions": [
+    "Aalto University",
+    "Rice University",
+    "Princeton University",
+    "Ruhr University Bochum",
+    "DIPC"
+  ],
+  "scores": {
+    "foundational": 76,
+    "ripple": 80,
+    "verification": 97,
+    "velocity": 85
+  },
+  "scoreRationale": {
+    "foundational": "Provides experimental lab confirmation of bulk superconductivity in novel ML-predicted kagome quantum materials.",
+    "ripple": "Validates the SuperC ML-first screening architecture designed to search millions of candidate superconductors.",
+    "verification": "Peer-reviewed in Physical Review Research with full experimental synthesis, magnetization, heat-capacity, and transport confirmation.",
+    "velocity": "Dramatically compresses superconductor candidate screening from years of trial-and-error to targeted synthesis."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Physical Review Research — Discovery & Synthesis of Kagome Superconductors YRu₃B₂ and LuRu₃B₂",
+      "url": "https://link.aps.org/doi/10.1103/lpqj-7hyg",
+      "type": "paper"
+    },
+    {
+      "label": "Aalto University News — ML Identifies New Bulk Superconductors",
+      "url": "https://www.aalto.fi/en/news/researchers-identify-new-superconductors-unlocking-process-that-could-yield-thousands-more",
+      "type": "announcement"
+    }
+  ]
+}

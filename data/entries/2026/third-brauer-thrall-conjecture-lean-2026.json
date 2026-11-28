@@ -1,0 +1,65 @@
+{
+  "id": "third-brauer-thrall-conjecture-lean-2026",
+  "title": "GPT-6 Astra & Claude Opus 5.5 Prove & Lean-Formalize the Third Brauer–Thrall Conjecture Over Algebraically Closed Fields",
+  "shortTitle": "Third Brauer–Thrall Conjecture (Lean)",
+  "date": "2026-11-04",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Representation Theory",
+    "Algebra",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI GPT-6 Astra + Anthropic Claude Opus 5.5 + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 49,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "GPT-6 Astra discovered the proof and Claude Opus 5.5 formalized it in Lean 4, settling the 49-year-old Third Brauer–Thrall (Simson) conjecture over algebraically closed fields.",
+  "summary": "In arXiv:2611.06325 (November 4, 2026), Haruhisa Enomoto settled Simson’s conjecture (the third Brauer–Thrall conjecture) over algebraically closed fields: every representation-infinite finite-dimensional algebra A over an algebraically closed field k admits 2^κ pairwise non-isomorphic indecomposable modules of dimension κ for every infinite cardinal κ. Under Enomoto’s direction, OpenAI’s GPT-6 Astra discovered the proof—extending Bongartz’s representation embedding to arbitrary-dimension Kronecker modules—while Anthropic’s Claude Opus 5.5 produced a self-contained, Palomar-registered Lean 4 / Mathlib formalization proving Bongartz’s Theorem 6 and Göbel–Simson’s rigid families from scratch.",
+  "technicalHighlights": [
+    "Settles the 49-year-old Third Brauer–Thrall (Simson) conjecture over all algebraically closed fields for every infinite cardinal κ.",
+    "Cross-lab AI division of labor: GPT-6 Astra discovered the representation-theoretic proof, while Claude Opus 5.5 wrote the complete Lean 4 / Mathlib formalization.",
+    "Registered in the Palomar Registry (PALOMAR-2026-11-06-000009) using only standard Lean axioms."
+  ],
+  "caveats": "Conjecture over non-algebraically-closed fields remains open; author candidly notes no human specialist has yet completed a line-by-line audit of the Lean formalization statements.",
+  "contributors": [
+    "Haruhisa Enomoto"
+  ],
+  "institutions": [
+    "Parakeet Inc. (Japan)",
+    "OpenAI (GPT-6 Astra)",
+    "Anthropic (Claude Opus 5.5)"
+  ],
+  "scores": {
+    "foundational": 85,
+    "ripple": 79,
+    "verification": 93,
+    "velocity": 93
+  },
+  "scoreRationale": {
+    "foundational": "Resolves a 49-year-old foundational conjecture in the representation theory of finite-dimensional algebras.",
+    "ripple": "Showcases synergistic multi-lab AI workflows (GPT-6 Astra for mathematical discovery + Claude Opus 5.5 for Lean 4 formalization).",
+    "verification": "Self-contained Lean 4 / Mathlib proof registered in Palomar with standard axioms only.",
+    "velocity": "Proved and formalized from scratch—including deep prerequisite theorems—rapidly under single-mathematician direction."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2611.06325 — The Third Brauer–Thrall Conjecture Over Algebraically Closed Fields",
+      "url": "https://arxiv.org/abs/2611.06325",
+      "type": "paper"
+    },
+    {
+      "label": "Palomar Registry — PALOMAR-2026-11-06-000009 Verification Record",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-11-06-000009&version=1",
+      "type": "formal-verification"
+    },
+    {
+      "label": "GitHub — haruhisa-enomoto/third-brauer-thrall-conjecture",
+      "url": "https://github.com/haruhisa-enomoto/third-brauer-thrall-conjecture",
+      "type": "code"
+    }
+  ]
+}

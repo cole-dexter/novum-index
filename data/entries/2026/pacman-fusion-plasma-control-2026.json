@@ -1,0 +1,65 @@
+{
+  "id": "pacman-fusion-plasma-control-2026",
+  "title": "PACMAN Modular Real-Time AI Control Framework Steers Live DIII-D Fusion Plasmas in 20 ms Cycles",
+  "shortTitle": "PACMAN Live DIII-D Fusion AI",
+  "date": "2026-07-07",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Fusion Energy",
+    "Plasma Physics",
+    "Real-Time Control"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "PACMAN (Multi-Model RL, Survival Networks, Reservoir Computing & Latent MPC)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "20 ms control loop",
+  "isAnchor": false,
+  "whyItMatters": "Peer-reviewed in Nuclear Fusion, PPPL and Princeton deployed PACMAN across five live DIII-D tokamak campaigns, coordinating six gyrotrons and preventing tearing instabilities 200 ms ahead in 20 ms loops.",
+  "summary": "Published in Nuclear Fusion (July 7, 2026), Princeton University, PPPL, and General Atomics researchers deployed PACMAN—a modular, fault-tolerant Level-3 plasma control architecture that integrates heterogeneous AI controllers (RL heating policies, deep survival tearing-mode predictors, ELM/Alfvén-eigenmode suppressors, and latent-space MPC profile controllers) directly into the live DIII-D National Fusion Facility. Validated across five flagship live tokamak experiments (plus four additional deployments), PACMAN closed feedback loops in 20 ms (0.2–15 ms inference), forecast tearing instabilities ~200 ms ahead to prevent disruptions, and coordinated all six DIII-D gyrotrons with hard safety clamps.",
+  "technicalHighlights": [
+    "Validated live on DIII-D tokamak hardware across five distinct fusion plasma control experiments in 20 ms closed-loop cycles.",
+    "Modular plug-and-play architecture coordinates RL controllers, deep survival instability predictors (~200 ms lead time), and all six gyrotrons simultaneously.",
+    "Peer-reviewed in Nuclear Fusion (66, 076050), advancing beyond single-task demonstrations to multi-task fault-tolerant reactor control."
+  ],
+  "caveats": "Unsuitable for sub-millisecond vertical displacement events (VDEs); demonstrated on research-tokamak pulses with rich diagnostics rather than burning-plasma commercial reactors.",
+  "contributors": [
+    "A. Rothstein",
+    "H. J. Farre-Kaga",
+    "J. Butt",
+    "R. Shousha",
+    "K. Erickson"
+  ],
+  "institutions": [
+    "Princeton University",
+    "Princeton Plasma Physics Laboratory (PPPL)",
+    "General Atomics (DIII-D)",
+    "QST (Japan)"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 87,
+    "verification": 96,
+    "velocity": 90
+  },
+  "scoreRationale": {
+    "foundational": "Establishes a general, modular, safety-clamped real-time AI control architecture for magnetic confinement fusion.",
+    "ripple": "Provides an operational blueprint directly transferable to ITER, SPARC, and next-generation tokamaks.",
+    "verification": "Peer-reviewed in Nuclear Fusion and experimentally validated across nine total live tokamak deployments.",
+    "velocity": "0.2–15 ms inference inside 20 ms live plasma control cycles."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "PPPL News — PACMAN AI Framework Safely Controls Fusion Systems in Milliseconds",
+      "url": "https://www.pppl.gov/news/2026/pacman-ai-framework-controlling-fusion-systems-safely-makes-key-decisions-milliseconds",
+      "type": "announcement"
+    },
+    {
+      "label": "arXiv:2511.08818 — PACMAN: Modular Real-Time AI Control on DIII-D (Nuclear Fusion 2026)",
+      "url": "https://arxiv.org/abs/2511.08818",
+      "type": "paper"
+    }
+  ]
+}

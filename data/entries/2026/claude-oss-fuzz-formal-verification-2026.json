@@ -1,0 +1,66 @@
+{
+  "id": "claude-oss-fuzz-formal-verification-2026",
+  "title": "Anthropic & Theorem: Claude Formally Verifies 123 Open-Source Libraries at Assembly Level in 180M Lines of Rocq",
+  "shortTitle": "Claude Verifies 123 OSS Libraries",
+  "date": "2026-10-22",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Formal Verification",
+    "Systems Security",
+    "Binary Verification"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Anthropic Claude (Opus 5 / 5.5) + Theorem RISC-V Semantics & Rocq",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 40,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Claude generated 180 million lines of Rocq proofs verifying memory safety of 239 OSS-Fuzz entry points across 123 real-world C/C++ libraries at RISC-V assembly level, finding hundreds of fuzz-evading bugs.",
+  "summary": "On October 22, 2026, Anthropic and Theorem demonstrated the first industrial-scale AI formal verification of production C/C++ binaries. Using Theorem’s formal RISC-V/Linux semantics and the Rocq proof assistant, Claude autonomously generated ~180 million lines of machine-checked proofs (median ~600k lines per binary) proving that 239 OSS-Fuzz targets across 123 widely deployed open-source libraries cannot crash or trigger AddressSanitizer memory errors on any input up to 64 MB. During verification, Claude discovered and patched hundreds of subtle bugs missed by trillions of fuzzing runs—including CVE-2026-56132 in libexpat—and formally verified the Linux kernel’s x86 zlib binary against RFC 1950.",
+  "technicalHighlights": [
+    "Generated ~180M lines of machine-checked Rocq proofs verifying 239 OSS-Fuzz entry points across 123 production C/C++ open-source libraries at the compiled binary level.",
+    "Autonomously uncovered and patched hundreds of bugs evading trillions of fuzzer executions, including 20–64 MB memory-corruption triggers and CVE-2026-56132 in libexpat.",
+    "Also formally verified the Linux kernel’s x86 zlib implementation against RFC 1950 and released proofs for unpatched targets publicly."
+  ],
+  "caveats": "Proofs verify single-threaded static RISC-V binaries linked against musl libc (not x86/ARM glibc) and cover the specified fuzz entry points rather than entire library surfaces; soundness is conditional on the trusted RISC-V/Linux semantics and Rocq kernel.",
+  "contributors": [
+    "Keane Lucas",
+    "Aengus Lynch",
+    "Luna Tong",
+    "Dino Distefano",
+    "Nickolai Zeldovich",
+    "Nicholas Carlini",
+    "Jason Gross"
+  ],
+  "institutions": [
+    "Anthropic",
+    "Theorem",
+    "MIT"
+  ],
+  "scores": {
+    "foundational": 90,
+    "ripple": 94,
+    "verification": 96,
+    "velocity": 98
+  },
+  "scoreRationale": {
+    "foundational": "Breaks the decades-long cost and scalability barrier preventing binary-level formal verification of real-world C/C++ software.",
+    "ripple": "Shifts open-source software security from probabilistic fuzzing toward mathematical memory-safety proofs across critical infrastructure.",
+    "verification": "Machine-checked by the Rocq proof assistant across 123 libraries with public proof artifacts for unpatched targets.",
+    "velocity": "Produced ~180 million lines of assembly-level formal proofs—orders of magnitude beyond all prior human binary-verification projects combined."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Anthropic Research — Scaling Formal Verification to 123 Open-Source Libraries (Oct 22, 2026)",
+      "url": "https://www.anthropic.com/research/formal-verification",
+      "type": "announcement"
+    },
+    {
+      "label": "Anthropic & Theorem Technical Paper (PDF)",
+      "url": "https://assets.claude.com/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
+      "type": "paper"
+    }
+  ]
+}

@@ -44,7 +44,9 @@
     "verification": "Peer-reviewed in Science (Oct 2026) with experimental biochemical validation of DNA binders and 35 active multi-turnover enzymes.",
     "velocity": "Delivers ~10× generation speedup over RFdiffusion2 while solving complex multi-component atomic scaffolding tasks directly."
   },
-  "enables": [],
+  "enables": [
+    "rfd4-proteina-latent-reasoning-2026"
+  ],
   "sources": [
     {
       "label": "Science — Atomic functional site scaffolding in biopolymers with RFdiffusion3 (Oct 2026)",

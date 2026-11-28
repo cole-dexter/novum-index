@@ -1,0 +1,65 @@
+{
+  "id": "dingo-bns-neutron-star-mergers-2025",
+  "title": "DINGO-BNS Neural Posterior Estimation Decodes Binary Neutron Star Mergers in 1 Second for Pre-Merger Alerts",
+  "shortTitle": "DINGO-BNS 1-Second Merger AI",
+  "date": "2025-03-05",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Gravitational-Wave Astronomy",
+    "Simulation-Based Inference",
+    "Multi-Messenger Astrophysics"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "DINGO-BNS (Prior-Conditioned Neural Posterior Estimation)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "~1 sec (vs. ~1 hr)",
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature, DINGO-BNS overcomes a 1,000× signal-dimensionality barrier to infer all 17 binary neutron star merger parameters in 1 second—enabling pre-merger kilonova sky alerts.",
+  "summary": "Published in Nature (March 5, 2025), Max Planck Institute and ETH Zurich researchers introduced DINGO-BNS, overcoming the ~1,000× longer waveform dimensionality of binary neutron star (BNS) inspirals compared to binary black holes via lossless heterodyning/multibanding compression and a new “prior conditioning” neural inference algorithm. DINGO-BNS infers full 17-parameter Bayesian posteriors in ~1 second (versus ~1 hour for conventional samplers) with ~30% sharper sky localization than low-latency approximations, enabling localization minutes before collision to guide prompt electromagnetic kilonova telescopes.",
+  "technicalHighlights": [
+    "Infers full 17-parameter Bayesian gravitational-wave posteriors for long-duration BNS mergers in ~1 second (~3,600× faster than conventional samplers).",
+    "Delivers ~30% sharper sky localization than low-latency approximations and supports pre-merger localization minutes before neutron star collision.",
+    "Peer-reviewed in Nature (639, 49) with lossless waveform compression and prior-conditioned neural posterior estimation."
+  ],
+  "caveats": "Trained assuming stationary Gaussian detector noise without higher angular multipoles; complements rather than replaces glitch-mitigation trigger pipelines.",
+  "contributors": [
+    "Maximilian Dax",
+    "Stephen R. Green",
+    "Jonathan Gair",
+    "Jakob H. Macke",
+    "Alessandra Buonanno",
+    "Bernhard Schölkopf"
+  ],
+  "institutions": [
+    "Max Planck Institute for Intelligent Systems",
+    "Max Planck Institute for Gravitational Physics (AEI)",
+    "ETH Zurich"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 87,
+    "verification": 97,
+    "velocity": 95
+  },
+  "scoreRationale": {
+    "foundational": "Solves the 1,000× dimensionality bottleneck blocking full Bayesian real-time inference for binary neutron star inspirals.",
+    "ripple": "Unlocks pre-merger multi-messenger kilonova alerts across LIGO–Virgo–KAGRA and next-generation gravitational-wave observatories.",
+    "verification": "Peer-reviewed in Nature and validated on real GW170817 and GW190425 neutron star merger events.",
+    "velocity": "Compresses ~1-hour Bayesian inference into ~1 second with pre-merger alert capability."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature 639, 49 (2025) — Real-Time Inference for Binary Neutron Star Mergers Using Machine Learning",
+      "url": "https://doi.org/10.1038/s41586-025-08593-z",
+      "type": "paper"
+    },
+    {
+      "label": "Max Planck Society — Neural Network Deciphers Neutron Star Mergers in One Second",
+      "url": "https://www.mpg.de/24127646/neural-network-deciphers-gravitational-waves-from-merging-neutron-stars-in-a-second",
+      "type": "announcement"
+    }
+  ]
+}

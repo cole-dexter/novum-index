@@ -1,0 +1,58 @@
+{
+  "id": "avkhadiev-wirths-generalized-goodman-2026",
+  "title": "AI-Assisted & Lean 4 Proof of the 2006 Avkhadiev–Wirths Generalized Goodman Conjecture",
+  "shortTitle": "Avkhadiev–Wirths Goodman Conjecture",
+  "date": "2026-11-26",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Complex Analysis",
+    "Univalent Functions",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Google Gemini, Anthropic Claude & OpenAI ChatGPT + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 20,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Multi-model AI workflow proves and Lean-formalizes the 20-year-old Avkhadiev–Wirths generalized Goodman conjecture for all orders n and all pole locations p ∈ (0, 1).",
+  "summary": "Posted on Hexagon Math and Zenodo on November 26, 2026, Dave Goel—working overwhelmingly via a human-steered multi-model workflow combining Google Gemini, Anthropic Claude, and OpenAI ChatGPT—proved and formalized in Lean 4 the 2006 Avkhadiev–Wirths generalized Goodman conjecture for all orders n and all pole locations p ∈ (0, 1). Previously known only for n ≤ 2 and restricted p, the argument settles the meromorphic counterpart of Rogosinski’s generalized Bieberbach conjecture via Rogosinski’s reduction, Jenkins’s slit-disk conformal map, and Robertson’s inequality for odd univalent functions, also resolving two 2008 Avkhadiev–Wirths derivative conjectures.",
+  "technicalHighlights": [
+    "Resolves the 2006 Avkhadiev–Wirths generalized Goodman conjecture for every order n and every pole p ∈ (0, 1).",
+    "Also settles two related 2008 derivative-bound conjectures of Avkhadiev and Wirths via Jenkins’s slit-disk map and Robertson’s inequality.",
+    "Core theorems (Sections 1–5) are formally machine-checked in Lean 4 with public source code."
+  ],
+  "caveats": "Fresh Nov 26, 2026 Hexagon/Zenodo preprint; Lean formalization verifies the main theorems in Sections 1–5, and independent complex-analyst peer review is pending.",
+  "contributors": [
+    "Dave Goel"
+  ],
+  "institutions": [
+    "Independent Researcher"
+  ],
+  "scores": {
+    "foundational": 78,
+    "ripple": 71,
+    "verification": 90,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Settles a 20-year-old conjecture in geometric function theory and meromorphic univalent functions across all orders.",
+    "ripple": "Illustrates multi-model (Gemini + Claude + ChatGPT) collaboration paired with Lean 4 certification in classical complex analysis.",
+    "verification": "Main theorems formalized in Lean 4 on GitHub; awaiting external specialist peer review.",
+    "velocity": "Resolved 20-year open conjecture and two 2008 corollaries in an AI-steered formalization sprint."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Hexagon Math 2611.01146v1 — Proof of the Avkhadiev–Wirths Generalized Goodman Conjecture",
+      "url": "https://hexagonmath.org/2611.01146v1",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — Lean 4 Formalization of Avkhadiev–Wirths Generalized Goodman Conjecture",
+      "url": "https://github.com/david44hello/paper_avkhadiev-wirths-2006-generalized-goodman/tree/v2.70/lean",
+      "type": "code"
+    }
+  ]
+}

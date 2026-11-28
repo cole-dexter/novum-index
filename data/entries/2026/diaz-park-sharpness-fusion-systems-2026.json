@@ -1,0 +1,59 @@
+{
+  "id": "diaz-park-sharpness-fusion-systems-2026",
+  "title": "AI-Assisted Proof & Dual Lean 4 / Rocq Formalization of the Díaz–Park Sharpness Conjecture",
+  "shortTitle": "Díaz–Park Sharpness (Lean + Rocq)",
+  "date": "2026-11-01",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Group Theory",
+    "Homological Algebra",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI ChatGPT, Codex & Orbit AI + Lean 4 / Rocq",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 15,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Proves the Díaz–Park sharpness conjecture for all saturated fusion systems without CFSG, backed by independent 62k-line Lean 4 and 100k-line Rocq formalizations.",
+  "summary": "In arXiv:2611.02043 (November 1, 2026), Peking University mathematicians Baoyu Zhang and Shengmin Zhang proved the Díaz–Park sharpness conjecture for all saturated fusion systems over finite p-groups—showing that higher limits of the contravariant part of every Mackey functor over ℤ_(p) vanish in all positive degrees over the centric orbit category—via a purely algebraic proof avoiding the Classification of Finite Simple Groups. Shengmin Zhang discovered the candidate proof using ChatGPT and Orbit AI, and Baoyu Zhang used OpenAI Codex to produce two independent unconditional formalizations: 62,000 lines in Lean 4 (checked by Nanoda) and 100,000 lines in Rocq (checked by coqchk).",
+  "technicalHighlights": [
+    "Settles the Díaz–Park sharpness conjecture (Aschbacher–Kessar–Oliver 2011) for all saturated fusion systems without invoking CFSG.",
+    "Resolves sharpness of subgroup/normalizer decompositions for all p-local finite groups and the mod-p cohomology acyclicity problem.",
+    "Dual-verified in two independent proof assistants: 62k lines of Lean 4 (Nanoda) and 100k lines of Rocq (coqchk), documented on Wolfram MathWorld."
+  ],
+  "caveats": "Preprint posted Nov 1 (v2 Nov 7, 2026); despite dual independent machine-checked formalizations, formal journal refereeing is still pending.",
+  "contributors": [
+    "Baoyu Zhang",
+    "Shengmin Zhang"
+  ],
+  "institutions": [
+    "Peking University"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 80,
+    "verification": 97,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Settles a central open problem in p-local finite group theory and fusion systems without relying on CFSG.",
+    "ripple": "Sets a new verification standard by cross-certifying an AI-discovered proof independently in both Lean 4 and Rocq.",
+    "verification": "Dual independent unconditional formalizations checked by Nanoda (Lean 4) and coqchk (Rocq).",
+    "velocity": "Discovered and dual-formalized across 162,000 combined lines of proof code using ChatGPT, Orbit AI, and Codex."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2611.02043 — Proof of the Díaz–Park Sharpness Conjecture for Saturated Fusion Systems",
+      "url": "https://arxiv.org/abs/2611.02043",
+      "type": "paper"
+    },
+    {
+      "label": "Wolfram MathWorld — Díaz–Park Sharpness Conjecture",
+      "url": "https://mathworld.wolfram.com/Diaz-ParkSharpnessConjecture.html",
+      "type": "explainer"
+    }
+  ]
+}

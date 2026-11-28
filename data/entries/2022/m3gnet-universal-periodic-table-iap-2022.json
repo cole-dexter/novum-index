@@ -1,0 +1,63 @@
+{
+  "id": "m3gnet-universal-periodic-table-iap-2022",
+  "title": "M3GNet: First Universal Graph Deep-Learning Interatomic Potential for the Periodic Table Screens 31M Crystals",
+  "shortTitle": "M3GNet Universal Periodic-Table IAP",
+  "date": "2022-11-28",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Materials Science",
+    "Universal Machine-Learning Potentials",
+    "Crystal Discovery"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "M3GNet (Materials 3-Body Graph Network)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 15,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Historical anchor: M3GNet pioneered universal periodic-table ML interatomic potentials across 89 elements, screening 31 million hypothetical crystals (1,578 of top 2,000 DFT-confirmed stable).",
+  "summary": "Published in Nature Computational Science (November 28, 2022; Vol. 2, pp. 718–728), UC San Diego researchers Chi Chen and Shyue Ping Ong introduced M3GNet, the first universal graph deep-learning interatomic potential trained on a decade of Materials Project DFT relaxations across 89 elements of the periodic table. Incorporating three-body angular interactions, M3GNet performed structural relaxation, molecular dynamics, and property prediction across arbitrary chemistries—screening 31 million hypothetical crystals to identify ~1.8M potentially stable materials and confirming 1,578 of the top 2,000 via DFT, directly launching the universal MLIP era (CHGNet, GNoME, MACE-MP-0, MatterSim).",
+  "technicalHighlights": [
+    "First universal deep-learning interatomic potential spanning 89 elements of the periodic table with three-body angular graph features.",
+    "Screened 31 million hypothetical crystals, identifying ~1.8M potentially stable structures with 1,578 of the top 2,000 confirmed stable by DFT.",
+    "Peer-reviewed in Nature Computational Science, founding the universal MLIP paradigm behind GNoME, MACE, and MatterSim."
+  ],
+  "caveats": "Trained on PBE-level DFT energies/forces, inheriting PBE systematic errors and requiring fine-tuning or dispersion corrections for reactive or van der Waals systems.",
+  "contributors": [
+    "Chi Chen",
+    "Shyue Ping Ong"
+  ],
+  "institutions": [
+    "University of California, San Diego"
+  ],
+  "scores": {
+    "foundational": 89,
+    "ripple": 94,
+    "verification": 97,
+    "velocity": 87
+  },
+  "scoreRationale": {
+    "foundational": "Generalized Behler–Parrinello neural potentials from single chemistries to a universal 89-element periodic-table foundation potential.",
+    "ripple": "Directly catalyzed the entire universal MLIP wave (CHGNet, GNoME, MACE-MP-0, MatterSim, UMA).",
+    "verification": "Peer-reviewed in Nature Computational Science with 1,578 DFT-verified stable crystal discoveries.",
+    "velocity": "Relaxed and screened 31 million hypothetical crystal structures orders of magnitude faster than DFT."
+  },
+  "enables": [
+    "gnome-materials-2023",
+    "mattersim-mt-materials-foundation-2026",
+    "solid-state-synthesis-kinetics-ml-2026"
+  ],
+  "sources": [
+    {
+      "label": "Nature Computational Science 2, 718–728 (2022) — A Universal Graph Deep Learning Interatomic Potential",
+      "url": "https://doi.org/10.1038/s43588-022-00349-3",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv:2202.02450 — M3GNet: Universal Graph Interatomic Potential for the Periodic Table",
+      "url": "https://arxiv.org/abs/2202.02450",
+      "type": "paper"
+    }
+  ]
+}

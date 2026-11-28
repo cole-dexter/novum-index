@@ -1,0 +1,57 @@
+{
+  "id": "neural-triage-qldpc-decoding-2026",
+  "title": "Neural Triage Decoding Cuts Ultra-High-Rate qLDPC Error-Correction Latency 10×–100× at SOTA Accuracy",
+  "shortTitle": "Neural Triage qLDPC Decoder",
+  "date": "2026-10-29",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Quantum Error Correction",
+    "qLDPC Codes",
+    "Graph Neural Networks"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Triage (NeuralMP Local Message-Passing GNN + Iterative Diversification)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "2.37–12.3 ms / block",
+  "isAnchor": false,
+  "whyItMatters": "First neural decoder for ultra-high-rate qLDPC codes (up to 580 logical qubits per 1,152-qubit block), slashing decoding latency 10×–100× while beating BP-OSD logical error rates.",
+  "summary": "In arXiv:2610.40490 (October 29, 2026), Hong-Ye Hu et al. proved a distance-independent syndrome-inconsistent error floor for bitwise marginal neural decoders and introduced Neural Triage Decoding (Triage)—combining a parallel GPU message-passing GNN (NeuralMP) with mistake-bank symmetry training, iterative residual-syndrome updates, and rare diversification. On ultra-high-rate qLDPC codes encoding hundreds of logical qubits per ~1,000-qubit block ([[1122,148,d≤20]] lifted-product and [[1152,580,d≤12]] Kasai), Triage beats BP-OSD and BP-relay-MLE (~5.08 × 10⁻¹⁰ per-qubit-per-round logical error at p = 1.5%) while cutting decoding latency 10×–100× (2.37–12.3 ms vs. 349–815 ms).",
+  "technicalHighlights": [
+    "First neural QEC decoder scaling to ultra-high-rate ~1,152-qubit qLDPC blocks encoding 148–580 logical qubits.",
+    "Cuts decoding latency 10×–100× (2.37–12.3 ms vs. 349–815 ms for BP-OSD) while achieving lower logical error rates (~5.08 × 10⁻¹⁰ on Kasai at p = 1.5%).",
+    "Retains accuracy under 50% noise-prior drift, overcoming a key real-time hardware deployment obstacle."
+  ],
+  "caveats": "Evaluated under phenomenological noise models rather than full circuit-level noise or live quantum hardware; FPGA/ASIC real-time integration remains future work.",
+  "contributors": [
+    "Hong-Ye Hu",
+    "Zhenlai Wang",
+    "Binzhao Luo",
+    "Tao Xiang",
+    "Chen Zhao"
+  ],
+  "institutions": [
+    "Quantum AI & qLDPC Collaboration"
+  ],
+  "scores": {
+    "foundational": 81,
+    "ripple": 84,
+    "verification": 80,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Solves the theoretical syndrome-inconsistency floor blocking neural decoders on high-rate qLDPC codes.",
+    "ripple": "Directly addresses the classical real-time decoding bottleneck for fault-tolerant qLDPC quantum architectures.",
+    "verification": "Rigorous error-floor proof and extensive numerical benchmarks on standard qLDPC codes; arXiv preprint awaiting peer review.",
+    "velocity": "10×–100× faster than state-of-the-art classical BP-OSD decoders."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2610.40490 — Neural Triage Decoding of Ultra-High-Rate Quantum LDPC Codes",
+      "url": "https://arxiv.org/abs/2610.40490",
+      "type": "paper"
+    }
+  ]
+}

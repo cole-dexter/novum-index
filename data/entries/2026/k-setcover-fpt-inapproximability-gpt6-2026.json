@@ -1,0 +1,55 @@
+{
+  "id": "k-setcover-fpt-inapproximability-gpt6-2026",
+  "title": "GPT-6 Astra Proves Almost-Optimal FPT Inapproximability for k-SetCover, Closing the 1/k Exponent Gap",
+  "shortTitle": "k-SetCover FPT Inapproximability",
+  "date": "2026-09-17",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Parameterized Complexity",
+    "Hardness of Approximation",
+    "Combinatorics"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "OpenAI GPT-6 Astra",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 7,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "GPT-6 Astra discovered a direct perfect-hashing reduction proving almost-optimal (log n / log log n) FPT inapproximability of k-SetCover without PIH, closing a 7-year 1/k exponent gap.",
+  "summary": "In ECCC TR26-186 (September 17, 2026), UC Berkeley complexity theorists Venkatesan Guruswami and Xuandi Ren published a simple, self-contained reduction discovered by OpenAI GPT-6 Astra proving almost-optimal FPT inapproximability for k-SetCover up to factor log n / log log n—matching the greedy O(log n) approximation up to a log log n factor. Prompted on parameterized Minimum Monotone Satisfying Assignment, Astra invented a direct perfect-hashing reduction over sparse parameterized 2-CSP instances that eliminates the longstanding 1/k exponent loss of Lin (2019) and Karthik–Laekhanukit–Manurangsi (2019) without assuming the Parameterized Inapproximability Hypothesis (PIH).",
+  "technicalHighlights": [
+    "Closes the 7-year 1/k exponent gap in parameterized k-SetCover inapproximability, reaching log n / log log n (nearly matching greedy O(log n)).",
+    "Eliminates reliance on the Parameterized Inapproximability Hypothesis (PIH) via a direct perfect-hashing reduction.",
+    "Authors explicitly credit GPT-6 Astra with discovering the complete reduction and proof, verified by Guruswami and Ren."
+  ],
+  "caveats": "Conditional on the Exponential Time Hypothesis (ETH), which was subsequently challenged in late October 2026; however, the direct PIH-free reduction itself remains a structural advance in parameterized complexity.",
+  "contributors": [
+    "Venkatesan Guruswami",
+    "Xuandi Ren"
+  ],
+  "institutions": [
+    "University of California, Berkeley",
+    "Simons Institute for the Theory of Computing"
+  ],
+  "scores": {
+    "foundational": 83,
+    "ripple": 79,
+    "verification": 88,
+    "velocity": 95
+  },
+  "scoreRationale": {
+    "foundational": "Resolves a 7-year parameterized inapproximability exponent gap without assuming PIH.",
+    "ripple": "Early landmark demonstration of GPT-6 Astra inventing an entire complexity reduction vetted by leading theorists.",
+    "verification": "Short, self-contained reduction thoroughly verified by Venkatesan Guruswami and Xuandi Ren on ECCC.",
+    "velocity": "Complete reduction discovered autonomously in a single research conversation."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "ECCC TR26-186 — Almost-Optimal FPT Inapproximability for k-SetCover",
+      "url": "https://eccc.weizmann.ac.il/report/2026/186/",
+      "type": "paper"
+    }
+  ]
+}

@@ -50,7 +50,8 @@
     "velocity": "Slashed full 15-parameter astrophysical inference latency by ~1,000–10,000× (from hours/days to ~1 second)."
   },
   "enables": [
-    "urania-ligo-detector-topologies-2025"
+    "urania-ligo-detector-topologies-2025",
+    "dingo-bns-neutron-star-mergers-2025"
   ],
   "sources": [
     {

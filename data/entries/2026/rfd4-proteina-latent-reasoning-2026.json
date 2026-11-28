@@ -1,0 +1,70 @@
+{
+  "id": "rfd4-proteina-latent-reasoning-2026",
+  "title": "RFD4-Proteina: Latent-Reasoning Biomolecular Design & Wet-Lab De Novo Enzymes for HIV Drug Lenacapavir",
+  "shortTitle": "RFD4-Proteina HIV-Drug Enzymes",
+  "date": "2026-10-21",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Protein Design",
+    "De Novo Biocatalysis",
+    "Flow Matching"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "RFD4-Proteina (UW IPD & NVIDIA Latent-Reasoning Flow Matching)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 20,
+  "aiTimeToSolve": "5–10× faster / higher yield",
+  "isAnchor": false,
+  "whyItMatters": "David Baker’s IPD and NVIDIA unified all-atom latent-reasoning biomolecular design in RFD4-Proteina, designing wet-lab de novo enzymes catalyzing synthesis of the HIV drug lenacapavir (79% conversion).",
+  "summary": "Co-developed by David Baker’s Institute for Protein Design (UW) and NVIDIA (released Oct 21, 2026; bioRxiv Nov 15), RFD4-Proteina unifies joint all-atom sequence–structure generation across proteins, modified amino acids, DNA, RNA, and sugars in a shared latent space—combining recurrent intrinsic denoising refinement with reward-guided inference-time beam search to boost success rates and speed 5–10×. In wet-lab validation at the University of Manchester (Oct 22, 2026), RFD4-Proteina generated de novo enzymes catalyzing a challenging water-competing amide-bond step in synthesizing the long-acting HIV drug lenacapavir, with 4 of 67 designs active and the top enzyme hitting 79% conversion with high S-enantiomer selectivity.",
+  "technicalHighlights": [
+    "Introduces latent-space recurrent reasoning and reward-guided inference-time trajectory search for all-atom biomolecular design, improving yield and speed 5–10×.",
+    "Wet-lab validated at the University of Manchester: de novo enzymes catalyzed a key amide-bond step in HIV drug lenacapavir synthesis (79% conversion, high S-selectivity).",
+    "Open-sourced via RosettaCommons/RFD4-Proteina."
+  ],
+  "caveats": "bioRxiv preprint not yet formally peer-reviewed; lenacapavir biocatalyst is a proof-of-concept requiring further optimization for industrial pharmaceutical manufacturing.",
+  "contributors": [
+    "Nathaniel Corley",
+    "Kieran Didi",
+    "Maxwell W. Kazman",
+    "Anthony P. Green",
+    "Arash Vahdat",
+    "David Baker"
+  ],
+  "institutions": [
+    "University of Washington (Institute for Protein Design)",
+    "NVIDIA",
+    "University of Manchester"
+  ],
+  "scores": {
+    "foundational": 88,
+    "ripple": 91,
+    "verification": 88,
+    "velocity": 94
+  },
+  "scoreRationale": {
+    "foundational": "Brings test-time latent reasoning and trajectory search to unified all-atom biomolecular generation.",
+    "ripple": "Demonstrates practical de novo biocatalysis for real-world pharmaceutical synthesis (lenacapavir).",
+    "verification": "Independent wet-lab enzymatic synthesis validation at the University of Manchester plus open-source code; journal peer review pending.",
+    "velocity": "5–10× speedup and higher hit rates over prior RFdiffusion architectures."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "bioRxiv 2026.11.12.766037 — RFD4-Proteina: Latent-Reasoning All-Atom Biomolecular Design",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766037v1",
+      "type": "paper"
+    },
+    {
+      "label": "University of Manchester — Wet-Lab Validation of AI-Designed Enzymes for HIV Drug Lenacapavir",
+      "url": "https://www.manchester.ac.uk/about/news/ai-designed-enzyme-for-drug-synthesis/",
+      "type": "announcement"
+    },
+    {
+      "label": "GitHub — RosettaCommons/RFD4-Proteina",
+      "url": "https://github.com/RosettaCommons/RFD4-Proteina",
+      "type": "code"
+    }
+  ]
+}

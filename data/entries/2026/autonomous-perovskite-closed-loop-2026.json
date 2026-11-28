@@ -1,0 +1,66 @@
+{
+  "id": "autonomous-perovskite-closed-loop-2026",
+  "title": "Autonomous Closed-Loop AI Discovers 5ANI Passivator & Certified 27.18%-Efficient Perovskite Solar Cells",
+  "shortTitle": "Autonomous 27.2% Perovskite Solar AI",
+  "date": "2026-04-14",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Photovoltaics",
+    "Self-Driving Laboratories",
+    "Materials Discovery"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Active-Learning Molecular Discovery + Bayesian Optimization & Symbolic Regression Lab",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 15,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature, a closed-loop self-driving solar lab discovered the 5ANI interfacial passivator, achieving certified 27.18% efficiency, 98.7% retention after 1,200 hrs, and 5× higher reproducibility.",
+  "summary": "Published in Nature (April 14, 2026; Vol. 653, pp. 707–714), researchers from CityU Hong Kong, Cambridge, FAU Erlangen–Nürnberg, and Imperial College built an autonomous closed-loop photovoltaic framework combining active-learning/quantum molecular discovery with robotic fabrication guided by Bayesian optimization and symbolic regression. The system discovered previously unreported interfacial passivators—led by 5-(aminomethyl)nicotinonitrile hydroiodide (5ANI)—achieving 27.22% PCE (27.18% certified MPPT) on lab cells, 23.49% on 21.4 cm² mini-modules, 98.7% efficiency retention after 1,200 hours of continuous operation, and nearly 5× higher batch-to-batch reproducibility than manual fabrication.",
+  "technicalHighlights": [
+    "Autonomously discovered the novel interfacial passivator 5ANI, achieving 27.22% PCE (27.18% independently certified MPPT) and 23.49% on 21.4 cm² mini-modules.",
+    "Retained 98.7% of initial efficiency after 1,200 hours of continuous ISOS-L-1I operation.",
+    "Closed-loop Bayesian optimization + symbolic regression delivered ~5× higher fabrication reproducibility than human experts."
+  ],
+  "caveats": "Demonstrated at lab-cell and 21.4 cm² mini-module scale rather than full commercial-scale solar panels.",
+  "contributors": [
+    "Danpeng Gao",
+    "Shuaihua Lu",
+    "Christoph J. Brabec",
+    "Samuel D. Stranks",
+    "Xiao Cheng Zeng",
+    "Zonglong Zhu"
+  ],
+  "institutions": [
+    "City University of Hong Kong",
+    "University of Cambridge",
+    "FAU Erlangen–Nürnberg",
+    "Imperial College London"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 89,
+    "verification": 98,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Solves both novel interfacial passivator discovery and the 15-year fabrication reproducibility bottleneck in perovskite photovoltaics.",
+    "ripple": "Sets a benchmark for self-driving energy-materials laboratories combining generative/active molecular discovery with robotic manufacturing.",
+    "verification": "Peer-reviewed in Nature with independently certified 27.18% MPPT efficiency and 1,200-hour stability testing.",
+    "velocity": "Closed-loop autonomous experimentation slashes device-optimization cycles while cutting variance 5×."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature 653, 707–714 (2026) — Autonomous Closed-Loop Framework for Reproducible Perovskite Solar Cells",
+      "url": "https://doi.org/10.1038/s41586-026-10482-y",
+      "type": "paper"
+    },
+    {
+      "label": "University of Cambridge CEB — Autonomous Closed-Loop Perovskite Solar Cells",
+      "url": "https://www.ceb.cam.ac.uk/publication/autonomous-closedloop-framework-for-reproducible-perovskite-solar-cells/",
+      "type": "announcement"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "kovalev-taylor-section-zero-free-2026",
+  "title": "GPT-6.2 Astra & Lean 4 Proof of Kovalev’s Square-Root Taylor-Section Zero-Free Conjecture",
+  "shortTitle": "Kovalev Taylor-Section Zero-Free",
+  "date": "2026-11-24",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Complex Analysis",
+    "Polynomials",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI GPT-6.2 Astra + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 1,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "GPT-6.2 Astra and Cinna Davis proved and strictly Lean 4-verified Kovalev’s Conjecture 1.2 (2025) that every Taylor section of √(1 + z + … + z^{D−1}) is zero-free on the closed unit disk.",
+  "summary": "As part of the open 1337isnot1337/solved-conjectures math release curated with OpenAI GPT-6.2 Astra, Cinna Davis published a complete, stock-kernel-replayed Lean 4 formalization (21 modules, standard axioms only, immutable SHA-256 verification receipts) proving Conjecture 1.2 of Leonid V. Kovalev (arXiv:2507.04544). For every positive integer D, every natural degree n, and every complex z with |z| ≤ 1, the n-th Taylor section at zero of √(1 + z + ··· + z^{D−1}) is nonzero, proved via an exact Euler-beta coupling, Möbius substitution, and real-segment derivative remainder identity.",
+  "technicalHighlights": [
+    "Proves Kovalev’s Conjecture 1.2 for all lengths D ≥ 1, all Taylor degrees n, and the entire closed unit disk |z| ≤ 1.",
+    "Passes a strict 21-module Lean 4.35.0 stock-kernel replay (39.35 s) using only propext, Classical.choice, and Quot.sound.",
+    "Headlines the open 1337isnot1337/solved-conjectures repository of GPT-6.2 Astra Lean-verified open problems."
+  ],
+  "caveats": "Unrefereed GitHub formalization; fractional-exponent extensions (0 < α ≤ 1/2) remain unformalized, and repository-wide CI is tracked separately from the certified 21-module proof lane.",
+  "contributors": [
+    "Cinna Davis"
+  ],
+  "institutions": [
+    "Independent Researcher",
+    "OpenAI (GPT-6.2 Astra)"
+  ],
+  "scores": {
+    "foundational": 74,
+    "ripple": 72,
+    "verification": 97,
+    "velocity": 94
+  },
+  "scoreRationale": {
+    "foundational": "Settles Kovalev’s all-length complex-analysis zero-free Taylor-section conjecture completely.",
+    "ripple": "Sets a high bar for cryptographic proof-receipt auditing and stock-kernel replay in open-source AI mathematics.",
+    "verification": "Full 21-module Lean 4 stock-kernel replay with standard axioms only and independent statement/integral reviews.",
+    "velocity": "Resolved and strictly formalized in Lean 4 with GPT-6.2 Astra within ~16 months of being conjectured."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "itsdavis.com — Kovalev’s Square-Root Taylor-Section Zero-Free Conjecture (Formalization & Receipt)",
+      "url": "https://itsdavis.com/solved-conjectures/results/kovalev-zero-free/formalization/",
+      "type": "formal-verification"
+    },
+    {
+      "label": "GitHub — 1337isnot1337/solved-conjectures (Integral Review & Lean Source)",
+      "url": "https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kovalev-zero-free/INTEGRAL_REVIEW.md",
+      "type": "code"
+    }
+  ]
+}

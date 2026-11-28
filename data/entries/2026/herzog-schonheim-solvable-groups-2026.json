@@ -1,0 +1,58 @@
+{
+  "id": "herzog-schonheim-solvable-groups-2026",
+  "title": "AI-Assisted & Lean 4 Proof of the 1974 Herzog–Schönheim Conjecture (Erdős #274) for All Solvable Groups",
+  "shortTitle": "Herzog–Schönheim (Solvable Groups)",
+  "date": "2026-11-07",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Group Theory",
+    "Combinatorial Number Theory",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "AI-Assisted Proof & Lean 4 Autoformalization",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 52,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Resolves the 52-year-old Herzog–Schönheim conjecture (Erdős Problem #274) for every finite or infinite solvable group, fully formalized in Lean 4 / Mathlib.",
+  "summary": "In arXiv:2611.11002 (November 7, 2026), Murali Menon presented an AI-assisted proof—fully formalized in Lean 4 with Mathlib and recorded on Wolfram MathWorld—resolving the 1974 Herzog–Schönheim conjecture for all solvable groups (finite or infinite). The theorem proves that any partition of a solvable group into finitely many (≥ 2) cosets of subgroups must contain at least two subgroups of equal index, combining Z.-W. Sun’s coset-union quotient bound with fixed-point divisibility constraints in primitive solvable quotients and a dedicated overlap-charging argument at p = 7.",
+  "technicalHighlights": [
+    "Completely settles the 1974 Herzog–Schönheim conjecture (Erdős #274) for all finite and infinite solvable groups.",
+    "Combines quotient coset-union bounds, primitive solvable fixed-point counting, and a specialized p = 7 overlap-charging argument.",
+    "Entire proof—including all finite rational estimates—is formally machine-checked in Lean 4 / Mathlib."
+  ],
+  "caveats": "Settles all solvable groups, while the general conjecture for arbitrary non-solvable groups remains open; specific AI model used is undisclosed in the arXiv abstract, and journal peer review is pending.",
+  "contributors": [
+    "Murali Menon"
+  ],
+  "institutions": [
+    "Independent Researcher"
+  ],
+  "scores": {
+    "foundational": 83,
+    "ripple": 76,
+    "verification": 94,
+    "velocity": 90
+  },
+  "scoreRationale": {
+    "foundational": "Resolves a famous 52-year-old group-partition conjecture (Erdős #274) across the entire class of solvable groups.",
+    "ripple": "Recorded immediately on Wolfram MathWorld and strengthens the formal Mathlib corpus in finite and infinite group theory.",
+    "verification": "Completely formalized in Lean 4 with Mathlib.",
+    "velocity": "Closed a 52-year open Erdős-listed problem with full Lean 4 verification."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2611.11002 — Herzog–Schönheim Conjecture for All Solvable Groups (Lean 4)",
+      "url": "https://arxiv.org/abs/2611.11002",
+      "type": "paper"
+    },
+    {
+      "label": "Wolfram MathWorld — Herzog–Schönheim Conjecture",
+      "url": "https://mathworld.wolfram.com/Herzog-SchonheimConjecture.html",
+      "type": "explainer"
+    }
+  ]
+}

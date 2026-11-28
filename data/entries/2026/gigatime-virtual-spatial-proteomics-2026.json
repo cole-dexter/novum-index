@@ -1,0 +1,63 @@
+{
+  "id": "gigatime-virtual-spatial-proteomics-2026",
+  "title": "GigaTIME Translates Routine H&E Pathology Slides Into Population-Scale Virtual Spatial Proteomics Across 14,256 Patients",
+  "shortTitle": "GigaTIME Virtual Spatial Proteomics",
+  "date": "2026-01-22",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Computational Pathology",
+    "Spatial Proteomics",
+    "Immuno-Oncology"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "GigaTIME (Cross-Modal H&E-to-mIF Multimodal AI)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 10,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Cell, Microsoft Research and Providence translated routine H&E slides into 299,376 virtual 21-channel spatial proteomics maps across 14,256 cancer patients, uncovering 1,234 immune-biomarker links.",
+  "summary": "Published in Cell (January 22, 2026; Vol. 189, pp. 386–400), Microsoft Research, Providence Health, and University of Washington researchers trained GigaTIME on 40 million paired cells to translate routine clinical H&E pathology slides into 21-channel multiplex immunofluorescence (mIF) virtual spatial proteomics maps. Applied across 14,256 cancer patients from 51 hospitals (generating 299,376 virtual mIF slides across 24 cancer types and 306 subtypes), GigaTIME uncovered 1,234 statistically significant immune-microenvironment, staging, and survival associations—independently corroborated across 10,200 TCGA patients.",
+  "technicalHighlights": [
+    "Translates ubiquitous, low-cost H&E pathology slides into 21-channel virtual spatial proteomics maps trained on 40M paired cells.",
+    "Generated 299,376 virtual mIF slides across 14,256 patients (51 hospitals, 24 cancer types), discovering 1,234 significant tumor-microenvironment associations.",
+    "Independently validated across 10,200 TCGA patients and peer-reviewed in Cell."
+  ],
+  "caveats": "Virtual mIF maps remain inferred proxies for physical multiplex immunofluorescence staining and await prospective randomized immunotherapy-selection trials.",
+  "contributors": [
+    "Jeya Maria Jose Valanarasu",
+    "Hoifung Poon",
+    "Sheng Wang",
+    "Carlo Bifulco"
+  ],
+  "institutions": [
+    "Microsoft Research",
+    "Providence Health",
+    "University of Washington"
+  ],
+  "scores": {
+    "foundational": 85,
+    "ripple": 89,
+    "verification": 97,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Unlocks population-scale spatial proteomics of tumor immune microenvironments directly from routine H&E slides.",
+    "ripple": "Democratizes spatial immuno-oncology biomarker discovery across millions of archived clinical slides worldwide.",
+    "verification": "Peer-reviewed in Cell with multi-hospital validation (14,256 patients) plus independent 10,200-patient TCGA corroboration.",
+    "velocity": "Replaces costly, slow 21-channel multiplex staining with instant cross-modal inference."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Cell 189(2), 386–400 (2026) — GigaTIME Virtual Spatial Proteomics",
+      "url": "https://doi.org/10.1016/j.cell.2025.11.016",
+      "type": "paper"
+    },
+    {
+      "label": "Microsoft Research Blog — GigaTIME Scaling Tumor Microenvironment Modeling",
+      "url": "https://www.microsoft.com/en-us/research/blog/gigatime-scaling-tumor-microenvironment-modeling-using-virtual-population-generated-by-multimodal-ai/",
+      "type": "announcement"
+    }
+  ]
+}

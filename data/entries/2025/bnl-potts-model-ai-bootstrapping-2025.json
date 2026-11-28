@@ -1,0 +1,63 @@
+{
+  "id": "bnl-potts-model-ai-bootstrapping-2025",
+  "title": "Brookhaven Physicist & OpenAI o3-mini-high Solve the 56-Year-Old 1D Frustrated q-State Potts Model Exactly",
+  "shortTitle": "1D Frustrated Potts Model Solved",
+  "date": "2025-09-11",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Statistical Mechanics",
+    "Condensed Matter Physics",
+    "Exact Solutions"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "OpenAI o3-mini-high (\"AI Bootstrapping\")",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 56,
+  "aiTimeToSolve": "1 day (q=3 case)",
+  "isAnchor": false,
+  "whyItMatters": "Published in Physical Review B, Brookhaven’s Weiguo Yin used OpenAI o3-mini-high in a Socratic “AI bootstrapping” loop to analytically solve the 56-year-old 1D frustrated J₁–J₂ q-state Potts model for all q.",
+  "summary": "Published in Physical Review B (September 11, 2025; first peer-reviewed discovery from the U.S. DOE’s inaugural AI Jam Session), Brookhaven National Laboratory physicist Weiguo Yin partnered with OpenAI’s o3-mini-high in an error-checked Socratic loop (“AI bootstrapping”) to analytically block-diagonalize the q² × q² transfer matrix of the 1D frustrated J₁–J₂ q-state Potts model. Cracking the q = 3 case with the model in a single day and generalizing rigorously to arbitrary q → ∞, the exact solution maps the frustrated system onto an effective simpler Potts model in an external field, generalizing a 1969 Ising theorem after 56 years.",
+  "technicalHighlights": [
+    "Analytically solves the 56-year-old 1D frustrated J₁–J₂ q-state Potts model for arbitrary q via exact transfer-matrix block diagonalization.",
+    "First peer-reviewed Physical Review B discovery emerging from the U.S. Department of Energy’s inaugural AI Jam Session.",
+    "Demonstrates the “AI bootstrapping” workflow—human physicist steering a reasoning model through algebraic derivations while catching intermediate errors."
+  ],
+  "caveats": "The AI made frequent intermediate algebraic mistakes requiring continuous expert error-checking; applies to 1D frustrated chains, while 2D/3D frustrated Potts models remain open.",
+  "contributors": [
+    "Weiguo Yin"
+  ],
+  "institutions": [
+    "Brookhaven National Laboratory (U.S. DOE)"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 77,
+    "verification": 97,
+    "velocity": 90
+  },
+  "scoreRationale": {
+    "foundational": "Provides a rigorous exact analytical solution generalizing a 1969 statistical-mechanics theorem to arbitrary q.",
+    "ripple": "Became a flagship DOE case study for reasoning-LLM “AI bootstrapping” in theoretical condensed matter physics.",
+    "verification": "Peer-reviewed in Physical Review B with exact closed-form analytical proof.",
+    "velocity": "Cracked the q = 3 bottleneck in one day during the DOE AI Jam Session."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Physical Review B — Exact Solution of the 1D Frustrated q-State Potts Model (DOI)",
+      "url": "https://link.aps.org/doi/10.1103/y5vc-3t6q",
+      "type": "paper"
+    },
+    {
+      "label": "Brookhaven National Lab News — AI Bootstrapping Solves 56-Year-Old Physics Model",
+      "url": "https://www.bnl.gov/newsroom/news.php?a=122742",
+      "type": "announcement"
+    },
+    {
+      "label": "arXiv:2503.23758 — Exact Solution of the 1D Frustrated q-State Potts Model",
+      "url": "https://arxiv.org/abs/2503.23758",
+      "type": "paper"
+    }
+  ]
+}

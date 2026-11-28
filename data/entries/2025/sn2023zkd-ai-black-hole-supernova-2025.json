@@ -1,0 +1,64 @@
+{
+  "id": "sn2023zkd-ai-black-hole-supernova-2025",
+  "title": "Real-Time Anomaly-Detection AI (LAISS) Flags SN 2023zkd, First Evidence of a Black-Hole-Triggered Supernova",
+  "shortTitle": "SN 2023zkd Black-Hole Supernova AI",
+  "date": "2025-08-13",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Time-Domain Astrophysics",
+    "Supernovae",
+    "Black Holes"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "LAISS (Light Curve Anomaly Identification & Similarity Search on ANTARES)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "Real-time alert trigger",
+  "isAnchor": false,
+  "whyItMatters": "Running autonomously on the ANTARES broker, the LAISS anomaly-detection AI flagged SN 2023zkd in real time, capturing the strongest observational evidence yet of a supernova triggered by a black hole companion.",
+  "summary": "Published in The Astrophysical Journal (August 13, 2025), astronomers from NSF IAIFI, Harvard/CfA, MIT, and UC Santa Cruz reported SN 2023zkd—a double-peaked, helium-rich Type IIn supernova autonomously flagged in real time by the LAISS machine-learning anomaly detector running on the ANTARES alert broker. Immediate AI-triggered UV-to-IR and spectroscopic follow-up captured a 4-year brightening precursor and ~5–6 M☉ of asymmetric circumstellar ejecta, providing the strongest observational evidence to date of a massive star detonated by an instability-induced interaction with a stellar-mass black hole companion.",
+  "technicalHighlights": [
+    "LAISS ML anomaly detector autonomously flagged SN 2023zkd in real time before fading, enabling decisive early multi-wavelength spectroscopy.",
+    "Revealed a 4-year brightening precursor and 5–6 M☉ asymmetric ejecta pointing to a black-hole-triggered stellar explosion.",
+    "Peer-reviewed in The Astrophysical Journal (989, 182), proving real-time AI alert brokers can catch rare new classes of cosmic explosions."
+  ],
+  "caveats": "Progenitor identity relies on multi-wavelength light-curve and spectral modeling (a tidal-disruption-like black-hole interaction is also discussed), with no gravitational-wave counterpart.",
+  "contributors": [
+    "Alexander Gagliano",
+    "V. Ashley Villar",
+    "T. Matsumoto",
+    "D. O. Jones"
+  ],
+  "institutions": [
+    "NSF IAIFI",
+    "Center for Astrophysics | Harvard & Smithsonian",
+    "MIT",
+    "UC Santa Cruz"
+  ],
+  "scores": {
+    "foundational": 83,
+    "ripple": 82,
+    "verification": 95,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Provides the strongest observational evidence yet for a long-theorized class of black-hole-triggered supernovae.",
+    "ripple": "Proves real-time AI anomaly brokers are indispensable for rare-transient discovery in the Vera Rubin Observatory era.",
+    "verification": "Peer-reviewed in The Astrophysical Journal with multi-observatory UV/optical/IR spectroscopic data.",
+    "velocity": "Flagged autonomously in real time on the live ANTARES transient stream."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "The Astrophysical Journal 989, 182 — SN 2023zkd: AI-Flagged Black-Hole-Triggered Supernova",
+      "url": "https://iopscience.iop.org/article/10.3847/1538-4357/adea38",
+      "type": "paper"
+    },
+    {
+      "label": "UC Santa Cruz News — AI Flags First Evidence of a Black-Hole-Triggered Supernova",
+      "url": "https://news.ucsc.edu/2025/08/black-hole-supernova/",
+      "type": "announcement"
+    }
+  ]
+}

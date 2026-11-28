@@ -1,0 +1,65 @@
+{
+  "id": "malecns-complete-fly-connectome-2026",
+  "title": "Complete Adult Male Drosophila CNS Connectome (166,691 Neurons, 125M Synapses) Reveals Sexually Dimorphic Wiring",
+  "shortTitle": "Complete Male Fly CNS Connectome",
+  "date": "2026-09-03",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Connectomics",
+    "Systems Neuroscience",
+    "Computer Vision"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Google Research Flood-Filling Networks (FFN) + PATHFINDER",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 40,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Cell, Janelia, Google Research, and Cambridge mapped an entire single adult male fruit fly CNS (166,691 neurons, 125M synapses), enabling the first synaptic-resolution cross-sex brain comparison.",
+  "summary": "Published in Cell on September 3, 2026, HHMI Janelia, Google Research, and Cambridge researchers released the first complete, proofread connectome of an adult animal’s entire central nervous system in a single specimen—mapping 166,691 neurons, >125 million synapses, and 11,691 cell types across the male Drosophila brain, both optic lobes, and intact ventral nerve cord using Google’s Flood-Filling Networks and PATHFINDER. Comparing this map to the female brain connectome revealed 7,205 isomorphic, 114 dimorphic, 262 male-specific, and 69 female-specific central-brain cell types, showing sexually dimorphic circuits concentrate in higher integration centers.",
+  "technicalHighlights": [
+    "First complete single-animal adult insect CNS connectome: 166,691 neurons, >125M synapses, and 11,691 cell types spanning brain, optic lobes, and ventral nerve cord.",
+    "First synaptic-resolution cross-sex brain comparison in any animal, cataloging 262 male-specific, 69 female-specific, and 114 dimorphic central-brain cell types.",
+    "Enabled by Google Research’s Flood-Filling Networks and PATHFINDER segmentation trained partly on synthetic neurons."
+  ],
+  "caveats": "Still required extensive human expert proofreading at HHMI Janelia alongside automated AI neuron segmentation and synapse detection.",
+  "contributors": [
+    "Stuart Berg",
+    "Isabella R. Beckett",
+    "Marta Costa",
+    "Philipp Schlegel",
+    "Gregory S. X. E. Jefferis"
+  ],
+  "institutions": [
+    "HHMI Janelia Research Campus",
+    "Google Research",
+    "MRC Laboratory of Molecular Biology",
+    "University of Cambridge"
+  ],
+  "scores": {
+    "foundational": 89,
+    "ripple": 90,
+    "verification": 98,
+    "velocity": 88
+  },
+  "scoreRationale": {
+    "foundational": "First complete single-animal brain-plus-nerve-cord connectome and first synaptic-resolution cross-sex brain atlas.",
+    "ripple": "Transforms circuit neuroscience and comparative connectomics across sensory, motor, and social behavior pathways.",
+    "verification": "Peer-reviewed in Cell (with companion Cell papers) and fully proofread by Janelia and Cambridge experts.",
+    "velocity": "AI segmentation compressed petabyte-scale EM reconstruction from centuries of manual tracing to a feasible multi-year campaign."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Google Research — Sexual Dimorphism in the Complete Connectome of the Drosophila Male CNS (Cell 2026)",
+      "url": "https://research.google/pubs/sexual-dimorphism-in-the-complete-connectome-of-the-drosophila-male-central-nervous-system/",
+      "type": "paper"
+    },
+    {
+      "label": "HHMI Janelia — Scientists Complete Full Map of Adult Male Fruit Fly CNS Connectome",
+      "url": "https://www.hhmi.org/news/scientists-complete-full-map-fruit-fly-brain-connectome",
+      "type": "announcement"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "fejes-toth-strong-solidity-7-3-2026",
+  "title": "AI-Assisted & Lean 4 Proof of L. Fejes Tóth’s 1979 Strong-Solidity Conjecture for Hyperbolic {7,3} Tiling",
+  "shortTitle": "Fejes Tóth {7,3} Strong Solidity",
+  "date": "2026-11-25",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Discrete Geometry",
+    "Hyperbolic Geometry",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Google Gemini, Anthropic Claude & OpenAI ChatGPT + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 47,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Proves in Lean 4 that the face-incircles of the hyperbolic {7,3} tiling form a strongly solid circle packing—resolving the final open hyperbolic case of Fejes Tóth’s 1979 conjecture.",
+  "summary": "Posted on November 25–26, 2026 (Hexagon 2611.01143 / 2611.01144), Dave Goel used a human-steered multi-model AI workflow (Gemini, Claude, and ChatGPT) with Lean 4 verification to prove that the face-incircles of the regular hyperbolic trihedral tiling {7,3} form a strongly solid circle packing. After András Bezdek settled all p ≥ 8 in 1979, this closes the final open hyperbolic case of László Fejes Tóth’s 47-year-old conjecture—leaving only the Euclidean hexagonal packing {6,3} open—and simultaneously establishes Fejes Tóth’s 1980 order-of-solidity formula at p = 7 (k₇ = 1 = g₇ − 2).",
+  "technicalHighlights": [
+    "Resolves the final open hyperbolic case (p = 7) of L. Fejes Tóth’s 1979 strong-solidity conjecture for regular {p,3} circle packings.",
+    "Establishes the exact grade of saturatedness g₇ = 3 and confirms Fejes Tóth’s 1980 order-of-solidity formula k₇ = 1.",
+    "Theorem 1.1 and Corollary 1.2 are formally verified in Lean 4."
+  ],
+  "caveats": "Fresh Nov 25–26, 2026 preprint awaiting independent discrete-geometry peer review; the Euclidean hexagonal {6,3} case remains open.",
+  "contributors": [
+    "Dave Goel"
+  ],
+  "institutions": [
+    "Independent Researcher"
+  ],
+  "scores": {
+    "foundational": 81,
+    "ripple": 72,
+    "verification": 90,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Closes a 47-year-old discrete-geometry conjecture for the sole remaining hyperbolic {p,3} tiling.",
+    "ripple": "Demonstrates formal Lean 4 certification of geometric packing inequalities discovered via multi-LLM collaboration.",
+    "verification": "Main theorem and corollary formalized in Lean 4; independent peer review pending.",
+    "velocity": "Resolved a 47-year-old geometry problem in an AI-assisted formalization workflow."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Hexagon Math 2611.01143v1 — Strong Solidity of the Hyperbolic {7,3} Tiling",
+      "url": "https://hexagonmath.org/2611.01143v1",
+      "type": "paper"
+    },
+    {
+      "label": "Hexagon Math 2611.01144v1 — Companion Part II (Structural Obstructions for {6,3})",
+      "url": "https://hexagonmath.org/2611.01144v1",
+      "type": "paper"
+    }
+  ]
+}

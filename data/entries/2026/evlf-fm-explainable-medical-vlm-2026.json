@@ -1,0 +1,61 @@
+{
+  "id": "evlf-fm-explainable-medical-vlm-2026",
+  "title": "EVLF-FM: Explainable Clinical Vision-Language Foundation Model With Visual Grounding Across 10 Imaging Modalities",
+  "shortTitle": "EVLF-FM 10-Modality Medical VLM",
+  "date": "2026-10-29",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Medical Imaging AI",
+    "Multimodal Foundation Models",
+    "Clinical Explainability"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "EVLF-FM (InternVL3-8B + MedImageInsight + MedSAM + GRPO RL)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 10,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature Medicine, EVLF-FM uses GRPO reinforcement learning across 10 clinical imaging modalities to deliver 0.895 diagnostic accuracy with pixel-level visual grounding and 4.25/5 physician ratings.",
+  "summary": "Published in Nature Medicine on October 29, 2026 (Vol. 32, pp. 4208–4220), researchers from A*STAR, Duke-NUS Medical School, and Oxford trained EVLF-FM on ~1.3 million samples spanning 10 clinical imaging modalities (pathology, X-ray, CT, MRI, OCT, fundus, ultrasound, dermoscopy, PET) using LoRA SFT followed by GRPO reinforcement learning rewarding diagnostic accuracy, pixel-level segmentation IoU, and rationale quality. EVLF-FM reached 0.895 mean internal accuracy, led 8 of 12 external zero-shot benchmarks, achieved 0.842 internal visual-grounding accuracy (IoU ≥ 0.5), and earned 4.25/5 physician ratings on clinical rationales.",
+  "technicalHighlights": [
+    "Unifies diagnosis, visual question answering, and pixel-level lesion grounding across 10 distinct medical imaging modalities.",
+    "Uses GRPO reinforcement learning directly optimizing diagnostic correctness, segmentation IoU, and clinical rationale quality.",
+    "Peer-reviewed in Nature Medicine with open weights on Hugging Face (yangbai123/EVLF-FM)."
+  ],
+  "caveats": "Evaluated retrospectively on public/external benchmarks rather than a prospective clinical RCT; zero-shot external visual grounding dropped to 0.360 before few-shot adaptation (0.545).",
+  "contributors": [
+    "Yang Bai",
+    "Arun J. Thirunavukarasu"
+  ],
+  "institutions": [
+    "A*STAR",
+    "Duke-NUS Medical School",
+    "University of Oxford"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 84,
+    "verification": 94,
+    "velocity": 88
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates RL-aligned, visually grounded multimodal clinical reasoning across 10 imaging specialties in one open model.",
+    "ripple": "Sets a transparent, physician-auditable standard for generalist medical vision-language models.",
+    "verification": "Peer-reviewed in Nature Medicine with 12 external benchmarks, physician evaluation, and open weights.",
+    "velocity": "Open 8B-scale model outperforming larger generalist VLMs and single-modality foundation models."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Medicine 32, 4208–4220 (2026) — EVLF-FM Explainable Clinical VLM",
+      "url": "https://doi.org/10.1038/s41591-026-04655-5",
+      "type": "paper"
+    },
+    {
+      "label": "PubMed 42957777 — EVLF-FM Medical Vision-Language Foundation Model",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42957777/",
+      "type": "paper"
+    }
+  ]
+}

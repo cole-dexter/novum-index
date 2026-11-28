@@ -1,0 +1,62 @@
+{
+  "id": "zasocitinib-phase3-fda-priority-review-2026",
+  "title": "Zasocitinib (TAK-279): Computationally & AI-Designed Oral TYK2 Inhibitor Succeeds in Phase 3 & Earns FDA Priority Review",
+  "shortTitle": "Zasocitinib Phase 3 & FDA Priority",
+  "date": "2026-09-14",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Drug Discovery",
+    "Immunology",
+    "Clinical Trials"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Schrödinger & Nimbus FEP+ / ML Structure-Based Drug Design Platform",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 15,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Discovered by Nimbus and Schrödinger’s physics+ML platform, oral TYK2 inhibitor zasocitinib beat deucravacitinib head-to-head in Phase 3 and received FDA Priority Review—closest AI-designed drug to approval.",
+  "summary": "Originating from a Nimbus Therapeutics and Schrödinger physics-plus-ML computational drug discovery collaboration (acquired by Takeda for $4B), the highly selective oral allosteric TYK2 inhibitor zasocitinib (TAK-279) met all primary and secondary endpoints in two pivotal Phase 3 plaque psoriasis trials, outperformed approved TYK2 inhibitor deucravacitinib head-to-head in Phase 3 (June 11, 2026), and had its New Drug Application accepted by the U.S. FDA under Priority Review on September 14, 2026—making it the furthest-advanced computationally/AI-designed small-molecule drug toward full FDA approval as of November 2026.",
+  "technicalHighlights": [
+    "Succeeded across multiple pivotal Phase 3 trials and demonstrated head-to-head Phase 3 superiority over approved oral TYK2 inhibitor deucravacitinib (June 2026).",
+    "U.S. FDA accepted NDA under Priority Review on September 14, 2026 (PDUFA decision expected early 2027).",
+    "Achieved exceptional allosteric TYK2 selectivity via Schrödinger/Nimbus iterative FEP+ physics and ML structure-based optimization."
+  ],
+  "caveats": "Not yet FDA-approved (decision expected early 2027); discovery relied heavily on physics-based free-energy perturbation (FEP+) combined with ML rather than purely generative deep learning.",
+  "contributors": [
+    "Nimbus Therapeutics Discovery Team",
+    "Schrödinger Computational Chemistry Team",
+    "Takeda Clinical Development Team"
+  ],
+  "institutions": [
+    "Takeda Pharmaceutical Company",
+    "Nimbus Therapeutics",
+    "Schrödinger"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 92,
+    "verification": 96,
+    "velocity": 88
+  },
+  "scoreRationale": {
+    "foundational": "Solves a 15-year medicinal-chemistry selectivity challenge for oral allosteric TYK2 inhibition.",
+    "ripple": "Milestone commercial and regulatory proof point for computational/AI-assisted drug discovery reaching FDA Priority Review.",
+    "verification": "Multiple positive pivotal Phase 3 randomized clinical trials (including head-to-head superiority) and FDA NDA Priority Review acceptance.",
+    "velocity": "Structure-based FEP+/ML design compressed lead optimization for a notoriously difficult kinase family."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Takeda Press Release (Sep 14, 2026) — FDA Accepts Zasocitinib NDA Under Priority Review",
+      "url": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/",
+      "type": "announcement"
+    },
+    {
+      "label": "Takeda Press Release (Jun 11, 2026) — Zasocitinib Outperforms Deucravacitinib in Phase 3",
+      "url": "https://www.takeda.com/newsroom/newsreleases/2026/zasocitinib-outperforms-deucravacitinib-study/",
+      "type": "announcement"
+    }
+  ]
+}

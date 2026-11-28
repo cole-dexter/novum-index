@@ -1,0 +1,63 @@
+{
+  "id": "solid-state-synthesis-kinetics-ml-2026",
+  "title": "Machine-Learning Ion-Transport Kinetics Predicts Diffusion-Limited Solid-State Inorganic Synthesis Pathways",
+  "shortTitle": "ML Solid-State Synthesis Kinetics",
+  "date": "2026-04-28",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Inorganic Synthesis",
+    "Materials Kinetics",
+    "Machine-Learning Potentials"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "LBNL / UC Berkeley ML Ion-Transport Kinetics + Thermodynamic Cellular Model",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 50,
+  "aiTimeToSolve": "Minutes / pathway",
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature Materials, Berkeley Lab’s ML ion-transport framework predicts time- and temperature-dependent solid-state synthesis intermediates in minutes, revealing cross-ion kinetic selectivity.",
+  "summary": "Published in Nature Materials (April 28, 2026; Vol. 25, pp. 1385–1392), Lawrence Berkeley National Laboratory and UC Berkeley researchers (Gerbrand Ceder, Kristin Persson et al.) tackled the 50-year kinetic synthesis-planning bottleneck in inorganic materials discovery. Combining machine-learning-derived ion transport coefficients across disordered reaction interfaces with a first-principles thermodynamic cellular reaction model, the framework accurately predicted time- and temperature-dependent intermediate phases and yields across four independent experimental Ba–Ti–O reactions in minutes—uncovering that cross-ion correlations govern diffusion-limited polymorph selectivity.",
+  "technicalHighlights": [
+    "Accurately forecasts time- and temperature-dependent intermediate phases and final yields across four experimental Ba–Ti–O solid-state syntheses in minutes.",
+    "ML interfacial transport kinetics revealed that cross-ion correlations—not just self-diffusion—control kinetic polymorph selectivity across three temperature regimes.",
+    "Peer-reviewed in Nature Materials, bridging the longstanding gap between thermodynamic crystal prediction (GNoME/MatterGen) and real-world lab synthesis."
+  ],
+  "caveats": "Validated in detail on the polymorphic Ba–Ti–O system; generalizing the ML transport model into a universal periodic-table synthesis-kinetics engine remains ongoing.",
+  "contributors": [
+    "Vir Karan",
+    "Max C. Gallant",
+    "Yuxing Fei",
+    "Gerbrand Ceder",
+    "Kristin A. Persson"
+  ],
+  "institutions": [
+    "Lawrence Berkeley National Laboratory",
+    "University of California, Berkeley"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 87,
+    "verification": 97,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Introduces quantitative ML-powered kinetic pathway prediction for solid-state inorganic synthesis.",
+    "ripple": "Directly addresses the #1 bottleneck limiting experimental realization of AI-predicted inorganic crystals.",
+    "verification": "Peer-reviewed in Nature Materials and experimentally validated against four independent solid-state reactions.",
+    "velocity": "Predicts full time–temperature phase evolution trajectories in minutes."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Materials 25, 1385–1392 (2026) — ML Ion-Transport Kinetics for Solid-State Synthesis",
+      "url": "https://doi.org/10.1038/s41563-026-02596-5",
+      "type": "paper"
+    },
+    {
+      "label": "PubMed 42049922 — Diffusion-Limited Solid-State Synthesis Pathways",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42049922/",
+      "type": "paper"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "multi-li-clustering-mlff-nature-2026",
+  "title": "Machine-Learning Force Fields Discover Multi-Li⁺ Ion Clustering in Lithium-Ion Battery Electrolytes",
+  "shortTitle": "MLFF Discovers Multi-Li⁺ Clusters",
+  "date": "2026-10-14",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Battery Chemistry",
+    "Machine-Learning Force Fields",
+    "Electrochemistry"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Schrödinger & Columbia First-Principles Machine-Learning Force Field (MLFF)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 35,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature, a gas-phase-trained ML force field overturned 35-year battery electrolyte dogma by discovering anion-free multi-Li⁺ clusters (up to 40% of Li⁺) that drive protective SEI formation.",
+  "summary": "Published in Nature on October 14, 2026 (Vol. 658, pp. 636–642), Schrödinger and Columbia University researchers trained a first-principles machine-learning force field (MLFF) exclusively on gas-phase quantum-chemical clusters with zero experimental fitting. Simulations revealed that up to 40% of Li⁺ ions in standard carbonate Li-ion electrolytes assemble into previously unstudied anion-free multi-Li⁺ clusters bridged by carbonyl oxygens—quantitatively matching solid-state NMR shifts, viscosity, and conductivity while showing uniquely facile reduction potentials that explain why ethylene carbonate mixtures form protective solid electrolyte interphases (SEIs).",
+  "technicalHighlights": [
+    "Uncovered previously unknown anion-free multi-Li⁺ clusters comprising up to 40% of Li⁺ ions in standard Li-ion carbonate electrolytes.",
+    "Trained purely on gas-phase quantum chemistry with zero experimental fitting yet quantitatively reproduced condensed-phase NMR, density, viscosity, and conductivity.",
+    "Explains the 35-year empirical mystery of why ethylene carbonate electrolytes form superior protective SEIs."
+  ],
+  "caveats": "Validated primarily on standard carbonate electrolytes (EC/DMC/LiPF₆); full reactive electrode–electrolyte interfaces under applied voltage remain future work.",
+  "contributors": [
+    "James M. Stevenson",
+    "Garvit Agarwal",
+    "Daniel A. Steingart",
+    "Lauren E. Marbella",
+    "Alexander Urban",
+    "Richard A. Friesner"
+  ],
+  "institutions": [
+    "Schrödinger, Inc.",
+    "Columbia University"
+  ],
+  "scores": {
+    "foundational": 87,
+    "ripple": 89,
+    "verification": 98,
+    "velocity": 88
+  },
+  "scoreRationale": {
+    "foundational": "Overturns a 35-year textbook picture of Li-ion solvation and SEI-precursor chemistry via first-principles ML molecular dynamics.",
+    "ripple": "Provides a rational physical design principle for next-generation high-voltage and fast-charging battery electrolytes.",
+    "verification": "Peer-reviewed in Nature with quantitative solid-state NMR and electrochemical validation.",
+    "velocity": "Enables nanosecond-scale quantum-accurate condensed-phase electrolyte discovery impossible with ab initio MD."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature 658, 636–642 (Oct 14, 2026) — MLFF Discovery of Multi-Li⁺ Clustering in Battery Electrolytes",
+      "url": "https://doi.org/10.1038/s41586-026-11138-7",
+      "type": "paper"
+    },
+    {
+      "label": "PubMed 42875568 — Multi-Li⁺ Ion Clustering in Lithium-Ion Electrolytes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42875568/",
+      "type": "paper"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "landau-siegel-zeros-exclusion-2026",
+  "title": "Uniform Exclusion of Landau–Siegel Zeros: Elementary AI Proof Independently Verified by Number Theorists",
+  "shortTitle": "Landau–Siegel Zeros Excluded",
+  "date": "2026-10-06",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Analytic Number Theory",
+    "Dirichlet L-Functions",
+    "Prime Distribution"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "OpenAI Internal Frontier Math Model (simplified with GPT-6 Astra & Claude Opus 5.5)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 91,
+  "aiTimeToSolve": "~3 hrs / family",
+  "isAnchor": false,
+  "whyItMatters": "An unexpectedly elementary AI-discovered Frobenius-congruence proof unconditionally rules out 91-year-old Landau–Siegel zeros—independently verified and distilled to 5 pages by Banks, Green, Kerr & Tao.",
+  "summary": "Originally released as a 9-page preprint in OpenAI’s October 6, 2026 drop, an unreleased OpenAI model discovered a shockingly elementary Frobenius-congruence and polynomial-interpolation proof unconditionally excluding Landau–Siegel zeros for primitive quadratic Dirichlet L-functions—proving (1 − β) log q ≥ c for an absolute effective constant c > 0 and making Siegel’s 1935 theorem effective after 91 years. Unlike opaque bulk formalizations, top analytic number theorists rapidly verified every step by hand: William Banks (arXiv:2610.15483) confirmed the proof with explicit constants, Bryce Kerr (arXiv:2610.21099) and Ben Green (Hexagon 2610.00311v2, a 5-page exposition noting “no human originality is claimed”) streamlined it, and Terence Tao endorsed the argument.",
+  "technicalHighlights": [
+    "Unconditionally excludes Landau–Siegel zeros with an absolute effective constant c > 0, resolving a 91-year-old landmark barrier since Siegel (1935).",
+    "Uses an unexpectedly elementary Frobenius-congruence and polynomial-interpolation method—distilled by Ben Green into a self-contained 5-page proof.",
+    "Independently verified line-by-line by William Banks, Bryce Kerr, Ben Green, and Terence Tao, spawning immediate extensions to Hecke L-functions and Linnik’s theorem."
+  ],
+  "caveats": "Subsequently implied by Alpöge & Claude’s November 20 Lean proof of Dirichlet GRH, yet remains historically unique as a short, human-transparent elementary proof independently verified by leading specialists within weeks.",
+  "contributors": [
+    "OpenAI Frontier Mathematics Team",
+    "William D. Banks",
+    "Ben Green",
+    "Bryce Kerr",
+    "Terence Tao"
+  ],
+  "institutions": [
+    "OpenAI",
+    "University of Missouri",
+    "University of Oxford",
+    "UNSW",
+    "UCLA"
+  ],
+  "scores": {
+    "foundational": 96,
+    "ripple": 92,
+    "verification": 96,
+    "velocity": 98
+  },
+  "scoreRationale": {
+    "foundational": "Solves the 91-year-old Landau–Siegel zero problem—one of the crown jewels of analytic number theory—via a genuinely new elementary method.",
+    "ripple": "Immediately triggered multiple human expositions, explicit constants, and elementary proofs of Linnik’s theorem.",
+    "verification": "Independently verified line-by-line and simplified by four leading analytic number theorists (Banks, Green, Kerr, Tao).",
+    "velocity": "Discovered autonomously in hours and independently verified by top specialists within two weeks."
+  },
+  "enables": [
+    "riemann-hypothesis-lean-2026"
+  ],
+  "sources": [
+    {
+      "label": "OpenAI Math — Uniform Exclusion of Landau–Siegel Zeros (Oct 1, 2026 PDF)",
+      "url": "https://github.com/openai/math/blob/main/preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/paper.pdf",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv:2610.15483 — William D. Banks: Independent Verification & Explicit Constants",
+      "url": "https://arxiv.org/abs/2610.15483",
+      "type": "paper"
+    },
+    {
+      "label": "Hexagon Math 2610.00311v2 — Ben Green: 5-Page Elementary Proof of Landau–Siegel Exclusion",
+      "url": "https://hexagonmath.org/pdf/2610.00311v2",
+      "type": "paper"
+    }
+  ]
+}

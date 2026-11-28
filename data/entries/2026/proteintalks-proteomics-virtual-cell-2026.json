@@ -1,0 +1,60 @@
+{
+  "id": "proteintalks-proteomics-virtual-cell-2026",
+  "title": "ProteinTalks: Perturbation-Proteomics Virtual Cell Model Predicts Cancer Drug Synergy, Resistance & Organoid Responses",
+  "shortTitle": "ProteinTalks Proteomics Virtual Cell",
+  "date": "2026-09-09",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Virtual Cells",
+    "Proteomics",
+    "Precision Oncology"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "ProteinTalks (Temporal Perturbation-Proteomics Foundation Model)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 15,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature, ProteinTalks learns proteome dynamics from 38M temporal perturbation measurements to predict cancer drug synergy, resistance mechanisms, and patient organoid responses.",
+  "summary": "Published in Nature (September 9, 2026; Vol. 658, pp. 1066–1076), Westlake University researchers (Rui Sun, Tiannan Guo et al.) introduced ProteinTalks, an operational proteomics virtual cell model pretrained on over 38 million temporal protein-abundance measurements from systematically perturbed breast cancer cell lines. By modeling dynamical latent trajectories of the proteome rather than static snapshots, ProteinTalks predicts drug efficacy and synergy, discovers novel effective drug combinations, pinpoints resistance-driving proteins, and transfers directly from cell lines to patient-derived organoids and clinical tumor biopsies.",
+  "technicalHighlights": [
+    "Pretrained on >38 million temporal perturbation-proteomics measurements to model dynamic cellular state transitions.",
+    "Predicts unseen drug combinations, synergy, and resistance proteins, generalizing from cell lines to patient-derived organoids and clinical biopsies.",
+    "Peer-reviewed in Nature with experimental and patient-organoid validation."
+  ],
+  "caveats": "Pretraining corpus centers on breast cancer cell lines; generalization across non-oncology tissues and completely novel drug classes requires broader validation.",
+  "contributors": [
+    "Rui Sun",
+    "Tiannan Guo"
+  ],
+  "institutions": [
+    "Westlake University",
+    "Affiliated Hangzhou First People’s Hospital"
+  ],
+  "scores": {
+    "foundational": 85,
+    "ripple": 87,
+    "verification": 96,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "First operational perturbation-proteomics virtual cell model transferring from cell lines to patient organoids.",
+    "ripple": "Accelerates rational combination oncology and resistance-mechanism discovery beyond transcriptomics alone.",
+    "verification": "Peer-reviewed in Nature with experimental drug-combination and patient-derived organoid validation.",
+    "velocity": "Screens proteome-wide drug combinations in silico prior to wet-lab organoid assays."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature 658, 1066–1076 (2026) — ProteinTalks Perturbation-Proteomics Virtual Cell",
+      "url": "https://doi.org/10.1038/s41586-026-11001-9",
+      "type": "paper"
+    },
+    {
+      "label": "PubMed 42717098 — ProteinTalks Operational Virtual Cell",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42717098/",
+      "type": "paper"
+    }
+  ]
+}

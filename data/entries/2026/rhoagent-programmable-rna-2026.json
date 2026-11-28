@@ -1,0 +1,62 @@
+{
+  "id": "rhoagent-programmable-rna-2026",
+  "title": "RhoAgent Virtual Scientist Autonomously Designs Programmable 3D Functional RNAs With Wet-Lab Feedback",
+  "shortTitle": "RhoAgent Programmable 3D RNA AI",
+  "date": "2026-11-19",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "RNA Design",
+    "Synthetic Biology",
+    "Autonomous Virtual Scientist"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "RhoAgent (LLM Virtual Scientist) + RDiff (Cascaded 3D RNA Diffusion)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 30,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature Biotechnology, RhoAgent pairs an autonomous virtual scientist with 3D RNA diffusion (RDiff) to design wet-lab-active ribozymes (6× higher cleavage) and aptamers (230% brighter).",
+  "summary": "Published in Nature Biotechnology on November 19, 2026, researchers at CUHK and MIT/Broad Institute (including James J. Collins and Yu Li) introduced RhoAgent, an autonomous LLM-driven virtual scientist coupled with RDiff, a cascaded 3D-backbone and sequence diffusion model conditioned on base interactions and functional motifs. In wet-lab experiments, RhoAgent generated active catalytic ribozymes with only 40–70% wild-type sequence identity, boosted cleavage efficiency of the structurally uncharacterized hovlinc ribozyme up to 6× over human-expert truncations, increased fluorogenic aptamer brightness by 230%, and engineered dual-core 3D RNA FRET scaffolds.",
+  "technicalHighlights": [
+    "Combines an autonomous agentic planner (RhoAgent) with motif-conditioned 3D RNA diffusion (RDiff) in a wet-lab feedback loop.",
+    "Wet-lab validated: active ribozymes at 40–70% sequence identity, 6× higher hovlinc cleavage efficiency, 230% brighter fluorogenic aptamers, and de novo dual-core FRET scaffolds.",
+    "Peer-reviewed in Nature Biotechnology (Nov 19, 2026), bringing programmable generative 3D design to functional RNAs."
+  ],
+  "caveats": "Validated in vitro on catalytic ribozymes and fluorogenic/FRET aptamers; in vivo therapeutic delivery, stability, and immunogenicity remain future steps.",
+  "contributors": [
+    "Han Huang",
+    "T. Zhang",
+    "James J. Collins",
+    "Yu Li"
+  ],
+  "institutions": [
+    "The Chinese University of Hong Kong (CUHK)",
+    "MIT / Broad Institute"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 88,
+    "verification": 97,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Extends programmable 3D generative biomolecular design from proteins into structurally flexible functional RNAs.",
+    "ripple": "Opens automated design of catalytic ribozymes, biosensors, and programmable RNA therapeutics.",
+    "verification": "Peer-reviewed in Nature Biotechnology with extensive wet-lab enzymatic and fluorescence validation.",
+    "velocity": "Closed-loop virtual scientist + 3D RNA diffusion accelerates multi-round functional RNA engineering."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Biotechnology (Nov 19, 2026) — RhoAgent & RDiff Programmable 3D Functional RNA Design",
+      "url": "https://doi.org/10.1038/s41587-026-03362-3",
+      "type": "paper"
+    },
+    {
+      "label": "PubMed 43058249 — RhoAgent Programmable RNA Design",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43058249/",
+      "type": "paper"
+    }
+  ]
+}

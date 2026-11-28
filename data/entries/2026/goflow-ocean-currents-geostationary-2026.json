@@ -1,0 +1,64 @@
+{
+  "id": "goflow-ocean-currents-geostationary-2026",
+  "title": "GOFLOW Deep Learning Maps Submesoscale Ocean Surface Currents Hourly From Weather Satellites",
+  "shortTitle": "GOFLOW Hourly Ocean Currents AI",
+  "date": "2026-04-13",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Physical Oceanography",
+    "Earth & Climate Science",
+    "Physics-Informed Deep Learning"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "GOFLOW (Physics-Spectral-Constrained Equivariant U-Net)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 30,
+  "aiTimeToSolve": "Hourly ~10 km maps",
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature Geoscience, GOFLOW extracts hourly ~10 km submesoscale ocean velocity, vorticity, and divergence fields from existing weather satellites—revealing fine-scale ocean dynamics never before observed from space.",
+  "summary": "Published in Nature Geoscience (April 13, 2026; Vol. 19, pp. 526–533), Scripps Institution of Oceanography, UCLA, Tel Aviv, and URI researchers introduced GOFLOW—a translationally equivariant U-Net trained on 2-km LLC4320 MITgcm ocean simulations with a spectral kinetic-energy loss. Applied to GOES-East geostationary thermal imagery without geostrophic balance assumptions, GOFLOW delivered the first satellite observations of hourly ~10 km submesoscale vorticity and horizontal divergence asymmetries in the Gulf Stream while filtering internal-wave noise, closely matching independent shipboard ADCP, drifter, and SWOT altimetry measurements.",
+  "technicalHighlights": [
+    "Delivers the first satellite observations of hourly ~10 km submesoscale ocean vorticity and ageostrophic divergence asymmetries.",
+    "Operates on existing geostationary weather satellites (GOES-East), physically filtering internal-wave noise that contaminates altimetry.",
+    "Field-validated against shipboard ADCP, surface drifters, and SWOT altimetry; peer-reviewed in Nature Geoscience with open code."
+  ],
+  "caveats": "Infrared sea-surface temperature imagery is blocked by persistent dense cloud cover; global extension beyond the North Atlantic/Gulf Stream validation region is ongoing.",
+  "contributors": [
+    "Luc Lenain",
+    "Kaushik Srinivasan",
+    "Roy Barkan",
+    "Nick E. Pizzo"
+  ],
+  "institutions": [
+    "Scripps Institution of Oceanography (UC San Diego)",
+    "UCLA",
+    "Tel Aviv University",
+    "University of Rhode Island"
+  ],
+  "scores": {
+    "foundational": 83,
+    "ripple": 86,
+    "verification": 97,
+    "velocity": 90
+  },
+  "scoreRationale": {
+    "foundational": "Unlocks routine direct satellite observation of kilometer-scale hourly ocean turbulence governing Earth’s heat and carbon uptake.",
+    "ripple": "Retroactively turns existing geostationary weather satellites into high-frequency submesoscale ocean current observatories.",
+    "verification": "Peer-reviewed in Nature Geoscience and field-validated against shipboard ADCP, drifters, and SWOT satellite altimetry.",
+    "velocity": "Reconstructs hourly ~10 km ocean velocity fields in real time from operational satellite feeds."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Geoscience 19, 526–533 (2026) — GOFLOW Submesoscale Ocean Surface Currents",
+      "url": "https://doi.org/10.1038/s41561-026-01943-0",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — ksr-ocean/goflow",
+      "url": "https://github.com/ksr-ocean/goflow",
+      "type": "code"
+    }
+  ]
+}

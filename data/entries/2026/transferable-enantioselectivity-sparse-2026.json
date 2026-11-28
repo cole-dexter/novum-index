@@ -1,0 +1,62 @@
+{
+  "id": "transferable-enantioselectivity-sparse-2026",
+  "title": "Transferable Machine-Learning Enantioselectivity Models Generalize Asymmetric Catalysis From Sparse Data",
+  "shortTitle": "Transferable Asymmetric Catalysis ML",
+  "date": "2026-02-11",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Asymmetric Catalysis",
+    "Physical Organic Chemistry",
+    "Active Learning"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Mechanism-Informed Transition-State Featurization + Ensemble ML & Active Learning",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 20,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature, Doyle and Sigman broke catalysis ML’s data-hunger barrier—training on sparse literature from four papers to accurately predict enantioselectivity on unseen ligands and reaction classes.",
+  "summary": "Published in Nature (February 11, 2026; Vol. 651, pp. 637–646), Abigail Doyle (UCLA) and Matthew Sigman (Utah) overcame the high-throughput data-hunger barrier restricting catalytic ML. Using mechanism-informed descriptors from transition states and intermediates trained solely on sparse literature data from four Ni-catalyzed C(sp³) coupling papers, their ensemble models generalized out-of-sample to unseen ligand families (PyIm, MAE = 0.18 kcal/mol) and a distinct C(sp³)–C(sp³) cross-electrophile coupling class—experimentally verified in the Doyle lab while diagnosing mechanistic shifts in the enantiodetermining step.",
+  "technicalHighlights": [
+    "Breaks the high-throughput data requirement for asymmetric catalysis ML, generalizing from sparse literature data to unseen ligand classes (MAE = 0.18 kcal/mol) and new reaction classes.",
+    "Experimentally validated in the Doyle laboratory with open-source workflow code (SigmanGroup/HT_TSs_Opt).",
+    "Interpretable feature importances directly reveal mechanistic shifts in stereodetermining steps and enable active-learning cold starts."
+  ],
+  "caveats": "Requires prior mechanistic hypotheses to generate relevant transition-state/intermediate ensembles; demonstrated specifically on Ni-catalyzed asymmetric C(sp³) couplings.",
+  "contributors": [
+    "Simone Gallarati",
+    "Erin M. Bucci",
+    "Abigail G. Doyle",
+    "Matthew S. Sigman"
+  ],
+  "institutions": [
+    "University of Utah",
+    "University of California, Los Angeles (UCLA)"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 85,
+    "verification": 97,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Solves out-of-sample generalization across ligand families and reaction classes in asymmetric catalysis from sparse data.",
+    "ripple": "Makes mechanism-informed ML and active-learning cold starts accessible to ordinary synthetic organic laboratories.",
+    "verification": "Peer-reviewed in Nature with wet-lab experimental validation and public code.",
+    "velocity": "Eliminates the need for massive robotic screening libraries before ML can guide chiral catalyst design."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature 651, 637–646 (2026) — Transferable ML Enantioselectivity Models From Sparse Data",
+      "url": "https://doi.org/10.1038/s41586-026-10239-7",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — SigmanGroup/HT_TSs_Opt",
+      "url": "https://github.com/SigmanGroup/HT_TSs_Opt",
+      "type": "code"
+    }
+  ]
+}

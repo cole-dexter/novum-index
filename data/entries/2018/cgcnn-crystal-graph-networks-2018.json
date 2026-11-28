@@ -1,0 +1,62 @@
+{
+  "id": "cgcnn-crystal-graph-networks-2018",
+  "title": "CGCNN: Crystal Graph Convolutional Neural Networks Found Modern Deep Learning for Periodic Materials",
+  "shortTitle": "CGCNN Crystal Graph Networks",
+  "date": "2018-04-06",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Materials Informatics",
+    "Graph Neural Networks",
+    "Solid-State Physics"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "CGCNN (Crystal Graph Convolutional Neural Networks)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Historical anchor: MIT’s CGCNN (PRL 2018) introduced end-to-end graph neural networks directly on periodic crystal structures, launching the GNN-for-materials revolution behind M3GNet and GNoME.",
+  "summary": "Published in Physical Review Letters on April 6, 2018 (Vol. 120, 145301), MIT researchers Tian Xie and Jeffrey C. Grossman introduced Crystal Graph Convolutional Neural Networks (CGCNN), representing periodic crystal lattices directly as multi-edge graphs of atoms and bonds so neural networks could learn DFT-accurate material properties without hand-crafted descriptors. Predicting formation energies, band gaps, Fermi energies, and elastic moduli orders of magnitude faster than DFT with interpretable local atomic energy contributions, CGCNN became the foundational historical anchor of modern deep learning for crystalline materials.",
+  "technicalHighlights": [
+    "First general multi-edge crystal graph neural network learning directly from periodic 3D atomic coordinates without hand-crafted descriptors.",
+    "Matched DFT-level predictive accuracy across formation energy, band gap, Fermi energy, and bulk/shear moduli orders of magnitude faster than quantum calculations.",
+    "Peer-reviewed in Physical Review Letters with open-source code, founding the GNN-for-materials lineage."
+  ],
+  "caveats": "Uses invariant pairwise-distance edge features rather than 3D equivariant or many-body angular features (later introduced by NequIP, M3GNet, and MACE).",
+  "contributors": [
+    "Tian Xie",
+    "Jeffrey C. Grossman"
+  ],
+  "institutions": [
+    "Massachusetts Institute of Technology (MIT)"
+  ],
+  "scores": {
+    "foundational": 88,
+    "ripple": 95,
+    "verification": 98,
+    "velocity": 84
+  },
+  "scoreRationale": {
+    "foundational": "Established end-to-end graph representation learning directly on periodic crystal structures.",
+    "ripple": "Directly enabled M3GNet, CHGNet, GNoME, MatterGen, and the modern AI-for-materials field.",
+    "verification": "Field-defining, peer-reviewed Physical Review Letters paper with thousands of citations and open code.",
+    "velocity": "Replaced hand-engineered materials descriptors and slow DFT screening with fast end-to-end crystal GNNs."
+  },
+  "enables": [
+    "m3gnet-universal-periodic-table-iap-2022",
+    "gnome-materials-2023"
+  ],
+  "sources": [
+    {
+      "label": "Physical Review Letters 120, 145301 (2018) — Crystal Graph Convolutional Neural Networks",
+      "url": "https://doi.org/10.1103/PhysRevLett.120.145301",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — txie-93/cgcnn",
+      "url": "https://github.com/txie-93/cgcnn",
+      "type": "code"
+    }
+  ]
+}

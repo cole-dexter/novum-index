@@ -1,0 +1,66 @@
+{
+  "id": "hitting-sets-derivations-gpt6-2026",
+  "title": "GPT-6 Astra Discovers Explicit Polynomial-Size Hitting Sets for Depth-3 Powering Circuits & Non-Commutative ABPs",
+  "shortTitle": "Polynomial Hitting Sets (GPT-6)",
+  "date": "2026-09-28",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Algebraic Complexity",
+    "Derandomization",
+    "Polynomial Identity Testing"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "OpenAI GPT-6 Astra",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 13,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "GPT-6 Astra discovered an elementary Wronskian derivation proof giving explicit polynomial-size hitting sets for depth-3 powering circuits and non-commutative ABPs, breaking a 13-year quasi-polynomial barrier.",
+  "summary": "In ECCC TR26-217 / arXiv:2609.34436 (September 28, 2026; extended Nov 8), algebraic complexity theorists from TIFR and CMI reported an elementary, self-contained proof discovered in conversation with OpenAI GPT-6 Astra constructing explicit polynomial-size hitting sets (black-box Polynomial Identity Testing) of size poly(n, d, r) for n-variate degree-d polynomials with partial-derivative space dimension ≤ r over characteristic-zero fields. The Wronskian-based formal-derivation proof breaks the 13-year quasi-polynomial barrier (Forbes–Shpilka 2013, Forbes–Saptharishi–Shpilka 2014) for depth-3 powering circuits and extends to non-commutative algebraic branching programs.",
+  "technicalHighlights": [
+    "Constructs explicit poly(n, d, r)-size black-box hitting sets for polynomials of bounded partial-derivative dimension, settling depth-3 powering circuits and non-commutative ABPs.",
+    "Core insight—combining a formal derivation with its associated Wronskian—was discovered by GPT-6 Astra and independently rewritten and verified by TIFR/CMI experts.",
+    "Immediately catalyzed further derandomization breakthroughs, including Claude Fable 5.2’s bounded-degree any-order ROABP hitting sets (ECCC TR26-314)."
+  ],
+  "caveats": "Human-verified ECCC/arXiv technical report awaiting formal journal publication; characteristic-zero assumption in the initial construction was later extended to all characteristics in follow-up work.",
+  "contributors": [
+    "Shubham Bhardwaj",
+    "Foram Lakhani",
+    "Partha Mukhopadhyay",
+    "Ramprasad Saptharishi",
+    "Pratik Shastri",
+    "Amit Kumar Sinhababu"
+  ],
+  "institutions": [
+    "Tata Institute of Fundamental Research (TIFR)",
+    "Chennai Mathematical Institute (CMI)"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 85,
+    "verification": 88,
+    "velocity": 94
+  },
+  "scoreRationale": {
+    "foundational": "Breaks a 13-year quasi-polynomial barrier in black-box Polynomial Identity Testing for central algebraic circuit classes.",
+    "ripple": "Directly triggered follow-up ROABP derandomization proofs (TR26-314) within weeks.",
+    "verification": "Short, elementary, self-contained proof fully verified and rewritten by leading algebraic complexity theorists.",
+    "velocity": "Discovered in direct mathematical dialogue with GPT-6 Astra."
+  },
+  "enables": [
+    "roabp-bounded-degree-pit-claude-2026"
+  ],
+  "sources": [
+    {
+      "label": "ECCC TR26-217 — Explicit Polynomial-Size Hitting Sets via Formal Derivations",
+      "url": "https://eccc.weizmann.ac.il/report/2026/217/",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv:2609.34436 — Polynomial-Size Hitting Sets for Depth-3 Powering Circuits & ABPs",
+      "url": "https://arxiv.org/abs/2609.34436",
+      "type": "paper"
+    }
+  ]
+}

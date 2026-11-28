@@ -47,7 +47,9 @@
     "verification": "Peer-reviewed in Nature (Vol. 626, pp. 746–751) with live experimental validation inside the largest US magnetic fusion facility.",
     "velocity": "Executes complex multi-actuator plasma stabilization decisions on millisecond timescales faster than manual physics controllers."
   },
-  "enables": [],
+  "enables": [
+    "pacman-fusion-plasma-control-2026"
+  ],
   "sources": [
     {
       "label": "PubMed / Nature (Feb 21, 2024) — Avoiding fusion plasma tearing instability with deep reinforcement learning",

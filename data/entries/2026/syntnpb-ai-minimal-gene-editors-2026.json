@@ -1,0 +1,61 @@
+{
+  "id": "syntnpb-ai-minimal-gene-editors-2026",
+  "title": "SynTnpBs: Structure- & Evolution-Guided AI Designs Minimal RNA-Guided Genome Editors Outperforming Natural Enzymes",
+  "shortTitle": "SynTnpBs AI Minimal Gene Editors",
+  "date": "2026-07-16",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Genome Editing",
+    "Protein Engineering",
+    "Structural Biology"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "ESM-IF1 Inverse Folding + Evolutionary Constraint Conditioning",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 10,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Science, Jennifer Doudna’s team used structure-guided inverse folding (ESM-IF1) to design divergent ultra-compact TnpB genome editors matching or exceeding natural activity in human cells.",
+  "summary": "Published in Science on July 16, 2026, Jennifer Doudna’s group at UC Berkeley and the Innovative Genomics Institute coupled structure-conditioned inverse protein folding (ESM-IF1) with evolution-informed residue constraints to design highly divergent synthetic variants of TnpB—an ultra-compact CRISPR-Cas12 ancestor—termed SynTnpBs. High-throughput screening identified AI-engineered minimal nucleases matching or outperforming wild-type genome editing across bacterial, plant, and human cells, and cryo-EM imaging of the most divergent active editor revealed newly engineered stabilizing contacts across the RNA–DNA interface.",
+  "technicalHighlights": [
+    "Uses 3D structure-guided inverse folding (ESM-IF1) with evolutionary constraints to engineer highly divergent ultra-compact RNA-guided nucleases (SynTnpBs).",
+    "Validated across bacterial, plant, and human cells with editing activity matching or surpassing natural TnpB enzymes.",
+    "Cryo-EM structural determination confirmed novel AI-engineered stabilizing interactions along the RNA–DNA interface."
+  ],
+  "caveats": "In vivo therapeutic AAV delivery efficiency and comprehensive genome-wide off-target profiling remain future translational steps.",
+  "contributors": [
+    "Petr Skopintzev",
+    "Isabel Esain Garcia",
+    "Jennifer A. Doudna"
+  ],
+  "institutions": [
+    "Innovative Genomics Institute (IGI)",
+    "University of California, Berkeley"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 89,
+    "verification": 98,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates 3D structure-guided AI redesign of compact RNA-guided genome editors validated down to atomic cryo-EM resolution.",
+    "ripple": "Ultra-compact TnpB editors solve AAV packaging-size limits for next-generation in vivo gene therapies.",
+    "verification": "Peer-reviewed in Science with cross-kingdom wet-lab editing assays and cryo-EM structural verification.",
+    "velocity": "Rapidly explores highly divergent sequence space beyond natural nuclease diversity."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Science (Jul 16, 2026) — Structure- and Evolution-Guided Design of Minimal Genome Editors (SynTnpBs)",
+      "url": "https://doi.org/10.1126/science.aed6123",
+      "type": "paper"
+    },
+    {
+      "label": "Innovative Genomics Institute — AI-Designed Functional Minimal Genome Editors",
+      "url": "https://innovativegenomics.org/news/ai-designed-functional-genome-editors/",
+      "type": "announcement"
+    }
+  ]
+}

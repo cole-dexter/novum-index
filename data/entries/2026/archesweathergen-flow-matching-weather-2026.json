@@ -1,0 +1,64 @@
+{
+  "id": "archesweathergen-flow-matching-weather-2026",
+  "title": "ArchesWeatherGen: Flow-Matching Generative Weather Model Surpasses IFS ENS & NeuralGCM at 20–50× Lower Compute",
+  "shortTitle": "ArchesWeatherGen Flow-Matching AI",
+  "date": "2026-04-22",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Atmospheric Physics",
+    "Probabilistic Weather Forecasting",
+    "Flow Matching"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "ArchesWeatherGen (Deterministic Backbone + Residual Flow Matching)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "20–50× less training compute",
+  "isAnchor": false,
+  "whyItMatters": "Published in Science Advances, this open academic flow-matching model beats ECMWF’s operational IFS ENS and NeuralGCM across WeatherBench headline metrics while using 20–50× less training compute than GenCast.",
+  "summary": "Published in Science Advances (April 22, 2026), researchers from Inria/CNRS/Sorbonne, ECMWF, and Google DeepMind Paris introduced ArchesWeatherGen, pairing a deterministic forecast backbone (ArchesWeather) with a residual flow-matching generative ensemble model trained on ERA5. The open academic model surpasses both ECMWF’s operational physics-based IFS ENS and Google’s NeuralGCM across WeatherBench headline variables (except NeuralGCM’s geopotential) while slashing training compute 20–50× below frontier diffusion weather models such as GenCast.",
+  "technicalHighlights": [
+    "Surpasses operational ECMWF IFS ENS and NeuralGCM on WeatherBench probabilistic forecasting headline variables.",
+    "Requires 20–50× less training compute than frontier diffusion weather models (GenCast) via residual flow matching.",
+    "Peer-reviewed in Science Advances, democratizing frontier generative weather/climate modeling for academic and national weather centers."
+  ],
+  "caveats": "Trained on ERA5 reanalysis rather than raw observations (unlike WeatherNext 3), and trails NeuralGCM on geopotential height; multi-decadal climate stability remains under evaluation.",
+  "contributors": [
+    "Guillaume Couairon",
+    "Renu Singh",
+    "Anastase Alexandre Charantonis",
+    "Christian Lessig",
+    "Claire Monteleoni"
+  ],
+  "institutions": [
+    "Inria / CNRS / Sorbonne University (ARCHES)",
+    "ECMWF",
+    "Google DeepMind Paris"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 85,
+    "verification": 96,
+    "velocity": 93
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates residual flow matching matches or beats operational physics ensembles and frontier diffusion weather models at a fraction of the compute.",
+    "ripple": "Enables universities and national meteorological agencies to train state-of-the-art probabilistic weather models without hyperscaler budgets.",
+    "verification": "Peer-reviewed in Science Advances with standardized WeatherBench evaluations against IFS ENS and NeuralGCM.",
+    "velocity": "20–50× lower training compute than comparable diffusion ensemble weather models."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Science Advances 12(17), eadx2372 (2026) — ArchesWeatherGen Probabilistic Weather Forecasting",
+      "url": "https://doi.org/10.1126/sciadv.adx2372",
+      "type": "paper"
+    },
+    {
+      "label": "PMC13101865 — ArchesWeatherGen Full Open-Access Text",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13101865/",
+      "type": "paper"
+    }
+  ]
+}

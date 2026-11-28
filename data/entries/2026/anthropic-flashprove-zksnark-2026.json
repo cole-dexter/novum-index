@@ -1,0 +1,62 @@
+{
+  "id": "anthropic-flashprove-zksnark-2026",
+  "title": "FlashProve: Claude-Optimized, Lean-Verified zkSNARK for Provable Inference of 400B-Parameter LLMs",
+  "shortTitle": "FlashProve 400B LLM zkSNARK",
+  "date": "2026-11-02",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Zero-Knowledge Cryptography",
+    "Verifiable AI",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Anthropic Claude + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Claude co-designed and Lean-verified FlashProve, a post-quantum zkSNARK generating ~110 tok/s proofs of 400B-parameter Llama 4 Maverick inference on a single H100 GPU.",
+  "summary": "On November 2, 2026, Anthropic and cryptographers from EPFL, MIT, StarkWare, Succinct, and RESI released FlashProve (Apache 2.0), a post-quantum hash-based zkSNARK system for provable frontier-LLM inference whose protocol optimizations, specification, and Lean 4 proofs of completeness, soundness, and zero-knowledge were substantially developed with Claude. On Meta’s 400B-parameter Llama 4 Maverick (4-bit MoE), a single H100 GPU proves exact inference at ~110 tokens/second (~19 MB per 1,024-token window, ~70–95× plain vLLM GPU time) with CPU verification in 17–21 seconds—orders of magnitude faster than prior zkML systems.",
+  "technicalHighlights": [
+    "Generates post-quantum hash-based zkSNARK proofs of 400B-parameter MoE LLM inference at ~110 tokens/s on a single H100 GPU with 17–21 s CPU verification.",
+    "Protocol specification and cryptographic security properties (completeness, soundness, zero-knowledge) are formally verified in Lean 4.",
+    "Open-sourced under Apache 2.0, cutting verifiable-inference overhead by orders of magnitude over prior zkML prototypes."
+  ],
+  "caveats": "Proves exact integer-arithmetic greedy decoding in post-hoc prefill batches (not floating-point stochastic sampling), hides weights but not model architecture, and remains ~70–95× slower than plain inference.",
+  "contributors": [
+    "Roy Rinberg",
+    "Alex Allain",
+    "Alessandro Chiesa",
+    "Miranda Christ",
+    "Rahul Dalal",
+    "Giacomo Fenzi"
+  ],
+  "institutions": [
+    "Anthropic",
+    "EPFL",
+    "MIT",
+    "StarkWare",
+    "Succinct"
+  ],
+  "scores": {
+    "foundational": 83,
+    "ripple": 88,
+    "verification": 94,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Brings post-quantum zero-knowledge verifiable inference to 400B-parameter frontier LLMs for the first time.",
+    "ripple": "Enables cryptographic auditability for AI APIs, safety evaluations, and regulatory compliance without revealing proprietary weights.",
+    "verification": "Completeness, soundness, and zero-knowledge formally proved in Lean 4 with open-source Apache 2.0 benchmarks.",
+    "velocity": "Claude substantially accelerated both cryptographic system optimization and Lean 4 protocol formalization."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Anthropic Research — FlashProve: Provable Inference for Frontier LLMs (Nov 2, 2026)",
+      "url": "https://www.anthropic.com/research/provable-inference",
+      "type": "announcement"
+    }
+  ]
+}

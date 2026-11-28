@@ -1,0 +1,61 @@
+{
+  "id": "diosynvax-universal-coronavirus-vaccine-2026",
+  "title": "AI-Designed Universal Sarbecovirus Vaccine Completes First-in-Human Phase 1 Clinical Trial",
+  "shortTitle": "AI Universal Coronavirus Vaccine Ph1",
+  "date": "2026-06-05",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Immunology",
+    "Vaccine Design",
+    "Clinical Trials"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "DIOSynVax AI Pan-Sarbecovirus Antigen Design Platform",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 20,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Journal of Infection, Cambridge and DIOSynVax completed a first-in-human Phase 1 clinical trial showing an AI-designed synthetic antigen safely elicits broad pan-sarbecovirus immunity.",
+  "summary": "Published in the Journal of Infection (June 5, 2026), University of Cambridge, DIOSynVax, and NIHR Clinical Research Facilities reported results of the first-in-human Phase 1 clinical trial (39 healthy adults, needle-free microfluidic jet delivery) of a DNA vaccine encoding an AI-designed synthetic pan-sarbecovirus antigen targeting conserved epitopes across SARS-CoV-2, SARS-CoV-1, and pre-emergent bat coronaviruses. The vaccine demonstrated a favorable human safety profile and induced cross-reactive immune responses across multiple sarbecoviruses.",
+  "technicalHighlights": [
+    "First-in-human Phase 1 clinical trial of an AI-designed synthetic pan-sarbecovirus vaccine antigen.",
+    "Delivered via needle-free microfluidic jet injection in 39 healthy adults, demonstrating safety and broad cross-sarbecovirus immunogenicity.",
+    "Peer-reviewed in Journal of Infection, advancing proactive AI vaccine design against future pandemic coronaviruses."
+  ],
+  "caveats": "Early-stage Phase 1 safety and immunogenicity trial (n = 39); clinical efficacy against infection or severe disease requires Phase 2/3 trials.",
+  "contributors": [
+    "Alasdair P. S. Munro",
+    "Jonathan Heeney"
+  ],
+  "institutions": [
+    "University of Cambridge",
+    "DIOSynVax Ltd",
+    "NIHR Clinical Research Facilities (Southampton & Cambridge)"
+  ],
+  "scores": {
+    "foundational": 81,
+    "ripple": 86,
+    "verification": 95,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Validates AI-designed synthetic cross-family vaccine antigens in human clinical testing.",
+    "ripple": "Establishes a proactive blueprint for universal pandemic-preparedness vaccines targeting entire viral families.",
+    "verification": "Peer-reviewed Phase 1 human clinical trial in Journal of Infection.",
+    "velocity": "Compresses pan-sarbecovirus epitope optimization from empirical trial-and-error to targeted computational design."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Journal of Infection (2026) — Phase 1 Human Trial of AI-Designed Universal Sarbecovirus Vaccine",
+      "url": "https://doi.org/10.1016/j.jinf.2026.106759",
+      "type": "paper"
+    },
+    {
+      "label": "University Hospital Southampton NHS — AI-Designed Universal Coronavirus Vaccine Trial",
+      "url": "https://www.uhs.nhs.uk/whats-new/press-releases/new-ai-designed-universal-vaccine-could-protect-against-future-virus-outbreaks",
+      "type": "announcement"
+    }
+  ]
+}

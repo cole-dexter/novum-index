@@ -1,0 +1,58 @@
+{
+  "id": "ehrhart-volume-conjecture-upper-bound-2026",
+  "title": "GPT-6 Astra & Lean 4 Proof of the Sharp Upper Bound in Ehrhart’s 1964 Volume Conjecture",
+  "shortTitle": "Ehrhart Volume Conjecture Bound",
+  "date": "2026-08-01",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Convex Geometry",
+    "Geometry of Numbers",
+    "Formal Verification"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI GPT-6 Astra + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 62,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "GPT-6 Astra produced a Lean 4-certified proof of the inequality half of Ehrhart’s 62-year-old volume conjecture: Vol(K) ≤ (n+1)^n / n! for every n-dimensional convex body centered at its unique interior lattice point.",
+  "summary": "Released on August 1, 2026 as part of OpenAI’s 10-problem GPT-6 Astra showcase (alongside Non-Sofic Groups), an internal GPT-6 Astra model proved the sharp upper-bound half of Eugène Ehrhart’s 1964 volume conjecture in every dimension n: any n-dimensional convex body K whose centroid is its unique interior integer lattice point satisfies Vol(K) ≤ (n+1)^n / n!, matching the standard simplex. The proof was released with a Lean 4 certificate and subsequently sparked an independent human audit (arXiv:2608.14673) and follow-up work on the equality characterization.",
+  "technicalHighlights": [
+    "Establishes the sharp universal upper bound Vol(K) ≤ (n+1)^n / n! of Ehrhart’s 1964 volume conjecture in arbitrary dimension n.",
+    "Accompanied by a machine-checkable Lean 4 certificate in OpenAI’s August 1 Astra release.",
+    "Triggered independent specialist auditing (arXiv:2608.14673) and follow-up AI-assisted analysis of the equality case."
+  ],
+  "caveats": "An independent audit (arXiv:2608.14673v3) noted that full human specialist verification of the prose transitions and formalization correspondence remains incomplete, and the equality characterization remains open in OpenAI’s proof.",
+  "contributors": [
+    "OpenAI Frontier Mathematics Team"
+  ],
+  "institutions": [
+    "OpenAI"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 77,
+    "verification": 74,
+    "velocity": 94
+  },
+  "scoreRationale": {
+    "foundational": "Addresses a classic 62-year-old open conjecture in convex geometry and the geometry of numbers across all dimensions.",
+    "ripple": "Became a key case study in auditing AI-generated Lean certificates against human-readable convex-geometry arguments.",
+    "verification": "Carries a self-reported Lean 4 certificate, docked candidly because independent human audit (arXiv:2608.14673) remains incomplete.",
+    "velocity": "Resolved autonomously alongside nine other open problems in OpenAI’s August 1 Astra release."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Wikipedia — Ehrhart’s Volume Conjecture (2026 AI Proof Coverage)",
+      "url": "https://en.wikipedia.org/wiki/Ehrhart%27s_volume_conjecture",
+      "type": "explainer"
+    },
+    {
+      "label": "arXiv:2608.14673v3 — Independent Human Audit of OpenAI’s Ehrhart Volume Proof",
+      "url": "https://arxiv.org/html/2608.14673v3",
+      "type": "paper"
+    }
+  ]
+}

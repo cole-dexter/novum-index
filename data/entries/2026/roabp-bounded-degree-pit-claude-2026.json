@@ -1,0 +1,54 @@
+{
+  "id": "roabp-bounded-degree-pit-claude-2026",
+  "title": "Claude Fable 5.2 Extends Polynomial-Size Hitting Sets for Any-Order ROABPs to Bounded-Degree Polynomials Over All Fields",
+  "shortTitle": "Any-Order ROABP Hitting Sets (Claude)",
+  "date": "2026-11-09",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Algebraic Complexity",
+    "Derandomization",
+    "Polynomial Identity Testing"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Anthropic Claude Fable 5.2",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 12,
+  "aiTimeToSolve": "Days",
+  "isAnchor": false,
+  "whyItMatters": "Claude Fable 5.2 discovered the proof generalizing polynomial-size hitting sets for any-order ROABPs from multilinear to arbitrary bounded-degree polynomials over all field characteristics.",
+  "summary": "Building on the GPT-6 Astra partial-derivative hitting-set breakthrough (ECCC TR26-217), Tel Aviv University complexity theorist Amir Shpilka (ECCC TR26-314, November 9, 2026) constructed explicit polynomial-size hitting sets for multilinear any-order read-once oblivious algebraic branching programs (ROABPs) and set-multilinear depth-3 circuits over fields of arbitrary characteristic (and their borders). Days later, Aviv Bar Natan communicated a proof autonomously discovered by Anthropic’s Claude Fable 5.2 extending the polynomial-size hitting set to all bounded-degree any-order ROABPs, which Shpilka verified and incorporated into the revised report.",
+  "technicalHighlights": [
+    "Improves Forbes–Saptharishi–Shpilka (STOC 2014) quasi-polynomial hitting sets to explicit polynomial size for bounded-degree any-order ROABPs over all field characteristics.",
+    "Claude Fable 5.2 autonomously discovered the multilinear-to-bounded-degree generalization proof.",
+    "Verified and integrated by Amir Shpilka directly into ECCC TR26-314."
+  ],
+  "caveats": "ECCC technical report awaiting journal peer review; applies to bounded-degree (not arbitrary unbounded-degree) any-order ROABPs.",
+  "contributors": [
+    "Amir Shpilka",
+    "Aviv Bar Natan"
+  ],
+  "institutions": [
+    "Tel Aviv University"
+  ],
+  "scores": {
+    "foundational": 83,
+    "ripple": 80,
+    "verification": 87,
+    "velocity": 95
+  },
+  "scoreRationale": {
+    "foundational": "Breaks a 12-year STOC 2014 barrier for black-box PIT of bounded-degree any-order ROABPs over arbitrary characteristics.",
+    "ripple": "Illustrates an AI-to-AI scientific relay: GPT-6 Astra’s TR26-217 extended days later by Claude Fable 5.2 in TR26-314.",
+    "verification": "Verified and adopted by senior algebraic complexity theorist Amir Shpilka in ECCC TR26-314.",
+    "velocity": "Discovered and verified within days of the initial multilinear ECCC posting."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "ECCC TR26-314 — Polynomial-Size Hitting Sets for Any-Order ROABPs (Amir Shpilka)",
+      "url": "https://eccc.weizmann.ac.il/report/2026/314",
+      "type": "paper"
+    }
+  ]
+}

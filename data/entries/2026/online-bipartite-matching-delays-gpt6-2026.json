@@ -1,0 +1,53 @@
+{
+  "id": "online-bipartite-matching-delays-gpt6-2026",
+  "title": "GPT-6 Astra Proves First Deterministic O(log m)-Competitive Algorithm for Online Bipartite Matching with Delays",
+  "shortTitle": "Online Matching w/ Delays O(log m)",
+  "date": "2026-11-01",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Online Algorithms",
+    "Combinatorial Optimization",
+    "Metric Matching"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "OpenAI GPT-6 Astra & Anthropic Claude Opus 5.5",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 8,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "GPT-6 Astra discovered a novel charging proof establishing the first deterministic polylogarithmic O(log m)-competitive algorithm for Online Minimum-Cost Bipartite Matching with Delays, exponentially beating O(m^0.59).",
+  "summary": "In arXiv:2611.01553 (November 1, 2026), Tung-Wei Kuo (National Chengchi University) reported a proof discovered by OpenAI GPT-6 Astra with almost no human input—and simplified/polished with Claude Opus 5.5—showing that the deterministic Virtual Robust Matching (VRM) algorithm is O(log m)-competitive for Online Minimum-Cost Bipartite Perfect Matching with Delays (MBPMD) in arbitrary unknown metric spaces. This delivers the first deterministic polylogarithmic competitive ratio, exponentially improving Azar & Jacob-Fanani’s 2018 O(m^{0.59}) deterministic bound, and also improves the non-bipartite deterministic bound from O(log^5 m) to O(log m).",
+  "technicalHighlights": [
+    "First deterministic polylogarithmic O(log m)-competitive algorithm for online bipartite metric matching with delays—exponentially improving the 2018 O(m^{0.59}) deterministic record.",
+    "Simultaneously improves the non-bipartite deterministic competitive ratio from O(log^5 m) (Dufay–Wattenhofer) to O(log m).",
+    "Core charging analysis discovered autonomously by GPT-6 Astra and verified/presented with Claude Opus 5.5."
+  ],
+  "caveats": "Preprint on arXiv (not yet peer-reviewed); the non-bipartite O(log m) bound matches a concurrent independent human result by Ahmadian et al.",
+  "contributors": [
+    "Tung-Wei Kuo"
+  ],
+  "institutions": [
+    "National Chengchi University"
+  ],
+  "scores": {
+    "foundational": 81,
+    "ripple": 78,
+    "verification": 80,
+    "velocity": 94
+  },
+  "scoreRationale": {
+    "foundational": "Exponentially improves an 8-year-old deterministic competitive-ratio barrier in online metric matching.",
+    "ripple": "Demonstrates autonomous LLM discovery of subtle potential/charging analyses in theoretical algorithms.",
+    "verification": "Checked and endorsed by the human author on arXiv; awaiting formal conference/journal refereeing.",
+    "velocity": "Core charging proof discovered autonomously by GPT-6 Astra with minimal human intervention."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2611.01553 — Deterministic O(log m)-Competitive Online Matching with Delays",
+      "url": "https://arxiv.org/abs/2611.01553",
+      "type": "paper"
+    }
+  ]
+}

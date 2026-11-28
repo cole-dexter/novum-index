@@ -1,0 +1,58 @@
+{
+  "id": "omniqec-ai-scientist-qldpc-2026",
+  "title": "OmniQEC Autonomous AI Scientist Discovers Practical qLDPC Codes Surpassing IBM Bivariate-Bicycle Benchmarks",
+  "shortTitle": "OmniQEC AI-Discovered qLDPC Codes",
+  "date": "2026-07-28",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Quantum Error Correction",
+    "qLDPC Codes",
+    "Autonomous AI Scientist"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OmniQEC (Claude Opus 4.8, GPT-5.5 & DeepSeek-V4-Pro Dual-Loop Agent)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Autonomous LLM-orchestrated QEC discovery loop invented hardware-friendly qLDPC codes beating IBM’s flagship [[72,12,6]] and [[144,12,12]] bivariate-bicycle codes with 17%–32% fewer physical qubits.",
+  "summary": "In arXiv:2607.25865 (July 28, 2026), Ge Yan et al. introduced OmniQEC, a self-evolving fast–slow dual-loop AI scientist (orchestrating Claude Opus 4.8, GPT-5.5, and DeepSeek-V4-Pro) that generates executable qLDPC construction programs, screens candidates via fast algebraic proxies, and optimizes against full noisy circuit-level BP+OSD logical error rates. Across four qLDPC families and 14 hardware budgets, OmniQEC discovered practical codes outperforming IBM’s landmark [[72,12,6]] and [[144,12,12]] bivariate-bicycle codes using only 98 and 240 total physical qubits (vs. 144 and 288), while proving standard code-level proxies (kd²/n) misrank real circuit-level performance.",
+  "technicalHighlights": [
+    "Discovered hardware-friendly qLDPC codes surpassing IBM’s [[72,12,6]] and [[144,12,12]] bivariate-bicycle benchmarks using 98 and 240 physical qubits (vs. 144 and 288).",
+    "Co-designs code structure, syndrome-extraction circuits, and decoder performance inside an autonomous fast–slow LLM discovery loop.",
+    "Demonstrated that traditional algebraic proxies (kd²/n) systematically misrank true noisy circuit-level logical error rates."
+  ],
+  "caveats": "Validated in noisy circuit-level depolarizing-noise simulations rather than physical superconducting/neutral-atom qubit hardware; arXiv preprint awaiting peer review.",
+  "contributors": [
+    "Ge Yan",
+    "Shanchuan Li",
+    "Pengyue Ma",
+    "Qixin Zhang",
+    "Min-Hsiu Hsieh",
+    "Yuxuan Du"
+  ],
+  "institutions": [
+    "Multi-Institution Quantum AI Collaboration"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 82,
+    "verification": 79,
+    "velocity": 90
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates autonomous LLM-driven co-design of quantum error-correcting codes beating human-engineered IBM benchmarks.",
+    "ripple": "Reduces physical-qubit overhead for fault-tolerant qLDPC memory architectures by 17%–32%.",
+    "verification": "Verified via full noisy circuit-level BP+OSD simulations; arXiv preprint pending journal review.",
+    "velocity": "Autonomously explored four qLDPC families across 14 hardware budgets."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2607.25865 — OmniQEC: Autonomous AI Scientist for Practical qLDPC Code Discovery",
+      "url": "https://arxiv.org/abs/2607.25865",
+      "type": "paper"
+    }
+  ]
+}

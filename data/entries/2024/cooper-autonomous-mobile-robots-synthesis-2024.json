@@ -1,0 +1,64 @@
+{
+  "id": "cooper-autonomous-mobile-robots-synthesis-2024",
+  "title": "Autonomous Multi-Robot AI Chemistry Lab Executes Exploratory Organic & Supramolecular Synthesis With LC-MS/NMR Decisions",
+  "shortTitle": "Multi-Robot AI Synthesis Lab",
+  "date": "2024-11-06",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Self-Driving Laboratories",
+    "Organic Synthesis",
+    "Autonomous Robotics"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Symbolic / Classical",
+  "aiSystem": "University of Liverpool Multi-Robot Autonomous Chemistry Platform (UPLC-MS + NMR AI)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature, Andrew Cooper’s team deployed free-roaming mobile robots making autonomous go/no-go synthesis, reproducibility, and scale-up decisions from orthogonal UPLC-MS and NMR spectra.",
+  "summary": "Published in Nature (November 6, 2024; Vol. 635, pp. 890–897), Andrew Cooper’s University of Liverpool group advanced beyond single-property scalar optimization by deploying a team of free-roaming mobile robots operating standard synthesis stations, UPLC-MS, and benchtop NMR spectrometers alongside human chemists. An autonomous algorithmic decision-maker fuses orthogonal spectroscopic data to evaluate reaction success, verify hit reproducibility prior to scale-up, and execute downstream host–guest binding assays across structural diversification, supramolecular chemistry, and photochemistry.",
+  "technicalHighlights": [
+    "Multi-robot team autonomously executes open-ended exploratory organic, supramolecular, and photochemical synthesis in a standard human laboratory.",
+    "Fuses orthogonal UPLC-MS and benchtop NMR spectra to make human-like go/no-go hit-selection, reproducibility, and scale-up decisions.",
+    "Peer-reviewed in Nature (635, 890–897), establishing a modular blueprint for general-purpose self-driving chemistry labs."
+  ],
+  "caveats": "Uses a domain-informed heuristic decision-maker rather than an end-to-end foundation model, and candidate reaction spaces are pre-scoped by human chemists.",
+  "contributors": [
+    "Tianwei Dai",
+    "Sriram Vijayakrishnan",
+    "Filip T. Szczypiński",
+    "Jean-François Ayme",
+    "Andrew I. Cooper"
+  ],
+  "institutions": [
+    "University of Liverpool"
+  ],
+  "scores": {
+    "foundational": 83,
+    "ripple": 87,
+    "verification": 97,
+    "velocity": 88
+  },
+  "scoreRationale": {
+    "foundational": "First multi-robot autonomous lab performing open-ended exploratory organic synthesis with orthogonal analytical spectroscopy.",
+    "ripple": "Demonstrates how modular mobile robots can automate standard human chemistry labs without bespoke single-purpose hardware.",
+    "verification": "Peer-reviewed in Nature with full wet-lab synthesis, UPLC-MS, NMR, and host–guest binding validation.",
+    "velocity": "Runs continuous multi-step synthesis, characterization, and reproducibility checks autonomously."
+  },
+  "enables": [
+    "autonomous-perovskite-closed-loop-2026"
+  ],
+  "sources": [
+    {
+      "label": "Nature 635, 890–897 (2024) — Autonomous Mobile Robots for Exploratory Synthetic Chemistry",
+      "url": "https://doi.org/10.1038/s41586-024-08173-7",
+      "type": "paper"
+    },
+    {
+      "label": "PubMed 39506122 — Autonomous Mobile Robots for Exploratory Synthetic Chemistry",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39506122/",
+      "type": "paper"
+    }
+  ]
+}

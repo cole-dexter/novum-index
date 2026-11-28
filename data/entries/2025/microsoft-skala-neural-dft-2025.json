@@ -1,0 +1,70 @@
+{
+  "id": "microsoft-skala-neural-dft-2025",
+  "title": "Microsoft Research Skala: Neural Exchange-Correlation Functional Reaches Hybrid-DFT Accuracy at Semi-Local Cost",
+  "shortTitle": "Microsoft Skala Neural DFT",
+  "date": "2025-06-17",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Quantum Chemistry",
+    "Density Functional Theory",
+    "Neural Functionals"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Microsoft Research Skala (Deep-Learning Kohn–Sham DFT Functional)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 60,
+  "aiTimeToSolve": "O(N³) semi-local cost",
+  "isAnchor": false,
+  "whyItMatters": "Open-sourced under MIT license and independently validated in CP2K (Aug 2026), Microsoft’s Skala neural DFT functional reaches hybrid-DFT chemical accuracy at semi-local O(N³) cost.",
+  "summary": "Introduced by Microsoft Research AI for Science (arXiv:2506.14665, June 17, 2025; v6 Apr 2026; Skala 1.1 Aug 2026), Skala is an MIT-licensed deep-learning exchange-correlation functional for Kohn–Sham density functional theory trained on coupled-cluster reference data. Skala achieves chemical accuracy on atomization energies and matches or outperforms expensive hybrid DFT functionals across main-group thermochemistry and kinetics while running at semi-local meta-GGA O(N³) cost. Integrated into PySCF and CP2K/GauXC, Skala was independently validated by CASUS/HZDR in August 2026 (arXiv:2608.19033) as delivering a major leap in accuracy while suppressing self-interaction error.",
+  "technicalHighlights": [
+    "Breaks the 60-year Jacob’s-ladder accuracy–cost trade-off in Kohn–Sham DFT by matching hybrid-functional chemical accuracy at O(N³) semi-local cost.",
+    "Open-sourced under MIT license (github.com/microsoft/skala) and integrated into PySCF and CP2K via GauXC.",
+    "Independently implemented and validated by CASUS/HZDR (arXiv:2608.19033, Aug 2026) showing strong suppression of self-interaction error."
+  ],
+  "caveats": "Primary paper remains an arXiv preprint (not yet journal-published); current training focuses on molecular main-group chemistry rather than periodic metallic solids, with occasional SCF convergence sensitivity in stretched-bond regimes.",
+  "contributors": [
+    "Giulia Luise",
+    "Chin-Wei Huang",
+    "Thijs Vogels",
+    "Amir Karton",
+    "Stefano Battaglia",
+    "Gregor N. C. Simm"
+  ],
+  "institutions": [
+    "Microsoft Research AI for Science",
+    "Microsoft Quantum",
+    "CASUS / HZDR (Independent Validation)"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 89,
+    "verification": 87,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Major modern successor to DeepMind DM21, learning nonlocal exchange-correlation physics directly from electron-density features.",
+    "ripple": "MIT-licensed PySCF/CP2K integration makes neural-DFT chemical accuracy broadly usable across computational chemistry.",
+    "verification": "Independently implemented and benchmarked in CP2K by CASUS/HZDR (Aug 2026), though primary paper is still an arXiv preprint.",
+    "velocity": "Delivers hybrid-DFT accuracy at O(N³) semi-local computational scaling."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2506.14665 — Skala: Accurate and Scalable Exchange-Correlation with Deep Learning",
+      "url": "https://arxiv.org/abs/2506.14665",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — microsoft/skala (MIT-Licensed Neural DFT Functional)",
+      "url": "https://github.com/microsoft/skala",
+      "type": "code"
+    },
+    {
+      "label": "arXiv:2608.19033 — Independent CP2K Implementation & Validation of Skala (CASUS/HZDR)",
+      "url": "https://arxiv.org/abs/2608.19033",
+      "type": "paper"
+    }
+  ]
+}

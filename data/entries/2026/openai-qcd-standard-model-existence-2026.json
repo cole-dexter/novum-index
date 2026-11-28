@@ -1,0 +1,58 @@
+{
+  "id": "openai-qcd-standard-model-existence-2026",
+  "title": "OpenAI Models Produce Constructive QFT Existence Proof for 4D QCD & Grand Unified Standard Model Completion",
+  "shortTitle": "4D QCD & Standard Model Existence",
+  "date": "2026-10-26",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Constructive Quantum Field Theory",
+    "Quantum Chromodynamics",
+    "Mathematical Physics"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Internal Frontier Math Model + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 53,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Extending pure Yang–Mills existence, OpenAI models produced a constructive QFT existence proof for 4D QCD and a grand unified Standard Model completion, under review by Gross, Jaffe, Douglas, Klebanov & Nekrasov.",
+  "summary": "On October 26, 2026, OpenAI announced that its internal reasoning models—building on Tadeusz Balaban’s renormalization-group program and extending their pure Yang–Mills existence proof (formalized in Lean 4 on Oct 16)—produced a mathematically rigorous constructive quantum field theory existence proof for 4D interacting gauge theories with fermions, specifically Quantum Chromodynamics (QCD) and the simplest grand unified completion of the Standard Model (generated Sep 18, 2026). Rather than dumping raw AI prose, OpenAI partnered with five leading theoretical physicists—Nobel laureate David Gross, Michael Douglas, Arthur Jaffe, Igor Klebanov, and Nikita Nekrasov—to verify and write up the proof for the physics community.",
+  "technicalHighlights": [
+    "Claims the first rigorous constructive QFT existence proof in 4D for interacting gauge theories with matter fermions (QCD and a GUT Standard Model completion).",
+    "Extends Tadeusz Balaban’s constructive renormalization-group framework alongside a Lean 4 formalization of the pure Yang–Mills existence subproblem.",
+    "Under active verification and human exposition by an independent panel of five leading physicists (Gross, Douglas, Jaffe, Klebanov, Nekrasov)."
+  ],
+  "caveats": "Raw AI-generated QCD manuscript and any fermion/QCD Lean formalization have been held back pending the academic shepherding group’s full verification and write-up; the Yang–Mills mass gap remains open.",
+  "contributors": [
+    "OpenAI Science Team",
+    "David Gross, Michael Douglas, Arthur Jaffe, Igor Klebanov & Nikita Nekrasov (Audit Panel)"
+  ],
+  "institutions": [
+    "OpenAI",
+    "UC Santa Barbara",
+    "Harvard University",
+    "Princeton University",
+    "Stony Brook University"
+  ],
+  "scores": {
+    "foundational": 95,
+    "ripple": 91,
+    "verification": 55,
+    "velocity": 96
+  },
+  "scoreRationale": {
+    "foundational": "If verified by the Gross–Jaffe panel, resolves a 53-year mathematical-physics foundation problem for 4D QCD and the Standard Model.",
+    "ripple": "Pioneered the “academic shepherding” release model for monumental AI physics claims after the Oct 6 bulk-release backlash.",
+    "verification": "Marked down candidly: raw QCD manuscript is not yet public and independent verification by the five-physicist panel is still ongoing.",
+    "velocity": "Produced autonomously within weeks of the pure Yang–Mills existence breakthrough."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "OpenAI — Working with Academic Communities to Build Scientific Understanding (Oct 26, 2026)",
+      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+      "type": "announcement"
+    }
+  ]
+}

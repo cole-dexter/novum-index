@@ -1,0 +1,64 @@
+{
+  "id": "anomalymatch-hubble-anomalies-2026",
+  "title": "AnomalyMatch Scans 99.6 Million Hubble Archive Cutouts in 2.5 Days, Uncovering 800+ Undocumented Cosmic Anomalies",
+  "shortTitle": "AnomalyMatch: 800+ Hubble Anomalies",
+  "date": "2026-01-27",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Astrophysics",
+    "Observational Cosmology",
+    "Anomaly Detection"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "AnomalyMatch (FixMatch Semi-Supervised EfficientNet + Active Learning)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 35,
+  "aiTimeToSolve": "2.5 days (single GPU)",
+  "isAnchor": false,
+  "whyItMatters": "ESA astronomers ran AnomalyMatch across the entire 35-year Hubble Legacy Archive (99.6M cutouts) in 2.5 days on one GPU, uncovering >800 never-documented cosmic anomalies including 138 gravitational lens candidates.",
+  "summary": "Published in Astronomy & Astrophysics and announced by ESA/NASA on January 27, 2026, ESA astronomers David O’Ryan and Pablo Gómez performed the first systematic anomaly scan of the entire 35-year Hubble Legacy Archive using AnomalyMatch—a semi-supervised FixMatch/EfficientNet active-learning neural network. Processing 99.6 million cutouts in 2.5 days on a single GPU, AnomalyMatch surfaced ~1,400 expert-verified astrophysical anomalies—over 800 never previously documented in the literature—including 138 new candidate gravitational lenses, 417 galaxy mergers, 18 jellyfish galaxies, edge-on protoplanetary disks, and dozens of unclassified objects.",
+  "technicalHighlights": [
+    "First complete anomaly search of the 35-year Hubble Legacy Archive (99.6 million cutouts) completed in 2.5 days on a single GPU.",
+    "Uncovered >800 previously undocumented astrophysical anomalies—including 138 candidate gravitational lenses, 417 mergers, and 18 jellyfish galaxies.",
+    "Establishes a scalable active-learning discovery template for Euclid, Vera C. Rubin Observatory, and Nancy Grace Roman Space Telescope archives."
+  ],
+  "caveats": "Candidate gravitational lenses and unclassified objects require spectroscopic or multi-wavelength confirmation, and final classification relied on human astronomer inspection of the AI shortlist.",
+  "contributors": [
+    "David O’Ryan",
+    "Pablo Gómez"
+  ],
+  "institutions": [
+    "European Space Agency (ESA / ESAC)"
+  ],
+  "scores": {
+    "foundational": 79,
+    "ripple": 85,
+    "verification": 94,
+    "velocity": 96
+  },
+  "scoreRationale": {
+    "foundational": "Uncovers hundreds of rare, previously missed astrophysical phenomena hiding in 35 years of archival Hubble data.",
+    "ripple": "Directly enables real-time anomaly discovery across upcoming petabyte-scale sky surveys (Euclid, Rubin, Roman).",
+    "verification": "Peer-reviewed in Astronomy & Astrophysics with expert visual verification of ~1,400 anomalies.",
+    "velocity": "Scanned 99.6 million cutouts in 2.5 days on a single GPU—a task infeasible for human astronomers."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "ESA/Hubble Release (heic2603) — AI Unlocks 800+ Undocumented Cosmic Anomalies in Hubble Archive",
+      "url": "https://esahubble.org/news/heic2603/",
+      "type": "announcement"
+    },
+    {
+      "label": "NASA Science — AI Unlocks Hundreds of Cosmic Anomalies in Hubble Archive",
+      "url": "https://science.nasa.gov/missions/hubble/ai-unlocks-hundreds-of-cosmic-anomalies-in-hubble-archive/",
+      "type": "announcement"
+    },
+    {
+      "label": "arXiv:2505.03508 — AnomalyMatch: Systematic Anomaly Discovery in the Hubble Legacy Archive",
+      "url": "https://arxiv.org/abs/2505.03508",
+      "type": "paper"
+    }
+  ]
+}

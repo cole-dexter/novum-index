@@ -44,7 +44,9 @@
     "verification": "Confirmed Lean-verified by an eminent academic committee, though full human comprehension and axiom scrutiny continue.",
     "velocity": "Achieved a constructive QFT milestone that eluded mathematical physicists for over half a century."
   },
-  "enables": [],
+  "enables": [
+    "openai-qcd-standard-model-existence-2026"
+  ],
   "sources": [
     {
       "label": "OpenAI: Working with academic communities to build scientific understanding",
