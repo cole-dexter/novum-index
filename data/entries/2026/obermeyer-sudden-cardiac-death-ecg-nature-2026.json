@@ -1,0 +1,67 @@
+{
+  "id": "obermeyer-sudden-cardiac-death-ecg-nature-2026",
+  "title": "Deep-Learning Discovery of a Novel Electrophysiological ECG Biomarker for Sudden Cardiac Death",
+  "shortTitle": "AI-Discovered Cardiac Death ECG Biomarker",
+  "date": "2026-06-24",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Cardiology & Electrophysiology",
+    "Medical AI & Biomarker Discovery",
+    "Generative Interpretability"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Deep-Learning ECG Risk & Generative Waveform Discovery Model (UC Berkeley / MIT)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature: predictive and generative deep learning on routine ECGs discovered a novel sudden cardiac death biomarker—catching 86.1% of high-risk patients missed by standard LVEF screening.",
+  "summary": "In a landmark Nature study, Ziad Obermeyer, Sendhil Mullainathan, Markus Lingman, and colleagues trained deep-learning models on population-wide electrocardiograms (ECGs) linked to death certificates across a Swedish region, isolating a high-risk cohort (2.2% of patients) with a 7.0% annual rate of sudden cardiac death—substantially exceeding the 4.6% annual rate of the standard clinical biomarker, reduced left ventricular ejection fraction (LVEF). Crucially, 86.1% of the model's high-risk patients were not flagged by LVEF, and high-risk ECG patients with implanted defibrillators had 54.4% lower mortality than expected. Pairing the predictor with a generative ECG waveform model enabled the researchers to visualize and extract a previously undescribed, human-readable electrophysiological biomarker, motivating a new mechanistic hypothesis of sudden cardiac death validated externally in US and Taiwanese hospital cohorts.",
+  "technicalHighlights": [
+    "Isolates a 2.2% high-risk patient cohort from standard routine ECGs with a 7.0% annual sudden cardiac death rate—outperforming reduced LVEF (1.9% of sample; 4.6% annual rate), the sole widely used clinical biomarker.",
+    "Identifies 86.1% of high-risk patients missed entirely by conventional LVEF ultrasound screening; high-risk patients with implanted defibrillators showed 54.4% lower mortality than expected.",
+    "Pairs the predictive neural network with a generative ECG waveform model to expose a previously unrecognized, visually identifiable electrophysiological morphology tied to first-principles cardiac electrophysiology.",
+    "Externally validated across independent cohorts in a US health system (predicting lethal ventricular arrhythmias) and a Taiwanese hospital registry (specifically predicting future arrhythmic cardiac arrests)."
+  ],
+  "caveats": "Defibrillator mortality benefit is inferred from observational cohorts rather than a randomized controlled trial; prospective clinical trials are required before modifying clinical ICD implantation guidelines, and the newly proposed electrophysiological mechanism remains preliminarily tested.",
+  "contributors": [
+    "Ziad Obermeyer",
+    "Alexander Schubert",
+    "James Ross",
+    "Sendhil Mullainathan",
+    "Markus Lingman"
+  ],
+  "institutions": [
+    "University of California, Berkeley",
+    "Massachusetts Institute of Technology",
+    "University of Chicago Booth School of Business",
+    "Halmstad University & Region Halland",
+    "University of Gothenburg & Sahlgrenska University Hospital"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 90,
+    "verification": 94,
+    "velocity": 82
+  },
+  "scoreRationale": {
+    "foundational": "Moves medical AI beyond black-box risk prediction to genuine scientific discovery—using generative waveform visualization to uncover a novel, human-interpretable electrophysiological biomarker and mechanistic hypothesis.",
+    "ripple": "Could transform global screening and preventive defibrillator allocation for sudden cardiac death using ubiquitous, low-cost routine 12-lead ECGs.",
+    "verification": "Peer-reviewed in Nature (vol. 655, pp. 210–218) with multi-country external validation across Sweden, the United States, and Taiwan.",
+    "velocity": "Extracted a previously unrecognized physiological signal hidden in routine clinical ECGs across decades of cardiology practice."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature (2026) / PubMed — An ECG Biomarker for Sudden Cardiac Death Discovered With Deep Learning (DOI: 10.1038/s41586-026-10674-6)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42343137/",
+      "type": "paper"
+    },
+    {
+      "label": "PubMed Central Full Text — PMC13323061",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13323061/",
+      "type": "paper"
+    }
+  ]
+}

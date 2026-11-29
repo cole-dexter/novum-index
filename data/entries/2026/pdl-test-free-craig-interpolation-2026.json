@@ -1,0 +1,63 @@
+{
+  "id": "pdl-test-free-craig-interpolation-2026",
+  "title": "Lean-Verified Disproof of Craig Interpolation for Test-Free Propositional Dynamic Logic",
+  "shortTitle": "Test-Free PDL Interpolation Disproof",
+  "date": "2026-11-12",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Mathematical Logic",
+    "Program Verification & Modal Logic",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Claude Fable & Aristotle (Harmonic) + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "Minutes (counterexample & Lean proof)",
+  "isAnchor": false,
+  "whyItMatters": "Resolves the open Craig interpolation problem for test-free Propositional Dynamic Logic in the negative via a minimal single-program counterexample discovered and formalized in Lean 4 by Claude Fable within minutes.",
+  "summary": "Following Borzechowski et al.'s 2026 proof that full Propositional Dynamic Logic (PDL) has Craig interpolation, it remained open whether the test-free fragment of PDL (without the '?' operator) also satisfies interpolation. Malvin Gattinger (ILLC, University of Amsterdam) settled the question in the negative with an explicit counterexample validity using only one atomic program and the Kleene star—which also recovers Studer's (2009) failure of interpolation for modal logic K with reflexive transitive closure. After removing tests from the Lean formalization of full PDL and exploring alternative proofs with Harmonic's Aristotle and Claude Fable, prompting Claude Fable to invert the failed attempts yielded the counterexample and a complete Lean 4 proof within minutes.",
+  "technicalHighlights": [
+    "Constructs an explicit unsatisfiable pair of test-free PDL formula sets (Gamma_1, Gamma_2) over a single atomic program a and Kleene star for which no test-free interpolant exists.",
+    "Proves modal-depth indistinguishability in an explicit Kripke countermodel M_Gamma via bisimulation and semilinear execution-length characterization (Parikh images over a single-character alphabet).",
+    "Fully formalized and machine-checked in Lean 4 (theorem testFree_no_interpolation), with all prompts, LLM transcripts, and Lean artifacts archived publicly on Zenodo and the author's repository."
+  ],
+  "caveats": "The human author simplified Claude Fable's initial counterexample to fewer proposition letters and a cleaner Kripke model and wrote the natural-language exposition; the result resolves a specialized open problem in modal/dynamic logic rather than a Millennium-scale conjecture.",
+  "contributors": [
+    "Malvin Gattinger"
+  ],
+  "institutions": [
+    "Institute for Logic, Language and Computation (ILLC), University of Amsterdam"
+  ],
+  "scores": {
+    "foundational": 74,
+    "ripple": 71,
+    "verification": 97,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Definitively separates test-free PDL from full PDL on Craig interpolation, showing the test operator is strictly necessary for interpolation even with a single atomic program.",
+    "ripple": "Clarifies the boundary of interpolation and Beth definability across dynamic, modal, and program-verification logics, while serving as a transparent, fully documented case study of human–LLM–Lean collaboration.",
+    "verification": "Machine-checked end-to-end in Lean 4 with transparent public prompt logs and full human mathematical exposition.",
+    "velocity": "Claude Fable flipped a failed positive proof attempt into a working counterexample and compiling Lean 4 formalization in minutes."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2611.16759 — Propositional Dynamic Logic without tests does not have Craig Interpolation",
+      "url": "https://arxiv.org/abs/2611.16759",
+      "type": "paper"
+    },
+    {
+      "label": "Lean 4 Formalization — Test-Free PDL Has No Craig Interpolation",
+      "url": "https://malv.in/2026/test-free-pdl-no-interpolation/",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Zenodo Archive — Prompts & LLM Output Summaries",
+      "url": "https://doi.org/10.5281/zenodo.23987961",
+      "type": "code"
+    }
+  ]
+}

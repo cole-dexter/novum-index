@@ -1,0 +1,66 @@
+{
+  "id": "saarinen-ngcc-ai-cryptanalysis-2026",
+  "title": "First-Week Agentic Cryptanalysis of China's 119 NGCC Post-Quantum Candidates",
+  "shortTitle": "NGCC First-Week AI Cryptanalysis",
+  "date": "2026-09-30",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Cryptanalysis",
+    "Post-Quantum Cryptography",
+    "AI Agents"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Claude Code & OpenAI Codex Cryptanalysis Agents + SageMath",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "7 days (110 verified findings)",
+  "isAnchor": false,
+  "whyItMatters": "Demonstrated that AI coding agents with SageMath can sweep an entire national cryptographic standardization round in days—independently uncovering and verifying 110 vulnerabilities (47 Critical) across 119 NGCC candidates in week one.",
+  "summary": "Following the September 20, 2026 publication of 119 first-round candidates in China's Next-generation Commercial Cryptographic Algorithms (NGCC) standardization program (34 signatures, 41 KEMs, 9 key exchanges, 35 hashes), cryptographer Markku-Juhani O. Saarinen (Tampere University) deployed a sandboxed multi-vendor agentic cryptanalysis workflow pairing Claude Code and OpenAI Codex with SageMath and automated build/verification loops. Within the first seven days—out of 191 active community findings across 89 candidates—Saarinen's independent agentic campaign discovered, verified, and disclosed 110 issues, including 47 Critical breaks spanning universal forgeries, signing-key recovery, trivial hash collisions, broken implicit rejection, and design-level key recovery, all published with reproducible commands at ngcc.dev.",
+  "technicalHighlights": [
+    "Independently discovered, verified, and disclosed 110 vulnerabilities (47 Critical) across the 119 first-round NGCC post-quantum and hash candidates within seven days of publication.",
+    "Cross-checked findings across command-line agents from multiple vendors (Claude Code and OpenAI Codex) inside sandboxes equipped with SageMath and reference compilers.",
+    "Progressed within a single week from implementation flaws to reproduced design-level key-recovery attacks, universal forgeries, and trivial hash collisions.",
+    "Published reproducible rebuild/exploit commands and a community tracking dashboard (ngcc.dev) documenting all findings and benchmark bottlenecks across the entire competition."
+  ],
+  "caveats": "Targets unstandardized Round 1 competition submissions rather than deployed NIST standards; IACR ePrint 2026/2266 is a preprint (though individual findings are backed by reproducible proof-of-concept commands and confirmed on ngcc.dev).",
+  "contributors": [
+    "Markku-Juhani O. Saarinen"
+  ],
+  "institutions": [
+    "Tampere University"
+  ],
+  "scores": {
+    "foundational": 79,
+    "ripple": 88,
+    "verification": 87,
+    "velocity": 96
+  },
+  "scoreRationale": {
+    "foundational": "Marked the operational inflection point where AI-assisted cryptanalysis scaled from single-scheme attacks (e.g., HAWK) to sweeping an entire 119-candidate standardization round.",
+    "ripple": "Permanently raised the bar for cryptographic standardization bodies worldwide and directly established the benchmark tracker later targeted blind by MechCrypto (Nov 2026).",
+    "verification": "Every reported finding ships with publicly reproducible rebuild and exploit verification commands on ngcc.dev alongside IACR ePrint 2026/2266.",
+    "velocity": "Compressed what historically took months of distributed manual cryptanalysis across dozens of academic groups into seven days of cross-checked agentic evaluation."
+  },
+  "enables": [
+    "mechcrypto-ngcc-cryptanalysis-2026"
+  ],
+  "sources": [
+    {
+      "label": "IACR ePrint 2026/2266 — Chinese NGCC Algorithms: The First Week of AI Cryptanalysis",
+      "url": "https://eprint.iacr.org/2026/2266",
+      "type": "paper"
+    },
+    {
+      "label": "ngcc.dev — Public NGCC First-Round Reproducible Cryptanalysis Tracker",
+      "url": "https://ngcc.dev/",
+      "type": "code"
+    },
+    {
+      "label": "PostQuantum — NGCC Round 1: 104 Public Findings in Three Days (Sep 23, 2026)",
+      "url": "https://postquantum.com/security-pqc/china-ngcc-candidate-flaws/",
+      "type": "explainer"
+    }
+  ]
+}

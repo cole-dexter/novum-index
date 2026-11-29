@@ -1,0 +1,61 @@
+{
+  "id": "tuwien-polaron-ml-dynamics-2026",
+  "title": "Charge-Aware Dual-Network ML Simulates Small-Polaron Electron Hopping 1,000× Longer Than DFT",
+  "shortTitle": "ML Polaron Electron-Hopping Dynamics",
+  "date": "2026-11-11",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Computational Materials Science",
+    "Surface Chemistry & Catalysis",
+    "Machine-Learning Interatomic Potentials"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Charge-Aware Dual-Network ML Force Field (TU Wien)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Overcomes a core blindness of machine-learning force fields—tracking localized redox electrons (small polarons)—extending quantum-accurate electron-hopping simulations 1,000× longer than DFT.",
+  "summary": "Researchers at TU Wien and the University of Vienna published a peer-reviewed machine-learning molecular dynamics framework in ACS Nano that explicitly tracks oxidation-state dynamics and small-polaron hopping—excess electrons localized on individual lattice sites that jump thermally across redox-active materials. Conventional ML interatomic potentials treat chemically identical atoms identically regardless of local charge state, causing severe force and localization errors. By augmenting atomic descriptors with charge-localization states and pairing two neural networks—one predicting when an electron hops and a second predicting where it localizes alongside charge-aware forces—the team simulated polaron diffusion on rutile TiO2(110) up to 1,000× longer than ab initio density functional theory, microscopically explaining experimental surface observations.",
+  "technicalHighlights": [
+    "Decouples polaron dynamics across two physics-informed neural networks (hop-timing prediction and target-site localization) coupled with charge-state-augmented force fields trained on DFT data.",
+    "Extends quantum-accurate simulation timescales for localized electron transport by up to 1,000× relative to first-principles ab initio molecular dynamics.",
+    "Reveals on rutile TiO2(110) that small polarons preferentially trap near oxygen vacancies while interacting far more weakly with surface hydroxyl groups, resolving experimental observations and guiding catalyst/battery surface engineering."
+  ],
+  "caveats": "Demonstrated on rutile TiO2(110) as a prototypical reducible oxide; extending to strongly correlated multi-electron transfer, excited-state nonadiabatic regimes, or arbitrary battery electrolytes requires further DFT training data and validation.",
+  "contributors": [
+    "Simon Trivisonne",
+    "Carla Verdi",
+    "Michele Reticcioli"
+  ],
+  "institutions": [
+    "TU Wien",
+    "University of Vienna"
+  ],
+  "scores": {
+    "foundational": 76,
+    "ripple": 81,
+    "verification": 92,
+    "velocity": 85
+  },
+  "scoreRationale": {
+    "foundational": "Resolves a fundamental physical blind spot in machine-learning interatomic potentials by explicitly coupling discrete electronic oxidation-state hopping with nuclear dynamics.",
+    "ripple": "Directly applicable to photocatalysts, solar energy absorbers, solid-state batteries, and electrocatalysts where localized polaron mobility governs performance.",
+    "verification": "Peer-reviewed in ACS Nano (vol. 20, issue 46) and validated directly against ab initio DFT trajectories and experimental TiO2(110) surface measurements.",
+    "velocity": "Achieves up to a 1,000× extension in accessible simulation timescales for quantum-accurate charge-carrier diffusion."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "ACS Nano (2026) — Machine-Learning Dynamics of Redox-Active Materials: Polaron Diffusion on the TiO2(110) Surface",
+      "url": "https://pubs.acs.org/ancac3/article/doi/10.1021/acsnano.6c13435/5466946/Machine-Learning-Dynamics-of-Redox-Active",
+      "type": "paper"
+    },
+    {
+      "label": "TU Wien News — Künstliche Intelligenz, die Elektronen springen lässt (Nov 26, 2026)",
+      "url": "https://www.tuwien.at/tu-wien/aktuelles/news/news/kuenstliche-intelligenz-die-elektronen-springen-laesst",
+      "type": "announcement"
+    }
+  ]
+}

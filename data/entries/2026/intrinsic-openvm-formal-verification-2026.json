@@ -1,0 +1,65 @@
+{
+  "id": "intrinsic-openvm-formal-verification-2026",
+  "title": "End-to-End AI-Assisted Formal Verification of OpenVM Production zkVM in Lean 4",
+  "shortTitle": "OpenVM End-to-End Lean Verification",
+  "date": "2026-11-11",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Formal Software Verification",
+    "Zero-Knowledge Proofs",
+    "Cryptography"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Intrinsic Multi-Agent Lean Prover (Frontier LLMs + Lean 4 Comparator)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "4 months",
+  "isAnchor": false,
+  "whyItMatters": "First production zero-knowledge virtual machine formally verified end-to-end in Lean 4—proving 64,115 theorems across 2.07M lines of machine-checked proof in four months to establish 100-bit provable soundness.",
+  "summary": "Intrinsic Technologies (creators of Axiom and OpenVM) completed the first end-to-end formal soundness verification of a production zero-knowledge virtual machine (OpenVM 2.1.0), proving in Lean 4 that if its certified STARK verifier accepts a proof, the committed RISC-V program genuinely executed and produced the claimed output (except with negligible probability, establishing 100 bits of provable security). Using a multi-agent Lean prover built on frontier LLMs and guarded against reward hacking by the Lean comparator, a small team generated 2,066,773 proof lines spanning 64,115 theorems across SWIRL, the BCS Fiat-Shamir transform, RISC-V VM circuits extracted from production verifying keys against the official Sail RISC-V specification, and recursive proof aggregation—compiling the proven Lean reference verifier directly to C inside OpenVM 2.1.0. Two weeks later (Nov 24, 2026), Intrinsic extended the same pipeline to x86 binary Lean verification of RustCrypto.",
+  "technicalHighlights": [
+    "Machine-checked 64,115 theorems across 152,691 statement lines and 2,066,773 proof lines in Lean v4.34.0, audited via Lean comparator with zero sorry and standard axioms only.",
+    "Verifies cross-boundary interfaces where real-world ZK soundness bugs hide—covering SWIRL (6,426 theorems), Fiat-Shamir BCS transform (9,783), VM circuits (24,365), recursion/aggregation (22,544), and end-to-end composition (997).",
+    "Compiles the formally verified Lean SWIRL reference verifier directly to C as the certified verifier shipping in production OpenVM 2.1.0 (`cargo openvm verify stark --certified`).",
+    "Compressed multi-decade formal-methods effort (cf. ~25 person-years for 8,700-line seL4) into four months; extended on Nov 24, 2026 to x86 binary Lean verification of RustCrypto."
+  ],
+  "caveats": "Proves soundness (not completeness) for OpenVM's canonical default configuration and leaves onchain Halo2/EVM wrappers outside scope; composing recursive proof layers and instantiating the ideal-permutation Fiat-Shamir bound with Poseidon2 rely on explicitly documented standard cryptographic heuristics, and the Lean kernel, Sail-derived spec, and Lean-to-C compiler form the trusted computing base.",
+  "contributors": [
+    "Yi Sun",
+    "Intrinsic Technologies Team"
+  ],
+  "institutions": [
+    "Intrinsic Technologies (Axiom / OpenVM)"
+  ],
+  "scores": {
+    "foundational": 85,
+    "ripple": 92,
+    "verification": 97,
+    "velocity": 93
+  },
+  "scoreRationale": {
+    "foundational": "Breaks the long-standing barrier to end-to-end formal verification of full production zero-knowledge proof stacks, spanning cryptographic protocol soundness, Fiat-Shamir, extracted VM circuits, and recursive aggregation.",
+    "ripple": "Demonstrates alongside DeepMind's AlphaProof Code (Signal) that AI-driven Lean verification can defend high-assurance cryptographic and blockchain infrastructure against frontier AI-enabled exploits.",
+    "verification": "All 64,115 theorems are kernel-checked in Lean v4.34.0 and comparator-audited against human-reviewed specifications, with the certified verifier compiled directly into production OpenVM 2.1.0.",
+    "velocity": "Delivered over two million lines of machine-checked formal verification in four months with a small team—orders of magnitude faster than historical manual verification benchmarks like seL4."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Intrinsic Technologies — Formally Verifying a Production Zero-Knowledge Proof System (Nov 11, 2026)",
+      "url": "https://www.intrinsictech.com/blog/openvm-fv",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Axiom / Intrinsic — Formally Verifying OpenVM's Keccak and SHA-2 Circuits (Aug 19, 2026)",
+      "url": "https://www.axiom.xyz/blog/fv-keccak-sha2",
+      "type": "announcement"
+    },
+    {
+      "label": "Intrinsic Technologies — Scaling x86 Binary Verification: Initial Results on RustCrypto (Nov 24, 2026)",
+      "url": "https://www.intrinsictech.com/",
+      "type": "announcement"
+    }
+  ]
+}

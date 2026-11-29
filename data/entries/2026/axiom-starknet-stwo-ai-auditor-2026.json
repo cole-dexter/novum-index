@@ -1,0 +1,58 @@
+{
+  "id": "axiom-starknet-stwo-ai-auditor-2026",
+  "title": "Autonomous AI Auditor Discovers & Exploits Soundness Bug in Starknet's stwo ZK Proof System",
+  "shortTitle": "Autonomous AI Audit of Starknet stwo",
+  "date": "2026-07-27",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Zero-Knowledge Proofs",
+    "Cybersecurity & Vulnerability Research",
+    "Autonomous Code Auditing"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Axiom Multi-Agent ZK AI Auditor (Intrinsic Technologies)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "An autonomous multi-agent AI auditor discovered a critical Fiat-Shamir soundness bug in Starknet's production stwo-cairo ZK verifier from a general prompt and forged an invalid-execution proof accepted by unmodified verifiers.",
+  "summary": "Intrinsic Technologies / Axiom disclosed that its autonomous multi-agent ZK AI auditor—given only a general prompt to investigate StarkWare's production stwo-cairo prover and verifier securing ~$400M on Starknet—discovered a critical soundness vulnerability in the global LogUp lookup check and independently validated it with a working forged proof. Specifically, the auditor detected that `memory_id_to_big.claimed_sum` was folded into the global `lookup_sum` without being absorbed into the Fiat-Shamir transcript following a June 2026 refactor, allowing a malicious prover to choose it freely to forge proofs of false Cairo executions accepted by both the Rust and recursive verifiers. Disclosed to StarkWare on June 5, 2026 with a proof of concept, the flaw was patched on Starknet mainnet and awarded a bug bounty—directly catalyzing Intrinsic's end-to-end Lean formal verification of OpenVM.",
+  "technicalHighlights": [
+    "Ran fully autonomously from a general prompt inside isolated sandboxes, generating vulnerability hypotheses, filtering false positives, and validating findings via executable exploits.",
+    "Identified a missing Fiat-Shamir transcript absorption for `memory_id_to_big.claimed_sum` in `stwo-cairo` affecting both the Rust and recursive Cairo verifiers—the most severe class of ZK proof bug (unsoundness).",
+    "Autonomously constructed an adversarial prover that forged a proof for a Cairo field multiplication with an incorrect output accepted by the unmodified production verifiers.",
+    "Caught a subtle cross-component boundary regression shortly after a June 2026 refactor (outside previously verified sub-circuits), prompting an immediate Starknet mainnet fix."
+  ],
+  "caveats": "Proving on Starknet was permissioned at the time so no user assets were exploited; as Axiom noted in an August 2026 correction, the regression was introduced by a June 2026 refactor rather than having survived zkSecurity's July 2025 audit.",
+  "contributors": [
+    "Yi Sun",
+    "Intrinsic Technologies (Axiom) Security Team"
+  ],
+  "institutions": [
+    "Intrinsic Technologies (Axiom)",
+    "StarkWare (remediation & confirmation)"
+  ],
+  "scores": {
+    "foundational": 78,
+    "ripple": 86,
+    "verification": 95,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates fully autonomous AI discovery and end-to-end exploit synthesis for a subtle cryptographic Fiat-Shamir soundness bug in a production zero-knowledge proof system.",
+    "ripple": "Exposed the limits of point-in-time human audits and isolated circuit proofs under continuous refactoring, directly accelerating industry adoption of continuous AI auditing and end-to-end Lean verification.",
+    "verification": "Independently confirmed by StarkWare with a working forged-proof PoC accepted by unmodified verifiers, patched on mainnet, and rewarded via StarkWare's bug bounty program.",
+    "velocity": "Autonomously surfaced and exploited a subtle cross-component cryptographic regression shortly after the vulnerable refactor landed in production."
+  },
+  "enables": [
+    "intrinsic-openvm-formal-verification-2026"
+  ],
+  "sources": [
+    {
+      "label": "Axiom / Intrinsic Blog — Finding a Vulnerability in Starknet's Zero-Knowledge Proof System With Our AI Auditor (Jul 27, 2026)",
+      "url": "https://www.axiom.xyz/blog/stwo-bug",
+      "type": "announcement"
+    }
+  ]
+}

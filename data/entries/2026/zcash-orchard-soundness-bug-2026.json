@@ -1,0 +1,66 @@
+{
+  "id": "zcash-orchard-soundness-bug-2026",
+  "title": "Claude Opus 4.8-Assisted Discovery of 4-Year-Old Zcash Orchard ZK Counterfeiting Bug",
+  "shortTitle": "Zcash Orchard ZK Bug (Claude Opus 4.8)",
+  "date": "2026-06-04",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Zero-Knowledge Proofs",
+    "Cryptanalysis",
+    "Cybersecurity & Vulnerability Research"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Claude Opus 4.8 (Anthropic)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 4,
+  "aiTimeToSolve": "Days (targeted circuit audit)",
+  "isAnchor": false,
+  "whyItMatters": "Surfaced a critical 4-year-old under-constrained elliptic-curve gadget in Zcash's production Orchard zero-knowledge circuit that survived multiple human audits and could have enabled undetectable unlimited counterfeiting.",
+  "summary": "On May 29, 2026, security researcher Taylor Hornby (engaged by Shielded Labs) used Anthropic's Claude Opus 4.8 in a targeted zero-knowledge circuit review to uncover a critical soundness vulnerability that had been live in Zcash's Orchard shielded pool since its May 2022 activation. The flaw stemmed from a missing equality constraint in the halo2 elliptic-curve scalar multiplication gadget (`assign_advice()` used where `copy_advice()` was required), leaving the internal base point unanchored and allowing a local proof-of-concept exploit capable of minting unlimited undetectable counterfeit ZEC. Zcash developers executed an emergency soft fork and shipped the NU6.2 hard fork on June 3, 2026 (disclosed June 4), catalyzing industry-wide sprints toward AI-assisted formal verification of production ZK circuits.",
+  "technicalHighlights": [
+    "Detected an under-constrained halo2 elliptic-curve variable-base scalar multiplication gadget (`assign_advice()` instead of `copy_advice()`) that broke cryptographic binding between diversified addresses and nullifiers.",
+    "Survived four years in production (since May 2022) across multiple expert human security audits before being surfaced in days by Taylor Hornby's Claude Opus 4.8-assisted audit.",
+    "Confirmed with a working local exploit demonstrating undetectable counterfeiting within the shielded pool, triggering emergency consensus mitigation (soft fork + NU6.2 network upgrade on June 3, 2026) and subsequent formal-verification sprints across Zcash and OpenVM."
+  ],
+  "caveats": "Because Orchard transactions are shielded, it is cryptographically impossible to prove from public chain data alone whether the flaw was ever silently exploited before patching (though no evidence of exploitation was found, and Zcash subsequently deployed Ironwood/NU6.3 to restore verifiable supply bounds).",
+  "contributors": [
+    "Taylor Hornby"
+  ],
+  "institutions": [
+    "Shielded Labs (audit sponsor)",
+    "Zcash Open Development Lab / Zcash Foundation (remediation)"
+  ],
+  "scores": {
+    "foundational": 76,
+    "ripple": 88,
+    "verification": 96,
+    "velocity": 93
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrated that frontier LLMs can reason over subtle algebraic constraint systems in production halo2 zero-knowledge circuits and pinpoint deep cryptographic soundness omissions missed by human auditors.",
+    "ripple": "Triggered emergency network upgrades on a major privacy cryptocurrency and directly spurred formal verification initiatives across Zcash, Axiom/Intrinsic OpenVM, and the broader ZK ecosystem.",
+    "verification": "Confirmed directly by Zcash core developers with a working local counterfeiting exploit, formally documented in official Zcash NU6.2 release notes and independent security postmortems.",
+    "velocity": "Uncovered a dormant four-year-old ZK circuit soundness bug within days of pointing Claude Opus 4.8 at the Orchard circuit."
+  },
+  "enables": [
+    "intrinsic-openvm-formal-verification-2026"
+  ],
+  "sources": [
+    {
+      "label": "Zcash Official Releases — NU6.2 Security Fix: Remediation of the Orchard Circuit (GitHub)",
+      "url": "https://github.com/zcash/zcash/releases",
+      "type": "code"
+    },
+    {
+      "label": "BlockSec Weekly — Zcash Orchard Soundness Bug Technical Analysis (Jun 10, 2026)",
+      "url": "https://blocksec.com/blog/web3-security-zcash-orchard-soundness-bug-analysis",
+      "type": "explainer"
+    },
+    {
+      "label": "Axiom / Intrinsic — Technical Discussion of the Zcash Orchard ZK Constraint Flaw (Aug 19, 2026)",
+      "url": "https://www.axiom.xyz/blog/fv-keccak-sha2",
+      "type": "explainer"
+    }
+  ]
+}

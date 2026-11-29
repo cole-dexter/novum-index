@@ -1,0 +1,64 @@
+{
+  "id": "mechcrypto-ngcc-cryptanalysis-2026",
+  "title": "MechCrypto: Blind Agentic Cryptanalysis of All 119 First-Round NGCC Candidates",
+  "shortTitle": "MechCrypto (NGCC Cryptanalysis)",
+  "date": "2026-11-27",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Cryptanalysis",
+    "Post-Quantum Cryptography",
+    "AI Agents"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "MechCrypto (DeepSeek V4.1 Flash-1017)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Demonstrates verification-gated agentic cryptanalysis at standardization-competition scale—producing 115 comparable results (23 Critical) and 57 novel mechanisms blind across all 119 NGCC candidates.",
+  "summary": "Researchers at the State Key Laboratory of Mathematical Sciences (Chinese Academy of Sciences / UCAS) introduced MechCrypto, a graph-structured cryptanalytic research agent pairing explicit task contracts, typed cross-artifact provenance, cryptographic knowledge packs, and an independent verification gate. Evaluated blind with DeepSeek V4.1 Flash-1017 across all 119 first-round candidates of China's Next-generation Commercial Cryptographic Algorithms (NGCC) program—without access to public attack reports—MechCrypto produced 115 comparable principal results (23 Critical), discovered 57 principal findings whose underlying mechanisms had no match in the November 24, 2026 public snapshot, raised candidate-level severity on five submissions, and derived an explicit zero-search collision in MEGASCON's AVX-512 S-box.",
+  "technicalHighlights": [
+    "Evaluated blind across all 119 first-round NGCC submissions (34 digital signatures, 41 KEMs, 9 key exchange protocols, and 35 hash functions) without access to existing public attack trackers.",
+    "Produced 115 comparable principal results including 23 Critical findings, with 57 novel underlying mechanisms absent from the November 24, 2026 public results snapshot.",
+    "Derived an explicit, zero-search collision in the AVX-512 S-box compiled from Listing 3 of the MEGASCON specification, elevating the candidate from High to Critical.",
+    "Enforces an independent verification gate checking evidential soundness and contract coverage before releasing reproducible reports, proofs, and exploit code on GitHub."
+  ],
+  "caveats": "Evaluates unstandardized Round 1 competition candidates rather than deployed NIST standards; posted as an IACR ePrint preprint pending formal peer review and full community cross-checking of all 57 novel mechanisms.",
+  "contributors": [
+    "Zhengyang Wang",
+    "Yichuan Cao",
+    "Kunyu Wu",
+    "Hongbo Li",
+    "Xiao-Shan Gao"
+  ],
+  "institutions": [
+    "Academy of Mathematics and Systems Science, Chinese Academy of Sciences",
+    "University of Chinese Academy of Sciences"
+  ],
+  "scores": {
+    "foundational": 77,
+    "ripple": 86,
+    "verification": 84,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Establishes a reproducible, verification-gated neuro-symbolic agent architecture that systematically discovers novel cryptanalytic mechanisms across an entire cryptographic standardization round.",
+    "ripple": "Directly transforms how national and international cryptographic standards bodies (NIST, ICCS/NGCC) must screen post-quantum and symmetric candidates prior to deployment.",
+    "verification": "Backed by executable exploit artifacts, formal proofs, and full campaign logs publicly released on GitHub alongside an IACR ePrint report, though not yet peer-reviewed.",
+    "velocity": "Executed blind end-to-end cryptanalysis across 119 complete cryptographic specifications and reference implementations in a single automated campaign."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "IACR ePrint 2026/3050 — MechCrypto: Agent-Assisted Cryptanalysis of the First-Round NGCC Candidates",
+      "url": "https://eprint.iacr.org/2026/3050",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — MechMath/NGCC-results (Reproducible Proofs, Code & Campaign Data)",
+      "url": "https://github.com/MechMath/NGCC-results",
+      "type": "code"
+    }
+  ]
+}

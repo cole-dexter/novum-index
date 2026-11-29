@@ -80,6 +80,117 @@ export const RANK_BY_OPTIONS = [
  * or where substring matching could be ambiguous.
  */
 const EXPLICIT_ATTRIBUTIONS = {
+  'mechcrypto-ngcc-cryptanalysis-2026': [
+    {
+      familyId: 'deepseek',
+      familyName: 'DeepSeek Lineage',
+      modelId: 'deepseek-v4-1-flash-mechcrypto',
+      modelName: 'MechCrypto (DeepSeek V4.1 Flash-1017)',
+      architecture: 'Neuro-Symbolic LLM + Verifier',
+      lab: 'DeepSeek & CAS/AMSS',
+    },
+  ],
+  'patternminer-stanley-positivity-2026': [
+    {
+      familyId: 'anthropic-claude',
+      familyName: 'Anthropic Claude Lineage',
+      modelId: 'claude-fable-5',
+      modelName: 'Claude Fable 5 / 5.2',
+      architecture: 'Neuro-Symbolic LLM + Verifier',
+      lab: 'Anthropic',
+      roleNote: 'PatternMiner Agent (UW / PNNL)',
+    },
+  ],
+  'pdl-test-free-craig-interpolation-2026': [
+    {
+      familyId: 'anthropic-claude',
+      familyName: 'Anthropic Claude Lineage',
+      modelId: 'claude-fable-5',
+      modelName: 'Claude Fable 5 / 5.2',
+      architecture: 'Neuro-Symbolic LLM + Verifier',
+      lab: 'Anthropic',
+      roleNote: 'Counterexample & Lean 4 Proof',
+    },
+    {
+      familyId: 'harmonic-aristotle',
+      familyName: 'Harmonic Aristotle',
+      modelId: 'harmonic-aristotle',
+      modelName: 'Harmonic Aristotle (Lean 4)',
+      architecture: 'Neuro-Symbolic LLM + Verifier',
+      lab: 'Harmonic',
+      roleNote: 'Initial Proof Repair & Exploration',
+    },
+  ],
+  'intrinsic-openvm-formal-verification-2026': [
+    {
+      familyId: 'intrinsic-lean-prover',
+      familyName: 'Intrinsic Multi-Agent Formal Verifier',
+      modelId: 'intrinsic-lean-prover',
+      modelName: 'Intrinsic Multi-Agent Lean Prover (OpenVM)',
+      architecture: 'Neuro-Symbolic LLM + Verifier',
+      lab: 'Intrinsic Technologies',
+    },
+  ],
+  'tuwien-polaron-ml-dynamics-2026': [
+    {
+      familyId: 'tuwien-polaron-ml',
+      familyName: 'TU Wien Charge-Aware Polaron ML',
+      modelId: 'tuwien-polaron-dual-nn',
+      modelName: 'Charge-Aware Dual-Network ML Force Field',
+      architecture: 'Domain Science Neural Net',
+      lab: 'TU Wien / University of Vienna',
+    },
+  ],
+  'saarinen-ngcc-ai-cryptanalysis-2026': [
+    {
+      familyId: 'anthropic-claude',
+      familyName: 'Anthropic Claude Lineage',
+      modelId: 'claude-code-agents',
+      modelName: 'Claude Code Agents',
+      architecture: 'Neuro-Symbolic LLM + Verifier',
+      lab: 'Anthropic',
+      roleNote: 'Cross-Checked Cryptanalysis',
+    },
+    {
+      familyId: 'openai-gpt',
+      familyName: 'OpenAI GPT Lineage',
+      modelId: 'openai-codex-agent',
+      modelName: 'OpenAI Codex Agent',
+      architecture: 'Neuro-Symbolic LLM + Verifier',
+      lab: 'OpenAI',
+      roleNote: 'Cross-Checked Cryptanalysis',
+    },
+  ],
+  'axiom-starknet-stwo-ai-auditor-2026': [
+    {
+      familyId: 'intrinsic-lean-prover',
+      familyName: 'Intrinsic Multi-Agent Formal Verifier',
+      modelId: 'axiom-zk-ai-auditor',
+      modelName: 'Axiom Multi-Agent ZK AI Auditor',
+      architecture: 'Neuro-Symbolic LLM + Verifier',
+      lab: 'Intrinsic Technologies',
+    },
+  ],
+  'obermeyer-sudden-cardiac-death-ecg-nature-2026': [
+    {
+      familyId: 'berkeley-mit-ecg-biomarker',
+      familyName: 'UC Berkeley / MIT ECG Biomarker AI',
+      modelId: 'ecg-scd-generative-biomarker',
+      modelName: 'Deep-Learning ECG Risk & Generative Waveform Model',
+      architecture: 'Bio & Genomic Neural Net',
+      lab: 'UC Berkeley / MIT / Halmstad',
+    },
+  ],
+  'zcash-orchard-soundness-bug-2026': [
+    {
+      familyId: 'anthropic-claude',
+      familyName: 'Anthropic Claude Lineage',
+      modelId: 'claude-opus-4-8',
+      modelName: 'Claude Opus 4.8',
+      architecture: 'Neuro-Symbolic LLM + Verifier',
+      lab: 'Anthropic',
+    },
+  ],
   'google-cogentic-factoring-2026': [
     {
       familyId: 'google-gemini',

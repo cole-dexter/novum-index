@@ -18,11 +18,11 @@
   "whyItMatters": "Establishes a machine-checked mathematical construction of 4D Yang–Mills quantum field theory—resolving the 'existence' half of a Millennium Prize Problem.",
   "summary": "Following a September 9, 2026 natural-language derivation and subsequent Lean formalization announced by OpenAI alongside academic physicists, a verification committee chaired by Nobel laureate David Gross confirmed on November 9–10, 2026 that the Lean proof of the existence portion of 4D Yang–Mills theory passes formal verification. The crucial mass-gap half of the Clay Millennium Problem—explaining why the strong nuclear force is short-ranged—remains open.",
   "technicalHighlights": [
-    "Addresses the rigorous non-perturbative construction of 4-dimensional Yang–Mills quantum gauge theory satisfying Osterwalder–Schrader / Wightman axioms.",
-    "Gross-led academic verification committee confirmed Lean verification on Nov 9–10, 2026.",
-    "Sparked independent human-directed verifications and extensions across constructive QFT."
+    "Addresses the rigorous non-perturbative construction of 4-dimensional Yang–Mills quantum gauge theory as a scaling limit of Wilson lattice gauge theory satisfying Osterwalder–Schrader / Wightman axioms.",
+    "Gross-led academic verification committee confirmed Lean verification on Nov 9–10, 2026; OpenAI released the ~1M-line, 9,477-file Lean 4 source (OpenAI-YM-20261028) publicly on Nov 11, 2026.",
+    "Sparked independent human-directed verifications and public AI-assisted informalization efforts (including Scott Armstrong's 278-page natural-language reconstruction draft linking every statement to the Lean dependency graph, Nov 13, 2026)."
   ],
-  "caveats": "Proves existence only—the Yang–Mills mass gap remains unproven, so the Millennium Prize Problem is only partially resolved, and physicists note the formal proof is not yet fully distilled into human-intuitive exposition.",
+  "caveats": "Proves existence only—the Yang–Mills mass gap remains unproven, so the Millennium Prize Problem is only partially resolved, and physicists note the ~1M-line formal proof is still being distilled into a peer-reviewed human-intuitive exposition.",
   "contributors": [
     "OpenAI Science Team",
     "Academic QFT Collaborators",
@@ -41,7 +41,7 @@
   "scoreRationale": {
     "foundational": "Solves half of one of the deepest problems at the intersection of mathematics and fundamental physics.",
     "ripple": "Provides rigorous constructive foundations for non-Abelian gauge theories underlying the Standard Model.",
-    "verification": "Confirmed Lean-verified by an eminent academic committee, though full human comprehension and axiom scrutiny continue.",
+    "verification": "Confirmed Lean-verified by an eminent academic committee and released in full (~1M lines across 9,477 files), though full human comprehension and axiom scrutiny continue.",
     "velocity": "Achieved a constructive QFT milestone that eluded mathematical physicists for over half a century."
   },
   "enables": [
@@ -56,6 +56,11 @@
     {
       "label": "CASRAI: Gross Committee Confirms Lean Verification of Yang–Mills Existence Proof",
       "url": "https://casrai.org/news/ai-rivals-physics-mathematical-challenge-2026",
+      "type": "explainer"
+    },
+    {
+      "label": "GitHub — scottnarmstrong/yang-mills-informalization (Public 278-Page Natural-Language Reconstruction of OpenAI-YM-20261028)",
+      "url": "https://github.com/scottnarmstrong/yang-mills-informalization",
       "type": "explainer"
     }
   ]

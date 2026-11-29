@@ -1,0 +1,64 @@
+{
+  "id": "patternminer-stanley-positivity-2026",
+  "title": "PatternMiner: Mechanistic-Interpretability AI Proves New Theorems on Stanley's Positivity Problems",
+  "shortTitle": "PatternMiner (Stanley Positivity)",
+  "date": "2026-11-25",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Algebraic Combinatorics",
+    "Schubert Calculus",
+    "Automated Conjecture Generation"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "PatternMiner (Claude Fable 5 + Mechanistic Interpretability)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 26,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Unites frontier LLM reasoning with automated mechanistic interpretability of small specialist models and SageMath counterexample mining to propose and prove new theorems across four of Richard Stanley's positivity problems.",
+  "summary": "Researchers at the University of Washington and Pacific Northwest National Laboratory introduced PatternMiner, an iterative discovery loop in which a Claude Fable 5 agent generates exact mathematical datasets in SageMath, trains small specialist neural and tree models, applies mechanistic interpretability (probes, split analysis, and activation patching) to formulate conjectures, refines them via hard-negative counterexample mining, and constructs proofs. Applied to five positivity problems from Richard Stanley's 2000 algebraic combinatorics survey, PatternMiner proved new theorems across four problems—including equivariant Schubert nonvanishing conjectures, arbitrarily large Schubert projection obstructions, a character-table row-sum algorithm, and extended Schur positivity for monomial immanants.",
+  "technicalHighlights": [
+    "Proved Conjectures A and B of Chen et al. (2026) on nonvanishing of equivariant Schubert structure constants (Theorem B.1.5) and constructed arbitrarily large flag-projection obstructions for every n >= 5 (Theorem B.1.3) on Stanley's Problem 11.",
+    "Derived a fixed-tail generating-function formula and exact exp(O(sqrt(k))) poly(n) evaluation algorithm for S_n character-table row sums (Theorem B.3.2) on Stanley's Problem 12.",
+    "Extended Schur positivity of monomial immanants (Stanley's Problem 18) from hook partitions to all partitions with second row length at most two (Theorem B.5.2), and proved length-13 restrictions on Kazhdan–Lusztig combinatorial invariance (Problem 16).",
+    "Controlled ablations demonstrated that mechanistic intervention evidence improved model-component selection and mathematical rule generalization over direct-LLM baselines."
+  ],
+  "caveats": "Posted as an arXiv preprint not yet formally peer-reviewed; human redirection was required at a decisive point in the Schubert projection construction, and the full combinatorial interpretations for Stanley's Problems 10, 11, 12, and 18 remain open.",
+  "contributors": [
+    "Michael Ruofan Zeng",
+    "Junaid Hasan",
+    "Xuanyu Yang",
+    "Emily Xia Meng",
+    "Henry Kvinge"
+  ],
+  "institutions": [
+    "University of Washington",
+    "Pacific Northwest National Laboratory"
+  ],
+  "scores": {
+    "foundational": 78,
+    "ripple": 84,
+    "verification": 79,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Establishes a new hybrid paradigm for open-ended mathematical conjecture generation—automating the Davies et al. (2021) interpretability workflow inside an LLM agent loop—while proving multiple novel algebraic combinatorics theorems.",
+    "ripple": "Directly addresses 'conjecture scarcity' in AI-era mathematics with an open-source, reproducible workflow applicable across combinatorics, representation theory, and discrete geometry.",
+    "verification": "All proofs underwent adversarial review and every computational check is backed by SHA-256-verified SageMath/Python replay scripts on GitHub, though formal peer review is pending.",
+    "velocity": "Conducted 205 autonomous/steered experimental research sessions spanning five major positivity problems, producing novel theorems across four."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2611.33966 — PatternMiner: Automated Mathematical Discovery Through LLM-Guided Training and Interpretation of Small Models",
+      "url": "https://arxiv.org/abs/2611.33966",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — uw-math-ai/PatternMiner (Code, Prompts & SHA-256 Verified Replay Data)",
+      "url": "https://github.com/uw-math-ai/PatternMiner",
+      "type": "code"
+    }
+  ]
+}

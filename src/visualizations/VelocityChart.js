@@ -20,7 +20,7 @@ const WAVE_QUARTERS = [
   { id: '2026-Q1', label: 'Q1 26', start: '2026-01-01', end: '2026-03-31', yearsSpan: 0.25, isAnchorBucket: false },
   { id: '2026-Q2', label: 'Q2 26', start: '2026-04-01', end: '2026-06-30', yearsSpan: 0.25, isAnchorBucket: false },
   { id: '2026-Q3', label: 'Q3 26', start: '2026-07-01', end: '2026-09-30', yearsSpan: 0.25, isAnchorBucket: false },
-  { id: '2026-Q4', label: 'Q4 26*', start: '2026-10-01', end: '2026-12-31', yearsSpan: 59 / 365.25, isAnchorBucket: false },
+  { id: '2026-Q4', label: 'Q4 26*', start: '2026-10-01', end: '2026-12-31', yearsSpan: 60 / 365.25, isAnchorBucket: false },
 ];
 
 const ANNUAL_PERIODS = [
@@ -31,7 +31,7 @@ const ANNUAL_PERIODS = [
   { id: '2023', label: '2023', start: '2023-01-01', end: '2023-12-31', yearsSpan: 1, isAnchorBucket: true },
   { id: '2024', label: '2024', start: '2024-01-01', end: '2024-12-31', yearsSpan: 1, isAnchorBucket: false },
   { id: '2025', label: '2025', start: '2025-01-01', end: '2025-12-31', yearsSpan: 1, isAnchorBucket: false },
-  { id: '2026', label: '2026*', start: '2026-01-01', end: '2026-12-31', yearsSpan: 332 / 365.25, isAnchorBucket: false },
+  { id: '2026', label: '2026*', start: '2026-01-01', end: '2026-12-31', yearsSpan: 333 / 365.25, isAnchorBucket: false },
 ];
 
 const MONTHLY_2026_PERIODS = [
@@ -45,7 +45,7 @@ const MONTHLY_2026_PERIODS = [
   { id: '2026-08', label: 'Aug 26', start: '2026-08-01', end: '2026-08-31', yearsSpan: 1 / 12, isAnchorBucket: false },
   { id: '2026-09', label: 'Sep 26', start: '2026-09-01', end: '2026-09-30', yearsSpan: 1 / 12, isAnchorBucket: false },
   { id: '2026-10', label: 'Oct 26', start: '2026-10-01', end: '2026-10-31', yearsSpan: 1 / 12, isAnchorBucket: false },
-  { id: '2026-11', label: 'Nov 26*', start: '2026-11-01', end: '2026-11-30', yearsSpan: 28 / 365.25, isAnchorBucket: false },
+  { id: '2026-11', label: 'Nov 26*', start: '2026-11-01', end: '2026-11-30', yearsSpan: 29 / 365.25, isAnchorBucket: false },
 ];
 
 const PARADIGM_SERIES = [
@@ -303,14 +303,14 @@ export function renderVelocityChart(items, opts = {}) {
   const pre2020RateStr = pre2020Pace.toFixed(1);
   const footnoteText =
     barMode === 'rate'
-      ? '*Bars normalized to annualized breakthroughs/yr (51 yrs for <2020; partial elapsed days through Nov 28, 2026)'
+      ? '*Bars normalized to annualized breakthroughs/yr (51 yrs for <2020; partial elapsed days through Nov 29, 2026)'
       : granularity === 'monthly2026'
-        ? '*Nov 2026 reflects partial month through Nov 28, 2026 · Cumulative curve includes prior 1969–2025 milestones'
+        ? '*Nov 2026 reflects partial month through Nov 29, 2026 · Cumulative curve includes prior 1969–2025 milestones'
         : granularity === 'quarterly'
-          ? '*Q4 2026 reflects partial quarter through Nov 28, 2026 · Cumulative curve includes pre-2024 milestones'
+          ? '*Q4 2026 reflects partial quarter through Nov 29, 2026 · Cumulative curve includes pre-2024 milestones'
           : granularity === 'annual'
-            ? `${hasPioneers ? `*< 2020 hatched bar sums 51 yrs (${pre2020RateStr}/yr) · ` : '*'}2026 reflects partial year through Nov 28, 2026`
-            : `${hasPioneers ? `*< 2020 hatched bar sums 51 yrs (${pre2020RateStr}/yr) · ` : '*'}Q4 2026 reflects partial quarter through Nov 28, 2026`;
+            ? `${hasPioneers ? `*< 2020 hatched bar sums 51 yrs (${pre2020RateStr}/yr) · ` : '*'}2026 reflects partial year through Nov 29, 2026`
+            : `${hasPioneers ? `*< 2020 hatched bar sums 51 yrs (${pre2020RateStr}/yr) · ` : '*'}Q4 2026 reflects partial quarter through Nov 29, 2026`;
 
   return `
     <div class="viz-card">
