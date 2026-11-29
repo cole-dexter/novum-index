@@ -1,0 +1,66 @@
+{
+  "id": "qiushi-engine-matrix-mult-3x3-bound-21-2026",
+  "title": "Zhejiang University’s Autonomous Qiushi Engine Discovers & Lean-Verifies Lower Bound 21 for 3×3 Matrix Multiplication",
+  "shortTitle": "Qiushi Engine: 3×3 Rank ≥ 21 (Lean)",
+  "date": "2026-09-16",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Algebraic Complexity",
+    "Matrix Multiplication",
+    "Autonomous Theorem Proving",
+    "Formal Verification"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Qiushi Discovery Engine + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "During long-horizon autonomous research, Zhejiang University’s Qiushi Engine independently discovered and Lean-verified a structural algebraic proof that 3×3 matrix multiplication over F₂ requires at least 21 multiplications.",
+  "summary": "Posted on September 16, 2026 (arXiv:2609.18722) by Shuxing Yang, Rui Zhao, Hongsheng Chen, Yihao Yang, and colleagues at Zhejiang University, this paper reports a structural lower-bound proof that the exact tensor rank of 3×3 matrix multiplication over F₂ is at least 21—independently developed by the autonomous multi-agent Qiushi Engine and formalized end-to-end in Lean 4. Moving from numerical experiments and quotient-rank bounds to an algebraic obstruction coupling all three tensor factors, Qiushi Engine showed that any hypothetical 20-term decomposition must have first-factor rank profile (16, 1, 3), forcing equality in split-flattening rank subadditivity (summing to 27) and reducing the normalized summands to pairwise annihilating idempotents—contradicting an explicit matrix-multiplication identity that permits at most one invertible first factor. The complete proof, including the 496-representative quotient catalogue and integer branch certificates, was kernel-verified in Lean 4.",
+  "technicalHighlights": [
+    "Autonomous Qiushi Engine independently progressed from algorithmic search and quotient cores to a structural algebraic contradiction proving R_{F₂}(⟨3,3,3⟩) ≥ 21.",
+    "Converts finite-geometry occupation constraints into split-flattening rank saturation forcing pairwise annihilating idempotents, excluding any 20-term decomposition and constraining 22-term decompositions.",
+    "Complete 496-representative quotient catalogue and structural contradiction formalized and kernel-verified in Lean 4 with an archived autonomous research trajectory."
+  ],
+  "caveats": "Establishes the lower bound 21 over F₂ (subsequently raised to 22 by Rudich–Rousseau with Claude on Oct 1 and exact 23 by Tomar on Oct 8/19, 2026); preprint awaiting formal journal publication.",
+  "contributors": [
+    "Shuxing Yang",
+    "Rui Zhao",
+    "Junyao Wu",
+    "Yize Wang",
+    "Hongsheng Chen",
+    "Yihao Yang"
+  ],
+  "institutions": [
+    "Zhejiang University"
+  ],
+  "scores": {
+    "foundational": 81,
+    "ripple": 83,
+    "verification": 97,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Delivers a clean, structural algebraic lower-bound proof for 3×3 matrix multiplication over F₂ rather than brute-force case enumeration alone.",
+    "ripple": "Demonstrates that an autonomous scientific discovery agent (Qiushi Engine) generalizes from physical optical experiments straight into formal algebraic complexity theory.",
+    "verification": "Complete proof and 496-class quotient bounds formally kernel-verified in Lean 4.",
+    "velocity": "Autonomously synthesized the entire structural discovery trajectory—from numerical exploration to Lean-verified theorem—without human proof invention."
+  },
+  "enables": [
+    "matrix-mult-3x3-lower-bound-22-claude-2026"
+  ],
+  "sources": [
+    {
+      "label": "arXiv:2609.18722 — A Structural Proof of the Lower Bound 21 for 3×3 Matrix Multiplication over F₂",
+      "url": "https://arxiv.org/abs/2609.18722",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv HTML Full Text (arXiv:2609.18722v1)",
+      "url": "https://arxiv.org/html/2609.18722v1",
+      "type": "paper"
+    }
+  ]
+}

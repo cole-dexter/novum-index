@@ -1,0 +1,62 @@
+{
+  "id": "reinhardt-conjecture-lean-2026",
+  "title": "AI Proves & Formally Verifies Karl Reinhardt’s 1934 Smoothed Octagon Packing Conjecture in Lean 4",
+  "shortTitle": "Reinhardt Conjecture (Lean 4)",
+  "date": "2026-11-09",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Discrete Geometry",
+    "Packing Theory",
+    "Optimal Control",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "ChatGPT Pro + Claude Opus 5.5 + OpenAI Codex + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 92,
+  "aiTimeToSolve": "Weeks",
+  "isAnchor": true,
+  "whyItMatters": "Resolves Karl Reinhardt’s 92-year-old 1934 discrete-geometry conjecture—proving and multi-kernel Lean-verifying that the smoothed octagon uniquely minimizes maximal planar packing density among centrally symmetric convex disks.",
+  "summary": "In 1934 Karl Reinhardt (and independently Kurt Mahler in 1947) conjectured that among all centrally symmetric convex disks in the plane, the smoothed octagon—a regular octagon with its corners rounded by hyperbolic arcs—has the smallest maximal packing density, δ_oct = (8 − 4√2 − log 2)/(2√2 − 1) ≈ 0.902414, and is unique up to invertible affine maps. Directed by The-Anh Vu-Le and building on Thomas Hales’s optimal-control reformulation (lean4-smoothed-polygon and lean4-optimal-control), ChatGPT Pro (OpenAI) drafted the mathematical proof eliminating all Pontryagin switch-sign sequences of length ≥ 6 across five structural families and comparing all patterns of at most five pieces, Claude Opus 5.5 (Anthropic, via Claude Code) wrote and organized the complete Lean 4 proof, and OpenAI Codex refined both the paper and formalization. Registered on Palomar (PALOMAR-2026-11-09-000008, trust level high), all 8,294 declarations and three flagship theorems (octagon_density, reinhardt, reinhardt_equality) were checked with zero sorrys and standard axioms only by Lean’s kernel and the independent kernels nanoda and con-ron.",
+  "technicalHighlights": [
+    "Formally proves both the global lower bound greatestPackingDensity K ≥ (8 − 4√2 − log 2)/(2√2 − 1) for every centrally symmetric convex disk K and exact affine rigidity (reinhardt_equality).",
+    "Uses Hales’s Pontryagin maximum-principle optimal-control framework to reduce extremal disks to finite bang-bang switch sequences, partitioning periods of ≥ 6 switches into five excluded classes (R, M3, M1, F, M2) and resolving ≤ 5 pieces directly.",
+    "Multi-kernel verified on Palomar (PALOMAR-2026-11-09-000008) across Lean 4.36.0-rc2, nanoda, and con-ron with 8,294 audited declarations depending only on propext, Classical.choice, and Quot.sound."
+  ],
+  "caveats": "No human mathematician has yet line-by-line audited the informal manuscript or every intermediate Lean module; assurance rests on Lean’s kernel, two independent kernels (nanoda and con-ron), and Palomar’s Comparator check against the Mathlib-only Challenge statement.",
+  "contributors": [
+    "The-Anh Vu-Le",
+    "ChatGPT Pro (OpenAI)",
+    "Claude Opus 5.5 (Anthropic)",
+    "OpenAI Codex"
+  ],
+  "institutions": [
+    "Independent Research (Palomar Registry)"
+  ],
+  "scores": {
+    "foundational": 94,
+    "ripple": 86,
+    "verification": 99,
+    "velocity": 95
+  },
+  "scoreRationale": {
+    "foundational": "Settles a celebrated 92-year-old open problem in discrete and convex geometry posed by Reinhardt (1934) and Mahler (1947), including exact affine uniqueness.",
+    "ripple": "Demonstrates multi-model AI collaboration (ChatGPT Pro + Claude Opus 5.5 + Codex) completing Thomas Hales’s decades-long formal optimal-control program and passing multi-kernel Palomar certification.",
+    "verification": "Machine-checked against a Mathlib-only statement with zero sorrys and standard axioms only across Lean’s kernel plus independent kernels nanoda and con-ron (Palomar trust level high).",
+    "velocity": "Closed a 92-year problem that had resisted classical geometric bounds since Tammela (1970) and local optimality since Nazarov (1986)."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "GitHub: vltanh/lean4-smoothed-octagon — Lean 4 Proof of the Reinhardt Conjecture",
+      "url": "https://github.com/vltanh/lean4-smoothed-octagon",
+      "type": "code"
+    },
+    {
+      "label": "Palomar Registry — PALOMAR-2026-11-09-000008 (High-Trust Multi-Kernel Verification)",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-11-09-000008&version=2",
+      "type": "formal-verification"
+    }
+  ]
+}

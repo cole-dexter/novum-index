@@ -1,0 +1,64 @@
+{
+  "id": "happy-edge-conjecture-disproof-claude-2026",
+  "title": "Claude Opus 5.5 Assists Disproof of the Folklore Happy Edge Conjecture for Plane Spanning Trees",
+  "shortTitle": "Happy Edge Conjecture Disproof",
+  "date": "2026-11-03",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Computational Geometry",
+    "Combinatorics",
+    "Graph Reconfiguration"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Claude Opus 5.5 (Anthropic)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Refutes the decades-old folklore Happy Edge Conjecture for plane spanning trees with explicit 16-point and 30-point counterexamples discovered with Claude Opus 5.5, completing the classification of all four flip types.",
+  "summary": "Posted on November 3, 2026 (arXiv:2611.05300) by Oswin Aichholzer, Joseph Dorfer, Peter Kramer, Christian Rieck, and Birgit Vogtenhuber (TU Graz, TU Braunschweig, and University of Kassel), this paper disproves the long-standing folklore Happy Edge Conjecture—which asserted that any two plane straight-line spanning trees on the same point set admit a shortest flip sequence preserving every shared ('happy') edge. Previously verified computationally up to 10 points in convex position, the conjecture is refuted across all three remaining open settings via two explicit constructions discovered with Claude Opus 5.5 (as documented by Wolfram MathWorld): a 16-point general-position instance where preserving all happy edges requires ≥ 13 flips versus a 12-flip compatible sequence removing one happy edge, and a 30-point convex-position instance with 20 vs. 19 flips. Together with prior results on rotations and edge slides, the paper completes the exact classification across all four major flip models—showing the happy edge property holds exclusively for compatible flips on convex point sets.",
+  "technicalHighlights": [
+    "Constructs a 16-point general-position counterexample (flip distance 12 vs. ≥ 13 preserving all happy edges) that disproves the conjecture for both unrestricted and compatible flips.",
+    "Constructs a 30-point convex-position counterexample (flip distance 19 vs. ≥ 20 preserving happy edges) exploiting shared parking edges across a temporarily removed happy chord.",
+    "Provides explicit flip sequences and elementary combinatorial lower-bound proofs, completing the full classification table across unrestricted flips, compatible flips, rotations, and slides."
+  ],
+  "caveats": "Preprint awaiting journal peer review; both counterexamples and their matching lower bounds are finite, explicit, and directly checkable by hand or script.",
+  "contributors": [
+    "Oswin Aichholzer",
+    "Joseph Dorfer",
+    "Peter Kramer",
+    "Christian Rieck",
+    "Birgit Vogtenhuber"
+  ],
+  "institutions": [
+    "Graz University of Technology (TU Graz)",
+    "TU Braunschweig",
+    "University of Kassel"
+  ],
+  "scores": {
+    "foundational": 78,
+    "ripple": 74,
+    "verification": 84,
+    "velocity": 88
+  },
+  "scoreRationale": {
+    "foundational": "Settles the three remaining open cases of a widely cited folklore conjecture in geometric graph reconfiguration, completing the classification across all four flip types.",
+    "ripple": "Clarifies the decoupling between happy-edge preservation and flip-distance complexity while demonstrating AI-assisted discovery of intricate finite geometric counterexamples.",
+    "verification": "Explicit 16-point and 30-point constructions with elementary combinatorial lower-bound proofs, independently cataloged by Wolfram MathWorld.",
+    "velocity": "Solved a problem where exhaustive computational search had stalled at n ≤ 10 points by uncovering structured 16- and 30-point counterexamples."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2611.05300 — Counterexamples to the Happy Edge Conjecture in Plane Spanning Trees",
+      "url": "https://arxiv.org/abs/2611.05300",
+      "type": "paper"
+    },
+    {
+      "label": "Wolfram MathWorld — Happy Edge Conjecture (AI-Assisted Results)",
+      "url": "https://mathworld.wolfram.com/HappyEdgeConjecture.html",
+      "type": "explainer"
+    }
+  ]
+}

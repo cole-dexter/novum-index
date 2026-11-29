@@ -1,0 +1,66 @@
+{
+  "id": "qiushi-engine-optical-bilinear-discovery-2026",
+  "title": "Qiushi Discovery Engine Autonomously Discovers & Validates Optical Bilinear Interaction on a Real Optical Platform",
+  "shortTitle": "Qiushi Engine Optical Discovery",
+  "date": "2026-04-29",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Optics & Photonics",
+    "Optical Computing",
+    "Autonomous Scientific Discovery"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Qiushi Discovery Engine (Zhejiang University)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Across 145.9M tokens and 1,242 real-hardware tool calls on a live optical bench, Zhejiang University’s Qiushi Engine autonomously proposed and experimentally validated optical bilinear interaction—a photonic analog of Transformer attention.",
+  "summary": "Posted on April 29, 2026 (arXiv:2604.27092) by Shuxing Yang, Fujia Chen, Rui Zhao, Hongsheng Chen, Yihao Yang, and colleagues at the Electromagnetics Academy at Zhejiang University, the Qiushi Discovery Engine combines nonlinear research phases, Meta-Trace memory, and a dual-layer LLM-agent architecture directly coupled to a physical optical laboratory platform. Beyond autonomously reproducing a published transmission-matrix experiment on new hardware and making the first experimental observation of an abstract coherence-order structure, Qiushi Engine conducted an open-ended physical investigation spanning 145.9 million tokens, 3,242 LLM calls, 1,242 hardware/analysis tool calls, 163 research notes, and 44 scripts. From that autonomous trajectory, the agent proposed, designed protocols for, and experimentally validated optical bilinear interaction—a previously unreported photonic mechanism structurally analogous to pairwise Transformer attention, pointing toward high-speed, energy-efficient optical hardware for AI computation.",
+  "technicalHighlights": [
+    "Couples a dual-layer LLM agent with Meta-Trace memory directly to a physical optical bench, adapting autonomously to real experimental noise and instrument failures.",
+    "Autonomously proposed and experimentally validated optical bilinear interaction—a physical photonic analog of pairwise Transformer attention—over 145.9M tokens, 3,242 LLM calls, and 1,242 tool calls.",
+    "Also achieved the first experimental observation of an abstract coherence-order optical structure and archived core system/hardware-control artifacts on Zenodo."
+  ],
+  "caveats": "Preprint not yet peer-reviewed in a major optics journal; independent external laboratory replication of the optical bilinear interaction hardware scaling remains to be demonstrated.",
+  "contributors": [
+    "Shuxing Yang",
+    "Fujia Chen",
+    "Rui Zhao",
+    "Junyao Wu",
+    "Yize Wang",
+    "Hongsheng Chen",
+    "Yihao Yang"
+  ],
+  "institutions": [
+    "Zhejiang University (Electromagnetics Academy)"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 86,
+    "verification": 80,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates end-to-end autonomous proposal and physical wet-bench experimental validation of a novel optical computing mechanism analogous to Transformer attention.",
+    "ripple": "Pioneered the Qiushi Discovery Engine architecture that subsequently autonomously discovered a Lean-verified algebraic complexity proof in September 2026.",
+    "verification": "Validated directly on physical optical hardware with archived scripts and datasets on Zenodo, though still at preprint stage.",
+    "velocity": "Compressed open-ended experimental hypothesis formulation, hardware control, revision, and physical validation into a single autonomous multi-thousand-call campaign."
+  },
+  "enables": [
+    "qiushi-engine-matrix-mult-3x3-bound-21-2026"
+  ],
+  "sources": [
+    {
+      "label": "arXiv:2604.27092 — End-to-end autonomous scientific discovery on a real optical platform",
+      "url": "https://arxiv.org/abs/2604.27092",
+      "type": "paper"
+    },
+    {
+      "label": "Zenodo Archive — Qiushi Engine Core System & Hardware-Control Artifacts",
+      "url": "https://zenodo.org/records/19890402",
+      "type": "code"
+    }
+  ]
+}

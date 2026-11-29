@@ -1,0 +1,58 @@
+{
+  "id": "katz-tao-sum-difference-caspac-2026",
+  "title": "CASPAC AI Agents Break Classical 11/6 Barrier on the Katz–Tao Sum–Difference Exponent",
+  "shortTitle": "Katz–Tao Exponent Record (CASPAC)",
+  "date": "2026-11-14",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Additive Combinatorics",
+    "Information Theory",
+    "Arithmetic Kakeya Conjecture"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "CASPAC / CASP (Anthropic Claude + OpenAI Codex + Exact Checkers)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 27,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "AI agents inside CASPAC discovered stacked-entropy rational proof certificates breaking the classical 11/6 upper-bound barrier on the Katz–Tao sum–difference exponent—proving C_all ≤ 1.826416 where AlphaEvolve left 11/6 unbroken.",
+  "summary": "In arXiv:2611.19594 (November 14, 2026), Atrin Farnamfar established new record upper bounds for the Katz–Tao sum–difference exponent (central to the arithmetic Kakeya conjecture, Katz & Tao 1999, and featured as Problem 6.30 of DeepMind’s AlphaEvolve study arXiv:2511.02864). Whereas AlphaEvolve’s evolutionary search improved only the lower bound in the eighth decimal place while leaving the upper bound at 11/6 ≈ 1.8333, AI agents powered by Anthropic Claude and OpenAI Codex inside CASPAC (the computational mathematics engine of the CASP research system) discovered a new “stacking” technique gluing conditionally copied entropy pages. Using only Shannon inequalities and Katz–Tao’s original directions, CASPAC broke 11/6 (obtaining 2762/1509 and 152/83) and proved the universal abelian-group record C_all ≤ 10304335425987192362 / 5641833174538280329 ≈ 1.826416 (improving the previous 9213/5036 ≈ 1.829428 record by >0.0030) and C_3b ≤ 209357544569848128 / 114631769327023765 ≈ 1.826348 for abelian groups without 2-torsion. Complete rational identities and exact verification scripts accompany the paper.",
+  "technicalHighlights": [
+    "Proves C_3b ≤ 209357544569848128/114631769327023765 (≈ 1.826348) for every abelian group without 2-torsion and C_all ≤ 10304335425987192362/5641833174538280329 (≈ 1.826416) for all abelian groups.",
+    "Introduces stacked entropy certificates—gluing conditionally copied pages with equal laws—to break the classical 11/6 single-grid barrier using only Shannon inequalities and Katz–Tao’s original directions.",
+    "Supplies complete exact rational proof certificates and independent exact checkers (passing positive/integral controls and rejecting all 34 corrupted negative-control inputs)."
+  ],
+  "caveats": "Preprint awaiting formal journal refereeing; improves the best proven upper bound on the Katz–Tao constant (progress toward the arithmetic Kakeya conjecture) without resolving the full conjecture itself.",
+  "contributors": [
+    "Atrin Farnamfar"
+  ],
+  "institutions": [
+    "Independent Research (CASP Research System)"
+  ],
+  "scores": {
+    "foundational": 81,
+    "ripple": 80,
+    "verification": 94,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Lowers the universal Katz–Tao sum–difference upper bound by more than 0.0030 and breaks the classical 11/6 original-direction barrier with a new stacked-entropy proof technique.",
+    "ripple": "Directly advances Problem 6.30 from the AlphaEvolve benchmark on the harder universal upper-bound (proof) side rather than extremal lower-bound search.",
+    "verification": "Every theorem is backed by finite exact rational identities and independent exact arithmetic checkers bundled as arXiv ancillary files.",
+    "velocity": "Discovered via persistent multi-session Claude and Codex agents in CASPAC exploring stacked entropy configurations."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2611.19594 — A New Record for the Katz-Tao Sum-Difference Exponent",
+      "url": "https://arxiv.org/abs/2611.19594",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv HTML Full Text (arXiv:2611.19594v1)",
+      "url": "https://arxiv.org/html/2611.19594v1",
+      "type": "paper"
+    }
+  ]
+}

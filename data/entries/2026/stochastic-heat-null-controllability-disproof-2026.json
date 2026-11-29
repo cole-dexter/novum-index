@@ -1,0 +1,64 @@
+{
+  "id": "stochastic-heat-null-controllability-disproof-2026",
+  "title": "OpenAI Codex & Lean 4 Disprove Single-Control Null Controllability of Stochastic Parabolic Equations",
+  "shortTitle": "Stochastic Heat Control Disproof",
+  "date": "2026-11-25",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Stochastic PDEs",
+    "Control Theory",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Codex + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 4,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Disproves Lü & Zhang’s conjecture on single-control null controllability for stochastic parabolic PDEs and proves Gevrey regularity s > 1 cannot replace analyticity—developed with OpenAI Codex and formalized in Lean 4.",
+  "summary": "Posted on arXiv on November 25, 2026 (arXiv:2611.34337) by Feizheng Huang and Zhaobo Liu (Institute for Advanced Study, Shenzhen University), this paper disproves Lü and Zhang’s 2022 conjecture (§12.2, addressing an open question flagged since Sîrbu and Tessitore 2001) that a single localized drift control suffices for null controllability of stochastic parabolic equations with bounded adapted coefficients. On a bounded 1D interval with homogeneous Dirichlet boundary conditions, the authors construct a deterministic, nonnegative C^∞_c noise coefficient supported away from the control interval and a fixed nonzero smooth initial state that cannot be steered to zero almost surely at any positive time T > 0 by any finite-energy progressively measurable control. Using products of Brownian increments in the backward adjoint terminal data paired with Davies–Gaffney heat-kernel decay, the proof keeps the initial pairing uniformly positive while driving the observation norm to zero. On the flat torus T^d, the same method yields counterexamples in every Gevrey class G^s (s > 1), settling Lü and Wang’s regularity threshold question. The paper discloses that OpenAI Codex helped develop the proof, search the literature, and prepare the manuscript, accompanied by a Lean 4 formalization.",
+  "technicalHighlights": [
+    "Constructs a deterministic smooth scalar noise multiplier supported away from the drift-control set G_0 whose backward adjoint test sequence violates the stochastic observability inequality for every T > 0.",
+    "Proves sharp Gevrey-regularity optimality on T^d: analytic noise (G^1) admits null controllability, whereas every Gevrey class G^s with s > 1 admits non-controllable counterexamples.",
+    "Explicitly developed with OpenAI Codex and backed by a public Lean 4 formalization (guohaoji21/stochastic-heat-lean)."
+  ],
+  "caveats": "Freshly posted preprint (November 25, 2026) not yet peer-reviewed; independent audit of the Lean 4 formalization’s interface to the continuous stochastic PDE definitions is still pending.",
+  "contributors": [
+    "Feizheng Huang",
+    "Zhaobo Liu"
+  ],
+  "institutions": [
+    "Shenzhen University (Institute for Advanced Study)"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 78,
+    "verification": 91,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Refutes a prominent conjecture in stochastic PDE control theory (Lü & Zhang 2022) and establishes analyticity (G^1) as the sharp regularity boundary versus every Gevrey class s > 1.",
+    "ripple": "Resolves a long-open structural question on spatially dependent multiplicative noise in stochastic control and demonstrates Codex-assisted PDE counterexample discovery with Lean 4 formalization.",
+    "verification": "Short, clean analytical proof accompanied by a public Lean 4 formalization, though newly posted and awaiting journal peer review.",
+    "velocity": "Produced both a crisp analytical refutation and a Lean 4 formalization rapidly via OpenAI Codex."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2611.34337 — A Counterexample to Single-Control Null Controllability of Stochastic Heat Equations",
+      "url": "https://arxiv.org/abs/2611.34337",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv HTML Full Text (arXiv:2611.34337v1)",
+      "url": "https://arxiv.org/html/2611.34337v1",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub: guohaoji21/stochastic-heat-lean — Lean 4 Formalization",
+      "url": "https://github.com/guohaoji21/stochastic-heat-lean/tree/eb36cac854a3160f1edba61af74fdacf0c8e12ef",
+      "type": "formal-verification"
+    }
+  ]
+}

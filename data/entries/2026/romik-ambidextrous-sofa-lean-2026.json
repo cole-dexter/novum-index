@@ -1,0 +1,63 @@
+{
+  "id": "romik-ambidextrous-sofa-lean-2026",
+  "title": "AI Proves & Formally Verifies Optimality and Uniqueness of Romik’s Ambidextrous Moving Sofa in Lean 4",
+  "shortTitle": "Romik’s Ambidextrous Sofa (Lean 4)",
+  "date": "2026-10-13",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Discrete Geometry",
+    "Calculus of Variations",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "ChatGPT Pro 6 + Claude Opus 5.5 + OpenAI Codex + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 10,
+  "aiTimeToSolve": "Weeks",
+  "isAnchor": false,
+  "whyItMatters": "Resolves Dan Romik’s 2016 ambidextrous moving sofa problem (also listed as open Problem 6.63 in DeepMind’s AlphaEvolve study)—proving and dual-kernel Lean-verifying that Romik’s sofa of area ≈ 1.64495 is uniquely optimal.",
+  "summary": "In 2016 Dan Romik constructed an ambidextrous sofa of area M = 1 + 4Y² + arctan Y = ∛(3 + 2√2) + ∛(3 − 2√2) − 1 + arctan(½(∛(√2 + 1) − ∛(√2 − 1))) ≈ 1.644955 capable of turning around both left- and right-angled unit-width hallways from the same starting orientation, conjecturing its optimality—a problem still listed as open (Problem 6.63) in Georgiev, Gómez-Serrano, Tao, and Wagner’s 2025 AlphaEvolve study. Directed by The-Anh Vu-Le and registered on Palomar on October 13, 2026 (PALOMAR-2026-10-13-000003), ChatGPT Pro 6 (OpenAI) discovered the cap-splitting variational proof (invoking Jineon Baek’s 2024 ordinary moving-sofa theorem via lean4-moving-sofa), Claude Opus 5.5 (Anthropic, via Claude Code) made the Lean 4 formalization compile and simplified it, and OpenAI Codex (GPT-6) refined both the manuscript and Lean proofs. Checked by Lean 4.35.0-rc3 and independent kernel NanoDa against a Mathlib-only Challenge with standard axioms only, the repository also formally proves Google DeepMind’s formal-conjectures ambidextrous-sofa statements.",
+  "technicalHighlights": [
+    "Formally proves both area optimality (volume.real S ≤ 1 + 4Y² + arctan Y) and exact uniqueness up to rigid motions (volume_eq_iff) for every compact connected ambidextrous sofa.",
+    "Splits the convex hull of any sofa into upper and lower caps calibrated by a variational functional whose unique maximizer M/2 is Romik’s cap, incorporating Baek’s Gerver-sofa theorem via lean4-moving-sofa.",
+    "Dual-kernel verified on Palomar (PALOMAR-2026-10-13-000003) using Lean and NanoDa with only propext, Classical.choice, and Quot.sound, and bridged directly to Google DeepMind’s formal-conjectures repository."
+  ],
+  "caveats": "No human has yet line-by-line audited the informal draft paper or intermediate Lean modules; mathematical assurance relies on Palomar’s dual-kernel Comparator check (Lean + NanoDa) against the Mathlib-only Challenge statement.",
+  "contributors": [
+    "The-Anh Vu-Le",
+    "ChatGPT Pro 6 (OpenAI)",
+    "Claude Opus 5.5 (Anthropic)",
+    "OpenAI Codex (GPT-6)"
+  ],
+  "institutions": [
+    "Independent Research (Palomar Registry)"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 82,
+    "verification": 98,
+    "velocity": 94
+  },
+  "scoreRationale": {
+    "foundational": "Settles the ambidextrous moving sofa conjecture posed by Romik (2016) and traced back to Conway and Shephard, proving both exact maximum area and congruence uniqueness.",
+    "ripple": "Resolves open Problem 6.63 from DeepMind’s AlphaEvolve survey and bridges directly into DeepMind’s formal-conjectures benchmark.",
+    "verification": "Formally verified in Lean 4 against a Mathlib-only Challenge and independently checked by NanoDa on Palomar with standard axioms only.",
+    "velocity": "Discovered, formalized, and dual-kernel verified in weeks via coordinated ChatGPT Pro 6, Claude Opus 5.5, and Codex workflows."
+  },
+  "enables": [
+    "reinhardt-conjecture-lean-2026"
+  ],
+  "sources": [
+    {
+      "label": "GitHub: vltanh/lean4-ambidextrous-sofa — Lean 4 Proof of Romik’s Ambidextrous Sofa",
+      "url": "https://github.com/vltanh/lean4-ambidextrous-sofa",
+      "type": "code"
+    },
+    {
+      "label": "Palomar Registry — PALOMAR-2026-10-13-000003 (Dual-Kernel Verified)",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-10-13-000003&version=1",
+      "type": "formal-verification"
+    }
+  ]
+}

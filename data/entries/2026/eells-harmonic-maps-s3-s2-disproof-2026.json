@@ -1,0 +1,65 @@
+{
+  "id": "eells-harmonic-maps-s3-s2-disproof-2026",
+  "title": "AI-Generated Counterexample Disproves James Eells’s Conjecture on Harmonic Maps from S³ to S²",
+  "shortTitle": "Eells Harmonic Map Conjecture Disproof",
+  "date": "2026-11-24",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Differential Geometry",
+    "Geometric Analysis",
+    "Harmonic Maps",
+    "Algebraic Topology"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "ChatGPT-5.6 + Claude Opus 5.5 + ChatGPT-6 + DeepSeek V4.1 Flash",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Builds on a ChatGPT-5.6 counterexample to disprove James Eells’s longstanding rigidity conjecture—rigorously constructing a smooth harmonic map S³ → S² that does not factor through a Hopf fibration.",
+  "summary": "Posted on arXiv on November 24, 2026 (arXiv:2611.32603) by Qi Guo (Renmin University of China), Marco Magliaro (University of Insubria), Luciano Mari (University of Milan), and Andreas Savas-Halilaj (University of Ioannina), this 90-page geometric-analysis paper rigorously disproves a longstanding conjecture of James Eells asserting that every non-constant smooth harmonic map between round spheres f : S³ → S² must factor through a Hopf fibration. First author Qi Guo obtained the initial counterexample and proof outline by interacting with OpenAI’s ChatGPT-5.6 (first posted in September 2026); the four geometers then digested, verified, and strengthened the energy estimates—also using Claude Opus 5.5, ChatGPT-6, and DeepSeek V4.1 Flash during verification and exposition. Passing to an associated sphere bundle over S² within a 5-equivariant class carrying binary dihedral Dic₃ symmetry, the authors execute a Sacks–Uhlenbeck regularized min-max construction yielding a smooth non-constant harmonic map S³ → S² that cannot factor through a Hopf fibration, with Hopf invariant proven to be 0 or ±6 (and numerical evidence pointing to −6).",
+  "technicalHighlights": [
+    "Rigorously constructs a smooth non-constant 5-equivariant, Dic₃-symmetric harmonic map f : S³ → S² between round spheres that does not factor through any Hopf fibration, refuting James Eells’s conjecture.",
+    "Reduces the harmonic-map PDE on S³ to a mountain-pass variational problem for sections of an associated sphere bundle over S² via Sacks–Uhlenbeck regularization, ruling out bubbling via sharpened energy bounds.",
+    "Explicitly documents AI provenance: ChatGPT-5.6 generated the initial counterexample and proof strategy with Qi Guo, with Claude Opus 5.5, ChatGPT-6, and DeepSeek V4.1 Flash assisting rigorous verification and refinement."
+  ],
+  "caveats": "Newly posted 90-page differential-geometry preprint not yet peer-reviewed or formalized in Lean; rigorously pins the map’s Hopf invariant to {0, ±6} while exact identification as −6 remains supported by numerical evidence.",
+  "contributors": [
+    "Qi Guo",
+    "Marco Magliaro",
+    "Luciano Mari",
+    "Andreas Savas-Halilaj"
+  ],
+  "institutions": [
+    "Renmin University of China",
+    "University of Insubria",
+    "University of Milan",
+    "University of Ioannina"
+  ],
+  "scores": {
+    "foundational": 85,
+    "ripple": 80,
+    "verification": 77,
+    "velocity": 90
+  },
+  "scoreRationale": {
+    "foundational": "Disproves a classic rigidity conjecture of James Eells in harmonic map theory between round spheres, resolving a longstanding question in geometric analysis.",
+    "ripple": "Illustrates a growing research workflow in pure geometry where frontier LLMs discover unexpected symmetry-enforced min-max constructions subsequently hardened by specialist teams.",
+    "verification": "Carefully vetted 90-page analytical proof by four differential geometers, though freshly posted as an unrefereed preprint without formal verification.",
+    "velocity": "Initial counterexample emerged directly from ChatGPT-5.6 dialogue and was converted into a full 90-page rigorous proof within months."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2611.32603 — Equivariant harmonic maps from S³ to S²: on a counterexample to a conjecture of J. Eells",
+      "url": "https://arxiv.org/abs/2611.32603",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv HTML Full Text (arXiv:2611.32603v1)",
+      "url": "https://arxiv.org/html/2611.32603",
+      "type": "paper"
+    }
+  ]
+}

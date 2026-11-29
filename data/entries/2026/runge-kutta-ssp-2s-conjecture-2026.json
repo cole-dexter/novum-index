@@ -1,0 +1,66 @@
+{
+  "id": "runge-kutta-ssp-2s-conjecture-2026",
+  "title": "AI Uncovers Markov-Chain Dictionary to Prove Implicit Runge–Kutta 2s SSP Conjecture & Third-Order Barrier",
+  "shortTitle": "Runge–Kutta 2s SSP Conjecture Proof",
+  "date": "2026-11-05",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Numerical Analysis",
+    "Runge–Kutta Methods",
+    "Applied Probability",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "ChatGPT + Claude + Gemini + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 17,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "ChatGPT uncovered a new bridge between SSP Runge–Kutta matrices and absorbing Markov chains—settling the 2009 Ketcheson–Macdonald–Gottlieb 2s conjecture and proving a third-order stability barrier with Lean 4.",
+  "summary": "Posted on November 5, 2026 (arXiv:2611.07981) by Sigal Gottlieb (UMass Dartmouth), Zachary Grant, Lior Horesh (IBM Research), Lajos Lóczi, Avraham Shinnar (IBM Research), and Barry Trager (IBM Research)—with David Ketcheson acknowledged—this paper proves three theorems on implicit Runge–Kutta methods with non-negative coefficients used to integrate hyperbolic PDEs. First, it settles the 17-year-old Ketcheson–Macdonald–Gottlieb (2009) 2s conjecture for full implicit Butcher matrices: every s-stage implicit Runge–Kutta method of order ≥ 2 has SSP coefficient at most 2s (attained uniquely by permutations of the optimal diagonally implicit method). Crucially, ChatGPT revealed an unexpected dictionary translating SSP matrix conditions into absorbing Markov chains and continuous phase-type distributions, reducing the core inequality to the Aldous–Shepp least-variability theorem; Claude proved the equivalence formally in Lean 4, and Gemini helped construct an elementary algebraic proof. Extending the phase-type moment-ratio hierarchy also yields sharp third-order SSP bounds (r ≤ s − 1 + √(s² − 1)), alongside an AI-assisted proof that no third-order Runge–Kutta method with entrywise non-negative A and b can be algebraically stable.",
+  "technicalHighlights": [
+    "Settles the 2009 Ketcheson–Macdonald–Gottlieb 2s conjecture for arbitrary full-matrix implicit Runge–Kutta methods of order ≥ 2, proving full implicitness confers zero SSP advantage over DIRK methods.",
+    "AI-discovered dictionary links Butcher SSP matrices to absorbing Markov chains and phase-type distributions—invoking the Aldous–Shepp theorem and unlocking a moment-ratio hierarchy for order-3 SSP bounds.",
+    "Proves a third-order algebraic stability barrier for non-negative Runge–Kutta methods and machine-verifies the elementary proof reductions and uniqueness characterization in Lean 4."
+  ],
+  "caveats": "Preprint awaiting journal refereeing; Lean 4 formalizes the elementary parts, order barrier, and reductions from moment inequalities to SSP bounds, while external probability theorems (Aldous–Shepp) enter via the dictionary.",
+  "contributors": [
+    "Sigal Gottlieb",
+    "Zachary Grant",
+    "Lior Horesh",
+    "Lajos Lóczi",
+    "Avraham Shinnar",
+    "Barry Trager"
+  ],
+  "institutions": [
+    "University of Massachusetts Dartmouth",
+    "IBM Research",
+    "KAUST"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 81,
+    "verification": 85,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Settles a 17-year open conjecture in numerical PDE time-integration theory and establishes a sharp third-order barrier between positivity and algebraic stability.",
+    "ripple": "Showcases cross-disciplinary conceptual transfer by an LLM—bridging numerical Runge–Kutta stability theory to absorbing Markov chains and phase-type distributions.",
+    "verification": "Carefully digested by domain pioneers (including conjecture co-originators Gottlieb and Ketcheson) with core reductions and uniqueness formally checked in Lean 4, and cataloged by Wolfram MathWorld.",
+    "velocity": "Resolved three linked numerical-analysis conjectures in a single multi-model (ChatGPT + Claude + Gemini + Lean) research collaboration."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2611.07981 — A stability order barrier and SSP bound for Runge–Kutta methods with non-negative coefficients: AI-assisted proofs",
+      "url": "https://arxiv.org/abs/2611.07981",
+      "type": "paper"
+    },
+    {
+      "label": "Wolfram MathWorld — Runge–Kutta Method (AI-Assisted Markov-Chain Proof)",
+      "url": "https://mathworld.wolfram.com/Runge-KuttaMethod.html",
+      "type": "explainer"
+    }
+  ]
+}

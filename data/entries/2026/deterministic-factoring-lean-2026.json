@@ -59,6 +59,16 @@
       "label": "1337isnot1337/integer-factoring — Deterministic Factoring Repository (GitHub)",
       "url": "https://github.com/1337isnot1337/integer-factoring",
       "type": "code"
+    },
+    {
+      "label": "Palomar Registry — PALOMAR-2026-10-28-000015 (Rudich & Rousseau N^{o(1)} Lean 4 Proof)",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-10-28-000015&version=1",
+      "type": "formal-verification"
+    },
+    {
+      "label": "GitHub: IsaacRudich/SubexponentialDeterministicFactoring — Claude-Generated Lean 4 Proof",
+      "url": "https://github.com/IsaacRudich/SubexponentialDeterministicFactoring",
+      "type": "code"
     }
   ]
 }

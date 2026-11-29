@@ -1,0 +1,61 @@
+{
+  "id": "autoassumption-lean-ml-algorithms-2026",
+  "title": "MIT AutoAssumption Searches Over Lean-Verified Proof Assumptions to Discover SOTA ML-Systems Algorithms",
+  "shortTitle": "MIT AutoAssumption (Lean ML Search)",
+  "date": "2026-11-10",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Automated Algorithm Discovery",
+    "ML Systems",
+    "Formal Verification"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "AutoAssumption (Claude Fable + Lean 4 Proof-Graph Harness)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Formalizes 89 ML-systems algorithms as Lean-checked proof graphs and relaxes one mathematical assumption per step—autonomously discovering new state-of-the-art KV-cache eviction and LLM weight-pruning algorithms.",
+  "summary": "Posted on November 10, 2026 (arXiv:2611.14844) by Igor Sadalski, Minghao Guo, Benjamin Jones, and Wojciech Matusik (MIT CSAIL), AutoAssumption reframes automated algorithm discovery from opaque code mutation (as in AlphaEvolve/OpenEvolve or AIDE) into structured search over explicit mathematical assumptions. The authors formalized 89 published algorithms across KV-cache eviction, LLM weight pruning, and speculative decoding as Lean-verified proof graphs of assumptions, definitions, and theorems. At each step, the LLM harness (using Claude Fable) relaxes a single assumption of a parent algorithm, re-derives and re-proves only the dependent theorems in Lean before running any benchmark, and generates executable code. In KV-cache eviction, the discovered RestoreKV GM algorithm achieved 75.7 on RULER-4K across 2×–64× compression (beating the 74.1 best published baseline); in LLM pruning, Pruner-Zero LG reached 6.78 WikiText-2 perplexity on LLaMA-7B at 50% sparsity (beating all 11 published pruners including SparseGPT and Wanda across four LLaMA models) while showing dramatically lower variance across runs than code-level harnesses.",
+  "technicalHighlights": [
+    "Formalizes 89 published ML-systems algorithms (KV-cache eviction, weight pruning, speculative decoding) as Lean-checked directed acyclic proof graphs with a shared pool of explicit assumptions.",
+    "Discovered RestoreKV GM (75.7 vs. 74.1 RULER-4K across 2×–64× compression) and Pruner-Zero LG (6.78 vs. 6.89 WikiText-2 perplexity on LLaMA-7B at 50% sparsity, best across 4 LLaMA models).",
+    "Matches code-level evolutionary harnesses (within 0.4 points of OpenEvolve and +0.8 over AIDE at equal budget) with much tighter repeatability (SD 0.75 vs. 1.39 and 4.09) and single-assumption interpretability."
+  ],
+  "caveats": "Preprint not yet peer-reviewed; Lean verifies formal contract properties (such as memory bounds or exact target-distribution sampling) while empirical language-model quality still relies on benchmark evaluation, and assumption decompositions are not canonical.",
+  "contributors": [
+    "Igor Sadalski",
+    "Minghao Guo",
+    "Benjamin Jones",
+    "Wojciech Matusik"
+  ],
+  "institutions": [
+    "MIT CSAIL"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 86,
+    "verification": 84,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Introduces assumption-space search over Lean-verified proof graphs as a principled, interpretable alternative to black-box program-mutation discovery loops.",
+    "ripple": "Demonstrates direct transfer across three active ML-systems subfields and establishes a general blueprint for proof-checked algorithm innovation.",
+    "verification": "Combines Lean verification of every derived algorithmic variant with empirical benchmarks across multiple LLMs and compression regimes, though still at preprint stage.",
+    "velocity": "Autonomously formalized 89 algorithms and discovered two new SOTA ML-systems algorithms with low variance across repeated search runs."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2611.14844 — AutoAssumption: Searching over Assumptions Discovers ML-Systems Algorithms",
+      "url": "https://arxiv.org/abs/2611.14844",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv HTML Full Text (arXiv:2611.14844)",
+      "url": "https://arxiv.org/html/2611.14844",
+      "type": "paper"
+    }
+  ]
+}

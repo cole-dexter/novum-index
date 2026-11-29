@@ -1,0 +1,67 @@
+{
+  "id": "matrix-mult-3x3-lower-bound-22-claude-2026",
+  "title": "Claude-Built 1M-Line Lean 4 Proof Establishes Lower Bound of 22 for 3×3 Integer Matrix Multiplication",
+  "shortTitle": "3×3 Matrix Mult Lower Bound 22 (Lean)",
+  "date": "2026-10-01",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Algebraic Complexity",
+    "Matrix Multiplication",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Anthropic Claude Agents + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 50,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Claude agents wrote search code and a 1M-line Lean 4 proof behind a ~1,000-line human-audited surface, proving every 3×3 block integer matrix-multiplication algorithm needs ≥ 22 multiplications—ruling out beating Strassen.",
+  "summary": "Posted on October 1, 2026 (arXiv:2610.01639) by Isaac Rudich and Louis-Martin Rousseau (Polytechnique Montréal), this work proves that any recursive block bilinear algorithm for multiplying 3×3 matrices using integer constants requires at least 22 multiplications (exponent ≥ log₃ 22 ≈ 2.814)—definitively ruling out the 50-year open possibility (since Laderman’s 23-multiplication algorithm in 1976) that a 3×3 integer algorithm could beat Strassen’s 2×2 exponent (log₂ 7 ≈ 2.807). Building on Wang’s 496-subspace decomposition method, the authors proved exact rank values in Lean 4 for 359 of the 496 subspace classes and bounds for the remaining 137, directly formalizing the Hopcroft–Kerr reduction to recursive block algorithms inside a ~1,000-line human-audited specification wrapping ~1,000,000 lines of Lean proofs. The paper explicitly discloses: \"AI agents (Claude, by Anthropic) wrote the search code and the Lean proofs that do not require a human auditor, under our direction.\" Within days, this Lean table directly served as the formal foundation for Tejasvi Singh Tomar’s October 2026 exact proof that rank over F₂ equals 23.",
+  "technicalHighlights": [
+    "Proves a strict lower bound of 22 multiplications for any 3×3 recursive block algorithm with integer constants (O(n^{2.814})), ruling out beating Strassen’s 2×2 O(n^{2.807}) exponent.",
+    "Claude agents authored both the search algorithms and the ~1,000,000-line Lean 4 / Mathlib formal proof resolving 359 of Wang’s 496 subspace classes exactly, verified behind a ~1,000-line human-designed audit surface.",
+    "Directly enabled downstream formal verification of exact rank 23 over F₂ (Tomar, arXiv:2610.11823), which imported Rudich and Rousseau’s Lean subspace-bound table and block-algorithm reduction."
+  ],
+  "caveats": "Applies to bilinear/block algorithms over F₂ and over the integers Z (where non-commutativity holds); exact tensor rank of 3×3 matrix multiplication over arbitrary fields of characteristic zero (e.g., Q or C) remains open between 21 and 23.",
+  "contributors": [
+    "Isaac Rudich",
+    "Louis-Martin Rousseau",
+    "Anthropic Claude Agents"
+  ],
+  "institutions": [
+    "Polytechnique Montréal"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 88,
+    "verification": 98,
+    "velocity": 93
+  },
+  "scoreRationale": {
+    "foundational": "Eliminates the longstanding possibility of a Strassen-beating 3×3 recursive matrix multiplication algorithm over the integers, raising the proven lower bound to 22.",
+    "ripple": "Pioneered the '1,000-line human audit surface / 1M-line AI-written Lean proof' paradigm and immediately supplied the formal Lean table used to settle exact F₂ rank = 23 days later.",
+    "verification": "Completely machine-verified in Lean 4 against Mathlib with a compact, human-audited algorithm specification and Zenodo-archived proof artifacts.",
+    "velocity": "Scaled formal algebraic-complexity proofs to one million lines of Lean via directed Anthropic Claude agents."
+  },
+  "enables": [
+    "deterministic-factoring-lean-2026"
+  ],
+  "sources": [
+    {
+      "label": "arXiv:2610.01639 — Lower Bound of 22 for 3×3 Matrix Multiplication over the Integers",
+      "url": "https://arxiv.org/abs/2610.01639",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv HTML Full Text (arXiv:2610.01639v1)",
+      "url": "https://arxiv.org/html/2610.01639v1",
+      "type": "paper"
+    },
+    {
+      "label": "Zenodo Archive — Lean 4 Formalization (DOI 10.5281/zenodo.23047900)",
+      "url": "https://doi.org/10.5281/zenodo.23047900",
+      "type": "formal-verification"
+    }
+  ]
+}
