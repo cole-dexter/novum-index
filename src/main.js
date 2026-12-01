@@ -77,6 +77,7 @@ const state = {
   lineage: {
     chainDepth: 'full',
     scope: 'hubs',
+    discipline: 'all',
   },
 };
 
@@ -920,6 +921,14 @@ function attachGlobalListeners(signal) {
     const lineageDepthBtn = e.target.closest('[data-lineage-depth]');
     if (lineageDepthBtn) {
       state.lineage.chainDepth = lineageDepthBtn.dataset.lineageDepth;
+      renderResultsOnly();
+      return;
+    }
+
+    const lineageDiscBtn = e.target.closest('[data-lineage-disc]');
+    if (lineageDiscBtn) {
+      const next = lineageDiscBtn.dataset.lineageDisc;
+      state.lineage.discipline = state.lineage.discipline === next ? 'all' : next;
       renderResultsOnly();
       return;
     }
