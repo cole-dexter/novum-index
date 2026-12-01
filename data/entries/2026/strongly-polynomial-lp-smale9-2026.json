@@ -24,7 +24,7 @@
     "Includes Lean 4 formalizations of strongly polynomial feasibility and optimization on fixed rational RAM programs, certifying primal–dual equality.",
     "Released alongside a companion disproof of the Polynomial Hirsch Conjecture, proving strongly polynomial LP is achievable even though simplex edge-paths can be superpolynomial."
   ],
-  "caveats": "Fresh November 24 unrefereed preprint. Independent optimization theorists must audit the Lean RAM cost model, formal statement alignment, and constant-factor practicality.",
+  "caveats": "Unrefereed Nov 24 preprint; OpenAI’s Lean 4 formalization covers rational linear programming rather than arbitrary real data (as in Smale’s ninth problem). On Nov 28, Gil Kalai highlighted the result positively on his blog while noting full line-by-line community verification is still underway.",
   "contributors": [
     "OpenAI Math Research Team"
   ],
@@ -54,6 +54,11 @@
       "label": "OpenAI Math Lean Formalization — Optimization.lean",
       "url": "https://github.com/openai/math/blob/main/lean/OAI/Optimization/LinearProgramming/Optimization.lean",
       "type": "formal-verification"
+    },
+    {
+      "label": "Gil Kalai — The Polynomial Hirsch Conjecture Is False and Other Big News on Linear Programming (Nov 28, 2026)",
+      "url": "https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/",
+      "type": "explainer"
     }
   ]
 }

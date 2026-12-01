@@ -1,0 +1,62 @@
+{
+  "id": "ubc-parp-inhibitor-histopathology-ai-2026",
+  "title": "Deep Learning Predicts Ovarian Cancer PARP Inhibitor Response Directly from Routine Histopathology Slides",
+  "shortTitle": "AI Predicts PARP Response from H&E Slides",
+  "date": "2026-11-30",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Computational Pathology",
+    "Precision Oncology",
+    "Clinical Biomarkers"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Histopathology Deep Learning Model (UBC / BC Cancer)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature Communications: first deep-learning model to predict patient response to PARP inhibitors in high-grade serous ovarian cancer directly from standard H&E pathology slides, trained on >3,700 patients.",
+  "summary": "Researchers at the University of British Columbia, BC Cancer, the Ovarian Tumor Tissue Analysis (OTTA) Consortium, and the University of Birmingham published the first deep-learning model capable of predicting response to PARP inhibitor therapy in high-grade serous ovarian cancer directly from routine H&E diagnostic pathology slides (Nature Communications, Nov 30, 2026). Trained on whole-slide pathology images and clinical outcomes from more than 3,700 patients, the model extracts subtle spatial and morphological signatures of tumor and microenvironment cells invisible to standard microscopy, and successfully stratified survival outcomes in an independent validation cohort of niraparib-treated patients without requiring costly molecular HRD assays.",
+  "technicalHighlights": [
+    "Trained on routine H&E pathology slides and outcome data from >3,700 ovarian cancer patients across the international OTTA Consortium.",
+    "First deep-learning biomarker demonstrated to predict PARP inhibitor treatment response directly from standard diagnostic histopathology slides.",
+    "Independently validated in a separate cohort of 118 niraparib-treated patients, linking AI-derived morphological risk scores directly to survival outcomes."
+  ],
+  "caveats": "Evaluated retrospectively across existing pathology cohorts; prospective randomized clinical trials and multi-center scanner/staining standardization are required before guiding clinical prescribing decisions.",
+  "contributors": [
+    "Ali Bashashati",
+    "Yvette Drew"
+  ],
+  "institutions": [
+    "University of British Columbia",
+    "BC Cancer",
+    "Ovarian Tumor Tissue Analysis (OTTA) Consortium",
+    "University of Birmingham"
+  ],
+  "scores": {
+    "foundational": 78,
+    "ripple": 86,
+    "verification": 90,
+    "velocity": 84
+  },
+  "scoreRationale": {
+    "foundational": "Establishes that treatment-predictive homologous-recombination-deficiency phenotypes are recoverable directly from routine H&E tissue architecture via deep learning.",
+    "ripple": "Could democratize targeted PARP-inhibitor selection globally using slides already collected in every pathology workflow, reducing reliance on expensive genomic assays.",
+    "verification": "Peer-reviewed in Nature Communications (Nov 30, 2026) with >3,700-patient multi-consortium training and independent niraparib-cohort validation.",
+    "velocity": "Replaces multi-week specialized molecular testing with rapid computational inference on existing diagnostic slides."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Deep learning-based analysis of routine histopathology slides predict response in PARP inhibitors (Nature Communications, Nov 30, 2026)",
+      "url": "https://doi.org/10.1038/s41467-026-79239-5",
+      "type": "paper"
+    },
+    {
+      "label": "UBC Faculty of Medicine — AI predicts ovarian cancer treatment response (Nov 30, 2026)",
+      "url": "https://www.med.ubc.ca/news/ai-predicts-ovarian-cancer-treatment-response/",
+      "type": "announcement"
+    }
+  ]
+}

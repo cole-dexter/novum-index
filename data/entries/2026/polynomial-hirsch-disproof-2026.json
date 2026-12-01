@@ -24,7 +24,7 @@
     "Formalized in Lean 4 (OAI/Geometry/Hirsch/Main.lean) with Comparator challenge statements verifying the bounded simple rational polytope construction.",
     "Paired with OpenAI’s strongly polynomial LP paper, cleanly separating polytope graph diameter from linear-programming tractability."
   ],
-  "caveats": "Released November 24, 2026 without peer review; requires independent geometric and formal-statement verification to confirm the Lean polytope definitions match standard bounded simple polytopes.",
+  "caveats": "Unrefereed Nov 24 preprint; Lean 4 formalizes the refutation for bounded simple rational polytopes. On Nov 28, Gil Kalai called the paper well written on his blog and noted an upcoming expert seminar led by Jesús De Loera, while independent line-by-line refereeing continues.",
   "contributors": [
     "OpenAI Math Research Team"
   ],
@@ -54,6 +54,11 @@
       "label": "OpenAI Math Lean Formalization — Hirsch/Main.lean",
       "url": "https://github.com/openai/math/blob/main/lean/OAI/Geometry/Hirsch/Main.lean",
       "type": "formal-verification"
+    },
+    {
+      "label": "Gil Kalai — The Polynomial Hirsch Conjecture Is False and Other Big News on Linear Programming (Nov 28, 2026)",
+      "url": "https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/",
+      "type": "explainer"
     }
   ]
 }

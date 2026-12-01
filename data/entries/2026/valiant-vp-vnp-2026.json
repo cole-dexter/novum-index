@@ -22,7 +22,7 @@
     "Two rival labs released independent Lean 4 proofs hours apart on November 23, 2026 (with OpenAI's internal proof dated November 6).",
     "Backed by public Lean 4 formalizations currently undergoing independent community axiom, definition, and exposition audits."
   ],
-  "caveats": "Neither proof has yet completed full independent human refereeing or Mathlib/Lean-community sign-off; even if confirmed, VP ≠ VNP does not immediately imply Boolean P ≠ NP.",
+  "caveats": "Neither proof has completed independent human refereeing or Lean-community sign-off: Anthropic’s formal-math/vp-vnp runs Comparator and nanoda in its own CI but notes no human mathematician has checked the proof, while OpenAI’s Lean files cover strict class inclusions with explicit circuit bounds still unformalized. Even if confirmed, VP ≠ VNP does not immediately imply Boolean P ≠ NP.",
   "contributors": [
     "Anthropic Research Team",
     "OpenAI Research Team"
@@ -45,6 +45,11 @@
   },
   "enables": [],
   "sources": [
+    {
+      "label": "Anthropic — formal-math/vp-vnp (Lean 4 Formalization & Paper, GitHub)",
+      "url": "https://github.com/anthropics/formal-math",
+      "type": "formal-verification"
+    },
     {
       "label": "Notebookcheck: Anthropic and OpenAI claim breakthroughs on a 47-year-old fundamental math problem",
       "url": "https://www.notebookcheck.net/Anthropic-and-OpenAI-claim-breakthroughs-on-a-47-year-old-fundamental-math-problem.1459160.0.html",

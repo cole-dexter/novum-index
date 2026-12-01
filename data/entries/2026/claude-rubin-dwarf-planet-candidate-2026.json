@@ -1,0 +1,61 @@
+{
+  "id": "claude-rubin-dwarf-planet-candidate-2026",
+  "title": "Independent Researchers Use Claude Fable 5.2 to Discover ~590 km Dwarf Planet Candidate in Rubin Observatory Data",
+  "shortTitle": "Claude Discovers Rubin Dwarf Planet",
+  "date": "2026-11-11",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Astronomy & Astrophysics",
+    "Planetary Science",
+    "Automated Orbit Linking"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Claude (Fable 5.2)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Independent researchers used Claude Fable 5.2 to fix orbit-linking code and test 50B trajectories, finding a ~590 km dwarf planet candidate (~50th largest Solar System body) in Rubin Observatory and archival data.",
+  "summary": "Independent researchers Joshua Wolk, Will DePue, and Luke Farritor (Macrogrants) used Anthropic's Claude—including Fable 5.2 identifying a subtle bug in their orbital-linking code—to discover a large trans-Neptunian dwarf planet candidate in 2025 Vera C. Rubin Observatory data. After Claude's fix enabled testing 50 billion candidate orbits against public archives, the team recovered the body in 13 archival Dark Energy Camera (DECam) and Canada-France-Hawaii Telescope (CFHT) images spanning 2013–2019, establishing a 12-year orbital arc fitted to within 0.08 arcseconds. Currently roughly twice Pluto's distance on an eccentric 32–79 au, 410-year orbit, the object has an estimated diameter of ~590 km (range 462–707 km); the discovery was verified by Rubin Solar System lead Mario Juric and University of Washington astronomers Joseph Murtagh and Colin Orion Chandler and submitted to the Minor Planet Center.",
+  "technicalHighlights": [
+    "Claude Fable 5.2 diagnosed a bug blocking archival recovery in custom orbit-linking code, enabling a 50-billion-orbit search across public survey archives.",
+    "Linked 2025 Vera C. Rubin Observatory detections in a crowded Milky Way field to 13 archival DECam and CFHT images (2013–2019), fitting all positions within 0.08 arcseconds.",
+    "Estimated at ~590 km diameter (~50th largest known Solar System object, ~27th minor planet) on a 32–79 au eccentric orbit, verified by Rubin Observatory and UW astronomers."
+  ],
+  "caveats": "Submitted to the Minor Planet Center and awaiting formal provisional designation and peer-reviewed catalog publication; true diameter and hydrostatic-equilibrium (dwarf planet) status require follow-up stellar occultation or ALMA observations.",
+  "contributors": [
+    "Joshua Wolk",
+    "Will DePue",
+    "Luke Farritor"
+  ],
+  "institutions": [
+    "Macrogrants",
+    "Independent Researchers"
+  ],
+  "scores": {
+    "foundational": 77,
+    "ripple": 82,
+    "verification": 74,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates genuine astronomical discovery of a major outer Solar System body (~590 km TNO) by non-professional researchers using frontier AI coding and analysis agents.",
+    "ripple": "Illustrates how LLM-assisted pipelines can unlock petabyte-scale Vera C. Rubin Observatory surveys for citizen science and automated archival recovery.",
+    "verification": "Independently verified by Rubin Observatory Solar System lead Mario Juric and UW astronomers with a tight 0.08-arcsecond 12-year orbital fit, pending official MPC designation.",
+    "velocity": "Rapidly solved a week-long archival orbit-linking impasse and scanned 50 billion trajectories against 12 years of telescope archives."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Joshua Wolk — Claude and I Found a Dwarf Planet Candidate (Nov 11, 2026)",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "type": "announcement"
+    },
+    {
+      "label": "MLQ.ai — Amateurs used Claude to find a 590 km dwarf planet candidate in Rubin data (Nov 30, 2026)",
+      "url": "https://mlq.ai/news/amateurs-used-claude-to-find-a-590-km-dwarf-planet-candidate-in-rubin-data/",
+      "type": "explainer"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "axiom-erh-totally-real-lean-2026",
+  "title": "Axiom Math Extends Lean 4 Riemann Hypothesis Proof to Extended Riemann Hypothesis for Totally Real and CM Fields",
+  "shortTitle": "Extended RH for Totally Real Fields (Lean)",
+  "date": "2026-11-29",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Analytic Number Theory",
+    "Algebraic Number Theory",
+    "Formal Verification",
+    "Lean 4"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Axiom Prover + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Extends Alpöge and Claude’s RH proof within nine days to a 1.33M-line Lean 4 proof of the Extended Riemann Hypothesis for totally real and CM fields (conditional on three published theorems).",
+  "summary": "On November 29, 2026, Axiom Math released a 1.33-million-line Lean 4 formalization (AxiomMath/erh-totally-real) and accompanying 73-page preprint proving that the Dedekind zeta function of every totally real number field and every CM field—as well as L-functions of norm-composed Dirichlet characters and uniform-sign narrow ray-class characters—has no zeros in the half-plane Re(s) > 1/2. Building on Levent Alpöge and Claude's Lean 4 proof of RH/GRH together with Axiom's Cureton–Thorner Quasi-Riemann Hypothesis work for Dedekind zeta functions, the formalization isolates all external dependencies in external.lean as three published theorems: Yuan–Zhang's averaged Colmez conjecture (Ann. of Math., 2018), Dasgupta–Kakde's strong Brumer–Stark theorem (Ann. of Math., 2023), and Dasgupta–Kakde–Silliman–Wang's integral Brumer–Stark theorem (2023).",
+  "technicalHighlights": [
+    "Proves zero-freeness in Re(s) > 1/2 for pole-removed Dedekind zeta functions (s - 1)ζ_K(s) and norm-twisted Dirichlet L-functions over all totally real fields, CM fields, and fields with central complex conjugation.",
+    "Spans ~1.33 million lines of Lean 4.36.0 building on Mathlib, DedekindZetaZeroFree, and Alpöge's readable GRH formalization.",
+    "Explicitly isolates all non-Mathlib mathematical assumptions into three cited theorems in external.lean (Yuan–Zhang 2018; Dasgupta–Kakde 2023; Dasgupta–Kakde–Silliman–Wang 2023)."
+  ],
+  "caveats": "Conditional on three published theorems entered as Lean axioms rather than formalized from scratch, covers totally real and CM fields (not all number fields or arbitrary Hecke L-functions), and has not yet been independently rebuilt or statement-audited by the Lean FRO / Mathlib community.",
+  "contributors": [
+    "Ashvin A. Swaminathan",
+    "Axiom Math Research Team"
+  ],
+  "institutions": [
+    "Axiom Math"
+  ],
+  "scores": {
+    "foundational": 91,
+    "ripple": 82,
+    "verification": 64,
+    "velocity": 98
+  },
+  "scoreRationale": {
+    "foundational": "Extends the landmark Riemann Hypothesis proof from the rationals to two central infinite families of number fields (totally real and CM fields) and uniform-sign ray-class L-functions.",
+    "ripple": "Directly impacts algebraic and analytic number theory—including effective Chebotarev density and class-number bounds—and demonstrates rapid compositional reuse of AI-generated Lean proofs.",
+    "verification": "Formalized in Lean 4 with transparent axiom isolation, but conditional on three unformalized published theorems and awaiting independent external kernel replay and statement audit.",
+    "velocity": "Delivered a 1.33M-line Lean 4 extension and 73-page preprint just nine days after Alpöge and Claude's initial RH release."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "AxiomMath/erh-totally-real — Lean 4 Proof of ERH for Totally Real and CM Fields (GitHub, Nov 29, 2026)",
+      "url": "https://github.com/AxiomMath/erh-totally-real",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Axiom Math — The Extended Riemann Hypothesis for Dedekind Zeta Functions of Totally Real Fields (alphaXiv, Nov 29, 2026)",
+      "url": "https://www.alphaxiv.org/abs/2611.extended-riemann-hypothesis-dedekind-zeta",
+      "type": "paper"
+    },
+    {
+      "label": "MLQ.ai — Axiom posts a Lean proof of the extended Riemann hypothesis for some number fields (Nov 29, 2026)",
+      "url": "https://mlq.ai/news/axiom-posts-a-lean-proof-of-the-extended-riemann-hypothesis-for-some-number-fields/",
+      "type": "explainer"
+    }
+  ]
+}

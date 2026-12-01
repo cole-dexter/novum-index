@@ -23,7 +23,7 @@
     "Verified by Lean FRO and Mathlib Initiative on Nov 21, 2026; compressed 99.56% from 17.4M lines to a 76,000-line compact edition (and 300,000-line readable edition) by Nov 25, independently checked across six Lean kernels.",
     "On Nov 26, 2026, independent runs by Michael Rubinstein (Waterloo) and Andrew Sutherland verified all 794 modules of the 76k-line compact edition across all six kernels (default, paranoid, nanoda, lean4lean, con-leche, con-ron) via lake comparator --paranoid, while Sahay, Sawin & Silberman launched a public Polymath project to extract a human-readable proof."
   ],
-  "caveats": "No complete human-readable mathematical exposition exists yet. While the Lean kernel guarantees logical soundness relative to the stated definitions, mathematicians are actively auditing whether the formal definitions match classical conventions and extracting human intuition from the proof.",
+  "caveats": "No complete human-readable mathematical exposition exists yet (a Polymath exposition effort launched Nov 24 on Terence Tao’s blog). On Nov 25–26, Luke Sernau and leanprover-community compressed the original 17.37M-line release to ~478k lines (802 files, 26,019 declarations), independently re-verified by MIT, though Clay Prize eligibility still requires peer-reviewed publication and a two-year wait.",
   "contributors": [
     "Levent Alpöge",
     "Luke Sernau"
@@ -66,6 +66,11 @@
       "label": "Michael Rubinstein (Waterloo) — Independent 6-Kernel Verification of the 17.4M & 76k-Line GRH Lean Proofs",
       "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
       "type": "formal-verification"
+    },
+    {
+      "label": "Pruned or Rewritten? Tracing Declarations Across Three Versions of the Lean RH Proof (arXiv:2611.38669, Nov 28, 2026)",
+      "url": "https://arxiv.org/abs/2611.38669",
+      "type": "paper"
     }
   ]
 }

@@ -23,7 +23,7 @@
     "Combines John’s position, Cauchy’s planar perimeter formula, shadow-boundary curve variation, and Helly’s theorem in ℝ³.",
     "Completely verified in 13,663 lines of Lean 4 with Mathlib using only standard axioms, checked against an 18-line specification."
   ],
-  "caveats": "Unrefereed v1 arXiv preprint; author-reported Lean/Comparator audits await independent community replay, and higher dimensions (d ≥ 4) remain open.",
+  "caveats": "Unrefereed arXiv preprint (updated to v3 on Nov 27, 2026 with a shorter presentation and ancillary Lean 4 files); author-reported Lean/Comparator audits await independent external community replay, and higher dimensions (d ≥ 4) remain open.",
   "contributors": [
     "Dror Aiger",
     "Sariel Har-Peled",

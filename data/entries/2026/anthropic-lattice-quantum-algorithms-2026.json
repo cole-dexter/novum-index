@@ -1,0 +1,69 @@
+{
+  "id": "anthropic-lattice-quantum-algorithms-2026",
+  "title": "Anthropic’s Claude Discovers Quasi-Polynomial Quantum Algorithms for Structured Lattices and Formalizes Four PQC Papers in Lean 4",
+  "shortTitle": "Claude Quantum Lattice Algorithms (Lean 4)",
+  "date": "2026-11-30",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Post-Quantum Cryptography",
+    "Quantum Algorithms",
+    "Lattice-Based Cryptography",
+    "Formal Verification"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Unreleased Claude Research Model + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "First AI-discovered asymptotic quantum speedup against structured module lattices (Module-LWE, Ring-LWE, NTRU) underpinning NIST PQC—paired with 322 Lean 4 statements and three papers strengthening unstructured-lattice foundations.",
+  "summary": "Following responsible disclosure to the Cryptography Incident Review Group (CIRG) on November 16, Anthropic published four papers and an AI-authored Lean 4 formalization in anthropics/formal-math/lattices on November 30, 2026, discovered by an unreleased research Claude model. The 283-page lead paper constructs galactic quasi-polynomial-time quantum algorithms running in n^(poly(k)·log n) steps for module lattices of rank k over power-of-two cyclotomic rings of degree n, solving approximate SVP/SIVP/CVP, random search Module-LWE for suitable polynomial moduli, and NTRU key-submodule recovery. Three companion papers (258 pages combined) strengthen the theoretical foundations of unstructured lattice cryptography via tighter worst-case-to-average-case reductions and a converse of the dual attack. Both Anthropic, CIRG (including Dan Boneh, Matthew Green, and Chris Peikert), and Cloudflare emphasized that deployed NIST standards ML-KEM and ML-DSA remain completely safe, as the concrete attack requires far more than 2^1000 quantum operations on ML-KEM-512 and ML-DSA-44.",
+  "technicalHighlights": [
+    "Lead 283-page paper yields quasi-polynomial quantum algorithms in ring degree n (running in 2^(c·rank^8·(log n)^2) quantum word-RAM steps) for structured integral and module lattices, including search Module-LWE and NTRU.",
+    "Accompanied by an AI-written Lean 4 formalization covering 132 main theorems and 190 intermediate statements over a ~1,000-line quantum word-RAM formalization with no unproven axioms.",
+    "Three companion papers prove new worst-case-to-average-case reductions, a converse of the dual attack, and encryption from GapSVP with smaller approximation factors, bolstering unstructured-lattice PQC."
+  ],
+  "caveats": "Strictly asymptotic ('ultra-galactic'): concrete cost exceeds 2^1000 quantum operations even for ML-KEM-512 and ML-DSA-44, and ML-KEM/ML-DSA scale security via rank k (where the algorithm is worse than exponential) at fixed n = 256. The Lean 4 project is verified in Anthropic's manual CI only and has not yet undergone independent Palomar/community rebuild or peer review.",
+  "contributors": [
+    "Anthropic Research Team"
+  ],
+  "institutions": [
+    "Anthropic"
+  ],
+  "scores": {
+    "foundational": 90,
+    "ripple": 89,
+    "verification": 68,
+    "velocity": 96
+  },
+  "scoreRationale": {
+    "foundational": "Achieves an unexpected asymptotic quantum speedup on structured module-lattice problems studied for decades while simultaneously advancing worst-case-to-average-case lattice reductions.",
+    "ripple": "Directly informs global post-quantum cryptography standardization, crypto-agility roadmaps, and NIST's diversification beyond structured lattices, even though deployed ML-KEM/ML-DSA remain safe.",
+    "verification": "Includes a self-contained Lean 4 formalization of 132 main theorems and an initial expert assessment by CIRG and Cloudflare, but awaits full independent Lean rebuild and peer review.",
+    "velocity": "An autonomous research Claude model discovered four full-length cryptanalysis/reduction papers totaling 541 pages and formalized their main theorems in Lean 4."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Anthropic — formal-math/lattices (Four Papers & Lean 4 Formalization, GitHub, Nov 30, 2026)",
+      "url": "https://github.com/anthropics/formal-math",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Anthropic — Galactic Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices (alphaXiv)",
+      "url": "https://www.alphaxiv.org/abs/2611.quantum-algorithms-module-lattices",
+      "type": "paper"
+    },
+    {
+      "label": "Cryptography Incident Review Group (CIRG) — Initial Assessment of Anthropic's Findings on Lattice Cryptography (Nov 30, 2026)",
+      "url": "https://cirg.org/statements/1/",
+      "type": "explainer"
+    },
+    {
+      "label": "Cloudflare — Post-quantum cryptography is still safe (Dec 1, 2026)",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "type": "explainer"
+    }
+  ]
+}

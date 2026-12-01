@@ -1,0 +1,67 @@
+{
+  "id": "prodit-multistate-protein-diffusion-2026",
+  "title": "ProDiT Unifies Sequence and 3D Coordinate Diffusion Across 128M Proteins for Multi-State Functional Design",
+  "shortTitle": "ProDiT Multi-State Protein Diffusion",
+  "date": "2026-11-27",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "De Novo Protein Design",
+    "Multimodal Diffusion",
+    "Enzyme Engineering"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "ProDiT (Protein Diffusion Transformer, 576M)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature Machine Intelligence: jointly diffuses 3D coordinates and sequences across 128M proteins to design novel folds across 463 Gene Ontology functions and dynamic multi-state switches.",
+  "summary": "Bowen Jing, Anna Sappington, Bonnie Berger, and collaborators at MIT and UT Austin published ProDiT (Protein Diffusion Transformer) in Nature Machine Intelligence (Nov 27, 2026), unifying continuous 3D Cartesian coordinate diffusion and discrete sequence diffusion in a single scalable transformer trained on 128 million annotated protein structures and sequences. Unlike two-stage backbone-then-sequence pipelines or discrete-tokenizer models, ProDiT jointly co-generates sequence and atomic geometry conditioned on molecular function, producing low-homology novel proteins computationally predicted to preserve catalytic and cofactor-binding sites (such as NAD(P)+ and CoA pockets) across 463 Gene Ontology terms. A probabilistic graphical-model sampling protocol further enables dynamic multi-state design, scaffolding carbonic anhydrase and lysozyme catalytic sites into proteins predicted to undergo calcium-triggered allosteric switching.",
+  "technicalHighlights": [
+    "Jointly diffuses continuous 3D coordinates and discrete amino-acid tokens in native state spaces across 128 million sequence-structure-annotation triplets without geometric VQ-VAE discretization.",
+    "Generates diverse, low-sequence-homology proteins conditioned across 463 molecular-function Gene Ontology terms while preserving predicted catalytic and cofactor-binding geometries.",
+    "Introduces a probabilistic graphical-model sampling protocol for multi-state protein design, scaffolding carbonic anhydrase and lysozyme active sites into predicted allosteric switches."
+  ],
+  "caveats": "All functional and multi-state evaluations in the Nature Machine Intelligence paper and open-source repository are in silico computational predictions; wet-lab expression, structural characterization, and catalytic switching assays remain to be completed.",
+  "contributors": [
+    "Bowen Jing",
+    "Anna Sappington",
+    "Mihir Bafna",
+    "Ravi Shah",
+    "Adrina Tang",
+    "Rohith Krishna",
+    "Adam Klivans",
+    "Daniel J. Diaz",
+    "Bonnie Berger"
+  ],
+  "institutions": [
+    "Massachusetts Institute of Technology",
+    "University of Texas at Austin"
+  ],
+  "scores": {
+    "foundational": 83,
+    "ripple": 85,
+    "verification": 86,
+    "velocity": 88
+  },
+  "scoreRationale": {
+    "foundational": "Unifies continuous structural diffusion and discrete sequence diffusion at 128M-protein scale and introduces a principled probabilistic protocol for multi-state conformational design.",
+    "ripple": "Open-weights 321M and 576M models broaden access to function-conditioned and allosteric protein engineering across synthetic biology and enzyme design.",
+    "verification": "Peer-reviewed in Nature Machine Intelligence (Nov 27, 2026) with public weights and reproducible evaluation code, tempered slightly because wet-lab experimental validation is not yet reported.",
+    "velocity": "Replaces multi-stage motif-scaffolding and inverse-folding workflows with direct text/GO-conditioned joint sequence-structure generation."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Jing, Sappington, Berger et al. — Generating proteins with computationally predicted functions and multiple states via multimodal diffusion (Nature Machine Intelligence, Nov 27, 2026)",
+      "url": "https://doi.org/10.1038/s42256-026-01329-2",
+      "type": "paper"
+    },
+    {
+      "label": "bjing2016/ProDiT — Official Model Weights and Code (GitHub)",
+      "url": "https://github.com/bjing2016/ProDiT",
+      "type": "code"
+    }
+  ]
+}

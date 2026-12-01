@@ -1,0 +1,66 @@
+{
+  "id": "mofgen-agentic-ai-mof-synthesis-2026",
+  "title": "MOFGen Agentic AI Designs and Guides Experimental Synthesis of Novel Metal–Organic Frameworks",
+  "shortTitle": "MOFGen Agentic AI MOF Discovery",
+  "date": "2026-11-20",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Reticular Chemistry",
+    "Metal-Organic Frameworks",
+    "Agentic AI",
+    "Materials Discovery"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "MOFGen (LinkerGen LLM + CrystalGen Diffusion + DFT/Synthesis Agents)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature Computational Science: chains seven AI and DFT agents to design atomic-precision MOFs up to 256 atoms/cell and synthesize novel ‘AI-dreamt’ crystals confirmed by X-ray diffraction.",
+  "summary": "Théo Jaffrelot Inizan, Kristin Persson, Omar Yaghi, and collaborators at UC Berkeley and Lawrence Berkeley National Laboratory published MOFGen in Nature Computational Science (Nov 20, 2026), an end-to-end multi-agent AI system for discovering synthesizable metal–organic frameworks (MOFs). Orchestrated by MOFMaster, the system links an in-context LLM (LinkerGen) proposing novel organic linkers, an atomic-precision denoising diffusion model (CrystalGen) handling up to 256 atoms per unit cell, porosity/geometry filtering (QForge), synthesizability scoring (SynthABLE), PBE-D4 to r²SCAN-D4 DFT refinement (QHarden), and an LLM-assisted high-throughput synthesis planner (SynthGen). From hundreds of thousands of generated candidates, chemists synthesized and confirmed four 'AI-dreamt' zinc MOFs (AI-MOF-1 through AI-MOF-4, plus aluminum and mixed-linker extensions) by single-crystal and powder X-ray diffraction—including AI-MOF-4, whose single-crystal structure revealed an unprecedented solvent-bound zinc coordination mode.",
+  "technicalHighlights": [
+    "Seven-agent architecture (MOFMaster, LinkerGen, CrystalGen, QForge, SynthABLE, QHarden, SynthGen) bridges generative crystal design and benchtop synthesis.",
+    "CrystalGen generates periodic MOF crystal structures directly in atomic coordinates up to 256 atoms per unit cell, overcoming the tens-of-atoms limit of prior inorganic crystal diffusion models.",
+    "Experimentally validated via single-crystal and powder XRD of novel synthesized 'AI-dreamt' MOFs, including de novo linkers never previously used in MOF synthesis and an unprecedented zinc coordination geometry in AI-MOF-4."
+  ],
+  "caveats": "CrystalGen is capped at 256 atoms per unit cell and exhibits a bias toward smaller bulk moduli; human chemists still executed wet-lab synthesis and modified one hard-to-make proposed linker (AI-MOF-2) to a purchasable analogue.",
+  "contributors": [
+    "Théo Jaffrelot Inizan",
+    "Sherry Yang",
+    "Aaron Kaplan",
+    "Christian Borgs",
+    "Jennifer T. Chayes",
+    "Kristin A. Persson",
+    "Omar M. Yaghi"
+  ],
+  "institutions": [
+    "University of California, Berkeley",
+    "Lawrence Berkeley National Laboratory"
+  ],
+  "scores": {
+    "foundational": 85,
+    "ripple": 88,
+    "verification": 92,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Overcomes the two core bottlenecks in generative reticular chemistry—large-unit-cell atomic crystal generation and synthetic-feasibility filtering—within a unified multi-agent pipeline.",
+    "ripple": "Directly accelerates MOF discovery for carbon capture, atmospheric water harvesting, and gas separation, demonstrating a blueprint for agentic materials discovery.",
+    "verification": "Peer-reviewed in Nature Computational Science (Nov 20, 2026) with physical laboratory synthesis and single-crystal/powder X-ray diffraction confirmation of novel AI-designed crystals.",
+    "velocity": "Moved from natural-language/property prompts across hundreds of thousands of generated structures to physically synthesized and XRD-characterized crystals within weeks."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Inizan, Persson, Yaghi et al. — System of agentic AI for the discovery of metal–organic frameworks (Nature Computational Science, Nov 20, 2026)",
+      "url": "https://doi.org/10.1038/s43588-026-01058-x",
+      "type": "paper"
+    },
+    {
+      "label": "Inizan et al. — System of Agentic AI for the Discovery of Metal-Organic Frameworks (arXiv:2504.14110)",
+      "url": "https://arxiv.org/abs/2504.14110",
+      "type": "paper"
+    }
+  ]
+}

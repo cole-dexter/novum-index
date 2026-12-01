@@ -1,0 +1,66 @@
+{
+  "id": "copenhagen-facial-mortality-triage-ai-2026",
+  "title": "Deep Neural Networks Predict Emergency-Department Mortality Risk from Facial Photographs Beyond Triage Scores",
+  "shortTitle": "Facial-Photo AI Mortality Risk (Nat. Comm.)",
+  "date": "2026-11-19",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Clinical AI",
+    "Emergency Medicine",
+    "Digital Biomarkers"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Deep Neural Network Cox Mortality Model (University of Copenhagen)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature Communications: trained on 27,660 hospital facial photos, a deep-learning model outperformed Early Warning Scores by 34% for short-term mortality and flagged a 13.4× elevated-risk subgroup among low-risk patients.",
+  "summary": "Researchers at the University of Copenhagen, Herlev-Gentofte Hospital, and Rigshospitalet published a Nature Communications study (Nov 19, 2026) showing that deep neural networks trained with a Cox proportional hazards objective on 27,660 smartphone facial photographs from Danish emergency-department patients strongly predict short- and long-term mortality. Achieving AUCs of 0.80 for 3-day mortality and 0.77 for 30-day mortality, face-derived risk scores outperformed clinical triage levels, Early Warning Scores (improving early-death risk classification by 34%), vital signs, blood chemistry, and facial-age estimators. Among patients classified as low risk by Early Warning Scores, the highest facial-risk quartile exhibited an odds ratio of 13.39 for mortality, while combining high triage acuity with top facial-risk scores identified a 60.43× 30-day mortality odds ratio.",
+  "technicalHighlights": [
+    "Trained on 27,660 smartphone facial photographs linked to Danish national health registries (14,127 deaths during follow-up) and externally validated on historical Wikipedia portraits.",
+    "Achieved AUCs of 0.80 (3-day) and 0.77 (30-day) mortality, improving early-death classification by 34% over hospital Early Warning Scores.",
+    "Identified a subgroup of clinically low-EWS patients with a 13.39× mortality odds ratio, quantifying clinical 'gestalt' signals concentrated around the eyes, nose, mouth, and complexion."
+  ],
+  "caveats": "Retrospective study in an older Danish hospital cohort (median age 73); photographs averaged 5.98 days after admission with only 9.8% captured on day 1, so prospective arrival-time clinical validation and fairness/privacy safeguards are required before any triage deployment.",
+  "contributors": [
+    "Indra Heckenbach",
+    "Kasper Karmark Iversen",
+    "Michael Ben Ezra",
+    "Mikkel Porsborg Andersen",
+    "Henning Bundgaard",
+    "Morten Scheibye-Knudsen",
+    "Rasmus Bo Hasselbalch"
+  ],
+  "institutions": [
+    "University of Copenhagen",
+    "Copenhagen University Hospital – Herlev-Gentofte",
+    "Rigshospitalet"
+  ],
+  "scores": {
+    "foundational": 79,
+    "ripple": 84,
+    "verification": 89,
+    "velocity": 83
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates at 27,660-patient scale that unstructured facial imagery encodes acute physiological mortality signals orthogonal to vital signs and blood chemistry.",
+    "ripple": "Opens a non-invasive digital-biomarker avenue for acute-care monitoring and clinical risk stratification if validated prospectively at admission.",
+    "verification": "Peer-reviewed in Nature Communications (Nov 19, 2026) with registry-linked outcomes and external validation, moderated by retrospective photo-timing caveats.",
+    "velocity": "Extracts an actionable prognostic signal from a single smartphone photograph in seconds rather than awaiting lab panels."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Heckenbach, Scheibye-Knudsen et al. — Facial photographs reveal mortality risk beyond triage and clinical risk scores (Nature Communications, Nov 19, 2026)",
+      "url": "https://doi.org/10.1038/s41467-026-79581-8",
+      "type": "paper"
+    },
+    {
+      "label": "Heckenbach et al. — Facial photographs reveal mortality risk beyond triage (medRxiv)",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.02.12.26346148v2",
+      "type": "paper"
+    }
+  ]
+}

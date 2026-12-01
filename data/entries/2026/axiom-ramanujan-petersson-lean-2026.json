@@ -1,0 +1,61 @@
+{
+  "id": "axiom-ramanujan-petersson-lean-2026",
+  "title": "Axiom Prover Formalizes Deligne’s Ramanujan–Petersson Theorem for All Weights and Levels in Lean 4",
+  "shortTitle": "Ramanujan–Petersson Theorem (Axiom Lean 4)",
+  "date": "2026-11-29",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Number Theory",
+    "Arithmetic Geometry",
+    "Modular Forms",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Axiom Prover + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "First complete Lean 4 formalization of Deligne’s 1974 Ramanujan–Petersson bound for all holomorphic cusp forms of weight k ≥ 2, arbitrary level and nebentypus, via a fresh trace-comparison route.",
+  "summary": "Axiom Math released AxiomMath/RamanujanPetersson alongside a technical report on November 29–30, 2026, using Axiom Prover to formalize Pierre Deligne's 1974 proof of the Ramanujan–Petersson conjecture in Lean 4. Building on Axiom's formalizations of the Stacks Project, the Weil conjectures, Mathlib, and the TauCeti elliptic-curve library, the formalization proves |a_p| ≤ 2 p^((k-1)/2) for every normalized Hecke eigenform of integer weight k ≥ 2, arbitrary level N ≥ 1, and any nebentypus character χ mod N at primes p ∤ N. Rather than replicating every step of Deligne's original compactification, Axiom Prover assembled a streamlined route comparing modular-form traces against point counts across families of elliptic curves via Ihara's comparisons and Weil II refinements.",
+  "technicalHighlights": [
+    "Formalizes the sharp Ramanujan–Petersson bound |a_p| ≤ 2 p^((k-1)/2) for all integer weights k ≥ 2, arbitrary level Γ_1(N), and any nebentypus character χ mod N.",
+    "Connects Axiom's Stacks Project and Weil conjectures formalizations to modular forms via an explicit arithmetic–geometric trace comparison.",
+    "Ships with a Mathlib-only formal challenge file (Challenge/Basic.lean) and Lean comparator configuration (Comparator/comparator.json) for automated statement-to-proof verification."
+  ],
+  "caveats": "Formalizes an already-proven landmark theorem (Deligne 1974) rather than the still-open generalized Ramanujan conjecture for higher-rank automorphic forms, and awaits independent external Lean comparator rebuild and mathematical statement audit.",
+  "contributors": [
+    "Jesse Thorner",
+    "Ashvin A. Swaminathan",
+    "Axiom Math Research Team"
+  ],
+  "institutions": [
+    "Axiom Math"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 81,
+    "verification": 69,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Formalizes one of the crown jewels of 20th-century arithmetic geometry (Deligne's 1974 theorem linking Weil conjectures to modular forms) with a clean trace-comparison architecture.",
+    "ripple": "Provides reusable machine-checked infrastructure connecting modular forms, étale cohomology, and Weil bounds in Lean 4, underpinning future Langlands-program and Ramanujan-graph formalizations.",
+    "verification": "Includes a self-contained Lean 4 formalization with a Mathlib-only Challenge file and Comparator config, pending independent third-party rebuild and statement verification.",
+    "velocity": "Compresses a notoriously dense cross-disciplinary proof spanning algebraic geometry and modular forms into a unified AI-assisted formalization within weeks of Axiom's Weil release."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "AxiomMath/RamanujanPetersson — Lean 4 Formalization & Technical Report (GitHub, Nov 29, 2026)",
+      "url": "https://github.com/AxiomMath/RamanujanPetersson",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Axiom Math — Ramanujan's tau function: From a remarkable sequence to a formal proof (Nov 30, 2026)",
+      "url": "https://axiommath.ai/research/ramanujan-tau-function/",
+      "type": "announcement"
+    }
+  ]
+}
