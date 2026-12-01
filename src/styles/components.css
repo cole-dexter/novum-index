@@ -1477,38 +1477,163 @@
 }
 
 /* Lineage Graph */
+.viz-card--lineage {
+  width: min(1680px, calc(100vw - 2rem));
+  margin-left: 50%;
+  transform: translateX(-50%);
+}
+
+body.lineage-fullscreen-open {
+  overflow: hidden;
+}
+
+.viz-card--lineage-fullscreen {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  width: 100vw;
+  max-width: none;
+  height: 100vh;
+  margin: 0;
+  transform: none;
+  border-radius: 0;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  padding: 0.9rem 1.25rem 0.75rem;
+  background: var(--bg-surface);
+  box-shadow: none;
+}
+
+.viz-card--lineage-fullscreen .viz-card__header {
+  margin-bottom: 0.55rem;
+  flex-shrink: 0;
+}
+
+.viz-card--lineage-fullscreen .viz-card__desc {
+  display: none;
+}
+
+.viz-card--lineage-fullscreen .viz-legend {
+  margin-bottom: 0.55rem;
+  flex-shrink: 0;
+}
+
+.viz-card--lineage-fullscreen .viz-stage--lineage {
+  flex: 1 1 auto;
+  height: auto;
+  min-height: 0;
+}
+
+.viz-card--lineage-fullscreen .viz-hint-bar {
+  margin-top: 0.5rem;
+  flex-shrink: 0;
+}
+
+.viz-toolbar--lineage {
+  gap: 0.45rem;
+}
+
+.lineage-jump-wrap {
+  position: relative;
+}
+
+.lineage-jump-input {
+  height: 30px;
+  width: 158px;
+  padding: 0 0.65rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  transition: border-color var(--transition-fast), width var(--transition-fast);
+}
+
+.lineage-jump-input:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+  width: 210px;
+}
+
+.lineage-jump-input::placeholder {
+  color: var(--ink-muted);
+}
+
+.lineage-expand-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0 0.65rem;
+  height: 30px;
+  font-size: 0.76rem;
+  font-weight: 500;
+}
+
+.lineage-expand-btn[aria-pressed='true'] {
+  background: var(--accent-primary);
+  color: var(--bg-surface);
+  border-color: var(--accent-primary);
+}
+
+.lineage-legend-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 0.18rem 0.55rem;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  transition: background var(--transition-fast), border-color var(--transition-fast);
+}
+
+.lineage-legend-btn:hover {
+  background: var(--bg-surface-hover);
+  border-color: var(--border-subtle);
+}
+
+.lineage-legend-btn[aria-pressed='true'] {
+  background: var(--bg-surface-hover);
+  border-color: var(--accent-primary);
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
 .viz-stage--lineage {
-  max-height: 660px;
-  overflow: auto;
+  position: relative;
+  height: clamp(640px, 78vh, 960px);
+  overflow: hidden;
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
   background: var(--bg-canvas);
+  user-select: none;
+  touch-action: none;
 }
 
 .viz-svg--lineage {
   display: block;
   width: 100%;
-  min-width: 960px;
-  height: auto;
+  height: 100%;
 }
 
 .lineage-edge {
   fill: none;
-  stroke: var(--border-strong);
-  stroke-width: 1.5;
-  opacity: 0.65;
+  stroke: var(--edge-color, var(--border-strong));
+  stroke-width: 1.35;
+  opacity: 0.28;
   transition: stroke var(--transition-fast), opacity var(--transition-fast),
     stroke-width var(--transition-fast);
 }
 
 .lineage-edge--active {
   stroke: var(--accent-primary);
-  stroke-width: 2.4;
+  stroke-width: 2.5;
   opacity: 1;
 }
 
 .lineage-edge--dim {
-  opacity: 0.14;
+  opacity: 0.06;
 }
 
 .lineage-node {
@@ -1517,20 +1642,95 @@
 }
 
 .lineage-node--dim {
-  opacity: 0.24;
+  opacity: 0.18;
 }
 
 .lineage-node__box {
   fill: var(--bg-surface);
   stroke: var(--border-strong);
   stroke-width: 1.2;
-  transition: stroke var(--transition-fast), fill var(--transition-fast);
+  transition: stroke var(--transition-fast), fill var(--transition-fast),
+    filter var(--transition-fast);
 }
 
 .lineage-node:hover .lineage-node__box,
 .lineage-node--active .lineage-node__box {
   fill: var(--bg-surface-hover);
-  stroke-width: 2;
+  stroke: var(--accent-primary);
+  stroke-width: 2.2;
+}
+
+.lineage-inspector {
+  position: absolute;
+  left: 50%;
+  bottom: 0.85rem;
+  transform: translateX(-50%);
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+  max-width: calc(100% - 1.7rem);
+  padding: 0.55rem 0.85rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background: color-mix(in srgb, var(--bg-surface) 94%, transparent);
+  backdrop-filter: blur(8px);
+  box-shadow: var(--shadow-md);
+}
+
+.lineage-inspector[hidden] {
+  display: none;
+}
+
+.lineage-inspector__info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+.lineage-inspector__title {
+  font-size: 0.84rem;
+  color: var(--ink-primary);
+  white-space: nowrap;
+}
+
+.lineage-inspector__meta {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.lineage-inspector__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .viz-card--lineage {
+    width: 100%;
+    margin-left: 0;
+    transform: none;
+  }
+
+  .viz-stage--lineage {
+    height: clamp(500px, 70vh, 720px);
+  }
+
+  .lineage-jump-input {
+    width: 130px;
+  }
+
+  .lineage-inspector {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
 }
 
 /* ---------- Breakthrough Dossier Drawer / Modal ---------- */
