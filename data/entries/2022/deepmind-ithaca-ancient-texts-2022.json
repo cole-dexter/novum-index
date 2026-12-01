@@ -1,0 +1,72 @@
+{
+  "id": "deepmind-ithaca-ancient-texts-2022",
+  "title": "DeepMind’s Ithaca Restores, Dates, and Attributes Damaged Ancient Greek Inscriptions (Nature)",
+  "shortTitle": "DeepMind Ithaca Ancient Texts (Nature)",
+  "date": "2022-03-09",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Computational Epigraphy",
+    "Historical Linguistics",
+    "Human-AI Collaboration"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Ithaca (Transformer Epigraphy Model, DeepMind)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Published in Nature: first deep neural network to jointly restore missing text, pinpoint geographic origin (71% accuracy), and date ancient Greek inscriptions within 30 years—lifting historians' restoration accuracy from 25% to 72%.",
+  "summary": "Yannis Assael, Thea Sommerschield, Jonathan Prag, Nando de Freitas, and collaborators at DeepMind, Ca' Foscari University of Venice, Oxford, and AUEB published Ithaca in Nature (Mar 9, 2022). Trained on 78,608 ancient Greek inscriptions, Ithaca jointly performs missing-character restoration, geographical attribution across 84 ancient regions, and chronological dating. While Ithaca alone achieved 62% restoration accuracy, historians collaborating with Ithaca jumped from 25% to 72% accuracy, and Ithaca redated key Classical Athenian decrees by ~25 years (matching recent archaeological re-evaluations), pioneering human–AI collaboration in the historical sciences and directly inspiring DeepMind's Aeneas (2025).",
+  "technicalHighlights": [
+    "Boosted expert epigraphists' textual restoration accuracy on damaged ancient Greek inscriptions from 25% to 72% in controlled human–AI evaluations.",
+    "Attributed inscriptions to their original ancient region with 71% accuracy and dated them to within 30 years of ground-truth ranges.",
+    "Provided saliency-map interpretability and redated landmark Classical Athenian decrees, establishing the foundation for DeepMind's Aeneas (2025)."
+  ],
+  "caveats": "Limited to ancient Greek epigraphic corpora and short-to-medium lacunae; outputs require expert philological and archaeological adjudication.",
+  "contributors": [
+    "Yannis Assael",
+    "Thea Sommerschield",
+    "Brendan Shillingford",
+    "Jonathan Prag",
+    "Nando de Freitas"
+  ],
+  "institutions": [
+    "Google DeepMind",
+    "Ca’ Foscari University of Venice",
+    "University of Oxford",
+    "Athens University of Economics and Business"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 86,
+    "verification": 95,
+    "velocity": 87
+  },
+  "scoreRationale": {
+    "foundational": "Established multi-task deep learning for textual restoration, geographic provenance, and chronological dating of fragmentary historical artifacts.",
+    "ripple": "Transformed digital humanities and computational archaeology, directly enabling Aeneas (2025) and inspiring AI pipelines for dead languages and scrolls.",
+    "verification": "Peer-reviewed in Nature (Mar 9, 2022) with controlled human-historian synergy trials and open-source code/inference release.",
+    "velocity": "Compressed weeks of cross-corpus epigraphic lookup into interactive seconds-long restoration and attribution hypotheses."
+  },
+  "enables": [
+    "deepmind-aeneas-ancient-texts-2025"
+  ],
+  "sources": [
+    {
+      "label": "Assael, Sommerschield et al. — Restoring and attributing ancient texts using deep neural networks (Nature, Mar 9, 2022)",
+      "url": "https://doi.org/10.1038/s41586-022-04448-z",
+      "type": "paper"
+    },
+    {
+      "label": "PubMed — PMID 35264762 (Nature, 2022)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35264762/",
+      "type": "paper"
+    },
+    {
+      "label": "google-deepmind/ithaca — Official Code & Pretrained Model (GitHub)",
+      "url": "https://github.com/google-deepmind/ithaca",
+      "type": "code"
+    }
+  ]
+}

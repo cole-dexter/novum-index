@@ -1,0 +1,63 @@
+{
+  "id": "deep-blue-kasparov-1997",
+  "title": "IBM Deep Blue Defeats World Chess Champion Garry Kasparov in a Classical Tournament Match",
+  "shortTitle": "IBM Deep Blue Defeats Kasparov (1997)",
+  "date": "1997-05-11",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Heuristic Search",
+    "Game-Tree AI",
+    "Special-Purpose AI Hardware"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Symbolic / Classical",
+  "aiSystem": "IBM Deep Blue (480-Chip Parallel Alpha-Beta Search)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 47,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "First computer system to defeat a reigning World Chess Champion in a classical six-game tournament match (3.5–2.5 vs. Garry Kasparov), resolving Claude Shannon's 1950 chess-AI grand challenge.",
+  "summary": "On May 11, 1997, IBM Research's Deep Blue—designed by Murray Campbell, A. Joseph Hoane Jr., and Feng-hsiung Hsu—defeated reigning World Chess Champion Garry Kasparov 3.5–2.5 in a regulation six-game match in New York. Combining a 30-node IBM RS/6000 SP supercomputer with 480 custom VLSI chess search chips capable of evaluating ~200 million positions per second, Deep Blue paired massively parallel alpha-beta search, selective singular/threat extensions, and a grandmaster-tuned evaluation function to conquer what had stood for nearly half a century as artificial intelligence's quintessential benchmark of machine intelligence.",
+  "technicalHighlights": [
+    "Combined 480 custom VLSI chess processors across a 30-node RS/6000 SP system to evaluate ~200 million board positions per second.",
+    "Introduced 'dual credit with delayed extensions' selective search alongside an 8,000-feature evaluation function and endgame tablebases.",
+    "Defeated reigning World Chess Champion Garry Kasparov 3.5–2.5 under classical tournament time controls, closing a 47-year grand challenge posed by Shannon (1950)."
+  ],
+  "caveats": "Relied on domain-specific VLSI hardware, handcrafted chess evaluation heuristics, and human grandmaster opening tuning between games rather than general-purpose self-learning.",
+  "contributors": [
+    "Murray Campbell",
+    "A. Joseph Hoane Jr.",
+    "Feng-hsiung Hsu"
+  ],
+  "institutions": [
+    "IBM T.J. Watson Research Center"
+  ],
+  "scores": {
+    "foundational": 92,
+    "ripple": 95,
+    "verification": 99,
+    "velocity": 82
+  },
+  "scoreRationale": {
+    "foundational": "Resolved artificial intelligence's iconic 1950 chess grand challenge through breakthroughs in parallel heuristic search and selective tree extensions.",
+    "ripple": "Demonstrated the power of domain-specialized AI accelerators and search scaling, catalyzing decades of hardware-software co-design and game-AI research.",
+    "verification": "Publicly verified in an official six-game match against the reigning World Chess Champion and documented in peer-reviewed Artificial Intelligence (2002).",
+    "velocity": "Culminated a decade-long progression from ChipTest and Deep Thought to superhuman chess play."
+  },
+  "enables": [
+    "chinook-checkers-solved-2007",
+    "alphago-go-mastery-2016"
+  ],
+  "sources": [
+    {
+      "label": "Campbell, Hoane, Hsu — Deep Blue (Artificial Intelligence, 2002)",
+      "url": "https://doi.org/10.1016/S0004-3702(01)00129-1",
+      "type": "paper"
+    },
+    {
+      "label": "IBM Research — Deep Blue Publication Record",
+      "url": "https://research.ibm.com/publications/deep-blue",
+      "type": "announcement"
+    }
+  ]
+}

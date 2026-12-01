@@ -1,0 +1,66 @@
+{
+  "id": "screentrustmri-lancet-breast-ai-2026",
+  "title": "ScreenTrustMRI Randomized Trial Cuts Delayed Breast Cancer Detection Fivefold Using AI-Targeted MRI",
+  "shortTitle": "ScreenTrustMRI Breast AI RCT (Lancet)",
+  "date": "2026-11-30",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Clinical AI",
+    "Oncology Screening",
+    "Medical Imaging"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "AISmartDensity (Karolinska / KTH)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in The Lancet: in a 59,810-woman Swedish screening cohort, AI flagged 7.6% of negative mammograms as high risk; offering supplemental MRI in a randomized trial cut delayed cancer detection >5× from 26 to 5 per 1,000 women.",
+  "summary": "Researchers at Karolinska Institutet, Karolinska University Hospital, and KTH Royal Institute of Technology published results of the ScreenTrustMRI randomized controlled trial in The Lancet (Nov 30, 2026). Evaluating 59,810 women with negative routine screening mammograms, the AISmartDensity deep-learning model identified 4,555 women (7.6%) at elevated risk of harboring undetected breast cancer. Among 1,315 high-risk women randomized to supplemental MRI versus standard mammography alone and followed for 27 months, delayed cancer detection (interval cancers, invasive tumors >15 mm, or lymph-node metastases) dropped more than fivefold from 26 to 5 per 1,000 women—approaching the ~3 per 1,000 rate observed in AI-classified low-risk women.",
+  "technicalHighlights": [
+    "Analyzed 59,810 negative screening mammograms in Sweden’s population screening program, selecting the top 7.6% (4,555 women) for targeted supplemental MRI.",
+    "In the 1,315-participant randomized controlled trial over 27 months, AI-targeted supplemental MRI reduced delayed breast cancer detection from 26 to 5 per 1,000 women.",
+    "Demonstrates resource-efficient precision screening by concentrating high-sensitivity MRI on a small AI-selected high-risk fraction rather than universal MRI screening."
+  ],
+  "caveats": "Longer-term follow-up is required to establish breast-cancer mortality reduction and health-economic cost-effectiveness; AISmartDensity remains a research tool without regulatory clinical clearance.",
+  "contributors": [
+    "Mattie Salim",
+    "Alessio Crippa",
+    "Hossein Azizpour",
+    "Martin Eklund",
+    "Kevin Smith",
+    "Fredrik Strand"
+  ],
+  "institutions": [
+    "Karolinska Institutet",
+    "Karolinska University Hospital",
+    "KTH Royal Institute of Technology",
+    "SciLifeLab"
+  ],
+  "scores": {
+    "foundational": 85,
+    "ripple": 92,
+    "verification": 96,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Proves in a prospective randomized controlled trial that AI risk stratification of negative mammograms dramatically reduces clinically significant missed cancers.",
+    "ripple": "Provides a scalable clinical blueprint for national breast-cancer screening programs worldwide to deploy targeted supplemental MRI.",
+    "verification": "Prospective randomized controlled trial published in The Lancet (Nov 30, 2026) embedded within a 59,810-woman population screening cohort.",
+    "velocity": "Replaces costly universal MRI screening with automated AI triage from existing standard mammograms."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Salim, Strand et al. — Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial (The Lancet, Nov 30, 2026)",
+      "url": "https://doi.org/10.1016/S0140-6736(26)01728-9",
+      "type": "paper"
+    },
+    {
+      "label": "Karolinska Institutet — AI identifies high-risk group following a 'healthy' mammogram (Nov 30, 2026)",
+      "url": "https://news.ki.se/ai-identifies-high-risk-group-following-a-healthy-mammogram",
+      "type": "announcement"
+    }
+  ]
+}

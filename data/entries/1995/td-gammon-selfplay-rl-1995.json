@@ -1,0 +1,56 @@
+{
+  "id": "td-gammon-selfplay-rl-1995",
+  "title": "TD-Gammon Achieves World-Class Backgammon via Self-Play Temporal-Difference Neural Networks",
+  "shortTitle": "TD-Gammon Self-Play RL (1995)",
+  "date": "1995-03-01",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Reinforcement Learning",
+    "Temporal-Difference Learning",
+    "Self-Play Game AI"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "TD-Gammon (TD(λ) Multi-Layer Perceptron)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "First neural network trained purely via temporal-difference self-play RL to rival world-champion humans—discovering novel backgammon strategies adopted by grandmasters and pioneering the AlphaGo/AlphaZero paradigm.",
+  "summary": "Gerald Tesauro at IBM T.J. Watson Research demonstrated in Communications of the ACM (March 1995) that TD-Gammon—a neural network trained from scratch via temporal-difference learning (TD(λ)) over ~1.5 million games of self-play without human-expert supervision—achieved world-championship-level backgammon play. Beyond matching top human players, TD-Gammon overturned decades of human opening theory by discovering superior unorthodox moves (such as splitting back checkers on certain opening rolls) that grandmasters subsequently validated and adopted, establishing self-play neural reinforcement learning as a cornerstone of modern AI.",
+  "technicalHighlights": [
+    "Trained a multi-layer neural value function purely from zero-knowledge self-play using Richard Sutton’s TD(λ) temporal-difference learning algorithm.",
+    "Reached near-world-champion strength against top human backgammon players when paired with shallow 2- to 3-ply search.",
+    "Discovered novel opening and positional strategies that reshaped human backgammon theory, directly inspiring later self-play systems including AlphaGo and AlphaZero."
+  ],
+  "caveats": "Backgammon’s stochastic dice rolls naturally smooth the value landscape and promote exploration, making naive TD self-play harder to transfer directly to deterministic perfect-information games like chess and Go without Monte Carlo tree search.",
+  "contributors": [
+    "Gerald Tesauro"
+  ],
+  "institutions": [
+    "IBM T.J. Watson Research Center"
+  ],
+  "scores": {
+    "foundational": 93,
+    "ripple": 94,
+    "verification": 97,
+    "velocity": 85
+  },
+  "scoreRationale": {
+    "foundational": "Proved for the first time that neural networks combined with temporal-difference self-play RL can achieve superhuman-caliber strategy from scratch without human labels.",
+    "ripple": "Served as the direct conceptual ancestor of deep reinforcement learning, AlphaGo, AlphaZero, and MuZero.",
+    "verification": "Peer-reviewed in Communications of the ACM (1995) and verified in tournament matches against world-class human backgammon grandmasters.",
+    "velocity": "Discovered decades of human backgammon opening refinements autonomously through ~1.5 million simulated self-play games."
+  },
+  "enables": [
+    "alphago-go-mastery-2016",
+    "alphazero-general-selfplay-2018"
+  ],
+  "sources": [
+    {
+      "label": "Tesauro — Temporal Difference Learning and TD-Gammon (Communications of the ACM, Mar 1995)",
+      "url": "https://doi.org/10.1145/203330.203343",
+      "type": "paper"
+    }
+  ]
+}

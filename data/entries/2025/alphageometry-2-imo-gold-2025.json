@@ -1,0 +1,69 @@
+{
+  "id": "alphageometry-2-imo-gold-2025",
+  "title": "AlphaGeometry 2 Solves 84% of All 2000–2024 IMO Geometry Problems, Surpassing Average Gold Medalists",
+  "shortTitle": "AlphaGeometry 2 (84% IMO Geometry)",
+  "date": "2025-02-05",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Automated Theorem Proving",
+    "Euclidean Geometry",
+    "Neuro-Symbolic AI"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "AlphaGeometry 2 (Gemini + Symbolic DDAR2 Engine)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Surpassed the average human IMO gold medalist by solving 84% of all International Mathematical Olympiad geometry problems from 2000–2024 (up from 54% for AlphaGeometry 1) with machine-verifiable synthetic proofs.",
+  "summary": "Google DeepMind published AlphaGeometry 2 (arXiv:2502.03544, Feb 5, 2025), a major neuro-symbolic leap over AlphaGeometry 1 that surpassed the average human gold medalist on International Mathematical Olympiad (IMO) geometry. By expanding the formal geometry language to handle locus/object movements and linear equations of angles, ratios, and distances (raising IMO 2000–2024 coverage from 66% to 88%), upgrading the neural auxiliary-construction model to Gemini, introducing a multi-tree Shared Knowledge Ensemble of Search Trees (SKEST), and accelerating the DDAR2 symbolic deduction engine, AlphaGeometry 2 solved 42 of 50 (84%) IMO geometry problems from the past 25 years—up from 54% for AlphaGeometry 1.",
+  "technicalHighlights": [
+    "Solved 84% (42/50) of all IMO geometry problems from 2000–2024, exceeding the average human IMO gold medalist (~81.8%) and jumping 30 percentage points over AlphaGeometry 1 (54%).",
+    "Expanded the formal geometry domain language from 66% to 88% IMO coverage by supporting locus/movement problems and linear equations over angles, ratios, and distances.",
+    "Paired a Gemini-based language model with the Shared Knowledge Ensemble of Search Trees (SKEST) and a 300× faster C++ symbolic deduction engine (DDAR2)."
+  ],
+  "caveats": "Specialized to Euclidean Olympiad geometry rather than general research mathematics, and still relied on formal translation for the benchmarked 84% score (though end-to-end natural-language autoformalization was also demonstrated).",
+  "contributors": [
+    "Yuri Chervonyi",
+    "Trieu H. Trinh",
+    "Miroslav Olšák",
+    "Xiaomeng Yang",
+    "Hoang Nguyen",
+    "Marcelo Menegali",
+    "Junehyuk Jung",
+    "Vikas Verma",
+    "Quoc V. Le",
+    "Thang Luong"
+  ],
+  "institutions": [
+    "Google DeepMind"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 88,
+    "verification": 95,
+    "velocity": 94
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrated super-gold-medalist neuro-symbolic theorem proving across 25 years of International Mathematical Olympiad geometry problems.",
+    "ripple": "Validated the Gemini + symbolic-engine + shared-search-tree blueprint that underpinned DeepMind's IMO 2024 silver and IMO 2025 gold breakthroughs.",
+    "verification": "Every proof is formally verified by the deterministic DDAR2 symbolic deduction engine and was part of the officially graded IMO 2024 silver-medal system.",
+    "velocity": "Jumped from 54% to 84% IMO geometry solve rate within a single year of AlphaGeometry 1."
+  },
+  "enables": [
+    "imo-2025-gold-natural-language"
+  ],
+  "sources": [
+    {
+      "label": "Chervonyi, Trinh, Luong et al. — Gold-medalist Performance in Solving Olympiad Geometry with AlphaGeometry2 (arXiv:2502.03544, Feb 5, 2025)",
+      "url": "https://arxiv.org/abs/2502.03544",
+      "type": "paper"
+    },
+    {
+      "label": "Google DeepMind — AI achieves silver-medal standard solving IMO problems (AlphaProof & AlphaGeometry 2)",
+      "url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/",
+      "type": "announcement"
+    }
+  ]
+}

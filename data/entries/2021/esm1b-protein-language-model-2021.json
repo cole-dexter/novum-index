@@ -1,0 +1,67 @@
+{
+  "id": "esm1b-protein-language-model-2021",
+  "title": "ESM-1b Proves 3D Protein Structure and Function Emerge Unsupervised from 250M Sequences (PNAS)",
+  "shortTitle": "ESM-1b Protein Language Model (PNAS)",
+  "date": "2021-04-05",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Protein Language Models",
+    "Structural Biology",
+    "Evolutionary Genomics"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "ESM-1b (650M-Parameter Evolutionary Scale Transformer)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Published in PNAS: demonstrated that scaling unsupervised masked language modeling to 250 million protein sequences causes secondary structure, 3D tertiary contacts, and mutational effects to emerge directly from raw sequences alone.",
+  "summary": "Alexander Rives, Joshua Meier, Tom Sercu, Rob Fergus, and colleagues at Facebook AI Research (Meta FAIR) and NYU published ESM-1b in PNAS (Apr 5, 2021), establishing the foundation of evolutionary-scale protein language models. Trained solely with masked language modeling on 250 million amino-acid sequences (86 billion tokens) without any 3D structural labels or multiple-sequence alignments, ESM-1b's internal representations spontaneously encoded biochemical properties, homology, secondary structure, long-range 3D residue contacts, and zero-shot variant fitness—launching the protein foundation-model lineage spanning ESMFold, ESM3, and Evo.",
+  "technicalHighlights": [
+    "Trained a 650M-parameter Transformer unsupervised on 250 million diverse protein sequences spanning evolution.",
+    "Proved that long-range 3D tertiary contacts and secondary structure emerge directly in attention maps without structural supervision.",
+    "Launched the protein language model paradigm that enabled MSA-free structure prediction (ESMFold) and programmable generative biology (ESM3)."
+  ],
+  "caveats": "ESM-1b predicted contacts and representations rather than atomic 3D coordinates directly, and remained below MSA-based structure predictors like AlphaFold 2 on orphan proteins.",
+  "contributors": [
+    "Alexander Rives",
+    "Joshua Meier",
+    "Tom Sercu",
+    "Siddharth Goyal",
+    "Zeming Lin",
+    "Rob Fergus"
+  ],
+  "institutions": [
+    "Meta FAIR (Facebook AI Research)",
+    "New York University"
+  ],
+  "scores": {
+    "foundational": 91,
+    "ripple": 95,
+    "verification": 96,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Established the biological scaling law that unsupervised language modeling over evolutionary sequences recovers 3D physical structure and function.",
+    "ripple": "Directly spawned the entire field of biological language models across proteins, RNA, and whole genomes (ESMFold, ESM3, ProGen, Evo).",
+    "verification": "Peer-reviewed in PNAS (Apr 5, 2021) with open-source weights and thousands of independent experimental and computational replications.",
+    "velocity": "Replaced slow multiple-sequence-alignment pipelines with single-sequence foundation-model embeddings."
+  },
+  "enables": [
+    "esmfold-metagenomic-atlas-2023",
+    "esm3-esmgfp-protein-2024"
+  ],
+  "sources": [
+    {
+      "label": "Rives, Fergus et al. — Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences (PNAS, Apr 5, 2021)",
+      "url": "https://doi.org/10.1073/pnas.2016239118",
+      "type": "paper"
+    },
+    {
+      "label": "PubMed — PMID 33876751 (PNAS, 2021)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33876751/",
+      "type": "paper"
+    }
+  ]
+}

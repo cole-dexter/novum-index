@@ -1,0 +1,65 @@
+{
+  "id": "boltzmann-generators-science-2019",
+  "title": "Boltzmann Generators Sample Equilibrium States of Many-Body Systems and Proteins in One Shot (Science)",
+  "shortTitle": "Boltzmann Generators (Science, 2019)",
+  "date": "2019-09-06",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Statistical Mechanics",
+    "Generative Physics",
+    "Molecular Simulation"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Boltzmann Generators (Invertible Normalizing Flows)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Published in Science: paired normalizing flows with exact statistical-mechanics reweighting to draw unbiased one-shot equilibrium samples of condensed-matter systems and proteins, bypassing molecular dynamics’ rare-event barrier.",
+  "summary": "Frank Noé, Simon Olsson, Jonas Köhler, and Hao Wu (Freie Universität Berlin, Rice University, and Tongji University) introduced Boltzmann Generators in Science (Sep 6, 2019), uniting deep generative modeling with equilibrium statistical mechanics. By training invertible neural networks (normalizing flows) to map a simple latent Gaussian distribution to complex high-dimensional atomic configurations—and applying exact importance reweighting via the known physical energy function—Boltzmann Generators produce statistically independent, unbiased equilibrium samples of condensed-matter systems and solvated proteins (such as BPTI) in one shot, enabling free-energy calculations and rare-state transitions without waiting through astronomical molecular dynamics timescales.",
+  "technicalHighlights": [
+    "Combines invertible normalizing flows with exact statistical-mechanics reweighting to guarantee asymptotically unbiased Boltzmann equilibrium sampling.",
+    "Computes free-energy differences and samples rare conformational transitions in condensed-matter models and full-atom proteins without predefined reaction coordinates.",
+    "Established the generative-sampling paradigm in computational physics and chemistry, directly inspiring equivariant flow-matching and BioEmu protein-ensemble models."
+  ],
+  "caveats": "Original normalizing-flow architectures faced scaling bottlenecks on very large solvated biomolecular systems and required initial training samples from metastable states to cover disconnected energy basins.",
+  "contributors": [
+    "Frank Noé",
+    "Simon Olsson",
+    "Jonas Köhler",
+    "Hao Wu"
+  ],
+  "institutions": [
+    "Freie Universität Berlin",
+    "Rice University",
+    "Tongji University"
+  ],
+  "scores": {
+    "foundational": 91,
+    "ripple": 92,
+    "verification": 95,
+    "velocity": 90
+  },
+  "scoreRationale": {
+    "foundational": "Introduced a mathematically exact bridge between deep generative models and equilibrium statistical mechanics to attack the decades-old rare-event sampling problem.",
+    "ripple": "Sparked an entire subfield of generative molecular sampling, equivariant normalizing flows, and protein conformational-ensemble predictors across physics, chemistry, and biology.",
+    "verification": "Peer-reviewed in Science (Sep 6, 2019) and extensively replicated and extended across computational physics and structural biology.",
+    "velocity": "Replaces long sequential molecular dynamics trajectories with one-shot statistically independent equilibrium draws."
+  },
+  "enables": [
+    "bioemu-protein-dynamics-2025"
+  ],
+  "sources": [
+    {
+      "label": "Noé, Olsson, Köhler, Wu — Boltzmann generators: Sampling equilibrium states of many-body systems with deep learning (Science, Sep 6, 2019)",
+      "url": "https://doi.org/10.1126/science.aaw1147",
+      "type": "paper"
+    },
+    {
+      "label": "PubMed — PMID 31488660 (Science, 2019)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31488660/",
+      "type": "paper"
+    }
+  ]
+}

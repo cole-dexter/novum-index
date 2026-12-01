@@ -1,0 +1,66 @@
+{
+  "id": "vesuvius-challenge-grand-prize-2024",
+  "title": "Vesuvius Challenge Grand Prize: AI Virtually Unwraps and Reads First Passages from a Herculaneum Scroll",
+  "shortTitle": "Vesuvius Challenge Grand Prize (2024)",
+  "date": "2024-02-05",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "3D Computer Vision",
+    "Computational Archaeology",
+    "Virtual Unwrapping"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "3D CNN / TimeSformer / ResNet Ink-Detection Ensemble",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 272,
+  "aiTimeToSolve": "10 months",
+  "isAnchor": false,
+  "whyItMatters": "First AI system to non-destructively read over 2,000 Greek characters (15 columns) inside a carbonized 2,000-year-old Herculaneum scroll sealed since 79 AD—unlocking a lost philosophical treatise by Philodemus.",
+  "summary": "On February 5, 2024, the Vesuvius Challenge awarded its $700,000 Grand Prize to Youssef Nader, Luke Farritor, and Julian Schilliger for using 3D machine-learning ink-detection ensembles (TimeSformer, 3D ResNet, and 3D CNNs) on synchrotron X-ray micro-CT scans produced by Brent Seales's EduceLab to virtually unwrap and read more than 2,000 Greek characters across 15 columns of a rolled, carbonized Herculaneum papyrus scroll (PHerc. Paris. 4). Buried by Mount Vesuvius in 79 AD and excavated in 1752, the scrolls had resisted physical unrolling for 272 years; an international panel of papyrologists verified the recovered text as a previously unknown Epicurean treatise on pleasure, music, and food attributed to Philodemus.",
+  "technicalHighlights": [
+    "Decoded 15 columns (>2,000 Greek letters, ~5% of an intact rolled scroll) from synchrotron micro-CT scans without physically touching the fragile carbonized papyrus.",
+    "Combined automated 3D surface segmentation (ThaumatoAnakalyptor) with an ensemble of TimeSformer, 3D CNN, and ResNet ink-detection models.",
+    "Independently verified and transcribed by a panel of senior papyrologists, directly launching the open-source pipeline that read a complete scroll in 2026."
+  ],
+  "caveats": "Recovered ~5% of a single scroll initially and required substantial manual/semi-automated segmentation refinement before full-scroll automation matured in 2026.",
+  "contributors": [
+    "Youssef Nader",
+    "Luke Farritor",
+    "Julian Schilliger",
+    "Brent Seales"
+  ],
+  "institutions": [
+    "Vesuvius Challenge",
+    "University of Kentucky (EduceLab)",
+    "ETH Zurich",
+    "University of Nebraska–Lincoln"
+  ],
+  "scores": {
+    "foundational": 87,
+    "ripple": 90,
+    "verification": 94,
+    "velocity": 95
+  },
+  "scoreRationale": {
+    "foundational": "Achieved the first non-destructive reading of carbon-based ink inside a rolled, carbonized ancient papyrus scroll—a problem unsolved since Herculaneum's excavation in 1752.",
+    "ripple": "Opened the door to recovering hundreds of unread classical antiquity scrolls from the Villa of the Papyri, potentially doubling the surviving corpus of Greco-Roman literature.",
+    "verification": "Independently judged and transcribed by an international committee of academic papyrologists, with open-source code and CT data released publicly.",
+    "velocity": "Solved in 10 months of open global ML competition after 272 years of failed physical attempts."
+  },
+  "enables": [
+    "vesuvius-challenge-herculaneum-2026"
+  ],
+  "sources": [
+    {
+      "label": "Vesuvius Challenge — 2023 Grand Prize Awarded: We Can Read the First Scroll! (Feb 5, 2024)",
+      "url": "https://scrollprize.org/grandprize",
+      "type": "announcement"
+    },
+    {
+      "label": "University of Kentucky EduceLab — Vesuvius Challenge Grand Prize Winners Announced (Feb 5, 2024)",
+      "url": "https://educelab.engr.uky.edu/news/vesuvius-challenge-grand-prize-winners-announced",
+      "type": "explainer"
+    }
+  ]
+}
