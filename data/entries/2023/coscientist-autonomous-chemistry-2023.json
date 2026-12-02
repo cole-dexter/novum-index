@@ -48,7 +48,8 @@
   "enables": [
     "google-ai-coscientist-2025",
     "virtual-lab-nanobodies-2025",
-    "deepmind-mass-spec-skills-2026"
+    "deepmind-mass-spec-skills-2026",
+    "gemini-maria-one-pot-skeletal-editing-2026"
   ],
   "sources": [
     {

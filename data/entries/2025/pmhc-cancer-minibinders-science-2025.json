@@ -47,7 +47,9 @@
     "verification": "Peer-reviewed in Science (Jul 24, 2025) with cryo-EM structure confirmation and functional T-cell cytotoxicity assays against melanoma.",
     "velocity": "Compresses therapeutic receptor discovery for patient neoantigens from years of wet-lab screening down to weeks."
   },
-  "enables": [],
+  "enables": [
+    "epic-dual-encoder-hla-antigen-2026"
+  ],
   "sources": [
     {
       "label": "Johansen, Hadrup, Jenkins et al. — De novo-designed pMHC binders facilitate T cell-mediated cytotoxicity toward cancer cells (Science, 2025)",

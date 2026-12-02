@@ -1,0 +1,71 @@
+{
+  "id": "genfocal-probabilistic-climate-downscaling-2026",
+  "title": "GenFocal: Probabilistic Generative Downscaling of Global Climate Models to 25 km Regional Extremes",
+  "shortTitle": "GenFocal Climate Risk Downscaling",
+  "date": "2026-09-28",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Climate Physics",
+    "Atmospheric Science",
+    "Generative Fluid Dynamics"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "GenFocal (Rectified Flow + Conditional Diffusion Climate Framework, Google Research)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature Machine Intelligence and open-sourced Nov 30, 2026, GenFocal downscales 150 km climate runs to 25 km 2-hourly extremes—recovering 80 North Atlantic hurricanes (vs. 78 observed) and cutting heat-humidity errors 44%.",
+  "summary": "Published in Nature Machine Intelligence on September 28, 2026 (with Apache 2.0 code, trained checkpoints, benchmarks, and downscaled climate ensembles publicly released by Google Research on November 30, 2026), GenFocal solves the resolution gap between coarse global climate projections (~150 km daily grids) and actionable regional hazard modeling (~25 km, 2-hourly local weather). Because free-running climate simulations and historical reanalysis (ERA5) cannot be paired day-for-day, GenFocal introduces a two-stage generative architecture: a rectified flow model that debiases coarse climate states into an intermediate coarse-weather distribution aligned with ERA5, followed by a conditional diffusion model trained on paired coarse-and-fine ERA5 states to sample physically coherent, multi-day regional weather ensembles. In 2010–2019 evaluations, GenFocal generated 80 North Atlantic tropical cyclones from raw LENS2 output that resolved only 17 distorted storms—closely matching the 78 observed in ERA5 across genesis zones, tracks, wind speeds, and coastal landfalls—while cutting 99th-percentile US heat-index bias by >35%, reducing compound heat-and-humidity extreme errors by 44%, and lowering 5-day heat-streak bias by 44% versus BCSD and 57% versus STAR-ESDM.",
+  "technicalHighlights": [
+    "Decouples unpaired climate downscaling into rectified-flow distribution alignment plus conditional diffusion super-resolution, avoiding the need for temporally aligned climate-observation pairs.",
+    "Downscales ~150 km daily GCM projections to 25 km, 2-hourly regional weather trajectories across hundreds of multi-decade scenarios at a fraction of dynamical regional climate model compute.",
+    "Recovered 80 North Atlantic tropical cyclones over 2010–2019 (matching 78 in ERA5 vs. only 17 distorted storms in raw LENS2) with accurate genesis, intensity, and coastal landfall statistics.",
+    "Outperformed CMIP standard BCSD and Fifth National Climate Assessment baseline STAR-ESDM, cutting 5-day heat-streak bias by 44% and 57% respectively and concurrent humid-heat errors by 44%."
+  ],
+  "caveats": "Generates statistical climate-risk scenario ensembles rather than deterministic forecasts of specific historical events; reproducing the full evaluation requires multi-accelerator GPUs/TPUs, TempestExtremes, and terabytes of climate archive data, and extrapolation under extreme out-of-distribution future warming remains inherently model-dependent.",
+  "contributors": [
+    "Zhong Yi Wan",
+    "Ignacio Lopez-Gomez",
+    "Robert Carver",
+    "Tapio Schneider",
+    "John Anderson",
+    "Fei Sha",
+    "Leonardo Zepeda-Núñez"
+  ],
+  "institutions": [
+    "Google Research",
+    "California Institute of Technology"
+  ],
+  "scores": {
+    "foundational": 83,
+    "ripple": 90,
+    "verification": 93,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Overcomes the long-standing unpaired simulation-to-observation bottleneck in climate downscaling through a principled two-stage rectified-flow and conditional-diffusion formulation.",
+    "ripple": "Open-sourced checkpoints and precomputed 25 km downscaled ensembles empower cities, power-grid operators, and climate adaptation planners to quantify local hurricane and compound heat risks.",
+    "verification": "Peer-reviewed in Nature Machine Intelligence (vol. 8, pp. 1560–1568) with rigorous ERA5, BCSD, and STAR-ESDM evaluations plus Apache 2.0 code and public checkpoints released Nov 30, 2026.",
+    "velocity": "Replaces prohibitively expensive regional dynamical climate simulations across 800-member multi-decade ensembles with fast probabilistic neural downscaling."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Machine Intelligence — Regional climate risk assessment from climate models using probabilistic machine learning (Sep 28, 2026)",
+      "url": "https://doi.org/10.1038/s42256-026-01308-7",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv:2412.08079 — Regional climate risk assessment from climate models using probabilistic machine learning",
+      "url": "https://arxiv.org/abs/2412.08079",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — google-research/swirl-dynamics (GenFocal Apache 2.0 Code & Checkpoints, released Nov 30, 2026)",
+      "url": "https://github.com/google-research/swirl-dynamics",
+      "type": "code"
+    }
+  ]
+}

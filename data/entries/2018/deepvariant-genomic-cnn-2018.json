@@ -57,7 +57,8 @@
     "velocity": "Eliminated years of manual instrument-specific statistical tuning for new sequencing technologies."
   },
   "enables": [
-    "alphamissense-variants-2023"
+    "alphamissense-variants-2023",
+    "hrd-fuse-pancancer-dna-repair-2026"
   ],
   "sources": [
     {

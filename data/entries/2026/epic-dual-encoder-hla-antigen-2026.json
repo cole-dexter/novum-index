@@ -1,0 +1,60 @@
+{
+  "id": "epic-dual-encoder-hla-antigen-2026",
+  "title": "EPIC: Contrastive Dual Encoders for 100–1,000× Faster Proteome-Wide HLA-I Antigen Prediction & Immunotherapy Safety",
+  "shortTitle": "EPIC Proteome-Wide HLA Antigen AI",
+  "date": "2026-11-29",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Computational Immunology",
+    "De Novo Protein Design Safety",
+    "Vaccine & Neoantigen Design"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "EPIC (ESM-2 Fine-Tuned Contrastive Dual Encoder)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Built by USC and David Baker's UW lab, EPIC speeds proteome-wide HLA-I antigen prediction 100–1,000× across 795 global alleles and wet-lab validated off-target healthy-tissue risks for de novo pMHC cancer binders.",
+  "summary": "Posted to bioRxiv on November 29, 2026 (revised December 1, 2026) by researchers at the University of Southern California and the University of Washington Institute for Protein Design (including David Baker), EPIC introduces a contrastive dual-encoder framework fine-tuned from the ESM-2 protein language model for proteome-wide, population-scale HLA class I antigen presentation prediction. Rather than re-evaluating every peptide–HLA pair jointly, EPIC learns reusable peptide and HLA embeddings scored via fast similarity search—matching or exceeding state-of-the-art accuracy while cutting large-scale screening times by 100–1,000× and generalizing zero-shot to rare, unseen HLA alleles. Across 795 global HLA alleles, EPIC identified conserved population-equitable HIV vaccine epitopes, scanned 3.5 million tumor somatic mutations to uncover positional rules for neoantigen stratification, and scanned the full human proteome to nominate cross-reactive off-target self-antigens for AI-designed de novo pMHC binders targeting tumor antigens WT1 and MART1—validating those vital-tissue off-target hazards experimentally in a pooled T-cell activity screen.",
+  "technicalHighlights": [
+    "Fine-tunes ESM-2 into a contrastive dual-encoder architecture that decouples peptide and HLA-I encoding, yielding 100–1,000× faster proteome-wide screening at state-of-the-art accuracy.",
+    "Learned HLA representation space recapitulates canonical supertypes and binding motifs, enabling zero-shot generalization to rare and underrepresented global alleles.",
+    "Scanned 795 global HLA alleles across the HIV proteome and 3.5 million tumor somatic mutations to guide equitable vaccine design and HLA-haplotype neoantigen stratification.",
+    "Experimentally validated proteome-wide off-target self-antigen predictions in a pooled T-cell activity screen for AI-designed de novo WT1 and MART1 pMHC cancer binders."
+  ],
+  "caveats": "Posted as a bioRxiv preprint awaiting peer review and external benchmarking; experimental validation focused on pooled in vitro T-cell activity screens for WT1 and MART1 binders rather than clinical toxicity outcomes, and presentation prediction covers HLA class I rather than class II.",
+  "contributors": [
+    "Bingsong Zeng",
+    "Nuoya Yang",
+    "Bingxu Liu",
+    "David Baker",
+    "Bingfei Yu",
+    "Ruishan Liu"
+  ],
+  "institutions": [
+    "University of Southern California",
+    "University of Washington Institute for Protein Design"
+  ],
+  "scores": {
+    "foundational": 79,
+    "ripple": 86,
+    "verification": 83,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Introduces an embedding-decoupled contrastive dual-encoder formulation over ESM-2 that unlocks zero-shot population-scale HLA-I immunopeptidomics.",
+    "ripple": "Directly addresses a critical safety bottleneck—off-target self-antigen cross-reactivity—for the wave of AI-designed de novo pMHC cancer immunotherapies and global vaccines.",
+    "verification": "Combines large-scale computational benchmarks (3.5M somatic mutations, 795 HLA alleles) with wet-lab pooled T-cell screen validation, pending journal peer review.",
+    "velocity": "Reduces proteome-wide, multi-allele antigen-presentation screening times by 100–1,000× compared to pairwise neural predictors."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "bioRxiv — Contrastive Dual Encoders Enable Ultrafast Proteome-Wide Antigen Presentation Prediction across Population-Scale HLA Diversity (Nov 29 / Dec 1, 2026)",
+      "url": "https://doi.org/10.64898/2026.11.29.770000",
+      "type": "paper"
+    }
+  ]
+}

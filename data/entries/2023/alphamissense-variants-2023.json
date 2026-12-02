@@ -47,7 +47,8 @@
     "velocity": "Classified 71 million possible human mutations computationally where decades of wet-lab and clinical work had resolved <0.2%."
   },
   "enables": [
-    "alphagenome-regulatory-dna-2025"
+    "alphagenome-regulatory-dna-2025",
+    "hrd-fuse-pancancer-dna-repair-2026"
   ],
   "sources": [
     {

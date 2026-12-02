@@ -1,0 +1,65 @@
+{
+  "id": "gemini-maria-one-pot-skeletal-editing-2026",
+  "title": "Gemini 4 & Maria Near-Autonomous Discovery of One-Pot C(sp³)–C(sp³) Skeletal Editing (G-M1-001-RA)",
+  "shortTitle": "Gemini 4 + Maria Skeletal Editing",
+  "date": "2026-11-27",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Organic Synthesis",
+    "Skeletal Editing",
+    "Autonomous Chemistry Labs"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Gemini 4 Argon (Google Antigravity) + Molecule.one Maria Agentic HTE Lab",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "31 days",
+  "isAnchor": false,
+  "whyItMatters": "In 31 days, Gemini 4 Argon and Molecule.one's Maria robot lab invented and NMR-verified a one-pot nitrogen-deletion cascade forging C(sp³)–C(sp³) drug scaffolds—75% absent from major commercial chemical catalogs.",
+  "summary": "Reported in a ChemRxiv preprint (November 27, 2026) and joint announcement (November 30, 2026) by Molecule.one and Google DeepMind, the G-M1-001-RA campaign coupled Gemini 4 Argon running inside Google Antigravity with Molecule.one's Maria agentic high-throughput experimentation (HTE) robotic laboratory. Guided by high-level meta-strategies, Gemini 4 Argon proposed bridging abundant primary amines and aldehydes directly into saturated C(sp³)–C(sp³) carbon-linked scaffolds via a single-vessel one-pot reductive amination followed by O-(diphenylphosphinyl)hydroxylamine (DPPH)-mediated nitrogen extrusion—using an air- and moisture-tolerant reagent more than 10× cheaper than prior anomeric amides. After chemists selected the concept and resolved a Cycle 1 DMSO–DPPH incompatibility flagged by Maria's LC-MS diagnostic loop, Maria ran 1,728 microscale reactions (37 of 96 amine–aldehyde pairs exceeding 10% calibrated LC-MS yield) and autonomously uncovered a sharp reactivity cliff favoring 4-pyridyl over 2-pyridyl isomers. Scaling seven hits to uninterrupted single-vessel bench vials reproduced six (median LC-MS yield 20.5%, up to 76.3% LC-MS and 20.5% isolated yield, confirmed by 700 MHz ¹H and 176 MHz ¹³C NMR), producing 52 distinct scaffolds of which 39 (75%) had no exact match in Enamine REAL or Freedom Space 5.0.",
+  "technicalHighlights": [
+    "Near-autonomously conceived and designed the initial bench-scale protocol for a novel one-pot reductive amination + DPPH nitrogen-deletion skeletal editing cascade in 31 days (2× faster than Molecule.one's June 2026 OpenAI sprint).",
+    "Executed 1,728 robotic microscale HTE reactions across 12 drug-like amines, 8 aldehydes, and 8 alkyl halides, with 38.5% of amine–aldehyde pairs (37/96) exceeding 10% calibrated LC-MS yield.",
+    "Reproduced 6 of 7 scaled hits in uninterrupted single-vessel bench vials without intermediate workup or purification, confirming purified scaffolds by 700 MHz ¹H and 176 MHz ¹³C NMR.",
+    "Synthesized 52 distinct carbon-linked products—39 (75%) absent from Enamine REAL and Freedom Space 5.0—while Maria autonomously discovered a sharp 4-pyridyl vs. 2-pyridyl isomer reactivity cliff."
+  ],
+  "caveats": "Posted as a ChemRxiv preprint pending journal peer review. Operated as a human-steered workflow with chemists selecting 3 of 10 proposals for safety/novelty and diagnosing Cycle 1 DMSO solvent incompatibility; the preprint abstract explicitly notes that isolated bench yields remain modest (up to 20.5%) and strongly substrate-dependent.",
+  "contributors": [
+    "Artur Chołuj",
+    "Mateja Dud",
+    "Jeremi Wiąckowski",
+    "Vivek Natarajan",
+    "Sebastian Nowozin",
+    "Molecule.one & Google DeepMind Science Teams"
+  ],
+  "institutions": [
+    "Molecule.one",
+    "Google DeepMind"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 86,
+    "verification": 84,
+    "velocity": 94
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates AI-proposed 'research taste' in synthetic organic chemistry by inventing a novel one-pot skeletal-editing cascade accessing underexplored C(sp³)–C(sp³) chemical space.",
+    "ripple": "Compressing multi-step C–C scaffold syntheses into cheap, air-tolerant one-pot cascades directly expands make-on-demand medicinal chemistry libraries and pharmaceutical process routes.",
+    "verification": "Physically confirmed across 1,728 robotic HTE reactions and uninterrupted bench-scale vials with full 700 MHz ¹H and 176 MHz ¹³C NMR characterization, though still a ChemRxiv preprint with modest isolated yields.",
+    "velocity": "Compressed open-ended chemical reaction invention, robotic screening, diagnostic refinement, and NMR-verified scale-up into 31 days—twice the pace of comparable mid-2026 campaigns."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "ChemRxiv — Near Autonomous Discovery of One-pot Carbon-Carbon Bond Formation through Reductive Amination and DPPH-mediated Nitrogen Deletion (Nov 27, 2026)",
+      "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012886/v1",
+      "type": "paper"
+    },
+    {
+      "label": "Molecule.one & Google DeepMind — Near-autonomous chemical discovery in 31 day sprint (Nov 30, 2026)",
+      "url": "https://molecule.one/posts/near-autonomous-chemical-reaction-discovery-with-gemini-and-maria",
+      "type": "announcement"
+    }
+  ]
+}

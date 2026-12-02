@@ -50,7 +50,8 @@
   },
   "enables": [
     "esmfold-metagenomic-atlas-2023",
-    "esm3-esmgfp-protein-2024"
+    "esm3-esmgfp-protein-2024",
+    "epic-dual-encoder-hla-antigen-2026"
   ],
   "sources": [
     {

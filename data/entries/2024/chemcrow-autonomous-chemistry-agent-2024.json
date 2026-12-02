@@ -49,7 +49,8 @@
   },
   "enables": [
     "futurehouse-robin-dry-amd-2026",
-    "ether0-chemistry-reasoning-2025"
+    "ether0-chemistry-reasoning-2025",
+    "gemini-maria-one-pot-skeletal-editing-2026"
   ],
   "sources": [
     {

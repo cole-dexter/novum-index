@@ -51,7 +51,8 @@
     "velocity": "Achieved cloud-resolving climate fidelity at orders-of-magnitude lower computational cost than classical supercomputer GCMs."
   },
   "enables": [
-    "aurora-earth-system-2025"
+    "aurora-earth-system-2025",
+    "genfocal-probabilistic-climate-downscaling-2026"
   ],
   "sources": [
     {

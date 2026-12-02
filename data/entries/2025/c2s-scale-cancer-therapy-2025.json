@@ -47,7 +47,8 @@
     "velocity": "Virtually screened >4,000 compounds across nuanced immune-context perturbations to pinpoint a non-obvious drug synergy."
   },
   "enables": [
-    "alphagenome-2-single-cell-2026"
+    "alphagenome-2-single-cell-2026",
+    "cellgemma-perturbation-cancer-2026"
   ],
   "sources": [
     {

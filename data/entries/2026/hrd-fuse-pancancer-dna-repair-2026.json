@@ -1,0 +1,65 @@
+{
+  "id": "hrd-fuse-pancancer-dna-repair-2026",
+  "title": "HRD-Fuse: Multiview Deep Learning Decodes Pancancer DNA Repair Deficiency & Platinum Response",
+  "shortTitle": "HRD-Fuse Pancancer DNA Repair AI",
+  "date": "2026-11-30",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Cancer Genomics",
+    "Precision Oncology",
+    "Interpretable Biomedical AI"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "HRD-Fuse (Contrastive Multiview Self-Attention Network)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature Genetics, this interpretable multiview neural network detects occult pancancer DNA-repair defects missed by CHORD and HRDetect and more than doubles platinum-response F1 (0.79 vs. <0.34).",
+  "summary": "Published in Nature Genetics on November 30, 2026 by researchers at the Cancer Science Institute of Singapore (NUS), MD Anderson Cancer Center, and Google DeepMind, HRD-Fuse introduces an open-source, interpretable multiview deep learning architecture for pancancer detection of homologous recombination deficiency (HRD) from whole-genome sequencing (WGS). Unlike established WGS tools (CHORD, HRDetect) that rely heavily on hand-selected BRCA1/2-associated scars such as microhomology-mediated deletions, HRD-Fuse fuses four distinct classes of somatic variation—96 single-base substitution contexts, 83 insertion/deletion categories, 32 structural variant types, and 80 copy-number alteration features (291 descriptors)—using contrastive projection and multihead self-attention trained on 3,164 tumor whole genomes (309 HRD-deficient, 30.4% from non-BRCA-associated cancers). HRD-Fuse achieved 0.969 AUROC and 0.824 AUPRC (versus 0.909/0.698 for CHORD and 0.895/0.670 for HRDetect), preserved sensitivity on low-microhomology-scar deficient tumors where competing tools collapsed (F1 0.567 vs. 0.067 and 0.145), and when fine-tuned directly on treatment outcomes (HRD-Fuse(PlatFT)) predicted pancancer platinum chemotherapy response at F1 0.79 versus 0.33 for clinical genomic instability scoring.",
+  "technicalHighlights": [
+    "Fuses 291 somatic mutational features across four whole-genome variant classes (SBS, indels, structural variants, copy-number alterations) via contrastive representation learning and multihead self-attention.",
+    "Achieved 0.969 AUROC and 0.824 AUPRC across 3,164 whole genomes, and 0.96 AUROC / 0.94 F1 on an unseen out-of-distribution cervical, pancreatic, and prostate cancer cohort.",
+    "Overcame catastrophic sensitivity collapse on low-microhomology-scar HRD tumors (F1 0.567 vs. 0.067 for CHORD and 0.145 for HRDetect) by capturing cross-view structural variant and substitution interactions.",
+    "Fine-tuned HRD-Fuse(PlatFT) reached F1 0.79 for pancancer platinum chemotherapy response across 473 patients in 18 non-BRCA cancer types (vs. 0.33 for clinical GIS), with integrated-gradient/Hessian interpretability."
+  ],
+  "caveats": "Evaluated on retrospective WGS and clinical outcome cohorts with heterogeneous treatment timing rather than prospective randomized clinical trials; platinum-response fine-tuning did not directly evaluate PARP inhibitor response, and clinical rollout requires standardized WGS alignment and variant-calling pipelines.",
+  "contributors": [
+    "Andy J. Wu",
+    "Aakansha Narain",
+    "Peter Van Loo",
+    "Ashok R. Venkitaraman",
+    "Jason J. Pitt"
+  ],
+  "institutions": [
+    "Cancer Science Institute of Singapore, National University of Singapore",
+    "MD Anderson Cancer Center",
+    "Google DeepMind"
+  ],
+  "scores": {
+    "foundational": 81,
+    "ripple": 88,
+    "verification": 92,
+    "velocity": 85
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates that cross-view contrastive attention over whole-genome mutational landscapes uncovers occult DNA-repair defects missed by a decade of feature-selected HRD biomarkers.",
+    "ripple": "Open-source weights and pancancer generalizability could substantially expand patient eligibility for platinum chemotherapy and DNA-repair-targeted oncology beyond breast and ovarian cancers.",
+    "verification": "Peer-reviewed in Nature Genetics with stratified 10-fold cross-validation across 3,164 WGS tumors, multiple independent out-of-distribution cohorts, and public code, awaiting prospective hospital trials.",
+    "velocity": "Replaces fragmented manual signature engineering with an end-to-end interpretable genomic foundation pipeline generalizable across pancancer WGS cohorts."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Genetics — Multiview learning of mutational patterns improves pancancer prediction of homologous recombination deficiency and platinum response (Nov 30, 2026)",
+      "url": "https://doi.org/10.1038/s41588-026-02861-y",
+      "type": "paper"
+    },
+    {
+      "label": "EurekAlert / NUS — Harnessing AI to decode tumour DNA and predict treatment response (Dec 1, 2026)",
+      "url": "https://www.eurekalert.org/news-releases/1153954",
+      "type": "announcement"
+    }
+  ]
+}

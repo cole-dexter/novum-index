@@ -1,0 +1,61 @@
+{
+  "id": "claude-nist-ecdsa-curve-origins-2026",
+  "title": "Claude Solves 26-Year Cryptographic Mystery of NIST ECDSA Elliptic Curve Seed Provenance",
+  "shortTitle": "Claude Solves NIST ECDSA Seeds",
+  "date": "2026-10-16",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Cryptography",
+    "Lattice Reduction",
+    "Digital Forensics"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Unreleased Claude Research Model + LLL Lattice Solver (Anthropic)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 26,
+  "aiTimeToSolve": "< 30 minutes",
+  "isAnchor": false,
+  "whyItMatters": "In under 30 minutes, Claude solved the 26-year mystery of the NIST ECDSA curve seeds—proving they came from lrand48 Unix timestamps via LLL lattice recovery, claiming the $36,864 bounty and weakening backdoor fears.",
+  "summary": "Published by Anthropic's Frontier Red Team on October 16, 2026, an internal Claude research model resolved a 26-year cryptographic provenance mystery surrounding the NIST FIPS 186-2 elliptic curve seeds (P-192, P-224, P-256, P-384, P-521, plus ANSI X9.62 and NIST binary curves B-233, B-283, B-409, and B-571). For over two decades, rumors attributed the unexplained NSA-provided seeds to SHA-1 hashes of a humorous passphrase, fueling persistent speculation about potential covert backdoors. Given the seeds without that misleading clue, Claude independently hypothesized a 1990s C-library PRNG, wrote a sliding bit-window scanner across 34 generator combinations, noticed all-zero top bits characteristic of lrand48 in binary-curve seeds, and applied Lenstra–Lenstra–Lovász (LLL) lattice basis reduction to recover truncated 48-bit lrand48 internal states for all ten prime-curve seeds. Stepping the linear congruential generator backward exposed exact Unix srand48 timestamps from May 1997 to April 1998 (e.g., P-256 at 1,842 iterations from 1997-08-16 01:52:34 UTC). Claude also recovered the FreeLIP/NTL PRNG seeds generating the base points G for P-192 and five ANSI X9.62 curves, claiming the $36,864 NIST Elliptic Curves Seeds Bounty (donated to ISRG).",
+  "technicalHighlights": [
+    "Autonomously abandoned decades-old passphrase-hash assumptions and scanned 34 1990s PRNG/bit-slice hypotheses, spotting a 1-in-5,810 zero-top-bit signature of C's lrand48 generator.",
+    "Formulated truncated-LCG state recovery as a lattice problem solved via Lenstra–Lenstra–Lovász (LLL) reduction, deterministically regenerating all 160 bits of 10 prime-curve and 4 binary-curve seeds.",
+    "Recovered exact 1997–1998 Unix srand48 timestamps and iteration counts (10 × 160-bit matches, ruling out chance coincidence), plus FreeLIP/NTL base-point generator seeds for six May 1997 curves.",
+    "Released public-domain (CC0) Python verification code reproducing every recovered seed and base point bit-for-bit, claiming the $36,864 NIST Elliptic Curves Seeds Bounty."
+  ],
+  "caveats": "One binary curve seed (B-163) and the base-point generation mechanisms for P-224, P-256, P-384, P-521, and the binary curves remain unexplained; additionally, a small number of earlier viable prime-order candidates (e.g., candidate 876 before P-256's candidate 1,842) were skipped for unknown reasons, so while the finding strongly weakens backdoor hypotheses it cannot mathematically rule out timestamp search.",
+  "contributors": [
+    "John Wood",
+    "Henry de Valence",
+    "Ava Howell",
+    "Zack Voase",
+    "Nicholas Carlini",
+    "Steve Weis"
+  ],
+  "institutions": [
+    "Anthropic"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 88,
+    "verification": 98,
+    "velocity": 96
+  },
+  "scoreRationale": {
+    "foundational": "Settles one of modern cryptography's most famous open provenance mysteries through autonomous cryptanalytic hypothesis formation and LLL lattice state recovery.",
+    "ripple": "Directly reinforces global cryptographic trust in NIST P-256 and sibling ECDSA curves securing TLS, government PKI, and billions of digital signatures worldwide.",
+    "verification": "Every recovered 160-bit seed and base point is deterministically reproduced bit-for-bit by public CC0 Python code (chance probability negligible) and verified by the NIST Seeds Bounty organizers.",
+    "velocity": "Solved a 26-year open cryptographic bounty in under 30 minutes of autonomous investigation and code execution."
+  },
+  "enables": [
+    "anthropic-lattice-quantum-algorithms-2026"
+  ],
+  "sources": [
+    {
+      "label": "Anthropic Frontier Red Team — Claude reveals ECDSA curve origins (Oct 16, 2026, with CC0 reproduction code)",
+      "url": "https://www.anthropic.com/research/ecdsa-curve-origins",
+      "type": "formal-verification"
+    }
+  ]
+}
