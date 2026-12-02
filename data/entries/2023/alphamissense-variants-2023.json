@@ -48,7 +48,8 @@
   },
   "enables": [
     "alphagenome-regulatory-dna-2025",
-    "hrd-fuse-pancancer-dna-repair-2026"
+    "hrd-fuse-pancancer-dna-repair-2026",
+    "manton-openai-rare-disease-nejm-2026"
   ],
   "sources": [
     {

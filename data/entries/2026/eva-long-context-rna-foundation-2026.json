@@ -1,0 +1,71 @@
+{
+  "id": "eva-long-context-rna-foundation-2026",
+  "title": "EVA 1.4B Long-Context Foundation Model Unifies Full-Length RNA Design Across 11 Classes",
+  "shortTitle": "EVA Long-Context RNA Design",
+  "date": "2026-11-27",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "RNA Biology",
+    "Generative Foundation Models",
+    "Synthetic Biology"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "EVA (Evolutionary Versatile Architect, 1.4B MoE / 8,192-nt Context)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature Machine Intelligence: trained on 114M full-length RNAs with an 8,192-nt MoE window, open-source EVA beats Evo2 on RNA benchmarks and wet-lab designed Broccoli aptamers 2× brighter than wild type.",
+  "summary": "Published in Nature Machine Intelligence (Nov 27, 2026; 8(11):1697–1717) by Yanjie Huang, Guangye Lv, Ziheng Gao, Yi Yang, Shuangjia Zheng, and collaborators across Shanghai Jiao Tong University, Fudan University, USTC, and Tsinghua University, EVA (Evolutionary Versatile Architect) is a 1.4-billion-parameter Mixture-of-Experts generative RNA foundation model trained on OpenRNA v1—a curated corpus of over 114 million non-redundant full-length RNA transcripts spanning the tree of life. Overcoming prior 512–1,024-nucleotide truncation limits with an 8,192-token single-nucleotide context window and joint causal/generalized language modeling conditioned on RNA type and taxonomy, EVA unifies zero-shot mutational fitness prediction and controllable de novo generation across 11 major RNA classes (including mRNA, circRNA, tRNA, aptamers, and CRISPR guide RNAs). EVA achieved state-of-the-art performance on 7 of 9 established benchmarks—cutting secondary-structure KL divergence more than 10-fold and outperforming larger DNA foundation models including Evo 7B and Evo2 40B on eukaryotic and prokaryotic RNA fitness benchmarks—and transferred via few-shot fine-tuning to unseen classes such as synthetic aptamers and compact IscB editor guide RNAs. In wet-lab validation of 81 synthesized aptamers assayed in triplicate, EVA's top Broccoli variant reached 2.0× wild-type fluorescence brightness with 6 of 13 affinity-measured variants binding tighter than wild type, with all weights, code (Apache 2.0), and OpenRNA v1 released publicly.",
+  "technicalHighlights": [
+    "Scales full-length single-nucleotide RNA modeling to an 8,192-token context window across 114M non-redundant transcripts (OpenRNA v1) in dense (21M–437M) and 1.4B Mixture-of-Experts checkpoints.",
+    "Achieved SOTA on 7 of 9 RNA benchmarks with >10× lower secondary-structure KL divergence and outperformed Evo 7B and Evo2 40B on RNA fitness tasks despite training exclusively on RNA.",
+    "Wet-lab synthesized 81 designed RNA aptamers in triplicate: the top Broccoli variant achieved 2.0× wild-type fluorescence brightness, and 6 of 13 affinity-tested Broccoli designs bound tighter than wild type.",
+    "Generalized via few-shot fine-tuning to two classes absent from pretraining—synthetic aptamers and compact IscB CRISPR guide RNAs—with Apache 2.0 code, weights, and training corpus fully open-sourced."
+  ],
+  "caveats": "The 2× brightness and tighter-affinity gains held on the Broccoli aptamer scaffold, whereas on Pepper only 4 of 33 designs exceeded wild-type brightness and none of the 6 affinity-measured variants surpassed wild-type binding (best 51 nM vs. 5.1 nM); affinity was measured on 19 of 81 synthesized designs, and mRNA/circRNA therapeutic constructs await cellular and in vivo validation.",
+  "contributors": [
+    "Yanjie Huang",
+    "Guangye Lv",
+    "Ziheng Gao",
+    "Yi Yang",
+    "Shuangjia Zheng"
+  ],
+  "institutions": [
+    "Shanghai Jiao Tong University",
+    "Fudan University",
+    "University of Science and Technology of China",
+    "Tsinghua University"
+  ],
+  "scores": {
+    "foundational": 81,
+    "ripple": 85,
+    "verification": 90,
+    "velocity": 84
+  },
+  "scoreRationale": {
+    "foundational": "Unifies coding (mRNA/circRNA) and non-coding RNA generation in an 8,192-nt full-transcript MoE architecture that preserves long-range base pairing and outperforms much larger DNA models on RNA fitness.",
+    "ripple": "Releasing OpenRNA v1 (114M sequences), multi-scale weights up to 1.4B MoE, and Apache 2.0 code immediately equips academic and biotech teams with a single open foundation model for aptamers, gRNAs, and RNA therapeutics.",
+    "verification": "Peer-reviewed in Nature Machine Intelligence with triplicate in vitro wet-lab synthesis of 81 designed aptamers, though affinity gains varied across scaffolds (strong on Broccoli, weaker on Pepper).",
+    "velocity": "Replaces fragmented single-class RNA models with rapid conditioned sampling and few-shot adaptation to unseen RNA families using dozens of examples."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Machine Intelligence — A long-context generative foundation model for versatile RNA design (Nov 27, 2026)",
+      "url": "https://doi.org/10.1038/s42256-026-01321-w",
+      "type": "paper"
+    },
+    {
+      "label": "bioRxiv — A Long-Context Generative Foundation Model Deciphers RNA (preprint)",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.03.17.712398v1.full",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — GENTEL-lab/EVA Open-Source Code & Checkpoints (Apache 2.0)",
+      "url": "https://github.com/GENTEL-lab/EVA",
+      "type": "code"
+    }
+  ]
+}

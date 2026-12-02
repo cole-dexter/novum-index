@@ -49,7 +49,8 @@
     "velocity": "Moved generative biology from single protein chains to whole functional viral genomes in under two years."
   },
   "enables": [
-    "evo-viable-bacteriophages-2026"
+    "evo-viable-bacteriophages-2026",
+    "eva-long-context-rna-foundation-2026"
   ],
   "sources": [
     {

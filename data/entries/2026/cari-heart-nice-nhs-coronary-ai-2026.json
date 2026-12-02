@@ -1,0 +1,70 @@
+{
+  "id": "cari-heart-nice-nhs-coronary-ai-2026",
+  "title": "CaRi-Heart Coronary Inflammation AI Cleared for Routine NHS Use After Multicentre Validation",
+  "shortTitle": "CaRi-Heart NHS Coronary CT AI",
+  "date": "2026-12-02",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Cardiovascular Imaging",
+    "Clinical AI",
+    "Preventive Cardiology"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "CaRi-Heart AI-Risk & Fat Attenuation Index (FAI) Platform (Oxford / Caristo Diagnostics)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "UK NICE guidance HTG788 cleared Oxford's CaRi-Heart AI for routine NHS cardiac CT scans, backed by 40,091-patient Lancet and 19,110-patient JAMA Cardiology cohorts revealing hidden fatal coronary inflammation even at zero calcium.",
+  "summary": "On December 2, 2026, the UK National Institute for Health and Care Excellence (NICE) published final HealthTech guidance HTG788 recommending routine core NHS-funded clinical adoption of Oxford spinout Caristo Diagnostics' CaRi-Heart AI across England for adults aged 30–80 undergoing CT coronary angiography (CTCA) with non-obstructive coronary artery disease (<50% stenosis)—replacing its 2023 research-only restriction (HTG663) across ~300,000 annual scans (~80% non-obstructive). Requiring no extra scan or radiation, CaRi-Heart extracts deep-learning radiomic Fat Attenuation Index (FAI) scores of invisible perivascular adipose inflammation around the coronary arteries and integrates plaque burden with clinical factors to estimate 8- to 10-year fatal cardiac risk. Clearance drew on the University of Oxford's Lancet ORFAN multicentre study (40,091 consecutive NHS CCTA patients across eight hospitals; 81.1% lacked obstructive CAD yet suffered 66.3% of MACE and 63.7% of cardiac deaths, with top- vs. bottom-quartile 3-vessel FAI carrying a cardiac-mortality hazard ratio of 29.8, p < 0.001), a November 11, 2026 JAMA Cardiology validation extending AI FAI scoring to low-dose noncontrast calcium-scoring CT (6,818 derivation + 19,110 external validation across 10 UK hospitals; cardiovascular-death AUC rising from 0.76 to 0.80–0.81, p < 0.001, with 44.9% of zero-calcium cardiac deaths exhibiting elevated >75th-percentile FAI), and a prospective 744-patient four-trust NHS study showing CaRi-Heart altered clinical management in 45% of cases.",
+  "technicalHighlights": [
+    "NICE final guidance HTG788 (Dec 2, 2026) recommends routine NHS-funded use for non-obstructive CTCA (<50% stenosis; EAG base-case ICER £4,309/QALY) plus conditional 3-year real-world evidence generation for obstructive CAD.",
+    "Backed by The Lancet ORFAN cohort (40,091 patients across 8 UK hospitals): patients without obstructive CAD accounted for 63.7% of cardiac deaths, while elevated 3-artery FAI carried a 29.8× cardiac-mortality hazard ratio (p < 0.001).",
+    "November 11, 2026 JAMA Cardiology study (6,818 derivation + 19,110 external validation across 10 UK hospitals, median 6.7-year follow-up) extended AI FAI scoring to noncontrast calcium CT (AUC 0.76 → 0.80–0.81; CV mortality rose from 1.4 to 4.0 per 1,000 person-years at zero calcium).",
+    "Prospective NHS real-world evaluation across 744 patients at four trusts altered clinical management in 45% of cases (starting statins in 24%, escalating doses in 13%); Oxford modeling projects up to 7,740 fewer cardiac deaths annually across England."
+  ],
+  "caveats": "NICE emphasized that while observational prognostic discrimination and short-term prescribing shifts are strongly established, direct randomized interventional trial proof of multi-year event reduction and sustained statin adherence remains to be demonstrated; obstructive-CAD adoption is conditional on a 3-year evidence plan through ~December 2029, and symptomatic referral cohorts may not generalize directly to asymptomatic primary prevention.",
+  "contributors": [
+    "Charalambos Antoniades",
+    "Kenneth Chan",
+    "M. C. Gissler",
+    "ORFAN Consortium",
+    "Caristo Diagnostics & University of Oxford Teams"
+  ],
+  "institutions": [
+    "University of Oxford",
+    "Caristo Diagnostics",
+    "National Institute for Health and Care Excellence (NICE)"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 91,
+    "verification": 94,
+    "velocity": 78
+  },
+  "scoreRationale": {
+    "foundational": "Established AI-quantified perivascular Fat Attenuation Index (FAI) radiomics on routine contrast and noncontrast CT as an independent biological marker of lethal coronary inflammation invisible to conventional stenosis and calcium scoring.",
+    "ripple": "Achieved national health-system reimbursement approval (NICE HTG788) alongside FDA authorization, unlocking routine clinical deployment across hundreds of thousands of annual chest-pain CT pathways.",
+    "verification": "Validated across a 40,091-patient Lancet cohort, a 19,110-patient external JAMA Cardiology cohort, a 744-patient prospective NHS management study, and formal NICE health-economic appraisal—awaiting randomized interventional outcome trials.",
+    "velocity": "Translates a 15-year academic vascular biomarker program into zero-extra-radiation cloud AI scoring delivered on existing clinical CT scans."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "NICE HealthTech Guidance HTG788 — CaRi-Heart for predicting cardiac risk in adults with suspected coronary artery disease (Dec 2, 2026)",
+      "url": "https://www.nice.org.uk/guidance/htg788",
+      "type": "announcement"
+    },
+    {
+      "label": "JAMA Cardiology — Assessment of Coronary Inflammatory Risk From Noncontrast Cardiac Computed Tomography (Nov 11, 2026)",
+      "url": "https://doi.org/10.1001/jamacardio.2026.5006",
+      "type": "paper"
+    },
+    {
+      "label": "The Lancet — Inflammatory risk and cardiovascular events in patients without obstructive coronary artery disease: ORFAN study (PubMed 38823406)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38823406/",
+      "type": "paper"
+    }
+  ]
+}

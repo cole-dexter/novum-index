@@ -1,0 +1,71 @@
+{
+  "id": "manton-openai-rare-disease-nejm-2026",
+  "title": "OpenAI o3 Deep Research & Boston Children’s Reanalyze 376 Unsolved Pediatric Genomes in NEJM AI",
+  "shortTitle": "Manton + OpenAI Rare Disease Genomes",
+  "date": "2026-06-18",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Clinical Genomics",
+    "Rare Genetic Diseases",
+    "Clinical AI"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "OpenAI o3 Deep Research (Explanation-First Genomic Reanalysis Workflow)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in NEJM AI: OpenAI o3 Deep Research reanalyzed 376 previously unsolved pediatric genomes at Boston Children's Hospital, yielding 18 CLIA-confirmed clinical diagnoses (+4.8%) plus an unlisted 22q11.2 deletion.",
+  "summary": "Published in NEJM AI (July 2026, 3(7):10.1056/aics2501343; announced June 18, 2026) by Aaron Jaech, Morgan Cheatham, Suyash S. Shringarpure, Alan H. Beggs, John S. Brownstein, Catherine A. Brownstein, and collaborators at Boston Children's Hospital's Manton Center for Orphan Disease Research, Harvard Medical School, and OpenAI, this study evaluated an explanation-first reasoning LLM layer atop standard genomic pipelines for retrospective rare-disease reanalysis. Ingesting de-identified Human Phenotype Ontology (HPO) terms, clinician notes, and filtered variant tables across 376 previously unsolved pediatric cases that had already failed prior specialist and commercial analyses, OpenAI o3 Deep Research surfaced evidence-linked diagnostic hypotheses reviewed by clinical experts under ACMG/AMP guidelines and confirmed in CLIA-certified laboratories. Clinicians established 18 new local diagnoses (+4.8% additional yield: 10/100 neurodevelopmental, 4/61 neuromuscular, 2/200 sudden unexpected pediatric death, and 2/15 early psychosis) plus 7 external rediscoveries, including inferring an unlisted 22q11.2 DiGeorge deletion from subtle chromosome-22 genotype-quality patterns (confirmed by follow-up WGS), surfacing digenic explanations (LAMA2/FOXP1 and TTN/SRPK3), and proposing a testable S1PR1 11-amino-acid deletion mechanism for vitiligo.",
+  "technicalHighlights": [
+    "Achieved 18 CLIA-confirmed clinical diagnoses across 376 heavily pre-analyzed unsolved pediatric cases (+4.8% yield, 95% CI 2.9–7.5%) across four rare-disease cohorts, ending diagnostic odysseys up to nearly 20 years long.",
+    "Inferred a structural 22q11.2 deletion absent from the input variant table by linking a run of low-quality chromosome-22 calls with multi-system phenotype features—subsequently confirmed via follow-up whole-genome sequencing.",
+    "Identified complex digenic disease explanations (LAMA2/FOXP1 and TTN/SRPK3) despite a monogenic prompt and surfaced a novel, biologically coherent S1PR1 deletion hypothesis for vitiligo plus potential HSPB8/CDK13 phenotype expansions.",
+    "Before unsolved-cohort deployment, calibration checks on solved benchmarks recovered exact genes and variants in duplicate runs for 48/51 general rare-disease cases and 45/57 neuromuscular cases."
+  ],
+  "caveats": "Retrospective single-center cohort study where reviewers were unblinded to model confidence scores and did not prospectively measure clinician time saved, false-positive review burden, or health-economic cost; 7 of the 18 diagnoses were rediscoveries established externally outside local records, and structural variants, repeat expansions, and deep-intronic variants were not systematically evaluated.",
+  "contributors": [
+    "Aaron Jaech",
+    "Morgan Cheatham",
+    "Suyash S. Shringarpure",
+    "Alan H. Beggs",
+    "John S. Brownstein",
+    "Catherine A. Brownstein"
+  ],
+  "institutions": [
+    "Boston Children's Hospital (Manton Center for Orphan Disease Research)",
+    "Harvard Medical School",
+    "OpenAI"
+  ],
+  "scores": {
+    "foundational": 78,
+    "ripple": 86,
+    "verification": 93,
+    "velocity": 82
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates that general-purpose frontier reasoning models can synthesize fragmented phenotype ontologies, variant quality artifacts, and fast-moving literature to resolve genomic cases missed by conventional pipelines.",
+    "ripple": "Directly addresses the global clinical genetics backlog of millions of unsolved rare-disease genomes, establishing a scalable blueprint for periodic AI-assisted genomic reanalysis under clinician adjudication.",
+    "verification": "Peer-reviewed in NEJM AI (PMID 42529462) with every reported diagnosis rigorously adjudicated under ACMG/AMP criteria, confirmed in CLIA-certified clinical laboratories, and returned to families.",
+    "velocity": "Reanalyzed 376 multi-cohort pediatric genomes and uncovered hidden structural, digenic, and literature-updated diagnoses that had evaded specialist teams for up to two decades."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "NEJM AI (PubMed 42529462) — LLM-Assisted Reanalysis of Unsolved Rare Disease Genomes Increases Diagnostic Yield",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42529462/",
+      "type": "paper"
+    },
+    {
+      "label": "NEJM AI DOI — 10.1056/aics2501343",
+      "url": "https://doi.org/10.1056/aics2501343",
+      "type": "paper"
+    },
+    {
+      "label": "OpenAI — Using AI to help physicians diagnose rare genetic diseases affecting children (Jun 18, 2026)",
+      "url": "https://openai.com/index/diagnose-rare-childhood-diseases/",
+      "type": "announcement"
+    }
+  ]
+}

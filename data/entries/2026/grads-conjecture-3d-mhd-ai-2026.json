@@ -1,0 +1,73 @@
+{
+  "id": "grads-conjecture-3d-mhd-ai-2026",
+  "title": "GPT-6 Astra Pro & Gemini 4 Overturn Grad’s 59-Year-Old Fusion Plasma Equilibrium Conjecture",
+  "shortTitle": "Grad’s 1967 Fusion Conjecture Disproof",
+  "date": "2026-09-22",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Plasma Physics & Fusion",
+    "Magnetohydrodynamics",
+    "Fluid Mechanics"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "OpenAI GPT-6 Astra Pro & Google DeepMind Gemini 4 Multi-Agent System",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 59,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Overturned Harold Grad's 1967 fusion plasma conjecture via explicit 3D toroidal MHD equilibria discovered by GPT-6 Astra Pro and extended without stellarator symmetry by Gemini 4—unlocking new analytic fusion reactor theory.",
+  "summary": "In September–October 2026, frontier reasoning models helped overturn a 59-year-old theoretical barrier in nuclear fusion plasma physics: Harold Grad's 1967 conjecture asserting that smooth, non-isolated three-dimensional toroidal magnetohydrodynamic (MHD) equilibria with nested pressure surfaces and nonconstant pressure cannot exist without continuous (axial or helical) or plane-reflection symmetry. On September 22, 2026—one day after Javier Gómez-Serrano, Lukas Liehr, and Mitchell Taylor posted an independent Lean-4 verified smooth counterexample (arXiv:2609.24739, using GPT and Claude for auxiliary calculations and Lean checking)—University of Maryland plasma physicist Matt Landreman posted arXiv:2609.26742 presenting two remarkably explicit, elementary-function families of non-axisymmetric 3D toroidal MHD equilibria and steady Euler flows (one with uniform rotational transform ι = 2 and one with magnetic shear) discovered in dialogue with OpenAI's GPT-6 Astra Pro, verified manually, symbolically, and numerically via DESC with full AI transcripts and code released on GitHub. Thirteen days later (October 5, 2026), Opal Issan, Jonathan Citrin, Matt Landreman, and Brendan Tracey (Google DeepMind & UMD, arXiv:2610.07304) deployed a small team of Gemini 4 agents to generalize both families within hours into explicit analytic 3D equilibria completely lacking stellarator symmetry, immediately sparking multiple follow-up analytic MHD papers by November 2026.",
+  "technicalHighlights": [
+    "Matt Landreman (arXiv:2609.26742) credited OpenAI GPT-6 Astra Pro with discovering two exact elementary-function families of non-axisymmetric 3D toroidal MHD equilibria / steady Euler flows refuting modern formulations of Grad's 1967 conjecture.",
+    "Published complete original AI chat transcripts, symbolic proofs, and DESC numerical verification notebooks openly at github.com/landreman/analytic_3d_equilibria.",
+    "Google DeepMind and Landreman (arXiv:2610.07304, Oct 5, 2026) used Gemini 4 multi-agent search to find promising candidates within hours, extending both families to configurations without stellarator symmetry.",
+    "Coincided with Gómez-Serrano, Liehr & Taylor's independent Lean-4 verified counterexample (arXiv:2609.24739) and catalyzed at least three follow-up analytic 3D MHD preprints within six weeks (arXiv:2611.07672, 2611.10786, 2611.16688)."
+  ],
+  "caveats": "Both arXiv:2609.26742 and arXiv:2610.07304 are preprints undergoing community peer review, and the elementary-function equilibria are idealized analytical benchmarks rather than engineering-ready fusion reactor coil designs (which also require MHD stability, neoclassical confinement, and coil manufacturability).",
+  "contributors": [
+    "Matt Landreman",
+    "Opal Issan",
+    "Jonathan Citrin",
+    "Brendan Tracey",
+    "Javier Gómez-Serrano",
+    "Lukas Liehr",
+    "Mitchell Taylor"
+  ],
+  "institutions": [
+    "University of Maryland",
+    "Google DeepMind",
+    "Brown University",
+    "ETH Zürich"
+  ],
+  "scores": {
+    "foundational": 89,
+    "ripple": 86,
+    "verification": 88,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Overturns a 59-year-old theoretical obstruction in ideal magnetohydrodynamics and steady 3D Euler fluid flows, proving smooth non-symmetric toroidal equilibria exist in closed analytic form.",
+    "ripple": "Provides exact analytical testbeds for 3D stellarator equilibrium codes (such as DESC and VMEC) and immediately spawned a wave of follow-up 3D MHD equilibrium constructions within weeks.",
+    "verification": "Exact elementary-function PDE solutions verified by hand, symbolic algebra, and numerical DESC equilibrium solvers with open GitHub code, corroborated by Gómez-Serrano et al.'s concurrent Lean-4 verified family—still undergoing formal journal refereeing.",
+    "velocity": "Discovered explicit analytic families via GPT-6 Astra Pro dialogue and generalized them beyond stellarator symmetry in hours with Gemini 4 agents after nearly six decades of open status."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Landreman (2026) — Analytic toroidal 3D MHD equilibria and steady Euler flows with invariant surfaces (arXiv:2609.26742)",
+      "url": "https://arxiv.org/abs/2609.26742",
+      "type": "paper"
+    },
+    {
+      "label": "Issan, Citrin, Landreman & Tracey (2026) — Analytic non-axisymmetric 3D MHD equilibria without stellarator symmetry (arXiv:2610.07304)",
+      "url": "https://arxiv.org/abs/2610.07304",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — landreman/analytic_3d_equilibria (Verification Scripts & GPT-6 Transcripts)",
+      "url": "https://github.com/landreman/analytic_3d_equilibria",
+      "type": "code"
+    }
+  ]
+}

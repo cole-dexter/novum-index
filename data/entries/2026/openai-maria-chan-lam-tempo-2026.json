@@ -1,0 +1,71 @@
+{
+  "id": "openai-maria-chan-lam-tempo-2026",
+  "title": "GPT-5.4 & Molecule.one Maria Near-Autonomous Discovery of TEMPO-Mediated Chan–Lam Coupling (OAI-M1-03)",
+  "shortTitle": "GPT-5.4 + Maria Chan–Lam Coupling",
+  "date": "2026-06-17",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Organic Synthesis",
+    "Medicinal Chemistry",
+    "Autonomous Chemistry Labs"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI GPT-5.4 + Molecule.one Maria Agentic HTE Lab",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "7 weeks",
+  "isAnchor": false,
+  "whyItMatters": "Across 10,080 robotic HTE reactions in 7 weeks, GPT-5.4 and Molecule.one's Maria autonomously hypothesized TEMPO to boost primary sulfonamide Chan–Lam coupling yields across >80% of substrates, confirmed at bench scale.",
+  "summary": "Announced on June 17, 2026 by OpenAI and Molecule.one alongside a public technical preprint and abridged 9,574-word reasoning trace, project OAI-M1-03 paired OpenAI's GPT-5.4 with Molecule.one's Maria agentic chemistry AI and microliter-scale robotic high-throughput experimentation (HTE) laboratory on an open-ended medicinal chemistry objective. Rather than choosing from a fixed condition menu, GPT-5.4 selected a notoriously low-yielding C–N bond-forming transformation—copper-mediated Chan–Lam coupling of primary sulfonamides—and hypothesized that stoichiometric TEMPO-like mild radical oxidants (previously used mainly as mechanistic probes) could improve redox turnover and suppress competing oxidative deboronation. Across two autonomous HTE cycles totaling 10,080 physical reactions in seven weeks (three months end-to-end from initial prompt to expert review), TEMPO outperformed nine competing oxidants, improving yields across 88% of boronic acids and 83% of primary sulfonamides (raising mean yield from 16.6% to 25.2% and more than doubling reactions exceeding 30% yield from 15.6% to 37.5%), with cheaper, easier-to-remove 4-hydroxy-TEMPO (TEMPOL) matching performance. Human chemists manually replicated representative substrates at bench scale—improving yields on 11 of 14 pairs and more than doubling 8 of them—and four external chemists verified the finding's publishable novelty, directly establishing the workflow later accelerated 2× in Molecule.one's November 2026 Gemini 4 skeletal-editing sprint.",
+  "technicalHighlights": [
+    "Autonomously proposed both the stubborn synthetic target (primary sulfonamide Chan–Lam C–N coupling) and the non-obvious cross-pollinated additive hypothesis (stoichiometric TEMPO / TEMPOL mild oxidants).",
+    "Executed 10,080 microliter-scale robotic HTE reactions across two closed-loop cycles in seven weeks, lifting yields for 88% of boronic acids and 83% of sulfonamides (mean yield 16.6% → 25.2%; >30% yield share 15.6% → 37.5%).",
+    "Independently confirmed by human chemists at manual bench scale, raising yields for 11 of 14 substrate pairs (more than doubling 8 of 14) while suppressing competing oxidative deboronation.",
+    "Published full experimental protocols, condition tables, and an abridged 9,574-word chain-of-thought reasoning trace; four external chemists confirmed novelty for publication."
+  ],
+  "caveats": "Not yet formally peer-reviewed in a journal (reviewed by four invited external chemists); operated as a human-steered loop with chemists approving experimental grids, making minor procedural adjustments, and performing manual bench validation, while raw HTE reaction datasets remain proprietary to Molecule.one.",
+  "contributors": [
+    "Stanisław Jastrzębski",
+    "Piotr Byrski",
+    "Ahmed El-Kishky",
+    "OpenAI Science Team",
+    "Molecule.one Chemistry & AI Teams"
+  ],
+  "institutions": [
+    "OpenAI",
+    "Molecule.one"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 85,
+    "verification": 85,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrated open-ended frontier-LLM chemical ideation paired with massively parallel robotic 'engineered serendipity' to discover a generalizable, immediately practical additive for a stubborn medicinal-chemistry coupling.",
+    "ripple": "Directly improved synthesis access to sulfonamide drug scaffolds and served as the operational blueprint for Molecule.one's faster November 2026 Gemini 4 one-pot skeletal-editing campaign.",
+    "verification": "Validated across 10,080 robotic HTE runs, manual human bench-scale replications (11/14 pairs improved), and independent review by four external chemists, though still awaiting formal journal peer review.",
+    "velocity": "Compressed open-ended hypothesis generation and a decade-equivalent volume of 10,080 synthetic reactions into seven weeks of active experimentation (three months prompt-to-preprint)."
+  },
+  "enables": [
+    "gemini-maria-one-pot-skeletal-editing-2026"
+  ],
+  "sources": [
+    {
+      "label": "OpenAI — A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry (Jun 17, 2026)",
+      "url": "https://openai.com/index/ai-chemist-improves-reaction/",
+      "type": "announcement"
+    },
+    {
+      "label": "Stanisław Jastrzębski (Molecule.one CTO) — A deeper look at how the OAI-M1-03 discovery was made (Jul 2, 2026)",
+      "url": "https://sjastrzebski.com/blog/the-future-of-autonomous-science/",
+      "type": "explainer"
+    },
+    {
+      "label": "R&D World — OpenAI and Molecule.one report a near-autonomous AI chemist that improved a stubborn coupling reaction (Jun 22, 2026)",
+      "url": "https://www.rdworldonline.com/openai-and-molecule-one-report-a-near-autonomous-ai-chemist-that-improved-a-stubborn-coupling-reaction/",
+      "type": "explainer"
+    }
+  ]
+}

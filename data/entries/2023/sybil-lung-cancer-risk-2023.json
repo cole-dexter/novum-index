@@ -51,7 +51,9 @@
     "verification": "Peer-reviewed in the Journal of Clinical Oncology with multi-continent external validation and open-source weights.",
     "velocity": "Compresses 6-year longitudinal risk stratification into real-time inference from one standard screening CT."
   },
-  "enables": [],
+  "enables": [
+    "cari-heart-nice-nhs-coronary-ai-2026"
+  ],
   "sources": [
     {
       "label": "Journal of Clinical Oncology (2023): Sybil: A Validated Deep Learning Model to Predict Future Lung Cancer Risk From a Single Low-Dose Chest Computed Tomography",

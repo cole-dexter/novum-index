@@ -47,7 +47,8 @@
     "velocity": "Compressed months of bespoke control-engineering design per plasma shape into rapid automated policy synthesis."
   },
   "enables": [
-    "diii-d-fusion-tearing-rl-2024"
+    "diii-d-fusion-tearing-rl-2024",
+    "grads-conjecture-3d-mhd-ai-2026"
   ],
   "sources": [
     {

@@ -47,7 +47,8 @@
     "velocity": "Executed 355 physical solid-state synthesis experiments across 58 target compounds in 17 days."
   },
   "enables": [
-    "mattergen-materials-2025"
+    "mattergen-materials-2025",
+    "openai-ginkgo-autonomous-cfps-2026"
   ],
   "sources": [
     {

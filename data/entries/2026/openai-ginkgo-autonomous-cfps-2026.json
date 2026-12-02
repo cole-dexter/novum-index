@@ -1,0 +1,64 @@
+{
+  "id": "openai-ginkgo-autonomous-cfps-2026",
+  "title": "GPT-5 & Ginkgo Autonomous Cloud Lab Cut Cell-Free Protein Synthesis Cost 40% Across 36,000 Reactions",
+  "shortTitle": "GPT-5 + Ginkgo Autonomous CFPS Lab",
+  "date": "2026-02-05",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Synthetic Biology",
+    "Autonomous Wet Labs",
+    "Protein Production"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI GPT-5 + Ginkgo Bioworks Catalyst / RAC Autonomous Cloud Lab",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Connecting GPT-5 to Ginkgo Bioworks' cloud lab across 36,000 closed-loop physical reactions cut cell-free protein synthesis cost 40% ($698 to $422/g) and lifted titer 27%—creating a commercialized AI-optimized reagent kit.",
+  "summary": "Published on February 5, 2026 by OpenAI and Ginkgo Bioworks (bioRxiv doi:10.64898/2026.02.05.703998), this study connected OpenAI's GPT-5 directly to Ginkgo's Reconfigurable Automation Cart (RAC) cloud laboratory via Pydantic-validated programmatic schemas and Catalyst workflow orchestration to autonomously optimize cell-free protein synthesis (CFPS) in closed-loop physical experimentation. Equipped with a computer for data analysis and web access to scientific literature, GPT-5 independently designed 384-well plate batches, analyzed robotic assay readouts, formed mechanistic hypotheses, and proposed subsequent experimental rounds with human involvement limited largely to physical consumables and reagent restocking. Across six closed-loop rounds encompassing more than 36,000 unique CFPS reaction compositions on 580 automated plates, GPT-5 surpassed the prior published state-of-the-art benchmark (Olsen et al., 2025) within three rounds—cutting specific protein production cost by 40% ($698 to $422 per gram), slashing reagent cost by 57%, and increasing protein titer by 27% by discovering non-obvious low-oxygen-tolerant combinations of buffers, energy-regeneration components, and polyamines subsequently commercialized directly by Ginkgo.",
+  "technicalHighlights": [
+    "Autonomously designed, executed, and analyzed >36,000 unique physical CFPS reaction compositions across 580 automated 384-well plates over six closed-loop rounds on Ginkgo's RAC cloud lab.",
+    "Established a new state-of-the-art CFPS cost-titer frontier within three rounds: 40% lower specific protein cost ($698 → $422/g), 57% lower reagent cost, and 27% higher protein production titer vs. Olsen et al. (2025).",
+    "Used strict Pydantic programmatic schema validation and Catalyst multi-instrument translation to bridge frontier LLM reasoning directly to physical robotic execution without manual protocol coding.",
+    "Uncovered high-leverage buffering, energy-regeneration, and polyamine formulations resilient to low-oxygen microtiter-plate conditions, leading to a commercialized CFPS reagent product."
+  ],
+  "caveats": "Preprint not yet peer-reviewed; demonstrated on a single reporter protein (sfGFP) and one E. coli CFPS lysate system, so generalization across complex therapeutic proteins and larger-scale reactor oxygenation geometries remains to be validated, and human operators still managed physical reagent prep and consumables.",
+  "contributors": [
+    "OpenAI Science Team",
+    "Ginkgo Bioworks Autonomous Lab Team"
+  ],
+  "institutions": [
+    "OpenAI",
+    "Ginkgo Bioworks"
+  ],
+  "scores": {
+    "foundational": 79,
+    "ripple": 84,
+    "verification": 86,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Established one of the first large-scale, schema-validated closed-loop integrations of a frontier reasoning LLM directly controlling physical biological cloud-lab robotics to beat human-optimized wet-lab benchmarks.",
+    "ripple": "Produced an immediately commercialized lower-cost CFPS formulation and paved the way for 2026's wave of LLM-driven autonomous wet labs including Molecule.one Maria (OAI-M1-03) and AutoDNA.",
+    "verification": "Physically confirmed across 36,000 robotic wet-lab reactions on 580 plates and translated into a commercial product, though reported as a bioRxiv preprint limited to a single reporter protein (sfGFP).",
+    "velocity": "Compressed multi-factor biochemical optimization across 36,000 compositions into six autonomous closed-loop rounds, surpassing prior SOTA by round three."
+  },
+  "enables": [
+    "openai-maria-chan-lam-tempo-2026",
+    "autodna-autonomous-biomolecular-lab-2026"
+  ],
+  "sources": [
+    {
+      "label": "bioRxiv — Using a GPT-5-driven autonomous lab to optimize the cost and titer of cell-free protein synthesis (Feb 5, 2026)",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.02.05.703998v1",
+      "type": "paper"
+    },
+    {
+      "label": "OpenAI — GPT-5 lowers the cost of cell-free protein synthesis (Feb 5, 2026)",
+      "url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost/",
+      "type": "announcement"
+    }
+  ]
+}
