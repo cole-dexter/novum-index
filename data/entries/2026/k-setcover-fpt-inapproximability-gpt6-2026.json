@@ -44,7 +44,9 @@
     "verification": "Short, self-contained reduction thoroughly verified by Venkatesan Guruswami and Xuandi Ren on ECCC.",
     "velocity": "Complete reduction discovered autonomously in a single research conversation."
   },
-  "enables": [],
+  "enables": [
+    "sdp-extended-formulations-csp-gpt6-2026"
+  ],
   "sources": [
     {
       "label": "ECCC TR26-186 — Almost-Optimal FPT Inapproximability for k-SetCover",

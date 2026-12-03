@@ -1,0 +1,65 @@
+{
+  "id": "sdp-extended-formulations-csp-gpt6-2026",
+  "title": "Exponential Lower Bounds on Semidefinite Programming Relaxations for CSPs via GPT-6 Astra Pro",
+  "shortTitle": "Exponential SDP Lower Bounds for CSPs",
+  "date": "2026-12-01",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Computational Complexity",
+    "Semidefinite Programming",
+    "Hardness of Approximation"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "OpenAI GPT-6 Astra Pro",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 11,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Resolves an 11-year open problem in optimization: GPT-6 Astra Pro & Princeton theorists proved exponential (exp(Ω̃(n))) SDP extended-formulation lower bounds for Max 3-XOR and pairwise-uniform CSPs.",
+  "summary": "Posted on December 1–2, 2026 (arXiv:2612.02300; ECCC TR26-355) by Princeton University theorists Pravesh K. Kothari and Andrew D. Lin, this paper resolves an 11-year-old open problem dating to Lee, Raghavendra, and Steurer (2015) by proving the first exponential lower bounds on the size of semidefinite programming (SDP) extended formulations for approximating constraint satisfaction problems. Any SDP relaxation approximating Max 3-XOR within 2 − ε—or beating a uniformly random assignment on any Boolean k-CSP whose predicate supports a pairwise uniform distribution—must have size exp(Ω̃(n)), upgrading the 2015 quasipolynomial exp(log² n / log log n) bound (first to exp(√n) in arXiv v1, then sharpened to exp(n / log² n) in ECCC TR26-355 Revision #2 on Dec 2). In the abstract, the authors explicitly credit GPT-6 Astra Pro with all technical ideas executing their proof plan: factorizing the noisy T_ρ Q term in the positive semidefinite decomposition of the CSP pattern matrix and bounding the separating functional via high-degree Fourier moments.",
+  "technicalHighlights": [
+    "Proves exponential lower bounds on SDP extended-formulation size for Max 3-XOR (2 − ε approximation) and all pairwise-uniform CSPs, resolving the SDP analogue of the Kothari–Meka–Raghavendra (2017) LP lifting theorem.",
+    "Upgrades Lee–Raghavendra–Steurer (2015) from quasipolynomial exp(log² n / log log n) to exp(√n) in arXiv v1 (Dec 1) and exp(Ω̃(n)) (exp(n / log² n) in ECCC TR26-355 Rev. #2, Dec 2).",
+    "Establishes a sharper lower bound on the positive semidefinite (PSD) rank of pattern matrices M_n^f by lifting degree-d sum-of-squares pseudo-densities via high-degree Fourier moment bounds.",
+    "Authors explicitly state that while they proposed the high-level plan of factorizing T_ρ Q, 'all technical ideas in executing this plan are due to GPT Astra Pro.'"
+  ],
+  "caveats": "Unrefereed preprint on arXiv and ECCC (undergoing rapid Dec 2 revisions tightening the polylogarithmic factor in the exponent); awaits formal peer review.",
+  "contributors": [
+    "Pravesh K. Kothari",
+    "Andrew D. Lin"
+  ],
+  "institutions": [
+    "Princeton University"
+  ],
+  "scores": {
+    "foundational": 89,
+    "ripple": 86,
+    "verification": 85,
+    "velocity": 96
+  },
+  "scoreRationale": {
+    "foundational": "Resolves a major 11-year open problem in convex optimization and complexity theory, establishing unconditional exponential size barriers for all SDP extended formulations of pairwise-uniform CSPs.",
+    "ripple": "Closes the longstanding gap between LP and SDP extended-formulation lower bounds and strengthens the bridge between sum-of-squares degree lower bounds and PSD rank.",
+    "verification": "Short, self-contained mathematical proof authored and checked by leading SOS/SDP theorists (Kothari co-authored the 2017 KMR LP lifting theorem), though still a fresh preprint.",
+    "velocity": "GPT-6 Astra Pro supplied all technical ideas executing the factorization and Fourier-moment proof plan, with rapid Dec 2 sharpenings from exp(√n) to exp(Ω̃(n))."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.02300 — Exponential Lower Bounds on Semidefinite Programming Relaxations for CSPs (Dec 1, 2026)",
+      "url": "https://arxiv.org/abs/2612.02300",
+      "type": "paper"
+    },
+    {
+      "label": "ECCC TR26-355 — Exponential Lower Bounds on Semidefinite Programming Relaxations for CSPs (Revisions #1–#2, Dec 2, 2026)",
+      "url": "https://eccc.weizmann.ac.il/report/2026/355",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv HTML Full Text — Kothari & Lin (arXiv:2612.02300v1)",
+      "url": "https://arxiv.org/html/2612.02300v1",
+      "type": "paper"
+    }
+  ]
+}

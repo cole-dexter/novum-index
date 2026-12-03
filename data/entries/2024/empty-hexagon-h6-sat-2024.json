@@ -47,7 +47,9 @@
     "verification": "End-to-end formally verified in Lean 4 (ITP 2024) and independently checked via certified LRAT proof checkers.",
     "velocity": "Resolved a 46-year-old open discrete-geometry problem in ~17,300 CPU hours after clever symmetry breaking."
   },
-  "enables": [],
+  "enables": [
+    "conway-thrackle-5n4-sat-lean-2026"
+  ],
   "sources": [
     {
       "label": "arXiv:2403.00737 — Happy Ending: An Empty Hexagon in Every Set of 30 Points (Mar 2024)",

@@ -1,0 +1,58 @@
+{
+  "id": "conway-thrackle-5n4-sat-lean-2026",
+  "title": "Conway’s Thrackle Conjecture Upper Bound Improved to 5n/4 via Certified SAT Solving and Streaming Lean 4 LRAT Verification",
+  "shortTitle": "Conway’s Thrackle Bound 5n/4 (SAT+Lean)",
+  "date": "2026-12-01",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Topological Graph Theory",
+    "Automated Reasoning (SAT)",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Symbolic / Classical",
+  "aiSystem": "SAT Solver + Verified Streaming Lean 4 LRAT Checker",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "1.3 core-hrs (n ≤ 12); 18.4 GiB LRAT (n = 16)",
+  "isAnchor": false,
+  "whyItMatters": "Lowers the upper bound on Conway’s 1960s Thrackle Conjecture to ⌊5(n−1)/4⌋ by refuting all 488 minimal cases up to 16 vertices via certified SAT solving and a kernel-sound streaming Lean 4 LRAT checker.",
+  "summary": "Posted on arXiv on December 1–2, 2026 (arXiv:2612.01414) by Ivan Filković, this paper improves the best-known upper bound on John Conway’s 1960s Thrackle Conjecture (which posits that any graph drawn in the plane so every pair of edges meets once has at most n edges) from 4n/3 down to m ≤ ⌊5(n − 1)/4⌋ for all n ≥ 5 (and ⌊5(n − 2)/4⌋ for bipartite graphs with n ≥ 10). Bypassing NP-hard global realisability checks, the author encodes two purely local topological conditions—modulo-2 Jordan triangle separation (T) and signed chord intersection on a cut sphere (K)—into compact SAT formulas that refute all 244 minimal non-thrackleable figure-eight, dumbbell, and theta graphs (488 oriented cases) up to 16 vertices. Every SAT refutation is machine-checked by a Lean 4 encoder and LRAT checker whose soundness is proved in Lean’s kernel, introducing a streaming Lean 4 LRAT checker that verifies proofs up to 18.4 GiB at n = 16 in ≤ 2.2 GiB RAM. The paper also proves analytically that 5/4 is tight from the 16-vertex threshold and surface-embedding properties alone.",
+  "technicalHighlights": [
+    "Improves Conway’s Thrackle Conjecture upper bound from 4n/3 (2026) to m ≤ ⌊5(n − 1)/4⌋ for all n ≥ 5 and ⌊5(n − 2)/4⌋ for bipartite graphs (n ≥ 10), and proves 5/4 is tight from the 16-vertex threshold alone.",
+    "Purely local SAT encoding (at most 5–6 edges per constraint) refutes all 81 minimal cases up to 12 vertices in 1.3 core-hours versus >100 thread-days under prior planarity backtracking.",
+    "Proves soundness of both the Lean 4 formula encoder and a 121-line streaming Lean 4 LRAT checker in Lean’s kernel, verifying 18.4 GiB proofs at n = 16 while cutting peak RAM from ~31 GiB (at n = 15) to ≤ 2.2 GiB."
+  ],
+  "caveats": "Unrefereed arXiv preprint; improves the linear constant to 5/4 rather than settling Conway’s full m ≤ n conjecture, and while the SAT encoder and LRAT checkers are verified in Lean 4’s kernel, the paper’s topological reduction lemmas and discharging argument remain informal human proofs.",
+  "contributors": [
+    "Ivan Filković"
+  ],
+  "institutions": [
+    "Independent Researcher"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 78,
+    "verification": 89,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Advances a famous 57-year-old topological graph theory conjecture (Conway’s Thrackle Conjecture) from 4/3 to 5/4 and proves the new constant is the exact limit of the 16-vertex threshold.",
+    "ripple": "Demonstrates kernel-sound streaming LRAT verification inside Lean 4 capable of checking 18+ GiB SAT proofs in ~2 GiB memory, directly reusable across computational combinatorics.",
+    "verification": "All 488 minimal non-thrackleable cases up to n = 16 are certified via Lean 4’s kernel-sound encoder and LRAT checkers (with 250 independently excluded by classical parity lemmas), though the topological reduction lemmas remain informal.",
+    "velocity": "Local crossing-pattern SAT encoding achieves a >1,000x speedup over prior planarity backtracking (1.3 core-hours vs. >100 thread-days at n ≤ 12) and pushes verification to n = 16."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.01414 — Conway’s thrackle conjecture: an upper bound of 5n/4 (Dec 1, 2026)",
+      "url": "https://arxiv.org/abs/2612.01414",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv HTML Full Text — Filković (arXiv:2612.01414v1)",
+      "url": "https://arxiv.org/html/2612.01414v1",
+      "type": "paper"
+    }
+  ]
+}
