@@ -19,12 +19,12 @@
   "whyItMatters": "Google DeepMind's Apache 2.0 virtual-cell model is the first to beat population-mean baselines across all 32 perturbation benchmarks and guided UPenn wet-lab drugs sensitizing resistant thyroid tumors to CAR T therapy.",
   "summary": "Released by Google DeepMind in collaboration with the University of Pennsylvania and University of Michigan on December 1, 2026, CellGemma is an open-weight biological foundation model built on Gemma 4 E4B (4.5 billion effective parameters, runnable on a single workstation GPU—one-sixth the size of C2S-Scale 27B). Pretrained on more than 564 million single-cell and bulk transcriptomic profiles (~500 billion tokens) using 19,881 dedicated whole-gene tokens and fine-tuned across 10 perturbation datasets (15,905 small-molecule, cytokine, CRISPR, and clinical-treatment interventions across 235 cell lines and 20 tissue lineages), CellGemma predicts treatment-specific deviations from baseline population averages. Across 32 held-out evaluation settings, it recovers 48.9% of achievable biological signal on differential expression correlation (Pearson Δ), versus 32.7% for the mean-shift baseline and 30.8% for TxPert—making it the only evaluated broad-coverage model to beat simple population averages across all 32 settings. Running over one million virtual simulations across ~20,000 genes and 15,000 compounds, CellGemma prioritized drugs (led by NVP-BHG712, marimastat, and DMH-1) that boosted surface GPNMB antigen levels in previously resistant thyroid carcinoma cell lines (B-CPAP and IHH-4), enabling human GPNMB CAR T cells to eliminate tumor cells in vitro.",
   "technicalHighlights": [
-    "Dedicated 19,881 whole-gene tokenizer represents baseline cells as compact 'cell sentences' paired with chemical molecular structures and local protein-interaction context for unseen drugs and targets.",
-    "Residual deviation objective predicts treatment-specific gene shifts above or below expected population averages, recovering 48.9% of achievable signal across 32 held-out settings vs. 32.7% mean-shift and 30.8% TxPert.",
+    "Two-stage architecture: Stage 1 (8B total / 4.5B effective params via Per-Layer Embeddings, 16K context, 19,881 whole-gene tokens) generates ranked residual DEGs (+GENE / -GENE) paired with SMILES structures and knowledge-graph sentences; Stage 2 dataset-specific MLP ExpressionDecoders reconstruct continuous log-fold changes across 10 datasets.",
+    "Residual deviation objective recovers 48.9% of achievable signal across 32 held-out settings vs. 32.7% mean-shift and 30.8% TxPert—including combinatorial dual-gene CRISPR (Norman both-genes-unseen 0.55 vs. 0.48) and clinical tumor cross-study generalization (TISCH2 0.28 vs. 0.05).",
     "Overturns the 2025 Nature Methods finding that deep-learning perturbation models failed to surpass simple statistical averages, beating mean-shift on all 32 out-of-distribution splits.",
     "Prospective University of Pennsylvania wet-lab validation showed lead compound NVP-BHG712 reduced remaining B-CPAP thyroid tumor area to 8.8% with GPNMB CAR T cells versus 80.5% in vehicle controls."
   ],
-  "caveats": "Posted as a 92-page technical preprint pending peer review and independent external replication. Wet-lab validation was performed in three cultured thyroid carcinoma cell lines rather than animal models or human patients; while B-CPAP and IHH-4 responded strongly to CAR T killing after drug pretreatment, a third line (TPC-1) increased surface GPNMB without meaningful gains in CAR T clearance, and on-target off-tumor toxicity in healthy tissues remains untested.",
+  "caveats": "Posted as a 92-page technical preprint pending peer review and independent external replication. Wet-lab validation was performed in three cultured thyroid carcinoma cell lines rather than animal models or human patients (B-CPAP and IHH-4 responded strongly, while TPC-1 raised GPNMB without meaningful gains in CAR T clearance), on-target off-tumor toxicity remains untested, and Stage 2 ExpressionDecoders do not transfer across assays with different normalization without retraining.",
   "contributors": [
     "Eric Wang",
     "Parsa Mahmoudieh",
@@ -61,6 +61,11 @@
       "label": "Google DeepMind — CellGemma: Predicting cell responses to help accelerate cancer research (Dec 1, 2026)",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
       "type": "announcement"
+    },
+    {
+      "label": "Hugging Face — google/cellgemma-e4b (Apache 2.0 Weights & Pretrained ExpressionDecoders)",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "type": "code"
     }
   ]
 }

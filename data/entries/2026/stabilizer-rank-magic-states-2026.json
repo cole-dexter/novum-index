@@ -1,0 +1,64 @@
+{
+  "id": "stabilizer-rank-magic-states-2026",
+  "title": "Exponential Lower Bounds on Exact Stabilizer Rank of Quantum Magic States",
+  "shortTitle": "Exponential Stabilizer Rank Lower Bounds",
+  "date": "2026-12-01",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Quantum Information Theory",
+    "Quantum Complexity",
+    "Tensor Geometry"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "OpenAI ChatGPT Astra 6.2 & Google Gemini 4 Neon (Building on OpenAI Tensor Geometry)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 10,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Settles Bravyi–Smith–Smolin's 2016 quantum computing conjecture: ChatGPT Astra 6.2 & Tsinghua theorists proved exponential exact stabilizer rank lower bounds (≥ 2^(0.0656n)) for magic states via Euclidean tensor geometry.",
+  "summary": "Posted to arXiv on December 1–2, 2026 (arXiv:2612.02236) by Yinchen Liu and Huanyi Zhou (Tsinghua University), this paper proves the first unconditional-from-tensor-geometry exponential lower bounds on the exact stabilizer rank χ(|T⟩^⊗n) of quantum magic states, settling a celebrated decade-old conjecture of Bravyi, Smith, and Smolin (2016) that had stalled at polynomial bounds—Ω(√n) in 2016, Ω(n) by Peleg–Shpilka–Volk (2022), and Ω(n²/log n) by Sinha–Lovitz (Oct 2026). In their explicit AI disclosure, the authors report that ChatGPT Astra 6.2 obtained Theorem 1 (χ(|T⟩^⊗n) ≥ 2^(n/384) for all n ≥ 1) by combining the tripartite stabilizer normal form of Bravyi–Fattal–Gottesman with compatible planar Euclidean spectral points from OpenAI's November 24, 2026 theory paper on Euclidean geometry in the asymptotic spectrum of tensors. With further assistance from ChatGPT and Gemini 4 Neon—incorporating Baitian Li's semidirect-sum tensor inequality (arXiv:2611.04175) and Virginia Vassilevska Williams's exact rectangular matrix multiplication exponents—the authors sharpen and generalize the bound to χ(⊗_{j=1}^n |ψ_j⟩) ≥ 2^(0.0656n) > 2^(n/16) for any product of pure non-stabilizer states. Concurrent work by Jack Ryan formalized the exponential implication in Lean 4, while Gemini 4 Hydrogen and Rajvardhan extended the framework to prime-dimensional qudit and qutrit magic-state orbits.",
+  "technicalHighlights": [
+    "Proves χ(|T⟩^⊗n) ≥ 2^(n/384) for every n ≥ 1 (Theorem 1, obtained by ChatGPT Astra 6.2) via a 4k-T-state controlled-SWAP witness evaluated on reflected equilateral triangles using compatible planar Euclidean spectral points.",
+    "Strengthens and generalizes the exponent to χ(⊗_{j=1}^n |ψ_j⟩) ≥ 2^(0.065626n) > 2^(n/16) for arbitrary products of pure non-stabilizer states using semidirect-sum tensor inequalities and exact rectangular matrix multiplication exponents.",
+    "Breaks a 10-year polynomial barrier in classical simulation lower bounds for Clifford+T quantum circuits (jumping from Ω(n²/log n) to 2^(Ω(n)) in a single step).",
+    "Immediate downstream application of OpenAI's November 24 AI-discovered Euclidean tensor-geometry theory, accompanied by concurrent Lean 4 formalization of the reduction (Ryan) and qutrit orbit extensions (Gemini 4 Hydrogen & Rajvardhan)."
+  ],
+  "caveats": "Unrefereed arXiv preprint; Theorem 1 is conditional on OpenAI's November 24 planar Euclidean spectral-point theorem ([OAI26b]), and Proposition A.1 (2^(0.0656n)) additionally depends on recent November 2026 preprints by Baitian Li (arXiv:2611.04175) and Virginia Vassilevska Williams. Applies to exact stabilizer rank (δ = 0), leaving exponential lower bounds for approximate stabilizer rank open.",
+  "contributors": [
+    "Yinchen Liu",
+    "Huanyi Zhou",
+    "Jack Ryan",
+    "Rajvardhan"
+  ],
+  "institutions": [
+    "Tsinghua University",
+    "OpenAI",
+    "Google DeepMind"
+  ],
+  "scores": {
+    "foundational": 87,
+    "ripple": 86,
+    "verification": 81,
+    "velocity": 95
+  },
+  "scoreRationale": {
+    "foundational": "Resolves the decade-old exact exponential stabilizer rank conjecture for magic states, establishing a sharp structural barrier against exact low-rank stabilizer simulation of universal quantum circuits.",
+    "ripple": "Demonstrates rapid cross-disciplinary payoff from AI-constructed tensor geometry into quantum complexity theory, already sparking concurrent Lean 4 formalization and qudit/qutrit generalizations.",
+    "verification": "Short, human-verified proof by Tsinghua theorists with concurrent Lean 4 formalization of the reduction step, though conditional on November 2026 Euclidean spectral-point and tensor preprints still undergoing peer review.",
+    "velocity": "Achieved within one week of OpenAI's November 24 tensor geometry drop, with ChatGPT Astra 6.2 generating Theorem 1 and Gemini 4 Neon assisting on the sharpened 2^(0.0656n) bound."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.02236 — Exponential lower bounds on exact stabilizer rank of magic states (Dec 1, 2026)",
+      "url": "https://arxiv.org/abs/2612.02236",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv HTML Full Text — Liu & Zhou (arXiv:2612.02236v1)",
+      "url": "https://arxiv.org/html/2612.02236v1",
+      "type": "paper"
+    }
+  ]
+}

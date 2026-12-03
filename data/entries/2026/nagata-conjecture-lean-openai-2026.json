@@ -1,0 +1,74 @@
+{
+  "id": "nagata-conjecture-lean-openai-2026",
+  "title": "Nagata’s 1959 Plane-Curve Conjecture Proved & Formalized in Lean 4 by OpenAI, Audited by Tevelev & Eckl",
+  "shortTitle": "Nagata’s 1959 Conjecture (Lean 4)",
+  "date": "2026-10-06",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Algebraic Geometry",
+    "Formal Verification",
+    "Seshadri Constants"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Internal Reasoning & Lean 4 Prover Model (openai/math Result 039)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 67,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "OpenAI's Lean 4 proof resolves Masayoshi Nagata's 67-year-old plane-curve conjecture (d√r > Σ m_i for r ≥ 10 points)—independently verified in natural language by Tevelev and audited in Lean by Thomas Eckl (arXiv:2612.02169).",
+  "summary": "Posed by Masayoshi Nagata in 1959 while disproving Hilbert's 14th problem, Nagata's Conjecture asserts that for r ≥ 10 very general distinct points in the complex projective plane ℙ²_ℂ, every nonzero plane algebraic curve of degree d with multiplicities m_i satisfies d√r > Σ m_i (which Nagata proved only when r is a perfect square). Released on October 6, 2026 (manuscript dated September 23, 2026; openai/math Result 039) with an accompanying Lean 4 formalization, OpenAI's proof resolves the full strict inequality for all r ≥ 10—including unequal multiplicities and reducible curves—and establishes maximal multipoint Seshadri constants √(L²/r) on every smooth integral complex projective surface by combining Ciliberto–Miranda degeneration, fixing nine points on a cubic, degenerating the remaining points to a fat point, theta-function analysis on elliptic curves degenerating to a nodal cubic, and Dumnicki–Eckl lattice-point interpolation. Independent algebraic geometers rapidly validated and extended the proof: Jenia Tevelev (UMass Amherst) posted a human reconstruction on October 21 (arXiv:2610.30050), Juliette Bruce explored its strategy on the related Nagata–Biran–Szemberg conjecture, and on December 1–2, 2026 Thomas Eckl (University of Liverpool, arXiv:2612.02169) published both a complete journal-grade self-contained verification and a line-by-line audit of OpenAI's Lean 4 repository, confirming by hand that the formalized statement faithfully corresponds to Nagata's Conjecture.",
+  "technicalHighlights": [
+    "Resolves the full 1959 Nagata Conjecture (d√r > Σ m_i for all r ≥ 10 very general points in ℙ²_ℂ, including non-square r, unequal multiplicities, and reducible curves) plus maximal multipoint Seshadri constants on smooth complex projective surfaces.",
+    "Combines Ciliberto–Miranda degeneration, nine-point cubic constraints, fat-point degeneration, theta functions on elliptic curves limiting to a nodal cubic, and integral lattice-point interpolation.",
+    "Independently reconstructed and verified in natural language by Jenia Tevelev (arXiv:2610.30050) and extended toward Nagata–Biran–Szemberg by Juliette Bruce.",
+    "Audited in both natural language and Lean 4 by Thomas Eckl (arXiv:2612.02169, Dec 1, 2026), confirming by hand that the formalized algebraic-cycle / homogeneous-polynomial Lean statement matches Nagata's Conjecture."
+  ],
+  "caveats": "Thomas Eckl's December 2026 audit (arXiv:2612.02169) confirms mathematical correctness and faithful statement correspondence, while noting that OpenAI's raw Lean 4 code lacks Mathlib-standard APIs, modularity, and certificates, deviates from the prose proof in the square case (using k simple-normal-crossing lines instead of a smooth degree-k normal cone), and requires human refactoring before journal-grade reuse.",
+  "contributors": [
+    "OpenAI Mathematics Research Team",
+    "Jenia Tevelev",
+    "Thomas Eckl",
+    "Juliette Bruce"
+  ],
+  "institutions": [
+    "OpenAI",
+    "University of Massachusetts Amherst",
+    "University of Liverpool"
+  ],
+  "scores": {
+    "foundational": 90,
+    "ripple": 86,
+    "verification": 95,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Settles one of the most celebrated 67-year-old open conjectures in classical algebraic geometry (originating in Nagata's 1959 solution to Hilbert's 14th problem) and pins down multipoint Seshadri constants on smooth projective surfaces.",
+    "ripple": "Immediately spurred independent human expositions, extensions to the Nagata–Biran–Szemberg conjecture, and foundational methodological standards (Eckl 2026) for auditing AI-generated Lean 4 proofs.",
+    "verification": "Machine-checked in Lean 4 (openai/math Result 039) AND independently verified in both natural language (Tevelev, Eckl) and Lean statement-correspondence audit (Eckl, Dec 2026).",
+    "velocity": "Closed a 67-year algebraic geometry bottleneck via a subtle degeneration + theta-function + lattice-interpolation synthesis that human specialists verified within weeks."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.02169 — Thomas Eckl: Nagata's Conjecture: Proof and Lean Formalization by OpenAI (Dec 1, 2026)",
+      "url": "https://arxiv.org/abs/2612.02169",
+      "type": "paper"
+    },
+    {
+      "label": "OpenAI Math Lean Documentation — Result 039: Nagata's Conjecture for Plane Curves",
+      "url": "https://github.com/openai/math/blob/main/lean/docs/039.md",
+      "type": "formal-verification"
+    },
+    {
+      "label": "arXiv:2610.30050 — Jenia Tevelev: On OpenAI's proof of the Nagata conjecture (Oct 21, 2026)",
+      "url": "https://arxiv.org/abs/2610.30050",
+      "type": "paper"
+    },
+    {
+      "label": "Wolfram MathWorld — Nagata Conjecture",
+      "url": "https://mathworld.wolfram.com/NagataConjecture.html",
+      "type": "explainer"
+    }
+  ]
+}
