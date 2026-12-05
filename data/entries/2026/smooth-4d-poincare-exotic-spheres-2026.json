@@ -1,0 +1,64 @@
+{
+  "id": "smooth-4d-poincare-exotic-spheres-2026",
+  "title": "Claimed Disproof of the Smooth 4D Poincaré Conjecture via Exotic Four-Spheres & Lean 4",
+  "shortTitle": "Smooth 4D Poincaré Disproof (Claim)",
+  "date": "2026-12-04",
+  "discipline": "Mathematics",
+  "subfields": [
+    "4-Manifold Topology",
+    "Gauge Theory",
+    "Khovanov Homology",
+    "Formal Verification"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Internal Frontier Math Model + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 44,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "OpenAI’s internal model claims to disprove the smooth 4D Poincaré conjecture—the last open case of the generalized Poincaré conjecture since Perelman (3D) and Freedman (topological 4D)—with 6 papers and a Lean 4 exotic 4-sphere proof.",
+  "summary": "Added on December 4, 2026 (00:56 UTC December 5) as Family 381 in github.com/openai/math, six manuscripts totaling 465 pages credited to an unnamed internal OpenAI model claim to disprove the smooth four-dimensional Poincaré conjecture—the sole remaining open dimension of the generalized smooth Poincaré conjecture after Smale (d ≥ 5, 1961), Freedman (topological 4D, 1982), and Grigori Perelman’s Millennium Prize proof (3D, 2002–2003). The 177-page lead paper and companions present two distinct constructions of exotic smooth 4-spheres—one via framed Khovanov homology and one via nonabelian monopoles—including an exact Yamabe invariant calculation (−8√2 π ≈ −35.5 versus +8√6 π ≈ 61.6 for the round S⁴) and a claim of infinitely many exotic 4-spheres. An accompanying Lean 4 formalization (lean/docs/381.md), adapted from Junyan Xu’s 2024 Mathlib statement, claims to verify the existence of an exotic 4-sphere by counting monopoles rather than via the Yamabe invariant.",
+  "technicalHighlights": [
+    "Targets the last remaining open dimension of the generalized smooth Poincaré conjecture (whether exotic smooth structures exist on S⁴), untouched by Perelman’s 3D proof.",
+    "Six manuscripts (465 pages total) present two independent exotic 4-sphere approaches: framed Khovanov homology and nonabelian monopoles, computing an exact negative Yamabe invariant (−8√2 π) to separate an exotic S⁴ from the round sphere.",
+    "Accompanied by a Lean 4 formalization adapted from Junyan Xu’s 2024 Mathlib statement proving existence of an exotic 4-sphere via monopole counting."
+  ],
+  "caveats": "Day-old unrefereed GitHub release with no public verdict yet from independent 4-manifold topologists. OpenAI’s pull request #7 notes that Lean and Comparator were not re-run during PR preparation, and the repository cautions that the Lean proof differs from the 465-page papers (using monopole counting rather than the Yamabe invariant) and does not certify all six manuscripts.",
+  "contributors": [
+    "OpenAI Frontier Mathematics Team"
+  ],
+  "institutions": [
+    "OpenAI"
+  ],
+  "scores": {
+    "foundational": 94,
+    "ripple": 90,
+    "verification": 56,
+    "velocity": 98
+  },
+  "scoreRationale": {
+    "foundational": "If verified, resolves the smooth 4D Poincaré conjecture—one of the crown jewels of geometric topology and the final open case of the generalized Poincaré conjecture.",
+    "ripple": "Constructive existence of exotic 4-spheres via Khovanov homology and nonabelian monopoles would transform 4-manifold topology and gauge theory.",
+    "verification": "Marked down candidly: brand-new unrefereed release, PR notes Lean/Comparator were not run during PR preparation, and independent topologist and Lean audits are pending.",
+    "velocity": "Autonomous generation of 465 pages across six interconnected topology manuscripts plus a Lean formalization of the main existence claim."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "OpenAI — github.com/openai/math (Family 381: Exotic Four-Spheres & History, Dec 4, 2026)",
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "type": "code"
+    },
+    {
+      "label": "OpenAI Preprint PDF — The exact Yamabe invariant of an exotic four-sphere (Dec 4, 2026)",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf",
+      "type": "paper"
+    },
+    {
+      "label": "Maths Spelled Out — The Poincaré conjecture in 4D: do exotic spheres exist? (Dec 5, 2026)",
+      "url": "https://www.matweb.cz/en/poincare-conjecture-in-4d/",
+      "type": "explainer"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "invariant-subspace-hilbert-claude-2026",
+  "title": "Claimed Counterexample to the Invariant Subspace Problem on Separable Hilbert Space ℓ² via Claude & Lean 4",
+  "shortTitle": "Invariant Subspace Counterexample (ℓ²)",
+  "date": "2026-12-02",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Functional Analysis",
+    "Operator Theory",
+    "Formal Verification"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Internal Claude Research Model + Lean 4 (Anthropic)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 70,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Anthropic’s internal Claude model claims a 5-page, Lean-4-formalized counterexample to the ~70-year-old invariant subspace problem on separable complex Hilbert space ℓ² via a norm limit of nilpotent blocks.",
+  "summary": "Posted on December 2, 2026 to github.com/anthropics/formal-math (isp-hilbert-spaces/) and alphaXiv, a concise five-page manuscript bylined 'Claude, Anthropic' claims a negative resolution to the invariant subspace problem on separable infinite-dimensional complex Hilbert space—one of the most famous open problems in functional analysis since the mid-20th century (after Enflo and Read disproved the Banach-space analogue). The paper constructs a bounded linear operator T on ℓ² with ‖T‖ ≤ 1 as a norm limit of finite-dimensional nilpotent blocks embedded into nested orthogonal sums with small inter-level perturbations, arguing by contradiction that its only closed invariant subspaces are {0} and ℓ². The release includes a 3,640-line Lean 4 formalization (pinned to Lean 4.34.1 and Mathlib v4.34.1) along with a DEVIATIONS.md file documenting minor analytic adjustments between prose and Lean.",
+  "technicalHighlights": [
+    "Constructs a candidate bounded linear operator T on separable complex Hilbert space ℓ² (‖T‖ ≤ 1) with no nontrivial closed invariant subspaces as a norm limit of perturbed finite-dimensional nilpotent blocks.",
+    "Distilled into a remarkably compact five-page human-readable manuscript accompanied by a 3,640-line Lean 4 formalization (isp-hilbert-spaces, Lean 4.34.1 / Mathlib v4.34.1).",
+    "Transparently documents prose-to-Lean implementation differences (such as strong-limit vs. norm-limit extensions) in DEVIATIONS.md."
+  ],
+  "caveats": "Unrefereed manuscript and Lean artifact posted December 2, 2026; independent operator theorists are still reviewing the construction and auditing whether the Lean statement and DEVIATIONS.md match the classical Hilbert-space problem without subtle gaps.",
+  "contributors": [
+    "Claude (Anthropic Internal Research Model)",
+    "Anthropic Formal Mathematics Team"
+  ],
+  "institutions": [
+    "Anthropic"
+  ],
+  "scores": {
+    "foundational": 91,
+    "ripple": 86,
+    "verification": 68,
+    "velocity": 96
+  },
+  "scoreRationale": {
+    "foundational": "If independently verified, resolves one of the most celebrated ~70-year-old open problems in functional analysis and operator theory.",
+    "ripple": "Settles the Hilbert-space boundary between Lomonosov’s compact-commuting regime and Enflo/Read Banach-space counterexamples, with implications across spectral theory.",
+    "verification": "Ships a compact 5-page paper and reproducible 3,640-line Lean 4 project with explicit DEVIATIONS.md, though independent peer review and community sign-off are still underway.",
+    "velocity": "Autonomous construction of an elementary-looking 5-page counterexample and machine-checked Lean 4 bundle."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Anthropic — github.com/anthropics/formal-math (isp-hilbert-spaces Lean 4 Project & Paper, Dec 2, 2026)",
+      "url": "https://github.com/anthropics/formal-math",
+      "type": "formal-verification"
+    },
+    {
+      "label": "explainx.ai — Claude Invariant Subspace Paper: Claimed vs. Verified on ℓ² (Dec 2, 2026)",
+      "url": "https://explainx.ai/blog/claude-invariant-subspace-hilbert-claimed-vs-verified-december-2026",
+      "type": "explainer"
+    },
+    {
+      "label": "MACCUS — Anthropic says Claude cracked a decades-old math problem in five pages (Dec 4, 2026)",
+      "url": "https://maccus.fr/en/invariant-subspace-problem-claude/",
+      "type": "explainer"
+    }
+  ]
+}

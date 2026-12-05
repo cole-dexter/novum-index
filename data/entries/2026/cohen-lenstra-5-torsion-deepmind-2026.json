@@ -1,0 +1,67 @@
+{
+  "id": "cohen-lenstra-5-torsion-deepmind-2026",
+  "title": "Claimed Proof of the 1984 Cohen–Lenstra 5-Torsion Heuristic for Imaginary Quadratic Fields via Gemini 4 & Cogentic",
+  "shortTitle": "Cohen–Lenstra 5-Torsion Proof (Gemini 4)",
+  "date": "2026-12-03",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Algebraic Number Theory",
+    "Arithmetic Statistics",
+    "Homogeneous Dynamics"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Google DeepMind Cogentic & Aletheia2 (Internal Gemini 4)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 42,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Carlo Pagano and Google DeepMind’s Gemini 4 Cogentic agents claim the first proof of the 1984 Cohen–Lenstra prediction for any prime ℓ ≥ 5—showing average 5-torsion in imaginary quadratic class groups equals 2.",
+  "summary": "Posted on December 3, 2026 (late December 2 US time) in github.com/google-deepmind/superhuman/tree/main/cohen_lenstra by number theorist Carlo Pagano (Google DeepMind & Concordia University), two preprints totaling 261 pages claim a landmark breakthrough in arithmetic statistics produced semi-autonomously by internal Gemini 4 multi-agent systems (Cogentic, with Aletheia2 assisting exposition). The 191-page lead paper proves that the average size of the 5-torsion subgroup #Cl(K)[5] across imaginary quadratic fields K = ℚ(√−D) ordered by discriminant equals exactly 2, matching the 1984 Cohen–Lenstra heuristics—the first odd prime ℓ ≥ 5 ever resolved (after Davenport–Heilbronn proved ℓ = 3 in 1971; previously even finiteness of the 5-torsion average was open). Representing order-5 elements and their squares on a 7-dimensional variety built from two Bhargava cubes, the proof combines Eisenstein series, Poisson summation, and measure rigidity from homogeneous dynamics. A 70-page companion proves boundedness of the second moment of 3-torsion for both imaginary and real quadratic fields, implying a positive proportion have class number divisible by 3.",
+  "technicalHighlights": [
+    "Claims the exact first moment lim_{X→∞} avg #Cl(K)[5] = 2 over imaginary quadratic fields (and the matching Malle-predicted count of D_5 quintic fields), resolving a 42-year-old problem widely viewed as intractable for ℓ ≥ 5.",
+    "Encodes 5-torsion elements via a lattice of degree-3 relations on two Bhargava cubes and closes the asymptotic count via Eisenstein series, repeated Poisson summation, and homogeneous-dynamics measure rigidity.",
+    "70-page companion paper proves the second moment of 3-torsion is bounded for imaginary and (via Scholz’s reflection theorem) real quadratic fields, yielding a positive proportion with class number divisible by 3.",
+    "Documents iterative human-AI collaboration: Pagano steered Cogentic through three sequential breakthroughs (polylog bound → bounded average → exact asymptotic 2) and generalized the method to 3-torsion."
+  ],
+  "caveats": "Unrefereed GitHub draft preprints not yet uploaded to arXiv or assessed by outside number theorists. Although DeepMind’s README states that Cogentic formalized the main theorems of both papers in Lean 4 without custom axioms, the Lean 4 code had not yet been uploaded as of December 5, 2026.",
+  "contributors": [
+    "Carlo Pagano",
+    "Google DeepMind Superhuman Reasoning & Cogentic Teams"
+  ],
+  "institutions": [
+    "Google DeepMind",
+    "Concordia University",
+    "Google Research"
+  ],
+  "scores": {
+    "foundational": 91,
+    "ripple": 88,
+    "verification": 60,
+    "velocity": 95
+  },
+  "scoreRationale": {
+    "foundational": "If verified, breaks the ℓ = 3 barrier in the 1984 Cohen–Lenstra heuristics over ℚ for the first time in 42 years, resolving a problem considered intractable by experts.",
+    "ripple": "Coupling Bhargava-cube parametrizations with homogeneous-dynamics measure rigidity opens a new bridge for higher-prime torsion and Malle’s conjecture.",
+    "verification": "Authored by a domain specialist (Pagano), but scored conservatively because the 261-page drafts are unrefereed and the claimed Lean 4 formalization code is not yet public.",
+    "velocity": "Human-steered Gemini 4 Cogentic agents produced three successive breakthroughs plus a 70-page companion paper in a single research sprint."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Google DeepMind — superhuman/cohen_lenstra (Preprints & README, GitHub, Dec 3, 2026)",
+      "url": "https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra",
+      "type": "code"
+    },
+    {
+      "label": "Preprint PDF — The average 5-torsion in class groups of imaginary quadratic fields (Carlo Pagano, Dec 3, 2026)",
+      "url": "https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/average_5_torsion.pdf",
+      "type": "paper"
+    },
+    {
+      "label": "Vibe Math Lab — DeepMind says Gemini agents proved Cohen–Lenstra for 5-torsion (Dec 3, 2026)",
+      "url": "https://vibemathlab.com/news/cohen-lenstra-5-torsion-deepmind-gemini-pagano-2026-12",
+      "type": "explainer"
+    }
+  ]
+}

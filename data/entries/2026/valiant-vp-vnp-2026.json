@@ -43,7 +43,9 @@
     "verification": "Lean formalizations are public, but independent verification of definitions and proof validity is still pending.",
     "velocity": "Two independent AI solutions to a 47-year-old landmark conjecture posted within five hours of each other."
   },
-  "enables": [],
+  "enables": [
+    "invariant-subspace-hilbert-claude-2026"
+  ],
   "sources": [
     {
       "label": "Anthropic — formal-math/vp-vnp (Lean 4 Formalization & Paper, GitHub)",

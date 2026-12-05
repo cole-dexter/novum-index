@@ -1,0 +1,63 @@
+{
+  "id": "deepmind-formal-papers-paperlib-2026",
+  "title": "Google DeepMind Open-Sources Formal Papers & PaperLib: ~28,000 AI-Generated Lean 4 Paper Formalizations",
+  "shortTitle": "DeepMind Formal Papers & PaperLib",
+  "date": "2026-12-04",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Autoformalization",
+    "Formal Verification",
+    "Mathematical Infrastructure"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Google DeepMind Autonomous Gemini 4 Formalization Pipeline + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Google DeepMind open-sourced ~25,000–27,939 autonomous Gemini 4 Lean 4 formalizations of math and CS papers atop shared library PaperLib—checked sorry-free with explicit megatheorem axiom tracking.",
+  "summary": "Published on GitHub across December 2–5, 2026 under github.com/google-deepmind/formal-papers, Google DeepMind released the largest open collection of AI-generated Lean 4 formalizations of research literature to date. Organized into an index repository housing PaperLib (a shared library of reusable definitions and theorems built atop Mathlib, TauCeti, cslib, and cslib-frontier) plus 42 chronological repositories spanning formal-papers-pre1500 through formal-papers-2026, the release initially contained ~25,051–27,939 autonomously formalized math and computer science papers (predominantly 2004–2026 arXiv papers, including 5,483 from 2026). Every paper package is built without sorry (warn.sorry = true as error), tracks unproved cited background results explicitly as 'megatheorem' axioms via formalization.yaml and lake exe axioms, and is Apache-2.0 licensed for sparse checkout and community reuse.",
+  "technicalHighlights": [
+    "Scales autonomous Gemini 4 autoformalization to ~25,000–27,939 full math and CS research papers with sorry-free Lean 4 builds, orders of magnitude larger than prior formalization corpora.",
+    "Introduces PaperLib (a shared incubator library atop Mathlib) and explicit 'megatheorem' / 'megatheorem_corollary' axiom tracking so missing background theories remain kernel-visible.",
+    "Structured across 42 chronological GitHub repositories (pre-1500 through 2026) with literature-links metadata mapping Lean declarations back to arXiv and DOI records."
+  ],
+  "caveats": "Not an audit of errors in historical math papers: despite viral Dec 5 social posts claiming DeepMind found errors in papers dating to the 1700s, the 19 pre-2004 repositories currently contain zero papers, and DeepMind’s own 'Expect Mistakes' README warns that per-paper discrepancy notes usually stem from omitted conventions, implicit assumptions, or AI translation mistakes rather than errors in the source papers. Formalizations are agent-reviewed, not human-verified for statement fidelity.",
+  "contributors": [
+    "Google DeepMind Formal Mathematics Team"
+  ],
+  "institutions": [
+    "Google DeepMind"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 93,
+    "verification": 74,
+    "velocity": 98
+  },
+  "scoreRationale": {
+    "foundational": "Establishes industrial-scale, open-source autonomous autoformalization of tens of thousands of research papers into executable Lean 4.",
+    "ripple": "PaperLib and searchable, sparse-checkout Lean formalizations of ~28,000 arXiv papers dramatically accelerate reusable lemma discovery and formal proof engineering.",
+    "verification": "Every included file compiles sorry-free with explicit megatheorem axiom auditing, but statement-to-paper semantic fidelity is only AI-agent-reviewed and DeepMind explicitly warns to expect translation mistakes.",
+    "velocity": "Autonomous Gemini 4 pipeline formalized nearly 28,000 research papers—a volume impossible for human formalizers in years."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Google DeepMind — github.com/google-deepmind/formal-papers (PaperLib & Index Repository, Dec 4, 2026)",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "type": "code"
+    },
+    {
+      "label": "Vibe Math Lab — DeepMind formal-papers: AI Lean formalizations of 28,000 papers (Dec 5, 2026)",
+      "url": "https://vibemathlab.com/news/deepmind-formal-papers-lean-library-2026-12",
+      "type": "explainer"
+    },
+    {
+      "label": "explainx.ai — Google DeepMind formal-papers: Lean 4 PaperLib and Megatheorems (Dec 5, 2026)",
+      "url": "https://explainx.ai/blog/google-deepmind-formal-papers-paperlib-lean-december-2026",
+      "type": "explainer"
+    }
+  ]
+}

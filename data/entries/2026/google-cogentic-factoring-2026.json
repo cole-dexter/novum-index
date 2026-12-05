@@ -43,7 +43,9 @@
     "verification": "Marked down heavily because the six GitHub manuscripts are day-old unrefereed claims lacking Lean formalizations or independent expert review.",
     "velocity": "Produced six full-length theory manuscripts autonomously from single prompts in a coordinated multi-agent batch."
   },
-  "enables": [],
+  "enables": [
+    "cohen-lenstra-5-torsion-deepmind-2026"
+  ],
   "sources": [
     {
       "label": "Google Research — Cogentic Research Papers (GitHub Activity, Nov 25, 2026)",

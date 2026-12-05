@@ -1,0 +1,70 @@
+{
+  "id": "element-distinctness-circuit-lower-bound-openai-2026",
+  "title": "First Superlinear Boolean-Circuit Lower Bound for Element Distinctness Uncovered in OpenAI’s ω = 9/4 Preprint",
+  "shortTitle": "Superlinear Circuit Lower Bound (NP)",
+  "date": "2026-11-25",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Circuit Complexity",
+    "Computational Complexity",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Internal Math Model + Independent Lean 4 Reduction",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 50,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Complexity theorists uncovered that Theorem 2.2 of OpenAI’s ω = 9/4 matrix preprint implies the first superlinear Ω(N (log N)^σ) general Boolean-circuit lower bound for element distinctness in NP, verified in Lean 4.",
+  "summary": "Within hours of OpenAI’s November 24, 2026 preprint 'The matrix multiplication exponent is nine fourths' (Family 379), external complexity theorists—including Daniel Weis, Omri Weinstein (Columbia), Or Zamir (Tel Aviv University), and Ryan Williams (MIT)—recognized an unannounced consequence buried inside its technical lemma Theorem 2.2 ('Volume of list distinctness'). Because any general two-input Boolean circuit deciding element distinctness converts gate-by-gate at constant cost into a tensor network, Theorem 2.2 directly forces every Boolean circuit deciding element distinctness on N input bits to require at least Ω(N (log N)^σ) gates for a positive constant σ > 0. If Theorem 2.2 holds, this breaks the ~50-year linear-size barrier for explicit functions in NP (where the previous record was ~3.1N by Li & Yang, 2022). On November 25, Daniel Weis released a Lean 4 formalization deriving the circuit bound from OpenAI’s Lean Theorem 2.2 using independent circuit definitions from CSLib and Complexitylib.",
+  "technicalHighlights": [
+    "Breaks the decades-old linear O(N) barrier for general Boolean-circuit lower bounds of explicit problems in NP (improving past Li–Yang 2022’s ~3.1N to Ω(N (log N)^σ) for some σ > 0).",
+    "Uncovered externally from Theorem 2.2 of OpenAI’s matrix-multiplication preprint—an unadvertised complexity-theoretic consequence that OpenAI’s own manuscripts never mentioned.",
+    "Independent Lean 4 derivation (danielweis/list-distinctness-circuits) verifies the reduction from OpenAI’s Lean Theorem 2.2 to standard full-binary-basis and AND/OR/NOT circuits using CSLib and Complexitylib."
+  ],
+  "caveats": "Conditional on Theorem 2.2 of OpenAI’s unrefereed 111-page November 24 matrix-multiplication preprint, which has not yet completed independent human specialist refereeing. While superlinear, the Ω(N (log N)^σ) bound is far from super-polynomial and does not resolve P ≠ NP or affect cryptography.",
+  "contributors": [
+    "OpenAI Frontier Mathematics Team",
+    "Daniel Weis",
+    "Or Zamir",
+    "Ryan Williams",
+    "Omri Weinstein"
+  ],
+  "institutions": [
+    "OpenAI",
+    "Tel Aviv University",
+    "Massachusetts Institute of Technology",
+    "Columbia University"
+  ],
+  "scores": {
+    "foundational": 90,
+    "ripple": 88,
+    "verification": 68,
+    "velocity": 95
+  },
+  "scoreRationale": {
+    "foundational": "If Theorem 2.2 stands, establishes the first superlinear general Boolean-circuit lower bound for an explicit problem in NP—breaking a barrier that stood for ~50 years.",
+    "ripple": "Demonstrates a brand-new tensor-volume framework for proving unconditional circuit lower bounds, praised by Ryan Williams as 'really a major advance.'",
+    "verification": "Both Theorem 2.2 and Weis’s independent reduction to CSLib/Complexitylib circuit definitions compile in Lean 4 under standard axioms, though the underlying 111-page proof still awaits human refereeing.",
+    "velocity": "Unintended corollary extracted and independently formalized in Lean 4 within 5.5 hours of OpenAI’s preprint drop."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Daniel Weis — list-distinctness-circuits (Independent Lean 4 Proof & Note, GitHub, Nov 25, 2026)",
+      "url": "https://github.com/danielweis/list-distinctness-circuits",
+      "type": "formal-verification"
+    },
+    {
+      "label": "OpenAI — The matrix multiplication exponent is nine fourths (Theorem 2.2, Nov 24, 2026)",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+      "type": "paper"
+    },
+    {
+      "label": "Vibe Math Lab — OpenAI matrix paper implies a superlinear circuit lower bound (Dec 4, 2026)",
+      "url": "https://vibemathlab.com/news/openai-matrix-exponent-paper-element-distinctness-circuit-lower-bound-2026-12",
+      "type": "explainer"
+    }
+  ]
+}
