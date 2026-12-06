@@ -460,6 +460,11 @@ function renderMethodologyPage() {
               <p class="meth-prose-sm">Maps documented causal dependencies (<code>enables</code> edges) across six chronological columns with smooth pan &amp; zoom and <code>Full Chain</code> vs. <code>1-Hop</code> highlighting, tracing how earlier architectures and provers unlocked downstream breakthroughs.</p>
               <a class="meth-link" href="./?view=lineage">Open Influence Graph →</a>
             </div>
+            <div class="meth-card">
+              <h3>Companion Ledger: Literature Audits &amp; Autoformalization</h3>
+              <p class="meth-prose-sm">Tracked separately in <code>data/audits.json</code> so bulk formalization sweeps (e.g., DeepMind’s <code>formal-papers</code>) and automated error audits (ETH math audit, Refine economics audit, CPython Lean, FuzzTLA) do not dilute the breakthrough rubric. Each campaign visualizes a three-stage verification funnel separating <em>scanned/formalized volume</em> and <em>AI-flagged discrepancies</em> from <em>human-confirmed source errors</em>.</p>
+              <a class="meth-link" href="./#audit-ledger">Open Audit Ledger →</a>
+            </div>
           </div>
         </section>
 
@@ -468,7 +473,7 @@ function renderMethodologyPage() {
           <div class="meth-section__eyebrow">Section 09</div>
           <h2 class="meth-section__title" id="h-gov">Schema Validation, Audits &amp; Open-Source Governance</h2>
           <p class="meth-prose">
-            Every breakthrough lives as its own human-readable JSON file under <code>data/entries/&lt;year&gt;/&lt;id&gt;.json</code> alongside <code>data/meta.json</code> (MIT License), compiled at build time into a lightweight edge index plus lazy-loaded per-entry dossiers and a single-file open-data download (<code>/data/breakthroughs.json</code>). Every commit and pull request is automatically validated by GitHub Actions against <code>data/schema.json</code> via <code>scripts/validate-data.mjs</code>—enforcing valid ISO dates, strict AI-only provenance, required <code>aiParadigm</code> and <code>aiSystem</code> fields, bounded 0–100 sub-scores, primary source URLs, and referential integrity across every <code>enables</code> lineage edge.
+            Every breakthrough lives as its own human-readable JSON file under <code>data/entries/&lt;year&gt;/&lt;id&gt;.json</code> alongside <code>data/meta.json</code> and the companion audit ledger <code>data/audits.json</code> (MIT License), compiled at build time into a lightweight edge index plus lazy-loaded per-entry dossiers and a single-file open-data download (<code>/data/breakthroughs.json</code>). Every commit and pull request is automatically validated by GitHub Actions against <code>data/schema.json</code> via <code>scripts/validate-data.mjs</code>—enforcing valid ISO dates, strict AI-only provenance, required <code>aiParadigm</code> and <code>aiSystem</code> fields, bounded 0–100 sub-scores, primary source URLs, and referential integrity across every <code>enables</code> lineage edge and audit dossier link.
           </p>
           <div class="meth-cta-row">
             <a class="nav-btn nav-btn--primary" href="${REPO_URL}/issues/new?template=submit-breakthrough.yml" target="_blank" rel="noopener noreferrer">Submit a New AI-Enabled Breakthrough</a>

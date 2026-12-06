@@ -233,6 +233,60 @@ function validate() {
     }
   }
 
+  // Validate companion literature & verification audit ledger (data/audits.json)
+  const auditsPath = path.join(rootDir, 'data', 'audits.json');
+  let auditCount = 0;
+  if (fs.existsSync(auditsPath)) {
+    let auditsPayload;
+    try {
+      auditsPayload = JSON.parse(fs.readFileSync(auditsPath, 'utf8'));
+    } catch (err) {
+      errors.push(`data/audits.json: invalid JSON (${err.message})`);
+    }
+    if (auditsPayload) {
+      if (!DATE_RE.test(auditsPayload.lastUpdated || '')) {
+        errors.push('data/audits.json: lastUpdated must be YYYY-MM-DD.');
+      }
+      if (!Array.isArray(auditsPayload.audits)) {
+        errors.push('data/audits.json: audits must be an array.');
+      } else {
+        const auditIds = new Set();
+        const VALID_TONES = new Set(['verified', 'caution', 'mixed']);
+        for (const [idx, a] of auditsPayload.audits.entries()) {
+          const ctx = `data/audits.json[${idx}] (${a?.id || 'unknown'})`;
+          if (!ID_RE.test(a?.id || '')) errors.push(`${ctx}: id must match ^[a-z0-9-]+$`);
+          else if (auditIds.has(a.id)) errors.push(`${ctx}: duplicate audit id "${a.id}"`);
+          else auditIds.add(a.id);
+
+          if (!DATE_RE.test(a?.date || '')) errors.push(`${ctx}: date must be YYYY-MM-DD`);
+          if (typeof a?.title !== 'string' || a.title.trim().length < 5) errors.push(`${ctx}: missing title`);
+          if (typeof a?.domain !== 'string' || !a.domain.trim()) errors.push(`${ctx}: missing domain`);
+          if (typeof a?.aiSystem !== 'string' || !a.aiSystem.trim()) errors.push(`${ctx}: missing aiSystem`);
+          if (typeof a?.scannedCount !== 'number' || a.scannedCount < 0) errors.push(`${ctx}: scannedCount must be >= 0`);
+          if (a?.formalizedCount !== null && (typeof a.formalizedCount !== 'number' || a.formalizedCount < 0)) {
+            errors.push(`${ctx}: formalizedCount must be number >= 0 or null`);
+          }
+          if (a?.flaggedCount !== null && (typeof a.flaggedCount !== 'number' || a.flaggedCount < 0)) {
+            errors.push(`${ctx}: flaggedCount must be number >= 0 or null`);
+          }
+          if (typeof a?.confirmedErrors !== 'number' || a.confirmedErrors < 0) {
+            errors.push(`${ctx}: confirmedErrors must be number >= 0`);
+          }
+          if (!VALID_TONES.has(a?.verdictTone)) {
+            errors.push(`${ctx}: verdictTone must be verified | caution | mixed`);
+          }
+          if (!URL_RE.test(a?.sourceUrl || '')) errors.push(`${ctx}: invalid sourceUrl`);
+          if (a?.linkedBreakthroughId !== null && a?.linkedBreakthroughId !== undefined) {
+            if (!ids.has(a.linkedBreakthroughId)) {
+              errors.push(`${ctx}: linkedBreakthroughId "${a.linkedBreakthroughId}" does not match any breakthrough id`);
+            }
+          }
+        }
+        auditCount = auditsPayload.audits.length;
+      }
+    }
+  }
+
   if (errors.length > 0) {
     console.error(`Validation failed with ${errors.length} error(s):`);
     for (const err of errors) console.error(`  - ${err}`);
@@ -241,7 +295,7 @@ function validate() {
 
   const anchorCount = breakthroughs.filter((b) => b.isAnchor).length;
   console.log(
-    `✓ Validated ${breakthroughs.length} breakthroughs (${anchorCount} historical calibration anchors) in data/entries/ (lastUpdated: ${meta.lastUpdated})`
+    `✓ Validated ${breakthroughs.length} breakthroughs (${anchorCount} historical calibration anchors) + ${auditCount} audit campaigns (lastUpdated: ${meta.lastUpdated})`
   );
 }
 

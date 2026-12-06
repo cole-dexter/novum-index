@@ -77,16 +77,22 @@ function buildData() {
     );
   }
 
-  const indexJson = JSON.stringify({ meta, breakthroughs: indexEntries });
+  const auditsPath = path.join(rootDir, 'data', 'audits.json');
+  const auditsPayload = fs.existsSync(auditsPath)
+    ? JSON.parse(fs.readFileSync(auditsPath, 'utf8'))
+    : { lastUpdated: meta.lastUpdated, audits: [] };
+  const audits = Array.isArray(auditsPayload.audits) ? auditsPayload.audits : [];
+
+  const indexJson = JSON.stringify({ meta, breakthroughs: indexEntries, audits });
   fs.writeFileSync(path.join(outRoot, 'index.json'), indexJson, 'utf8');
 
-  const fullJson = JSON.stringify({ meta, breakthroughs: fullBreakthroughs }, null, 2) + '\n';
+  const fullJson = JSON.stringify({ meta, breakthroughs: fullBreakthroughs, audits }, null, 2) + '\n';
   fs.writeFileSync(path.join(outRoot, 'breakthroughs.json'), fullJson, 'utf8');
 
   const indexKb = (Buffer.byteLength(indexJson, 'utf8') / 1024).toFixed(1);
   const fullKb = (Buffer.byteLength(fullJson, 'utf8') / 1024).toFixed(1);
   console.log(
-    `✓ Compiled ${fullBreakthroughs.length} entries → public/data/index.json (${indexKb} kB vs. ${fullKb} kB full) + ${fullBreakthroughs.length} dossier files`
+    `✓ Compiled ${fullBreakthroughs.length} entries + ${audits.length} audits → public/data/index.json (${indexKb} kB vs. ${fullKb} kB full) + ${fullBreakthroughs.length} dossier files`
   );
 }
 

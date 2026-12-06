@@ -1,0 +1,150 @@
+{
+  "lastUpdated": "2026-12-06",
+  "audits": [
+    {
+      "id": "deepmind-formal-papers-2026",
+      "title": "Google DeepMind Formal Papers & PaperLib",
+      "shortTitle": "DeepMind Formal Papers",
+      "date": "2026-12-04",
+      "domain": "Math & CS Literature",
+      "category": "Autoformalization",
+      "aiSystem": "Google DeepMind Gemini 4 + Lean 4",
+      "institutions": [
+        "Google DeepMind"
+      ],
+      "unitLabel": "papers",
+      "scannedCount": 27939,
+      "formalizedCount": 27939,
+      "flaggedCount": null,
+      "confirmedErrors": 0,
+      "errorVerdict": "Translation Notes (0 Confirmed Errata)",
+      "verdictTone": "caution",
+      "summary": "Autonomous Gemini 4 pipeline formalized ~27,939 math and CS papers (predominantly 2004–2026 arXiv) into sorry-free Lean 4 atop PaperLib with explicit megatheorem axiom tracking.",
+      "caveat": "Despite viral Dec 5 posts claiming errors found back to the 1700s, all 19 pre-2004 repos currently hold 0 papers, and DeepMind’s README warns per-paper discrepancy notes usually reflect AI translation mistakes or omitted conventions rather than source-paper errors.",
+      "linkedBreakthroughId": "deepmind-formal-papers-paperlib-2026",
+      "sourceLabel": "github.com/google-deepmind/formal-papers",
+      "sourceUrl": "https://github.com/google-deepmind/formal-papers"
+    },
+    {
+      "id": "fuzz-tla-model-checkers-2026",
+      "title": "FuzzTLA: AI-Assisted Hardened Audit of TLA+ Model Checkers",
+      "shortTitle": "FuzzTLA TLA+ Verifier Audit",
+      "date": "2026-12-03",
+      "domain": "Formal Verifiers",
+      "category": "Verifier Audit",
+      "aiSystem": "Claude Code, OpenAI Codex & Moonshot Kimi + FuzzTLA",
+      "institutions": [
+        "Independent / TLA+ Community"
+      ],
+      "unitLabel": "findings",
+      "scannedCount": 110,
+      "formalizedCount": null,
+      "flaggedCount": 110,
+      "confirmedErrors": 110,
+      "errorVerdict": "110 Confirmed Bugs (22 Soundness)",
+      "verdictTone": "verified",
+      "summary": "Differential, property-based, and metamorphic testing across TLC, Apalache, SANY, and Manyan uncovered 110 cataloged defects—including 22 incorrect-verdict soundness bugs (4 in 27-year-old TLC, 17 in Apalache, 1 in Manyan).",
+      "caveat": "Counts include open and closed cataloged findings as of Dec 2, 2026; 19+ Manyan findings already patched upstream.",
+      "linkedBreakthroughId": null,
+      "sourceLabel": "arXiv:2612.06013 — Who Checks the Model Checkers",
+      "sourceUrl": "https://arxiv.org/abs/2612.06013"
+    },
+    {
+      "id": "refine-top5-economics-2026",
+      "title": "Refine: AI-Assisted Audit of 100 Top-Five Economics Journal Papers",
+      "shortTitle": "Refine Top-5 Economics Audit",
+      "date": "2026-11-19",
+      "domain": "Peer-Reviewed Literature",
+      "category": "Literature Audit",
+      "aiSystem": "Refine Frontier AI Review Pipeline",
+      "institutions": [
+        "Refine Technologies"
+      ],
+      "unitLabel": "papers",
+      "scannedCount": 100,
+      "formalizedCount": null,
+      "flaggedCount": 100,
+      "confirmedErrors": 10,
+      "errorVerdict": "10/100 Human-Confirmed Serious Errors",
+      "verdictTone": "verified",
+      "summary": "Randomly sampled 100 peer-reviewed 2026 articles from the top five economics journals; raised 5,421 issues (77% judged fully correct by independent AI audit), with expert human review confirming 10 papers containing at least one serious error bearing on a headline result.",
+      "caveat": "Not all 10 confirmed serious issues are broken proofs—they include misstated headline numbers, missing or inconsistent supporting results, and proofs that fail as written.",
+      "linkedBreakthroughId": null,
+      "sourceLabel": "refine.ink — Top-Five Economics Audit (Nov 19, 2026)",
+      "sourceUrl": "https://www.refine.ink/blog/top-five-economics-audit"
+    },
+    {
+      "id": "formalizing-cpython-lean-2026",
+      "title": "Formalizing CPython 3.15.2 in Lean 4 via Claude Opus 5.5",
+      "shortTitle": "Formalizing CPython (Lean 4)",
+      "date": "2026-11-13",
+      "domain": "Scientific & Core Code",
+      "category": "Formal Verification Audit",
+      "aiSystem": "Anthropic Claude Opus 5.5 + Lean 4",
+      "institutions": [
+        "Independent Researchers (Andrews & Zhang)"
+      ],
+      "unitLabel": "functions",
+      "scannedCount": 4067,
+      "formalizedCount": 4067,
+      "flaggedCount": 415,
+      "confirmedErrors": 55,
+      "errorVerdict": "415 Bug Reports (~55 Crash/Memory)",
+      "verdictTone": "verified",
+      "summary": "Line-by-line Lean 4 formalization of 4,067 CPython 3.15.2 functions (614,384 lines of Lean, 18,926 theorems, differentially tested on 50,000+ inputs per function and cross-reviewed by a second agent) surfaced 415 bug reports, including ~55 interpreter crashes or memory-corruption paths.",
+      "caveat": "Covers ~14.3% of CPython’s modelable codebase; maintainers are triaging reports incrementally (initial 6 crash reports personally verified on 3.15.2 and main) to avoid tracker flooding.",
+      "linkedBreakthroughId": null,
+      "sourceLabel": "broyojo.com — Formalizing CPython (Nov 13, 2026)",
+      "sourceUrl": "https://broyojo.com/python-formalization/"
+    },
+    {
+      "id": "eth-codex-800-math-audit-2026",
+      "title": "ETH Zurich / SRI Lab Counterexample Audit of ~800 arXiv Math Papers",
+      "shortTitle": "ETH 800-Paper Math Audit",
+      "date": "2026-10-16",
+      "domain": "Math & CS Literature",
+      "category": "Literature Audit",
+      "aiSystem": "OpenAI GPT-5.1 Codex / GPT-6.1 Sol",
+      "institutions": [
+        "ETH Zurich (SRI Lab)"
+      ],
+      "unitLabel": "papers",
+      "scannedCount": 800,
+      "formalizedCount": null,
+      "flaggedCount": 48,
+      "confirmedErrors": 43,
+      "errorVerdict": "~6% Major Errors (~90% Precision)",
+      "verdictTone": "verified",
+      "summary": "Automated counterexample search across ~800 arXiv math papers (~$2,500 total compute) flagged ~6% of pre-August papers (~48) for claim-invalidating major errors and ~30% for minor fixable mistakes, with human cross-checks confirming nearly 90% precision (~43 major errors).",
+      "caveat": "Scanned arXiv preprints (not exclusively peer-reviewed journals); counterexample search establishes a lower bound on error rates, and major-error flags fell to ~1.5% in Aug–Sep submissions.",
+      "linkedBreakthroughId": null,
+      "sourceLabel": "Traictory Analysis — 800 arXiv Math Paper Audit (Oct 16, 2026)",
+      "sourceUrl": "https://traictory.com/news/2026-10-17-gpt-6-1-sol-math-paper-errors"
+    },
+    {
+      "id": "openai-math-722-release-audit-2026",
+      "title": "Community & Lean 4 Audit of OpenAI’s 722 AI-Generated Math Manuscripts",
+      "shortTitle": "OpenAI 722-Paper Audit",
+      "date": "2026-10-13",
+      "domain": "AI-Generated Proofs",
+      "category": "Literature Audit",
+      "aiSystem": "OpenAI Internal Math Model + Community / Lean 4 Audit",
+      "institutions": [
+        "OpenAI",
+        "Mathematics Community"
+      ],
+      "unitLabel": "manuscripts",
+      "scannedCount": 722,
+      "formalizedCount": 300,
+      "flaggedCount": 17,
+      "confirmedErrors": 3,
+      "errorVerdict": "3 Withdrawn / 17 Week-1 Revisions",
+      "verdictTone": "mixed",
+      "summary": "Within 24 hours of OpenAI’s Oct 6 release of 722 AI-authored math papers, a sign error in Weil-class cohomology forced the withdrawal of 3 dependent manuscripts (trimming the corpus to 719), with 17 total manuscripts (2.4%) requiring week-one corrections.",
+      "caveat": "Only ~300 of the 719 standing manuscripts (~42%) had Lean 4 formalizations attached by Oct 13; human refereeing of the remaining natural-language proofs is still ongoing.",
+      "linkedBreakthroughId": "openai-math-bulk-ugc-2026",
+      "sourceLabel": "github.com/openai/math",
+      "sourceUrl": "https://github.com/openai/math"
+    }
+  ]
+}

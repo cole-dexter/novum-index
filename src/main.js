@@ -15,6 +15,7 @@ import { renderFilterBar } from './components/FilterBar.js';
 import { renderRubricTuner } from './components/RubricTuner.js';
 import { renderLeaderboard } from './components/Leaderboard.js';
 import { renderDossierModal } from './components/DossierModal.js';
+import { renderAuditLedger } from './components/AuditLedger.js';
 import {
   openChartShareModal,
   closeChartShareModal,
@@ -46,6 +47,7 @@ let DEFAULT_WEIGHTS = { foundational: 35, ripple: 25, verification: 20, velocity
 const state = {
   theme: loadInitialTheme(),
   view: 'leaderboard',
+  auditDomain: 'all',
   tunerOpen: false,
   filtersOpen: false,
   discipline: 'all',
@@ -544,6 +546,10 @@ function renderApp({ preserveSearchFocus = false } = {}) {
           ${renderActiveView(filtered, allRanked)}
         </div>
 
+        <div id="audit-ledger-stage">
+          ${renderAuditLedger(dataset.audits || [], state.auditDomain)}
+        </div>
+
         ${renderMethodologyFooter()}
       </div>
     </main>
@@ -930,6 +936,16 @@ function attachGlobalListeners(signal) {
       const next = lineageDiscBtn.dataset.lineageDisc;
       state.lineage.discipline = state.lineage.discipline === next ? 'all' : next;
       renderResultsOnly();
+      return;
+    }
+
+    const auditDomBtn = e.target.closest('[data-audit-domain]');
+    if (auditDomBtn) {
+      state.auditDomain = auditDomBtn.dataset.auditDomain || 'all';
+      const auditStage = document.getElementById('audit-ledger-stage');
+      if (auditStage) {
+        auditStage.innerHTML = renderAuditLedger(dataset.audits || [], state.auditDomain);
+      }
       return;
     }
 
