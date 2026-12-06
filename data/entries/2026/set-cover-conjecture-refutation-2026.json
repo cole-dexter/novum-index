@@ -1,0 +1,61 @@
+{
+  "id": "set-cover-conjecture-refutation-2026",
+  "title": "Refutation of the Set Cover Conjecture (SeCoCo) via Decision Sparsification (GPT Astra Ultra & Lean 4)",
+  "shortTitle": "Set Cover Conjecture Refuted (SeCoCo)",
+  "date": "2026-12-03",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Fine-Grained Complexity",
+    "Algorithms & Sparsification",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI GPT Astra Ultra & Anthropic Claude + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 10,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Refutes Cygan et al.’s 2016 Set Cover Conjecture (SeCoCo): GPT Astra Ultra & Zhejiang/Texas Tech theorists built the first Set Cover decision sparsifier, yielding a deterministic 2^(o(n)) algorithm verified in Lean 4.",
+  "summary": "Posted on arXiv on December 3–4, 2026 (arXiv:2612.05587) by Lin Chen, Yuchen Mao, and Guochuan Zhang, this paper refutes the 10-year-old Set Cover Conjecture (SeCoCo) of Cygan et al. (2016)—a cornerstone hardness assumption in fine-grained complexity implying tight exponential lower bounds for Steiner Tree, Connected Vertex Cover, Set Partitioning, and Subset Sum. The authors develop the first combinatorial decision sparsification theorem for bounded-width Set Cover (Theorem 1.6): by assigning canonical costs so that every subfamily of the unique optimal cover is optimal for its union, they represent optimal covers as cliques in a sparse hypergraph and deterministically decompose any width-k instance into at most 2^(εn) subinstances of O_{k,ε}(n) sets each. Combined with the October 2026 subexponential algorithm for sparse 3-SAT, this yields a deterministic 2^(o(n)) poly(|I|)-time algorithm for every fixed width k (sharpened via rational interpolation of an ownership polynomial to k = o(log n), with a 2^((0.999993+o(1))n) randomized saving up to k ≤ 0.0169 log n). In their AI statement, the authors credit GPT Astra Ultra with all technical details of Theorem 1.6 and the SAT adaptation, with GPT and Claude verifying the main results in Lean 4.",
+  "technicalHighlights": [
+    "Refutes the 2016 Set Cover Conjecture (SeCoCo) deterministically via a 2^(o(n)) poly(|I|)-time algorithm for every fixed width k (sharpened to 2^(O_k(n (log log n)^2 / √log n)) and extended to width k = o(log n)).",
+    "Establishes the first purely combinatorial decision sparsification theorem for bounded-width Set Cover (Theorem 1.6), reducing arbitrarily many sets to O_{k,ε}(n) sets across ≤ 2^(εn) subinstances via canonical-cost hypergraph cliques.",
+    "Authors explicitly attribute all technical details of Theorem 1.6 and the adaptation of the subexponential sparse 3-SAT algorithm to GPT Astra Ultra, with main results verified in Lean 4 using GPT and Claude."
+  ],
+  "caveats": "Unrefereed arXiv preprint; the deterministic 2^(o(n)) refutation of SeCoCo builds downstream on the October 2026 subexponential sparse 3-SAT algorithms (OpenAI/Anthropic ETH refutations), which are themselves still undergoing peer review. The stronger logarithmic-width conjecture (Log-SeCoCo, Krauthgamer & Trabelsi 2019) remains open for larger width coefficients.",
+  "contributors": [
+    "Lin Chen",
+    "Yuchen Mao",
+    "Guochuan Zhang"
+  ],
+  "institutions": [
+    "Zhejiang University",
+    "Texas Tech University"
+  ],
+  "scores": {
+    "foundational": 87,
+    "ripple": 86,
+    "verification": 78,
+    "velocity": 95
+  },
+  "scoreRationale": {
+    "foundational": "Refutes one of the central hardness conjectures of fine-grained complexity (Cygan et al. 2016) and establishes the first decision sparsification lemma for bounded-width Set Cover.",
+    "ripple": "Directly overturns SeCoCo-conditional lower bounds for Steiner Tree, Connected Vertex Cover, Set Partitioning, and Subset Sum, demonstrating rapid downstream compounding from AI-driven ETH advances.",
+    "verification": "Authored by established algorithms theorists with Lean 4 verification of main results, though unrefereed and dependent on the October 2026 subexponential sparse 3-SAT algorithms.",
+    "velocity": "GPT Astra Ultra supplied the technical sparsification construction and SAT adaptation within weeks of the October ETH breakthrough."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.05587 — Refuting the Set Cover Conjecture via Decision Sparsification (Dec 3, 2026)",
+      "url": "https://arxiv.org/abs/2612.05587",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv HTML Full Text — Chen, Mao & Zhang (arXiv:2612.05587v1)",
+      "url": "https://arxiv.org/html/2612.05587v1",
+      "type": "paper"
+    }
+  ]
+}

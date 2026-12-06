@@ -47,7 +47,8 @@
   },
   "enables": [
     "deterministic-factoring-lean-2026",
-    "deterministic-subexp-dlp-2026"
+    "deterministic-subexp-dlp-2026",
+    "set-cover-conjecture-refutation-2026"
   ],
   "sources": [
     {

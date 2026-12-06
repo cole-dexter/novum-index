@@ -1,0 +1,63 @@
+{
+  "id": "tencent-hy4-hyprover-65-open-math-2026",
+  "title": "Open-Weight Hy4 & HyProver Resolve 65 Open Mathematical Problems Including Hammer’s 1961 X-Ray Problem",
+  "shortTitle": "Tencent Hy4 & HyProver (65 Open Math)",
+  "date": "2026-12-01",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Convex Geometry",
+    "Automated Theorem Proving",
+    "Open-Weight Scientific AI"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Tencent Hunyuan Hy4 (Open-Weight) & HyProver Multi-Agent Workflow",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 65,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Tencent Hunyuan’s open-weight Hy4 and open-source HyProver workflow resolved 65 open math problems across 7 fields—including Hammer’s 1961 directed X-ray problem—releasing weights and all 416 raw CoT traces.",
+  "summary": "Released across December 1–6, 2026 on GitHub (Tencent-Hunyuan/Hyra-results, Apache 2.0) and Hugging Face, Tencent Hunyuan’s open-weight mathematical reasoning model Hy4 and open-source multi-agent workflow HyProver resolved 65 previously unsolved research problems from HYM140—a 140-problem suite spanning geometry, analysis, algebra, number theory, combinatorics, graph theory, and theoretical computer science (52 solved by Hy4 alone, plus 13 additional solutions and generalizations via HyProver). Highlight results include a negative counterexample to Preston Hammer’s 1961 two-point-source directed X-ray problem in convex geometry (constructing two distinct convex bodies with identical directed X-ray data at two point sources), which HyProver generalized to arbitrary dimensions and i-chord functions. Notably, Tencent released all 416 raw chain-of-thought runs (including failed attempts) and demonstrated calibrated reliability: Hy4 posted a 9.5% false-proof rate (second only to closed-source GPT-6.1 Sol at 1.2%) and explicitly flagged incomplete proofs 95.7% of the time.",
+  "technicalHighlights": [
+    "First open-weight model + open-source multi-agent prover (Hy4 + HyProver) to resolve 65 open research math problems across 7 fields while publishing full weights and all 416 raw reasoning traces (failures included).",
+    "Disproves Preston Hammer’s 1961 two-point-source directed X-ray problem in convex geometry and generalizes the construction to arbitrary dimension and i-chord functions via HyProver.",
+    "Achieves 26.4% pass@1 on HYM140 ($4.81 mean API cost/run) with a 9.5% false-proof rate—far lower than peer open models (40–46%)—and 95.7% honesty in acknowledging incomplete proofs."
+  ],
+  "caveats": "HYM140 is Tencent’s internal suite of open problems (mostly specialized paper-end open questions rather than flagship conjectures) graded by GPT-6 Astra and internal human experts without formal Lean 4 machine checking; independent mathematician verification of all 65 claimed solutions is still pending.",
+  "contributors": [
+    "Tencent Hunyuan Mathematics Research Team"
+  ],
+  "institutions": [
+    "Tencent Hunyuan"
+  ],
+  "scores": {
+    "foundational": 79,
+    "ripple": 86,
+    "verification": 64,
+    "velocity": 94
+  },
+  "scoreRationale": {
+    "foundational": "Solves 65 open research problems including Hammer’s 65-year-old 1961 directed X-ray problem in convex geometry, establishing open-weight models as viable mathematical research assistants.",
+    "ripple": "Open-sourcing both Hy4 weights, the HyProver multi-agent workflow, and all 416 raw success/failure reasoning traces under Apache 2.0 sets a new transparency standard for AI math.",
+    "verification": "Graded by GPT-6 Astra + internal experts rather than Lean 4, and independent community verification of the 65 solutions on HYM140 is still pending.",
+    "velocity": "Open-weight model + agentic prover solving dozens of open research problems at ~$4.81 per run with low hallucination (9.5%)."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Tencent Hunyuan — Hyra-results (HYM140 Solutions, 416 Traces & HyProver, GitHub)",
+      "url": "https://github.com/Tencent-Hunyuan/Hyra-results",
+      "type": "code"
+    },
+    {
+      "label": "MLQ.ai — Tencent says open-weight Hy4 and HyProver solved 65 unsolved math problems (Dec 6, 2026)",
+      "url": "https://mlq.ai/news/tencent-says-open-weight-hy4-and-hyprover-solved-65-unsolved-math-problems-releases-all-416-traces/",
+      "type": "explainer"
+    },
+    {
+      "label": "Pandaily — Tencent Publishes Hy4 HYM140 Results, Proof Traces and HyProver (Dec 4, 2026)",
+      "url": "https://pandaily.com/tencent-hy4-hym140-traces-hyprover",
+      "type": "explainer"
+    }
+  ]
+}

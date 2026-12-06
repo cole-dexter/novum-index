@@ -74,6 +74,30 @@
       "sourceUrl": "https://www.refine.ink/blog/top-five-economics-audit"
     },
     {
+      "id": "handmer-tapir-astrophysics-audit-2026",
+      "title": "Caltech TAPIR Theoretical Astrophysics Literature Audit (Claude Opus 5.5)",
+      "shortTitle": "TAPIR Astrophysics Audit",
+      "date": "2026-11-17",
+      "domain": "Physics & Astrophysics",
+      "category": "Literature Audit",
+      "aiSystem": "Anthropic Claude Opus 5.5",
+      "institutions": [
+        "Independent (Casey Handmer / Caltech TAPIR Corpus)"
+      ],
+      "unitLabel": "papers",
+      "scannedCount": 50269,
+      "formalizedCount": null,
+      "flaggedCount": 872,
+      "confirmedErrors": 33,
+      "errorVerdict": "872 Flagged (33/40 Sample Upheld)",
+      "verdictTone": "mixed",
+      "summary": "Indexed 158,059 theoretical astrophysics papers around Caltech’s TAPIR group, screened 50,269 open full texts, deeply recomputed 659 highly cited works with Claude Opus 5.5, and traced 872 flagged errors forward through citing papers—finding ~5 downstream copies for every in-print criticism.",
+      "caveat": "Most of the 872 flagged errors have not been independently adjudicated by outside astrophysicists; in Handmer’s own uncertainty check, a third reviewer upheld 33 of 40 randomly sampled errors (82.5%).",
+      "linkedBreakthroughId": null,
+      "sourceLabel": "explainx.ai — 158K Physics Papers, AI Audited (Nov 18, 2026)",
+      "sourceUrl": "https://explainx.ai/blog/casey-handmer-ai-physics-literature-audit-158k-papers-2026"
+    },
+    {
       "id": "formalizing-cpython-lean-2026",
       "title": "Formalizing CPython 3.15.2 in Lean 4 via Claude Opus 5.5",
       "shortTitle": "Formalizing CPython (Lean 4)",
