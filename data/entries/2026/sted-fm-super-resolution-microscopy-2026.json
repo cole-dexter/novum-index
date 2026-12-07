@@ -1,0 +1,68 @@
+{
+  "id": "sted-fm-super-resolution-microscopy-2026",
+  "title": "STED-FM: First Self-Supervised Foundation Model for Super-Resolution STED Microscopy and Closed-Loop Imaging",
+  "shortTitle": "STED-FM Super-Resolution Microscopy AI",
+  "date": "2026-12-02",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Computational Microscopy",
+    "Neuroscience",
+    "Bioimage Analysis"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "STED-FM (Self-Supervised ViT Masked Autoencoder)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "First self-supervised foundation model for super-resolution STED microscopy, trained on ~1M images to cut labeling needs, uncover novel neuronal nanostructures, and guide live microscope acquisition in real time.",
+  "summary": "Published in Nature Methods on December 2, 2026 (DOI: 10.1038/s41592-026-03358-6) by Anthony Bilodeau, Frédéric Beaupré, Christian Gagné, Flavie Lavoie-Cardinal, and colleagues at Université Laval (CERVO Brain Research Centre, Institute Intelligence and Data) and Mila, STED-FM is the first foundation model built for stimulated emission depletion (STED) super-resolution fluorescence microscopy. Pretrained with masked autoencoding on a newly curated open corpus of nearly one million unlabeled STED images, STED-FM learns generalizable nanoscale representations that transfer across diverse fluorescence modalities and out-of-distribution biological tasks with a fraction of conventional manual annotations. Beyond segmentation, classification, denoising, and algorithmic super-resolution, the team coupled STED-FM with diffusion models for latent attribute manipulation—revealing developmental synaptic protein shifts and previously uncharacterized neuronal nanostructures linked to activity—and integrated its patch-retrieval engine directly into live STED microscopes for closed-loop, AI-guided region-of-interest selection and parameter tuning.",
+  "technicalHighlights": [
+    "Pretrained a Vision Transformer via self-supervised masked autoencoding on nearly 1 million unlabeled STED nanoscopy images, releasing both open code and a unified public benchmark dataset.",
+    "Enabled latent attribute manipulation with diffusion models to discover subtle synaptic nanocluster remodeling and novel neuronal activity-linked cellular nanostructures.",
+    "Integrated real-time structure retrieval into automated STED acquisition pipelines for closed-loop smart microscopy that flags regions of interest and adjusts imaging settings autonomously."
+  ],
+  "caveats": "Pretraining corpus is centered on fluorescence and STED microscopy (heavily represented by neuronal and cytoskeletal structures); generalization to non-fluorescence modalities (e.g., electron or label-free phase microscopy) requires separate adaptation.",
+  "contributors": [
+    "Anthony Bilodeau",
+    "Frédéric Beaupré",
+    "Christian Gagné",
+    "Flavie Lavoie-Cardinal"
+  ],
+  "institutions": [
+    "CERVO Brain Research Centre (Université Laval)",
+    "Institute Intelligence and Data (IID)",
+    "Mila"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 86,
+    "verification": 95,
+    "velocity": 84
+  },
+  "scoreRationale": {
+    "foundational": "Establishes the first self-supervised foundation model specifically for nanoscale super-resolution microscopy, unifying representation learning, generative phenotype discovery, and live microscope control.",
+    "ripple": "Open-sourcing both weights and a ~1M-image STED dataset lowers the barrier for labs without STED hardware and accelerates closed-loop autonomous optical microscopy.",
+    "verification": "Peer-reviewed and published in Nature Methods with open code, public dataset, and experimental validation on live STED neuroscience imaging.",
+    "velocity": "Dramatically reduces manual annotation requirements and automates real-time nanoscale ROI selection during live imaging sessions."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Methods (Dec 2, 2026) — A self-supervised foundation model for robust and generalizable representation learning in STED microscopy",
+      "url": "https://doi.org/10.1038/s41592-026-03358-6",
+      "type": "paper"
+    },
+    {
+      "label": "CERVO / Université Laval — STED-FM: First foundation model for super-resolution microscopy (Dec 2, 2026)",
+      "url": "https://cervo.ulaval.ca/en/sted-fm-flavie-lavoie-cardinals-team-creates-the-first-foundation-model-for-super-resolution-microscopy/",
+      "type": "announcement"
+    },
+    {
+      "label": "bioRxiv Preprint — Bilodeau et al., STED-FM (10.1101/2025.06.06.656993)",
+      "url": "https://www.biorxiv.org/content/10.1101/2025.06.06.656993v2",
+      "type": "paper"
+    }
+  ]
+}

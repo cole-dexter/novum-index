@@ -46,7 +46,8 @@
     "velocity": "Eliminated months of lab-specific segmentation retraining per microscope or tissue type."
   },
   "enables": [
-    "mitospace-4d-virtual-cell-2026"
+    "mitospace-4d-virtual-cell-2026",
+    "sted-fm-super-resolution-microscopy-2026"
   ],
   "sources": [
     {

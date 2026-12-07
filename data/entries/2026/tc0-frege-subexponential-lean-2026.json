@@ -1,0 +1,60 @@
+{
+  "id": "tc0-frege-subexponential-lean-2026",
+  "title": "Uniform Subexponential TC⁰-Frege Refutations of CNFs Machine-Checked in Lean 4 with Claude Fable 5.2",
+  "shortTitle": "Subexponential TC⁰-Frege Proofs (Lean 4)",
+  "date": "2026-12-03",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Proof Complexity",
+    "Computational Complexity",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Anthropic Claude Fable 5.2 + Lean 4 (Mathlib)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Establishes a deterministic 2^(o(n)) TC⁰-Frege refutation algorithm for unsatisfiable k-CNFs—formally verified in Lean 4 with Claude Fable 5.2—settling open proof-complexity questions of Szeider and Filmus et al.",
+  "summary": "Submitted to arXiv on December 3, 2026 (arXiv:2612.06123) by Yuya Uezato (CyberAgent) and Sho Sonoda (RIKEN AIP), this work gives a deterministic algorithm that constructs constant-depth threshold Frege (TC⁰-Frege / PTK) refutations of every unsatisfiable CNF in subexponential time—achieving 2^(o(n)) poly(|F|) time and proof size for fixed-width k-CNFs on n variables and 2^(O(m / log log m)) for arbitrary CNFs with m literal occurrences, using only the input variables. Representing a CNF as a bipartite wire-endpoint network, the authors express satisfaction via a determinantal signed sum and certify successive block sums of integer squares at constant depth, working backward from zero to derive a contradiction on every assignment. Both main theorems (Theorems A and B, including explicit time, size, and depth bounds) are machine-checked in Lean 4 with Mathlib (shosonoda/lean-cs, TheoremAB.lean). In their AI disclosure, the authors note they wrote an earlier draft without an LLM and used Claude Fable 5.2 (Extra High Mode) to adapt arguments for formalization and generate the Lean 4 proofs. The result yields three major corollaries: unconditional 2^(o(n)) ordinary Frege and Extended Frege refutations for all unsatisfiable 3-CNFs (answering Szeider’s open question), polynomial simulation of Hitting proofs by TC⁰-Frege (answering Filmus et al.’s question), and 2^(o(n))-time TC⁰-Frege refutations of random 3-CNFs where Sum-of-Squares requires 2^(Ω(n)) monomials.",
+  "technicalHighlights": [
+    "Gives a deterministic 2^(o(n)) poly(|F|)-time algorithm writing constant-depth TC⁰-Frege refutations for every unsatisfiable k-CNF (and 2^(O(m/log log m)) for arbitrary CNFs) using determinantal signed sums and constant-depth sums of integer squares.",
+    "Formally verifies Theorems A and B—including explicit time, proof-size, and depth bounds—in Lean 4 with Mathlib (shosonoda/lean-cs), using Claude Fable 5.2 (Extra High Mode) to adapt arguments and synthesize the Lean proofs.",
+    "Unconditionally settles open questions of Szeider (2^(o(n)) ordinary and Extended Frege refutations of 3-CNFs) and Filmus et al. (polynomial TC⁰-Frege simulation of Hitting), and exponentially separates TC⁰-Frege from Sum-of-Squares on sparse random 3-CNFs."
+  ],
+  "caveats": "Unrefereed arXiv preprint; while Theorems A and B (including time, size, and depth bounds) are kernel-verified in Lean 4 with Mathlib, independent community review of the formal encoding definitions and downstream application corollaries is still ongoing.",
+  "contributors": [
+    "Yuya Uezato",
+    "Sho Sonoda"
+  ],
+  "institutions": [
+    "CyberAgent, Inc.",
+    "RIKEN AIP"
+  ],
+  "scores": {
+    "foundational": 88,
+    "ripple": 86,
+    "verification": 92,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Establishes uniform subexponential constant-depth threshold Frege refutations for all unsatisfiable k-CNFs and unconditionally settles open proof-complexity questions of Szeider and Filmus et al.",
+    "ripple": "Exponentially separates TC⁰-Frege from Sum-of-Squares on sparse random 3-CNFs and provides a reusable Lean 4 formalization of bounded-depth threshold proof complexity.",
+    "verification": "Main Theorems A and B—including explicit running-time, proof-size, and constant-depth bounds—are machine-checked in Lean 4 with Mathlib in a public repository (shosonoda/lean-cs).",
+    "velocity": "Claude Fable 5.2 (Extra High Mode) adapted the proof architecture and generated the complete Lean 4 formalization within weeks of the late-2026 subexponential SAT counting advances."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.06123 — Uniform Subexponential TC⁰-Frege Refutations of CNFs (Dec 3, 2026)",
+      "url": "https://arxiv.org/abs/2612.06123",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv HTML Full Text — Uezato & Sonoda (arXiv:2612.06123v1)",
+      "url": "https://arxiv.org/html/2612.06123v1",
+      "type": "paper"
+    }
+  ]
+}
