@@ -514,6 +514,11 @@ function renderMethodologyPage() {
               <a class="meth-link" href="./?view=lineage">Open Influence Graph →</a>
             </div>
             <div class="meth-card">
+              <h3>Plate I — Interactive Scientific Cartography</h3>
+              <p class="meth-prose-sm">Unites 14 analytical mathematical curves (Riemann &amp; Extended RH critical line, Poincaré geodesics, Mordell–Vojta Diophantine curves, Bernoulli lemniscate, Navier–Stokes vortices, AlphaFold double helix, Evo phage capsid, CellGemma manifold, and Bravais crystal lattice) with Vogel-packed stars for all ${totalCount} breakthroughs, 7 audit verniers, pan/zoom, and a <code>1969–2026</code> time-lapse replay.</p>
+              <a class="meth-link" href="./?view=plate">Open Interactive Plate I →</a>
+            </div>
+            <div class="meth-card">
               <h3>Companion Ledger: Literature Audits &amp; Autoformalization</h3>
               <p class="meth-prose-sm">Tracked separately in <code>data/audits.json</code> so bulk formalization sweeps (e.g., DeepMind’s <code>formal-papers</code>) and automated error audits (ETH math audit, Refine economics audit, CPython Lean, FuzzTLA) do not dilute the breakthrough rubric. Each campaign visualizes a three-stage verification funnel separating <em>scanned/formalized volume</em> and <em>AI-flagged discrepancies</em> from <em>human-confirmed source errors</em>.</p>
               <a class="meth-link" href="./?view=audits">Open Literature Audits →</a>

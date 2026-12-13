@@ -37,6 +37,12 @@ import {
   bindLineageInteractions,
 } from './visualizations/LineageGraph.js';
 import {
+  PLATE_LOCI_MAP,
+  bindPlateSvgEvents,
+  renderInteractivePlateView,
+  bindInteractivePlateInteractions,
+} from './visualizations/PlateCartography.js';
+import {
   loadInitialTheme,
   applyTheme,
   subscribeThemeSync,
@@ -95,9 +101,30 @@ const state = {
     scope: 'hubs',
     discipline: 'all',
   },
+  plate: {
+    showCurves: true,
+    showStars: true,
+    showRosettes: true,
+    showAnnotations: true,
+    showAudits: true,
+    activeLocusId: null,
+    maxYear: 2026,
+    playing: false,
+    fullscreen: false,
+    viewBox: null,
+  },
 };
 
 let toastTimer = null;
+let platePlayTimer = null;
+
+function stopPlatePlayback() {
+  if (platePlayTimer) {
+    clearTimeout(platePlayTimer);
+    platePlayTimer = null;
+  }
+  state.plate.playing = false;
+}
 
 function isCustomWeights(weights) {
   return DIMENSIONS.some(
@@ -108,10 +135,17 @@ function isCustomWeights(weights) {
 function hydrateStateFromUrl() {
   const params = new URLSearchParams(window.location.search);
   const viewParam = params.get('view');
-  if (['leaderboard', 'timeline', 'velocity', 'lineage', 'audits'].includes(viewParam)) {
+  if (['leaderboard', 'timeline', 'velocity', 'lineage', 'plate', 'audits'].includes(viewParam)) {
     state.view = viewParam;
   } else if (window.location.hash === '#audit-ledger') {
     state.view = 'audits';
+  } else if (window.location.hash === '#plate-i') {
+    state.view = 'plate';
+  }
+
+  const plParam = params.get('pl');
+  if (plParam && PLATE_LOCI_MAP.has(plParam)) {
+    state.plate.activeLocusId = plParam;
   }
 
   const wParam = params.get('w');
@@ -292,9 +326,15 @@ function syncUrl() {
     ['ls', 'ld'].forEach((k) => url.searchParams.delete(k));
   }
 
+  if (state.view === 'plate' && state.plate.activeLocusId) {
+    url.searchParams.set('pl', state.plate.activeLocusId);
+  } else {
+    url.searchParams.delete('pl');
+  }
+
   if (state.activeDossierId) {
     url.hash = `#breakthrough/${encodeURIComponent(state.activeDossierId)}`;
-  } else if (url.hash.startsWith('#breakthrough/')) {
+  } else if (url.hash.startsWith('#breakthrough/') || url.hash === '#plate-i') {
     url.hash = '';
   }
 
@@ -470,6 +510,29 @@ function showTooltip(ev, html) {
   tip.style.top = `${y}px`;
 }
 
+function bindHeroPlate(rankedMap) {
+  bindPlateSvgEvents(document.getElementById('hero-plate-svg'), rankedMap, dataset.audits || [], {
+    showTooltip,
+    hideTooltip,
+    onOpenDossier: (id) => {
+      state.activeDossierId = id;
+      renderApp();
+    },
+    onOpenAudits: () => {
+      stopPlatePlayback();
+      state.view = 'audits';
+      renderApp();
+      document.getElementById('view-stage')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    },
+    onSelectLocus: (locusId) => {
+      state.plate.activeLocusId = locusId;
+      state.view = 'plate';
+      renderApp();
+      document.getElementById('view-stage')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    },
+  });
+}
+
 function bindActiveViewInteractions(filtered, rankedMap) {
   if (state.view === 'timeline') {
     bindScatterInteractions(
@@ -503,6 +566,32 @@ function bindActiveViewInteractions(filtered, rankedMap) {
       showTooltip,
       hideTooltip,
     });
+  } else if (state.view === 'plate') {
+    bindInteractivePlateInteractions(
+      document.getElementById('interactive-plate-svg'),
+      rankedMap,
+      dataset.audits || [],
+      state.plate,
+      {
+        showTooltip,
+        hideTooltip,
+        onOpenDossier: (id) => {
+          state.activeDossierId = id;
+          renderApp();
+        },
+        onOpenAudits: () => {
+          stopPlatePlayback();
+          state.plate.fullscreen = false;
+          state.view = 'audits';
+          renderApp();
+        },
+        onSelectLocus: (locusId) => {
+          state.plate.activeLocusId =
+            state.plate.activeLocusId === locusId ? null : locusId;
+          renderResultsOnly();
+        },
+      }
+    );
   }
 }
 
@@ -514,6 +603,13 @@ function renderActiveView(filtered, allRanked) {
       return renderVelocityChart(filtered, state.velocity);
     case 'lineage':
       return renderLineageGraph(filtered, allRanked, state.lineage);
+    case 'plate':
+      return renderInteractivePlateView(
+        filtered,
+        allRanked,
+        dataset.audits || [],
+        state.plate
+      );
     case 'audits':
       return renderAuditLedger(dataset.audits || [], state.auditDomain);
     case 'leaderboard':
@@ -550,6 +646,13 @@ function renderApp({ preserveSearchFocus = false } = {}) {
   syncUrl();
   hideTooltip();
 
+  if (state.view !== 'plate' && state.plate.fullscreen) {
+    state.plate.fullscreen = false;
+  }
+  if (state.view !== 'plate' && state.plate.playing) {
+    stopPlatePlayback();
+  }
+
   const searchSelStart = preserveSearchFocus
     ? document.getElementById('search-input')?.selectionStart
     : null;
@@ -563,7 +666,7 @@ function renderApp({ preserveSearchFocus = false } = {}) {
 
   const app = document.getElementById('app');
   app.innerHTML = `
-    ${renderHeader(dataset.meta, allRanked, state.theme, state)}
+    ${renderHeader(dataset.meta, allRanked, state.theme, state, filtered, dataset.audits || [])}
 
     <main class="workspace">
       <div class="container">
@@ -589,7 +692,8 @@ function renderApp({ preserveSearchFocus = false } = {}) {
     ${renderDossierModal(activeDossier, allRanked, state.weights, filtered, activeDetail)}
   `;
 
-  // Bind dynamic SVG interactions
+  // Bind dynamic SVG interactions (both Hero Masthead Plate I and active stage view)
+  bindHeroPlate(rankedMap);
   bindActiveViewInteractions(filtered, rankedMap);
 
   // Lazy-fetch full dossier detail on demand & prefetch prev/next neighbors for instant stepping
@@ -623,8 +727,8 @@ function renderApp({ preserveSearchFocus = false } = {}) {
     }
   }
 
-  // Lock body scroll when dossier drawer is open
-  document.body.style.overflow = activeDossier ? 'hidden' : '';
+  // Lock body scroll when dossier drawer or Plate I fullscreen is open
+  document.body.style.overflow = activeDossier || state.plate.fullscreen ? 'hidden' : '';
 }
 
 function renderResultsOnly() {
@@ -639,6 +743,8 @@ function renderResultsOnly() {
     stage.innerHTML = renderActiveView(filtered, allRanked);
     bindActiveViewInteractions(filtered, rankedMap);
   }
+  document.body.style.overflow =
+    state.activeDossierId || state.plate.fullscreen ? 'hidden' : '';
 }
 
 function attachGlobalListeners(signal) {
@@ -996,6 +1102,66 @@ function attachGlobalListeners(signal) {
       return;
     }
 
+    // Plate I Interactive Cartography controls
+    const plateLayerBtn = e.target.closest('[data-plate-layer]');
+    if (plateLayerBtn) {
+      const key = plateLayerBtn.dataset.plateLayer;
+      if (key in state.plate) {
+        state.plate[key] = !state.plate[key];
+        renderResultsOnly();
+      }
+      return;
+    }
+
+    const plateLocusBtn = e.target.closest('[data-select-plate-locus]');
+    if (plateLocusBtn) {
+      const nextLocus = plateLocusBtn.dataset.selectPlateLocus || null;
+      state.plate.activeLocusId =
+        nextLocus && state.plate.activeLocusId === nextLocus ? null : nextLocus;
+      renderResultsOnly();
+      return;
+    }
+
+    const plateFsBtn = e.target.closest('#plate-fullscreen-btn');
+    if (plateFsBtn) {
+      state.plate.fullscreen = !state.plate.fullscreen;
+      renderResultsOnly();
+      return;
+    }
+
+    const platePlayBtn = e.target.closest('#plate-play-btn');
+    if (platePlayBtn) {
+      if (state.plate.playing) {
+        stopPlatePlayback();
+        renderResultsOnly();
+      } else {
+        if (state.plate.maxYear >= 2026) {
+          state.plate.maxYear = 1969;
+        }
+        state.plate.playing = true;
+        renderResultsOnly();
+        const stepPlayback = () => {
+          if (!state.plate.playing || state.view !== 'plate') {
+            stopPlatePlayback();
+            return;
+          }
+          if (state.plate.maxYear >= 2026) {
+            stopPlatePlayback();
+            renderResultsOnly();
+            return;
+          }
+          // Step faster through sparse early decades, slower through 2018-2026 surge
+          const cur = state.plate.maxYear;
+          state.plate.maxYear = cur < 2010 ? Math.min(2012, cur + 3) : cur + 1;
+          const delay = state.plate.maxYear >= 2020 ? 340 : 120;
+          renderResultsOnly();
+          platePlayTimer = setTimeout(stepPlayback, delay);
+        };
+        platePlayTimer = setTimeout(stepPlayback, 180);
+      }
+      return;
+    }
+
     const shareChartBtn = e.target.closest('[data-share-chart]');
     if (shareChartBtn) {
       syncUrl();
@@ -1070,6 +1236,16 @@ function attachGlobalListeners(signal) {
           state.lineage.chainDepth === 'direct' ? '1-Hop Links' : 'Full Causal Chain',
         ];
         filenameSlug = `influence-graph-${state.lineage.scope}`;
+      } else if (chartType === 'plate') {
+        svgId = 'interactive-plate-svg';
+        const locus = state.plate.activeLocusId
+          ? PLATE_LOCI_MAP.get(state.plate.activeLocusId)
+          : null;
+        title = locus
+          ? `Plate I — ${locus.shortLabel}`
+          : 'Plate I — Mathematical & Scientific Cartography';
+        configBits = [`1969–${state.plate.maxYear}`, '5 Disciplines · 14 Analytical Loci'];
+        filenameSlug = locus ? `plate-i-${locus.id}` : 'plate-i-cartography';
       }
 
       const svgEl = document.getElementById(svgId);
@@ -1168,6 +1344,16 @@ function attachGlobalListeners(signal) {
         return;
       }
 
+      if (e.target.id === 'plate-year-slider') {
+        stopPlatePlayback();
+        state.plate.maxYear = Number(e.target.value) || 2026;
+        renderResultsOnly();
+        // Keep slider focused during smooth drag
+        const slider = document.getElementById('plate-year-slider');
+        slider?.focus();
+        return;
+      }
+
       if (e.target.matches('[data-weight-key]')) {
         const key = e.target.dataset.weightKey;
         state.weights[key] = Number(e.target.value);
@@ -1187,14 +1373,21 @@ function attachGlobalListeners(signal) {
     { signal }
   );
 
-  // Keyboard shortcuts: Escape closes dossier, ←/→ steps dossiers, '/' focuses search, Enter/Space activates SVG nodes
+  // Keyboard shortcuts: Escape closes dossier or fullscreen Plate I, ←/→ steps dossiers, '/' focuses search
   document.addEventListener(
     'keydown',
     (e) => {
-      if (e.key === 'Escape' && state.activeDossierId && !document.getElementById('chart-share-dialog')) {
-        state.activeDossierId = null;
-        renderApp();
-        return;
+      if (e.key === 'Escape' && !document.getElementById('chart-share-dialog')) {
+        if (state.activeDossierId) {
+          state.activeDossierId = null;
+          renderApp();
+          return;
+        }
+        if (state.plate.fullscreen) {
+          state.plate.fullscreen = false;
+          renderResultsOnly();
+          return;
+        }
       }
 
       if (
@@ -1278,6 +1471,7 @@ function attachGlobalListeners(signal) {
 }
 
 function resetStateForMount() {
+  stopPlatePlayback();
   state.theme = loadInitialTheme();
   state.view = 'leaderboard';
   state.tunerOpen = false;
@@ -1303,6 +1497,19 @@ function resetStateForMount() {
   state.lineage = {
     chainDepth: 'full',
     scope: 'hubs',
+    discipline: 'all',
+  };
+  state.plate = {
+    showCurves: true,
+    showStars: true,
+    showRosettes: true,
+    showAnnotations: true,
+    showAudits: true,
+    activeLocusId: null,
+    maxYear: 2026,
+    playing: false,
+    fullscreen: false,
+    viewBox: null,
   };
 }
 
@@ -1319,6 +1526,7 @@ export function mountIndexPage(loadedDataset) {
 
   return () => {
     controller.abort();
+    stopPlatePlayback();
     closeChartShareModal();
     if (toastTimer) {
       clearTimeout(toastTimer);

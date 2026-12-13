@@ -1,9 +1,12 @@
-import { escapeHtml } from '../scoring.js';
 import { renderNavbar } from './Navbar.js';
-import { PLATE_I_SVG } from './plateSvg.js';
+import { buildPlateSvg } from '../visualizations/PlateCartography.js';
 
-export function renderHeader(meta, allItems, theme, state = null) {
+export function renderHeader(meta, allItems, theme, state = null, filteredItems = null, audits = []) {
   const totalCount = allItems.length;
+  const matchedList = Array.isArray(filteredItems) ? filteredItems : allItems;
+  const matchedIds =
+    matchedList.length < totalCount ? new Set(matchedList.map((b) => b.id)) : null;
+
   const pioneerCount = allItems.filter((b) => b.date < '2020-01-01').length;
   const earlyNeuralCount = allItems.filter((b) => b.date >= '2020-01-01' && b.date < '2024-01-01').length;
   const waveCount = allItems.filter((b) => b.date >= '2024-01-01').length;
@@ -24,6 +27,7 @@ export function renderHeader(meta, allItems, theme, state = null) {
   const isVerifiedActive = state?.status === 'Formally Verified';
   const isAutoActive = state?.aiRole === 'Autonomous AI';
   const isVelocityActive = state?.view === 'velocity';
+  const isPlateActive = state?.view === 'plate';
 
   const isAllDefault =
     state &&
@@ -35,6 +39,19 @@ export function renderHeader(meta, allItems, theme, state = null) {
     state.year === 'all' &&
     !state.openOnly &&
     !state.search?.trim();
+
+  const heroPlateSvg = buildPlateSvg({
+    breakthroughs: allItems,
+    audits,
+    standalone: false,
+    interactive: true,
+    svgId: 'hero-plate-svg',
+    matchedIds,
+  });
+
+  const plateStatusText = matchedIds
+    ? `PLATE I · ${matchedList.length}/${totalCount} ILLUMINATED`
+    : `PLATE I · ${totalCount} MAPPED`;
 
   return `
     ${renderNavbar({ activePage: 'index', theme, editionLabel: `Updated ${meta.lastUpdated}` })}
@@ -51,13 +68,21 @@ export function renderHeader(meta, allItems, theme, state = null) {
               ${totalCount} verified AI-assisted and autonomous breakthroughs across math, CS, physics, biology, and chemistry—transparently scored with primary sources.
             </p>
           </div>
-          <figure class="hero__artwork">
-            <div class="hero__artwork-frame">
-              ${PLATE_I_SVG}
+          <figure class="hero__artwork ${isPlateActive ? 'hero__artwork--active' : ''}">
+            <div class="hero__artwork-frame" title="Hover any star or curve to inspect · Click to explore">
+              ${heroPlateSvg}
             </div>
             <figcaption class="hero__artwork-caption">
-              <a class="hero__artwork-link" href="./plate-i.svg" target="_blank" rel="noopener noreferrer" title="Open full-resolution vector SVG">PLATE I · NOVUM INDEX ↗</a>
-              <span>MIT</span>
+              <span class="hero__artwork-telemetry">${plateStatusText}</span>
+              <div class="hero__artwork-actions">
+                <button
+                  type="button"
+                  class="hero__plate-cta ${isPlateActive ? 'hero__plate-cta--active' : ''}"
+                  data-view="${isPlateActive ? 'leaderboard' : 'plate'}"
+                  title="${isPlateActive ? 'Return to Impact Index' : 'Open full-screen interactive Plate I cartography with zoom, equations & 1969–2026 replay'}"
+                >${isPlateActive ? 'Viewing Plate I ✓' : 'Interactive Plate ⤢'}</button>
+                <a class="hero__artwork-link" href="./plate-i.svg" target="_blank" rel="noopener noreferrer" title="Open standalone archival vector SVG">SVG ↗</a>
+              </div>
             </figcaption>
           </figure>
         </div>
