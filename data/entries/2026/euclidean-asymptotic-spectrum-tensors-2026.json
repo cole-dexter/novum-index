@@ -48,7 +48,10 @@
     "sunflower-conjecture-lean-2026",
     "valiant-vp-vnp-2026",
     "fft-integer-mult-exponents-2026",
-    "stabilizer-rank-magic-states-2026"
+    "stabilizer-rank-magic-states-2026",
+    "openai-arithmetic-tensor-schanuel-2026",
+    "openai-abc-vojta-zilber-pink-lean-2026",
+    "openai-erh-dedekind-hecke-artin-lean-2026"
   ],
   "sources": [
     {

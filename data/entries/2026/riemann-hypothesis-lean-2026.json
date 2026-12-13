@@ -45,7 +45,11 @@
     "verification": "Machine-verified in Lean 4 by independent Lean FRO and Mathlib teams, docked slightly pending a full human-readable monograph.",
     "velocity": "Compressed what many mathematicians considered a multi-decade or century-scale open problem into a six-week human–AI collaboration."
   },
-  "enables": [],
+  "enables": [
+    "axiom-erh-totally-real-lean-2026",
+    "openai-erh-dedekind-hecke-artin-lean-2026",
+    "compressing-lean-rh-proof-human-2026"
+  ],
   "sources": [
     {
       "label": "Lean FRO & Mathlib Initiative Joint Verification Statement",

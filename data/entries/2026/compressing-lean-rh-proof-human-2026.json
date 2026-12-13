@@ -1,0 +1,60 @@
+{
+  "id": "compressing-lean-rh-proof-human-2026",
+  "title": "Faithful Rate-Distortion Compression of the 71k-Line Lean 4 Riemann Hypothesis Proof into Human-Readable Mathematics",
+  "shortTitle": "Faithful Compression of Lean RH Proof",
+  "date": "2026-12-08",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Formal Verification",
+    "AI Interpretability",
+    "Automated Theorem Proving"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Rate-Distortion Proof Compressor + Sandboxed Lean 4 Prover",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "UCLA researchers compress Alpöge’s unreadable 71k-line / 29,836-declaration Lean 4 RH proof into 113 Lean-rebuilt theorems and a 7-box Proof Roadmap—directly solving AI math’s explanation bottleneck.",
+  "summary": "Posted on arXiv on December 8, 2026 (arXiv:2612.13303) by Ziheng Zhou, Demetri Terzopoulos, and Ying Nian Wu (UCLA), this paper addresses the 'explanation scarcity' crisis created by massive machine-checked AI proofs—taking Levent Alpöge and Claude’s 71,000-line, 29,836-declaration Lean 4 proof of the Riemann Hypothesis (whose naive line-by-line English rendering runs to 835,000 words) as its flagship case study. Formulating mathematical understanding as a rate-distortion compression problem parameterized by language, target reader (graduate mathematician), abstraction level, and bandwidth, the authors build a two-level neuro-symbolic compression pipeline: (1) a local, lossless Proof Breakdown compressing all 29,836 declarations into 113 named theorems across 10 hierarchical levels—where every single theorem (113/113) and all 1,320 definitions are independently rebuilt from scratch in a read-only sandboxed Lean 4 prover with formal equivalence proofs and zero unassigned declarations; and (2) a global, lossy 7-box Proof Roadmap whose architecture independently matches a hand-written mathematician reading (Holtz 2026). During formal round-trip verification, the pipeline also surfaced 32 naming and documentation discrepancies (zero logical errors) in the original Lean corpus.",
+  "technicalHighlights": [
+    "Compresses the 71,000-line / 29,836-declaration Lean 4 Riemann Hypothesis proof into a 113-theorem, 10-level lossless Proof Breakdown and a 7-box global Proof Roadmap.",
+    "Closes the faithfulness loop in Lean 4: an isolated prover that never sees the original proofs rebuilds 113 of 113 theorems from the compressed mathematical prose with formal equivalence proofs across all 1,320 definitions.",
+    "Uncovered 32 naming, docstring, and redundant-hypothesis discrepancies (zero logical gaps) in the original RH formalization while achieving 95.7% blind-judge agreement (κ = 0.90) on unit granularity."
+  ],
+  "caveats": "Unrefereed arXiv preprint; human evaluation so far involves only two mathematicians in an initial pilot study (relying largely on simulated graduate-student LLM readers and blind LLM judges for intermediate checks), and the method certifies faithfulness to the input Lean proof rather than independently judging external mathematical conventions.",
+  "contributors": [
+    "Ziheng Zhou",
+    "Demetri Terzopoulos",
+    "Ying Nian Wu"
+  ],
+  "institutions": [
+    "UCLA"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 89,
+    "verification": 88,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Formulates faithful proof explanation as rate-distortion compression with closed-loop Lean 4 round-trip verification, establishing a principled bridge between superhuman formal proofs and human mathematical comprehension.",
+    "ripple": "Directly reusable on massive AI-generated Lean proofs (such as Yang–Mills, ERH, and abc) to overcome the comprehension bottleneck highlighted by Terence Tao and the formal math community.",
+    "verification": "113 of 113 compressed theorems and 1,320 definitions were rebuilt from scratch and proved formally equivalent inside an isolated Lean 4 sandbox with zero sorrys.",
+    "velocity": "Delivered a complete, formally verified human-readable breakdown and 7-box roadmap of a 71k-line Millennium Problem proof within 18 days of its release."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.13303 — Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis (Dec 8, 2026)",
+      "url": "https://arxiv.org/abs/2612.13303",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv HTML Full Text — Zhou, Terzopoulos & Wu (arXiv:2612.13303v1)",
+      "url": "https://arxiv.org/html/2612.13303v1",
+      "type": "paper"
+    }
+  ]
+}

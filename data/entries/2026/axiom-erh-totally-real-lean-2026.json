@@ -44,7 +44,9 @@
     "verification": "Formalized in Lean 4 with transparent axiom isolation, but conditional on three unformalized published theorems and awaiting independent external kernel replay and statement audit.",
     "velocity": "Delivered a 1.33M-line Lean 4 extension and 73-page preprint just nine days after Alpöge and Claude's initial RH release."
   },
-  "enables": [],
+  "enables": [
+    "openai-erh-dedekind-hecke-artin-lean-2026"
+  ],
   "sources": [
     {
       "label": "AxiomMath/erh-totally-real — Lean 4 Proof of ERH for Totally Real and CM Fields (GitHub, Nov 29, 2026)",

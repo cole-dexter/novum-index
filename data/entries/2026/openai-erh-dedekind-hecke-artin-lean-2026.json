@@ -1,0 +1,65 @@
+{
+  "id": "openai-erh-dedekind-hecke-artin-lean-2026",
+  "title": "Extended Riemann Hypothesis for All Number Fields, Hecke & Artin L-Functions (OpenAI Family 384, MIT Multi-Kernel Audited)",
+  "shortTitle": "ERH All Number Fields & L-Functions (Lean)",
+  "date": "2026-12-12",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Analytic Number Theory",
+    "Algebraic Number Theory",
+    "Formal Verification"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Internal Reasoning & Lean 4 Prover Model (openai/math Family 384)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 167,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "OpenAI’s 199,784-line Lean 4 proof of ERH for all number fields, RH, Dirichlet GRH, and Hecke/Artin L-functions passed MIT’s independent multi-kernel audit against pristine Mathlib with standard axioms only.",
+  "summary": "Merged into OpenAI’s public openai/math repository on December 12, 2026 (Family 384, commit 0a7d702ba75d) as a 145-page manuscript accompanied by 1,081 Lean v4.34.1 modules totaling 199,784 lines of code, this work claims an unconditional proof of the Extended Riemann Hypothesis for Dedekind zeta functions of every number field K—specializing to the classical Riemann Hypothesis over Q—alongside Generalized Riemann Hypotheses for primitive Dirichlet characters, finite-order Hecke L-functions, and Artin L-functions. On December 13, 2026, MIT computational number theorist Andrew Sutherland posted an independent, network-isolated multi-kernel verification report (math.mit.edu/~drew/erh/) confirming 'all pass' against a byte-identical copy of Mathlib d13f23b7 across all five headline theorems in ExtendedRiemannHypothesis.lean and HeckeArtin.lean: zero build errors or panics, standard Lean axioms only (propext, Classical.choice, Quot.sound), full module replay in both leanchecker and lean4lean, external kernel checks (con-leche, con-ron, nanoda, paranoid), and full lake comparator verification across 820,536 declarations. OpenAI’s changelog explicitly notes concurrent work announced December 7, 2026 by Anthropic’s Levent Alpöge and a colleague (who shared 41 sorry-stubbed Lean theorem statements for ERH, abc, and Vojta without yet releasing proofs).",
+  "technicalHighlights": [
+    "Formalizes five headline theorems in 1,081 Lean 4 modules (199,784 lines): classical RH (using Mathlib’s built-in RiemannHypothesis type), Dirichlet GRH, ERH for Dedekind zeta functions of every number field K, finite-order Hecke L-functions, and Artin L-functions.",
+    "Passed MIT’s independent network-isolated multi-kernel audit (Andrew Sutherland, Dec 13, 2026): sandboxed Lean v4.34.1 build, pristine Mathlib identity check, standard axioms only, leanchecker & lean4lean replay, con-leche/con-ron/nanoda/paranoid export kernels, and full lake comparator judge (820,536 declarations).",
+    "Extends machine-checked zero-free critical-line proofs beyond Alpöge/Claude’s RH & Dirichlet GRH (Nov 20) and Axiom’s conditional totally-real/CM ERH (Nov 29) to arbitrary number fields and Hecke/Artin L-functions."
+  ],
+  "caveats": "While the classical Riemann Hypothesis theorem uses Mathlib’s built-in RiemannHypothesis type directly and all five theorems pass independent multi-kernel verification without cheating or extra axioms, MIT’s status report emphasizes that human mathematicians must still audit whether OpenAI’s custom definitions (such as IsDedekindZeta and IsLFunction) faithfully match every nuance of the 145-page manuscript; peer review is pending.",
+  "contributors": [
+    "OpenAI Frontiers Mathematics Team",
+    "Andrew Sutherland (Independent MIT Audit)"
+  ],
+  "institutions": [
+    "OpenAI",
+    "MIT (Independent Audit)"
+  ],
+  "scores": {
+    "foundational": 99,
+    "ripple": 95,
+    "verification": 92,
+    "velocity": 98
+  },
+  "scoreRationale": {
+    "foundational": "Proves the Extended Riemann Hypothesis across every number field alongside Hecke and Artin L-functions, unifying and generalizing classical RH and Dirichlet GRH.",
+    "ripple": "Converts vast swaths of algebraic and analytic number theory—including effective Chebotarev density, class-group bounds, and Artin L-function estimates—into unconditional theorems.",
+    "verification": "Passed an exhaustive, network-isolated MIT multi-kernel audit (leanchecker, lean4lean, con-leche, con-ron, nanoda, paranoid, lake comparator) against pristine Mathlib with standard axioms only, docked slightly pending human audit of custom L-function definitions.",
+    "velocity": "Delivered a 199,784-line multi-kernel-verified proof for all number fields within three weeks of the initial RH formalization."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "OpenAI Math Repository — history.md (December 12, 2026 Release: Families 382–384)",
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "type": "paper"
+    },
+    {
+      "label": "MLQ.ai — MIT audit clears OpenAI’s 199,784-line Lean 4 ERH and L-function math (Dec 13, 2026)",
+      "url": "https://mlq.ai/news/mit-audit-clears-openais-199784-line-lean-4-erh-and-l-function-math/",
+      "type": "formal-verification"
+    },
+    {
+      "label": "MIT Mathematics (Andrew Sutherland) — The extended Riemann hypothesis: verification status (Family 384)",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "type": "formal-verification"
+    }
+  ]
+}

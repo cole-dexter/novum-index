@@ -1,0 +1,63 @@
+{
+  "id": "openai-arithmetic-tensor-schanuel-2026",
+  "title": "Arithmetic Tensor Geometry & Claimed Proofs of Schanuel’s Conjecture, Odd Zeta Independence & Mumford–Tate (OpenAI Family 382)",
+  "shortTitle": "Arithmetic Tensor Geometry & Schanuel",
+  "date": "2026-12-12",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Transcendental Number Theory",
+    "Arithmetic Geometry",
+    "Tensor Theory"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Internal Reasoning & Lean 4 Prover Model (openai/math Family 382)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 60,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Extends OpenAI’s Euclidean tensor geometry into arithmetic tensor geometry across 8 manuscripts, claiming Lean-formalized complex/p-adic Schanuel, e and π independence, and algebraic independence of odd zeta values.",
+  "summary": "Released in OpenAI’s public openai/math repository on December 12, 2026 (Family 382, eight manuscripts including the 21-page Schanuel’s conjecture dated December 9), this work extends OpenAI’s November 24 Euclidean geometry of tensors into a new framework of 'arithmetic tensor geometry' with adelic comparisons and Hodge filtrations. The eight manuscripts claim proofs of: (1) Schanuel’s 1966 conjecture over C—implying the joint algebraic independence of e, π, log π, e^π, and π^e, the four exponentials conjecture, and via Macintyre–Wilkie the decidability of Tarski’s first-order theory of the real exponential field; (2) the p-adic Schanuel conjecture; (3) the algebraic independence of π, ζ(3), ζ(5), and all odd zeta values alongside Zagier’s dimension formula for multiple zeta values; (4) the Mumford–Tate conjecture for abelian varieties; and (5) the Leopoldt and Gross–Kuz’min conjectures for every number field and prime. OpenAI’s Lean formalization scope notes state that Lean 4 proves complex and p-adic Schanuel, algebraic independence of e and π, the four exponentials conjecture, and the odd zeta value results, while explicitly leaving general tensor bounds, monodromy, Mumford–Tate, and real-exponential decidability unformalized.",
+  "technicalHighlights": [
+    "Generalizes OpenAI’s Nov 24 Euclidean asymptotic tensor geometry into 'arithmetic tensor geometry' linking tensor spectra, adelic comparisons, Hodge filtrations, and period monodromy.",
+    "Claims Lean 4 formalizations of complex and p-adic Schanuel’s conjecture (60 years open), algebraic independence of e and π, the four exponentials conjecture, and algebraic independence of odd zeta values ζ(3), ζ(5), ….",
+    "Companion manuscripts claim proofs of Zagier’s multiple-zeta dimension formula, the Mumford–Tate conjecture for abelian varieties, and the Leopoldt and Gross–Kuz’min conjectures."
+  ],
+  "caveats": "Unrefereed model-generated preprints awaiting independent mathematician and external multi-kernel verification; OpenAI explicitly notes that general tensor bounds, the monodromy theorem, the Mumford–Tate conjecture, and real-exponential decidability are not yet covered by the Lean formalization, and prior unformalized openai/math papers have required withdrawals.",
+  "contributors": [
+    "OpenAI Frontiers Mathematics Team"
+  ],
+  "institutions": [
+    "OpenAI"
+  ],
+  "scores": {
+    "foundational": 96,
+    "ripple": 94,
+    "verification": 68,
+    "velocity": 97
+  },
+  "scoreRationale": {
+    "foundational": "Schanuel’s conjecture, odd zeta independence, and Mumford–Tate are cornerstone open problems in transcendence and arithmetic geometry, unified here via a newly invented arithmetic tensor geometry.",
+    "ripple": "Would settle decades-old questions spanning algebraic independence of fundamental constants (e, π, odd zeta values), Tarski’s real exponential decidability problem, and Galois representations.",
+    "verification": "Headline Schanuel and odd-zeta theorems include Lean 4 formalizations, but independent multi-kernel audits, statement checks, and peer review of the unformalized companion papers are still pending.",
+    "velocity": "Expanded an AI-invented tensor geometry theory from complexity theory into deep transcendental number theory in less than three weeks."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "OpenAI Math Repository — history.md (December 12, 2026 Release: Family 382)",
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "type": "paper"
+    },
+    {
+      "label": "MLQ.ai — OpenAI posts claimed proofs of Schanuel’s and abc conjectures (Dec 12, 2026)",
+      "url": "https://mlq.ai/news/openai-posts-claimed-proofs-of-schanuels-and-abc-conjectures/",
+      "type": "explainer"
+    },
+    {
+      "label": "explainx.ai — OpenAI Math Repo December 12 Drop: abc, ERH, Schanuel and Ten More Manuscripts",
+      "url": "https://explainx.ai/blog/openai-math-december-12-abc-conjecture-erh-schanuel-december-2026",
+      "type": "explainer"
+    }
+  ]
+}
