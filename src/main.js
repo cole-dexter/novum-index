@@ -15,7 +15,10 @@ import { renderFilterBar } from './components/FilterBar.js';
 import { renderRubricTuner } from './components/RubricTuner.js';
 import { renderLeaderboard } from './components/Leaderboard.js';
 import { renderDossierModal } from './components/DossierModal.js';
-import { renderAuditLedger } from './components/AuditLedger.js';
+import {
+  renderAuditLedger,
+  renderAuditSummaryBanner,
+} from './components/AuditLedger.js';
 import {
   openChartShareModal,
   closeChartShareModal,
@@ -44,8 +47,19 @@ const PAGE_SIZE = 50;
 let dataset = null;
 let DEFAULT_WEIGHTS = { foundational: 35, ripple: 25, verification: 20, velocity: 20 };
 
+function loadInitialDensity() {
+  try {
+    const saved = localStorage.getItem('novum-index-density');
+    if (saved === 'compact' || saved === 'comfortable') return saved;
+  } catch {
+    // ignore storage errors
+  }
+  return 'comfortable';
+}
+
 const state = {
   theme: loadInitialTheme(),
+  density: loadInitialDensity(),
   view: 'leaderboard',
   auditDomain: 'all',
   tunerOpen: false,
@@ -94,8 +108,10 @@ function isCustomWeights(weights) {
 function hydrateStateFromUrl() {
   const params = new URLSearchParams(window.location.search);
   const viewParam = params.get('view');
-  if (['leaderboard', 'timeline', 'velocity', 'lineage'].includes(viewParam)) {
+  if (['leaderboard', 'timeline', 'velocity', 'lineage', 'audits'].includes(viewParam)) {
     state.view = viewParam;
+  } else if (window.location.hash === '#audit-ledger') {
+    state.view = 'audits';
   }
 
   const wParam = params.get('w');
@@ -498,9 +514,20 @@ function renderActiveView(filtered, allRanked) {
       return renderVelocityChart(filtered, state.velocity);
     case 'lineage':
       return renderLineageGraph(filtered, allRanked, state.lineage);
+    case 'audits':
+      return renderAuditLedger(dataset.audits || [], state.auditDomain);
     case 'leaderboard':
     default:
-      return renderLeaderboard(filtered, allRanked.length, state.sortBy, state.visibleLimit);
+      return `
+        ${renderLeaderboard(
+          filtered,
+          allRanked.length,
+          state.sortBy,
+          state.visibleLimit,
+          state.density
+        )}
+        ${renderAuditSummaryBanner(dataset.audits || [])}
+      `;
   }
 }
 
@@ -532,6 +559,7 @@ function renderApp({ preserveSearchFocus = false } = {}) {
   const rankedMap = new Map(allRanked.map((b) => [b.id, b]));
   const activeDossier = state.activeDossierId ? rankedMap.get(state.activeDossierId) : null;
   const activeDetail = activeDossier ? getCachedDossierDetail(activeDossier.id) : null;
+  const auditCount = Array.isArray(dataset.audits) ? dataset.audits.length : 0;
 
   const app = document.getElementById('app');
   app.innerHTML = `
@@ -539,15 +567,11 @@ function renderApp({ preserveSearchFocus = false } = {}) {
 
     <main class="workspace">
       <div class="container">
-        ${renderFilterBar(state, allRanked, isCustomWeights(state.weights))}
-        ${renderRubricTuner(state.weights, state.tunerOpen)}
+        ${renderFilterBar(state, allRanked, isCustomWeights(state.weights), auditCount)}
+        ${state.view !== 'audits' ? renderRubricTuner(state.weights, state.tunerOpen) : ''}
 
         <div id="view-stage">
           ${renderActiveView(filtered, allRanked)}
-        </div>
-
-        <div id="audit-ledger-stage">
-          ${renderAuditLedger(dataset.audits || [], state.auditDomain)}
         </div>
 
         ${renderMethodologyFooter()}
@@ -939,13 +963,36 @@ function attachGlobalListeners(signal) {
       return;
     }
 
+    const densityBtn = e.target.closest('[data-density]');
+    if (densityBtn) {
+      const nextDensity = densityBtn.dataset.density === 'compact' ? 'compact' : 'comfortable';
+      if (state.density !== nextDensity) {
+        state.density = nextDensity;
+        try {
+          localStorage.setItem('novum-index-density', nextDensity);
+        } catch {
+          // ignore storage errors
+        }
+        renderResultsOnly();
+      }
+      return;
+    }
+
+    const headerSortBtn = e.target.closest('[data-header-sort]');
+    if (headerSortBtn) {
+      const nextSort = headerSortBtn.dataset.headerSort;
+      if (['impact', 'newest', 'oldest', 'unsolved'].includes(nextSort)) {
+        state.sortBy = nextSort;
+        state.visibleLimit = PAGE_SIZE;
+        renderApp();
+      }
+      return;
+    }
+
     const auditDomBtn = e.target.closest('[data-audit-domain]');
     if (auditDomBtn) {
       state.auditDomain = auditDomBtn.dataset.auditDomain || 'all';
-      const auditStage = document.getElementById('audit-ledger-stage');
-      if (auditStage) {
-        auditStage.innerHTML = renderAuditLedger(dataset.audits || [], state.auditDomain);
-      }
+      renderResultsOnly();
       return;
     }
 

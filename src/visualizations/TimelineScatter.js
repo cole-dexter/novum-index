@@ -33,10 +33,10 @@ export const SCATTER_Y_METRICS = {
 
 export const SCATTER_PRESETS = [
   { id: 'all', label: 'All (1969–26)' },
-  { id: '2013-2026', label: '2013–26', tMin: '2012-11-01', tMax: '2026-12-20' },
-  { id: '2024-2026', label: '2024–26', tMin: '2023-12-01', tMax: '2026-12-20' },
-  { id: '2026', label: '2026', tMin: '2025-12-20', tMax: '2026-12-10' },
-  { id: 'q4-2026', label: 'Q4 2026', tMin: '2026-09-25', tMax: '2026-12-03' },
+  { id: '2013-2026', label: '2013–26', tMin: '2012-11-01', tMax: '2026-12-22' },
+  { id: '2024-2026', label: '2024–26', tMin: '2023-12-01', tMax: '2026-12-22' },
+  { id: '2026', label: '2026', tMin: '2025-12-20', tMax: '2026-12-22' },
+  { id: 'q4-2026', label: 'Q4 2026', tMin: '2026-09-25', tMax: '2026-12-22' },
 ];
 
 function toTimestamp(iso) {

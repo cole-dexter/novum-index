@@ -21,6 +21,11 @@ const VIEWS = [
     label: 'Influence Graph',
     icon: `<svg class="view-tab__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="3"/><circle cx="19" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><line x1="7.5" y1="7.5" x2="10.5" y2="15.5"/><line x1="16.5" y1="7.5" x2="13.5" y2="15.5"/></svg>`,
   },
+  {
+    id: 'audits',
+    label: 'Literature Audits',
+    icon: `<svg class="view-tab__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>`,
+  },
 ];
 
 const YEAR_LABELS = {
@@ -39,7 +44,8 @@ const PARADIGM_LABELS = {
   'Symbolic / Classical': 'Symbolic / Classical',
 };
 
-export function renderFilterBar(state, allItems, isCustomWeights) {
+export function renderFilterBar(state, allItems, isCustomWeights, auditCount = 0) {
+  const isAuditsView = state.view === 'audits';
   const countsByDisc = {};
   for (const item of allItems) {
     countsByDisc[item.discipline] = (countsByDisc[item.discipline] || 0) + 1;
@@ -88,8 +94,9 @@ export function renderFilterBar(state, allItems, isCustomWeights) {
     <div class="controls-bar">
       <div class="controls-bar__top">
         <div class="view-tabs" role="tablist" aria-label="Index views">
-          ${VIEWS.map(
-            (v) => `
+          ${VIEWS.map((v) => {
+            if (v.id === 'audits' && auditCount === 0) return '';
+            return `
             <button
               type="button"
               role="tab"
@@ -100,12 +107,27 @@ export function renderFilterBar(state, allItems, isCustomWeights) {
             >
               ${v.icon}
               <span>${v.label}</span>
+              ${v.id === 'audits' && auditCount > 0 ? `<span class="view-tab__count mono">${auditCount}</span>` : ''}
             </button>
-          `
-          ).join('')}
+          `;
+          }).join('')}
         </div>
 
+        ${
+          !isAuditsView
+            ? `
         <div class="controls-bar__right">
+          <button
+            type="button"
+            class="tuner-toggle ${isLatest2026 ? 'tuner-toggle--active' : ''}"
+            data-quick-preset="latest2026"
+            aria-pressed="${isLatest2026 ? 'true' : 'false'}"
+            title="Show newest 2026 breakthroughs first"
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Latest ’26</span>
+          </button>
+
           <button
             type="button"
             class="tuner-toggle"
@@ -130,9 +152,14 @@ export function renderFilterBar(state, allItems, isCustomWeights) {
             <span class="tuner-toggle__label">Weights</span>
             ${isCustomWeights ? '<span class="tuner-toggle__dot" title="Custom weights active"></span>' : ''}
           </button>
-        </div>
+        </div>`
+            : ''
+        }
       </div>
 
+      ${
+        !isAuditsView
+          ? `
       <div class="filter-primary-row">
         <div class="search-box search-box--compact">
           <svg class="search-box__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -195,7 +222,7 @@ export function renderFilterBar(state, allItems, isCustomWeights) {
           ? `
         <div class="filter-drawer" id="advanced-filters-drawer" role="region" aria-label="Refine breakthroughs">
           <div class="filter-drawer__presets">
-            <span class="viz-ctrl-label">Quick Views</span>
+            <span class="viz-ctrl-label">Quick Lenses</span>
             <button type="button" class="preset-btn ${isLatest2026 ? 'preset-btn--active' : ''}" data-quick-preset="latest2026">Latest 2026</button>
             <button type="button" class="preset-btn ${isOpenPreset ? 'preset-btn--active' : ''}" data-quick-preset="open">Open Problems Solved</button>
             <button type="button" class="preset-btn ${isVerifiedPreset ? 'preset-btn--active' : ''}" data-quick-preset="verified">Formally Verified</button>
@@ -204,37 +231,49 @@ export function renderFilterBar(state, allItems, isCustomWeights) {
           </div>
 
           <div class="filter-drawer__selects">
-            <select id="filter-paradigm" class="filter-select" aria-label="Filter by AI paradigm">
-              <option value="all" ${state.paradigm === 'all' ? 'selected' : ''}>All Paradigms</option>
-              <option value="modern" ${state.paradigm === 'modern' ? 'selected' : ''}>Neural &amp; Hybrid (2020+)</option>
-              <option value="Neural / Deep Learning" ${state.paradigm === 'Neural / Deep Learning' ? 'selected' : ''}>Neural / Deep Learning</option>
-              <option value="Neuro-Symbolic" ${state.paradigm === 'Neuro-Symbolic' ? 'selected' : ''}>Neuro-Symbolic</option>
-              <option value="Symbolic / Classical" ${state.paradigm === 'Symbolic / Classical' ? 'selected' : ''}>Symbolic / Classical</option>
-            </select>
+            <label class="filter-field" for="filter-paradigm">
+              <span class="filter-field__label">AI Paradigm</span>
+              <select id="filter-paradigm" class="filter-select">
+                <option value="all" ${state.paradigm === 'all' ? 'selected' : ''}>All Paradigms</option>
+                <option value="modern" ${state.paradigm === 'modern' ? 'selected' : ''}>Neural &amp; Hybrid (2020+)</option>
+                <option value="Neural / Deep Learning" ${state.paradigm === 'Neural / Deep Learning' ? 'selected' : ''}>Neural / Deep Learning</option>
+                <option value="Neuro-Symbolic" ${state.paradigm === 'Neuro-Symbolic' ? 'selected' : ''}>Neuro-Symbolic</option>
+                <option value="Symbolic / Classical" ${state.paradigm === 'Symbolic / Classical' ? 'selected' : ''}>Symbolic / Classical</option>
+              </select>
+            </label>
 
-            <select id="filter-ai-role" class="filter-select" aria-label="Filter by AI role">
-              <option value="all" ${state.aiRole === 'all' ? 'selected' : ''}>All AI Roles</option>
-              <option value="Autonomous AI" ${state.aiRole === 'Autonomous AI' ? 'selected' : ''}>Autonomous AI</option>
-              <option value="AI-Assisted" ${state.aiRole === 'AI-Assisted' ? 'selected' : ''}>AI-Assisted</option>
-            </select>
+            <label class="filter-field" for="filter-ai-role">
+              <span class="filter-field__label">AI Autonomy</span>
+              <select id="filter-ai-role" class="filter-select">
+                <option value="all" ${state.aiRole === 'all' ? 'selected' : ''}>All AI Roles</option>
+                <option value="Autonomous AI" ${state.aiRole === 'Autonomous AI' ? 'selected' : ''}>Autonomous AI</option>
+                <option value="AI-Assisted" ${state.aiRole === 'AI-Assisted' ? 'selected' : ''}>AI-Assisted</option>
+              </select>
+            </label>
 
-            <select id="filter-status" class="filter-select" aria-label="Filter by verification status">
-              <option value="all" ${state.status === 'all' ? 'selected' : ''}>All Verification</option>
-              <option value="Formally Verified" ${state.status === 'Formally Verified' ? 'selected' : ''}>Formally Verified</option>
-              <option value="Peer-Reviewed" ${state.status === 'Peer-Reviewed' ? 'selected' : ''}>Peer-Reviewed</option>
-              <option value="Preprint / Active Review" ${state.status === 'Preprint / Active Review' ? 'selected' : ''}>Active Review</option>
-              <option value="Contested / Partial" ${state.status === 'Contested / Partial' ? 'selected' : ''}>Contested / Partial</option>
-            </select>
+            <label class="filter-field" for="filter-status">
+              <span class="filter-field__label">Verification Tier</span>
+              <select id="filter-status" class="filter-select">
+                <option value="all" ${state.status === 'all' ? 'selected' : ''}>All Verification</option>
+                <option value="Formally Verified" ${state.status === 'Formally Verified' ? 'selected' : ''}>Formally Verified</option>
+                <option value="Peer-Reviewed" ${state.status === 'Peer-Reviewed' ? 'selected' : ''}>Peer-Reviewed</option>
+                <option value="Preprint / Active Review" ${state.status === 'Preprint / Active Review' ? 'selected' : ''}>Active Review</option>
+                <option value="Contested / Partial" ${state.status === 'Contested / Partial' ? 'selected' : ''}>Contested / Partial</option>
+              </select>
+            </label>
 
-            <select id="filter-year" class="filter-select" aria-label="Filter by timeframe">
-              <option value="all" ${state.year === 'all' ? 'selected' : ''}>All Years (1969–2026)</option>
-              <option value="2024-2026" ${state.year === '2024-2026' ? 'selected' : ''}>2024–2026 Surge</option>
-              <option value="anchors" ${state.year === 'anchors' ? 'selected' : ''}>2020–2023 Early Neural</option>
-              <option value="pre-2020" ${state.year === 'pre-2020' ? 'selected' : ''}>Pre-2020 Pioneers</option>
-              <option value="2026" ${state.year === '2026' ? 'selected' : ''}>2026 Only</option>
-              <option value="2025" ${state.year === '2025' ? 'selected' : ''}>2025 Only</option>
-              <option value="2024" ${state.year === '2024' ? 'selected' : ''}>2024 Only</option>
-            </select>
+            <label class="filter-field" for="filter-year">
+              <span class="filter-field__label">Timeframe</span>
+              <select id="filter-year" class="filter-select">
+                <option value="all" ${state.year === 'all' ? 'selected' : ''}>All Years (1969–2026)</option>
+                <option value="2024-2026" ${state.year === '2024-2026' ? 'selected' : ''}>2024–2026 Surge</option>
+                <option value="anchors" ${state.year === 'anchors' ? 'selected' : ''}>2020–2023 Early Neural</option>
+                <option value="pre-2020" ${state.year === 'pre-2020' ? 'selected' : ''}>Pre-2020 Pioneers</option>
+                <option value="2026" ${state.year === '2026' ? 'selected' : ''}>2026 Only</option>
+                <option value="2025" ${state.year === '2025' ? 'selected' : ''}>2025 Only</option>
+                <option value="2024" ${state.year === '2024' ? 'selected' : ''}>2024 Only</option>
+              </select>
+            </label>
           </div>
         </div>
       `
@@ -263,6 +302,8 @@ export function renderFilterBar(state, allItems, isCustomWeights) {
           <button type="button" class="filter-clear-link" id="clear-filters-btn">Clear all</button>
         </div>
       `
+          : ''
+      }`
           : ''
       }
     </div>

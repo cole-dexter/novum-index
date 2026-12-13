@@ -33,13 +33,19 @@ export function renderStatusBadge(status) {
   `;
 }
 
-export function renderLeaderboard(items, totalCount, sortBy = 'impact', visibleLimit = 50) {
+export function renderLeaderboard(
+  items,
+  totalCount,
+  sortBy = 'impact',
+  visibleLimit = 50,
+  density = 'comfortable'
+) {
   if (items.length === 0) {
     return `
       <div class="leaderboard">
         <div class="empty-state">
           <h3>No breakthroughs match your current filters</h3>
-          <p>Try broadening the field, verification tier, or search query.</p>
+          <p>Try broadening the discipline, verification tier, or search query.</p>
           <button type="button" class="nav-btn" id="empty-reset-btn" style="margin-top: 0.9rem;">Reset all filters</button>
         </div>
       </div>
@@ -50,7 +56,7 @@ export function renderLeaderboard(items, totalCount, sortBy = 'impact', visibleL
     sortBy === 'newest'
       ? 'Newest first'
       : sortBy === 'oldest'
-        ? 'Oldest first'
+        ? 'Chronological'
         : sortBy === 'unsolved'
           ? 'Longest unsolved first'
           : 'Ranked by Impact Score';
@@ -58,6 +64,7 @@ export function renderLeaderboard(items, totalCount, sortBy = 'impact', visibleL
   const visibleItems = items.slice(0, visibleLimit);
   const remaining = Math.max(0, items.length - visibleItems.length);
   const nextChunk = Math.min(50, remaining);
+  const isCompact = density === 'compact';
 
   const countText =
     items.length === totalCount
@@ -68,19 +75,60 @@ export function renderLeaderboard(items, totalCount, sortBy = 'impact', visibleL
         ? `Showing <strong class="mono">1–${visibleItems.length}</strong> of <strong class="mono">${items.length}</strong> matching (<span class="mono">${totalCount}</span> total)`
         : `Showing <strong class="mono">${items.length}</strong> matching breakthroughs (<span class="mono">${totalCount}</span> total)`;
 
+  const dateSortNext = sortBy === 'newest' ? 'oldest' : 'newest';
+  const dateSortIndicator = sortBy === 'newest' ? ' ↓' : sortBy === 'oldest' ? ' ↑' : '';
+  const impactSortIndicator = sortBy === 'impact' ? ' ↓' : '';
+
   return `
     <div class="results-meta">
       <span>${countText} · ${sortLabel}</span>
-      <span class="results-meta__hint">Click any row for sources &amp; rubric · <abbr title="Foundational Depth · Cross-Field Ripple · Verification & Rigor · Discovery Velocity">D·R·V·A</abbr> = Depth, Ripple, Rigor, Velocity</span>
+      <div class="results-meta__right">
+        <span class="results-meta__hint">Click any row for dossier &amp; sources</span>
+        <div class="density-switch" role="group" aria-label="Row reading density">
+          <button
+            type="button"
+            class="density-switch__btn"
+            data-density="comfortable"
+            aria-pressed="${!isCompact ? 'true' : 'false'}"
+            title="Comfortable view with editorial summaries"
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="15" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            <span>Editorial</span>
+          </button>
+          <button
+            type="button"
+            class="density-switch__btn"
+            data-density="compact"
+            aria-pressed="${isCompact ? 'true' : 'false'}"
+            title="Compact high-density scan (titles & scores)"
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="5" x2="21" y2="5"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="3" y1="20" x2="21" y2="20"/></svg>
+            <span>Compact</span>
+          </button>
+        </div>
+      </div>
     </div>
 
-    <div class="leaderboard" role="region" aria-label="Ranked AI-enabled breakthroughs leaderboard">
-      <div class="leaderboard__head" aria-hidden="true">
+    <div class="leaderboard ${isCompact ? 'leaderboard--compact' : ''}" role="region" aria-label="Ranked AI-enabled breakthroughs leaderboard">
+      <div class="leaderboard__head">
         <span>Rank</span>
-        <span>Breakthrough &amp; Significance</span>
+        <span class="leaderboard__head-split">
+          <span>Breakthrough</span>
+          <button
+            type="button"
+            class="table-sort-btn ${sortBy === 'newest' || sortBy === 'oldest' ? 'table-sort-btn--active' : ''}"
+            data-header-sort="${dateSortNext}"
+            title="Sort by announcement date"
+          >Date${dateSortIndicator}</button>
+        </span>
         <span>Verification</span>
-        <span class="col-breakdown" title="Foundational Depth · Cross-Field Ripple · Verification & Rigor · Discovery Velocity">D · R · V · A</span>
-        <span style="text-align: right;">Impact Score</span>
+        <span class="col-breakdown" title="4-Axis Sub-Scores: Foundational Depth (D) · Cross-Field Ripple (R) · Verification & Rigor (V) · Discovery Velocity (A)">D · R · V · A</span>
+        <button
+          type="button"
+          class="table-sort-btn table-sort-btn--right ${sortBy === 'impact' ? 'table-sort-btn--active' : ''}"
+          data-header-sort="impact"
+          title="Sort by composite Impact Score"
+        >Impact${impactSortIndicator}</button>
       </div>
 
       ${visibleItems
@@ -88,7 +136,14 @@ export function renderLeaderboard(items, totalCount, sortBy = 'impact', visibleL
           const disc = DISCIPLINE_META[item.discipline];
           const rankPad = String(item.rank).padStart(2, '0');
           const leadInst = item.institutions.slice(0, 2).join(' · ');
-          const metaLine = item.aiSystem ? `${leadInst} · ${item.aiSystem}` : leadInst;
+          const paradigmShort =
+            item.aiParadigm === 'Neuro-Symbolic'
+              ? 'Neuro-Symbolic'
+              : item.aiParadigm === 'Symbolic / Classical'
+                ? 'Symbolic'
+                : 'Neural';
+          const roleShort = item.aiRole === 'Autonomous AI' ? 'Autonomous' : 'AI-Assisted';
+          const drvaReadout = DIMENSIONS.map((d) => item.scores[d.key]).join(' · ');
 
           return `
           <button
@@ -96,6 +151,7 @@ export function renderLeaderboard(items, totalCount, sortBy = 'impact', visibleL
             class="leaderboard__row"
             id="row-${escapeHtml(item.id)}"
             data-open-dossier="${escapeHtml(item.id)}"
+            style="--row-accent: ${disc.colorVar};"
           >
             <div class="rank-cell">
               <span class="rank-num ${item.rank <= 3 ? 'rank-num--top' : ''}">#${rankPad}</span>
@@ -105,9 +161,8 @@ export function renderLeaderboard(items, totalCount, sortBy = 'impact', visibleL
               <div class="entry-cell__top">
                 <span class="disc-tag" style="color: ${disc.colorVar}; background: ${disc.bgVar};">
                   <span class="disc-tag__dot" style="background: ${disc.colorVar};"></span>
-                  ${escapeHtml(item.discipline)}
+                  ${escapeHtml(disc.short)}
                 </span>
-                <span class="ai-tag">${escapeHtml(item.aiParadigm === 'Neuro-Symbolic' ? 'Neuro-Symbolic' : item.aiParadigm === 'Symbolic / Classical' ? 'Symbolic' : 'Neural')} · ${escapeHtml(item.aiRole === 'Autonomous AI' ? 'Autonomous' : 'AI-Assisted')}</span>
                 ${
                   item.yearsUnsolved && item.aiTimeToSolve
                     ? `<span class="time-tag time-tag--solved" title="${item.yearsUnsolved} human years unsolved vs. ${escapeHtml(item.aiTimeToSolve)} with AI">${item.yearsUnsolved}y → ${escapeHtml(item.aiTimeToSolve)}</span>`
@@ -117,11 +172,21 @@ export function renderLeaderboard(items, totalCount, sortBy = 'impact', visibleL
                         ? `<span class="time-tag" title="Documented AI time to solution">${escapeHtml(item.aiTimeToSolve)}</span>`
                         : ''
                 }
-                <span class="entry-cell__date">${formatDate(item.date)}</span>
+                <span class="entry-cell__meta-inline">
+                  <span>${escapeHtml(paradigmShort)} · ${escapeHtml(roleShort)}</span>
+                  <span class="entry-cell__dot" aria-hidden="true">·</span>
+                  <span class="entry-cell__date">${formatDate(item.date)}</span>
+                </span>
               </div>
               <div class="entry-cell__title">${escapeHtml(item.title)}</div>
               <p class="entry-cell__why">${escapeHtml(item.whyItMatters)}</p>
-              <div class="entry-cell__contributors">${escapeHtml(metaLine)}</div>
+              <div class="entry-cell__contributors">
+                <span class="entry-cell__inst">${escapeHtml(leadInst)}</span>${
+                  item.aiSystem
+                    ? `<span class="entry-cell__dot" aria-hidden="true"> · </span><span class="entry-cell__sys">${escapeHtml(item.aiSystem)}</span>`
+                    : ''
+                }
+              </div>
             </div>
 
             <div class="col-status">
@@ -129,22 +194,20 @@ export function renderLeaderboard(items, totalCount, sortBy = 'impact', visibleL
             </div>
 
             <div class="col-breakdown" title="${DIMENSIONS.map((d) => `${d.shortLabel}: ${item.scores[d.key]}`).join(' · ')}">
-              <div class="mini-bars">
+              <div class="mini-bars" aria-hidden="true">
                 ${DIMENSIONS.map((d) => {
                   const val = item.scores[d.key];
-                  const letter = d.key === 'foundational' ? 'D' : d.key === 'ripple' ? 'R' : d.key === 'verification' ? 'V' : 'A';
-                  const visualPct = Math.max(12, Math.min(100, Math.round(((val - 55) / 45) * 100)));
+                  const visualPct = Math.max(14, Math.min(100, Math.round(((val - 50) / 50) * 100)));
                   return `
                     <div class="mini-bar-col" title="${escapeHtml(d.label)}: ${val}/100">
-                      <span class="mini-bar-val">${val}</span>
                       <div class="mini-bar-track">
-                        <div class="mini-bar-fill" style="height: ${visualPct}%; background: ${disc.colorVar}; opacity: ${0.45 + (visualPct / 100) * 0.55};"></div>
+                        <div class="mini-bar-fill" style="height: ${visualPct}%; background: ${disc.colorVar}; opacity: ${0.42 + (visualPct / 100) * 0.58};"></div>
                       </div>
-                      <span class="mini-bar-lbl">${letter}</span>
                     </div>
                   `;
                 }).join('')}
               </div>
+              <div class="mini-bars__readout mono" aria-hidden="true">${drvaReadout}</div>
             </div>
 
             <div class="col-score">

@@ -20,7 +20,7 @@ const WAVE_QUARTERS = [
   { id: '2026-Q1', label: 'Q1 26', start: '2026-01-01', end: '2026-03-31', yearsSpan: 0.25, isAnchorBucket: false },
   { id: '2026-Q2', label: 'Q2 26', start: '2026-04-01', end: '2026-06-30', yearsSpan: 0.25, isAnchorBucket: false },
   { id: '2026-Q3', label: 'Q3 26', start: '2026-07-01', end: '2026-09-30', yearsSpan: 0.25, isAnchorBucket: false },
-  { id: '2026-Q4', label: 'Q4 26*', start: '2026-10-01', end: '2026-12-31', yearsSpan: 60 / 365.25, isAnchorBucket: false },
+  { id: '2026-Q4', label: 'Q4 26*', start: '2026-10-01', end: '2026-12-31', yearsSpan: 74 / 365.25, isAnchorBucket: false },
 ];
 
 const ANNUAL_PERIODS = [
@@ -31,7 +31,7 @@ const ANNUAL_PERIODS = [
   { id: '2023', label: '2023', start: '2023-01-01', end: '2023-12-31', yearsSpan: 1, isAnchorBucket: true },
   { id: '2024', label: '2024', start: '2024-01-01', end: '2024-12-31', yearsSpan: 1, isAnchorBucket: false },
   { id: '2025', label: '2025', start: '2025-01-01', end: '2025-12-31', yearsSpan: 1, isAnchorBucket: false },
-  { id: '2026', label: '2026*', start: '2026-01-01', end: '2026-12-31', yearsSpan: 333 / 365.25, isAnchorBucket: false },
+  { id: '2026', label: '2026*', start: '2026-01-01', end: '2026-12-31', yearsSpan: 347 / 365.25, isAnchorBucket: false },
 ];
 
 const MONTHLY_2026_PERIODS = [
@@ -45,7 +45,8 @@ const MONTHLY_2026_PERIODS = [
   { id: '2026-08', label: 'Aug 26', start: '2026-08-01', end: '2026-08-31', yearsSpan: 1 / 12, isAnchorBucket: false },
   { id: '2026-09', label: 'Sep 26', start: '2026-09-01', end: '2026-09-30', yearsSpan: 1 / 12, isAnchorBucket: false },
   { id: '2026-10', label: 'Oct 26', start: '2026-10-01', end: '2026-10-31', yearsSpan: 1 / 12, isAnchorBucket: false },
-  { id: '2026-11', label: 'Nov 26*', start: '2026-11-01', end: '2026-11-30', yearsSpan: 29 / 365.25, isAnchorBucket: false },
+  { id: '2026-11', label: 'Nov 26', start: '2026-11-01', end: '2026-11-30', yearsSpan: 1 / 12, isAnchorBucket: false },
+  { id: '2026-12', label: 'Dec 26*', start: '2026-12-01', end: '2026-12-31', yearsSpan: 13 / 365.25, isAnchorBucket: false },
 ];
 
 const PARADIGM_SERIES = [

@@ -64,6 +64,7 @@ const state = {
   era: 'all',
   minBreakthroughs: 1,
   rubricPreset: 'balanced',
+  showAnalytics: true,
   chartView: 'quadrant',
   quadrantY: 'avgImpact',
   paradigmBarMetric: 'impact',
@@ -389,7 +390,6 @@ function renderControlsBar(allBreakthroughs) {
         </div>
 
         <div class="controls-bar__right models-attr-group">
-          <span class="viz-ctrl-label" title="Fractional (1/k) splits multi-model papers cleanly so shares sum to exact breakthrough totals (Nature Index style). Full Co-Credit awards 1.0 to every contributing system.">Attribution</span>
           <div class="segmented-ctrl segmented-ctrl--sm" role="group" aria-label="Multi-model attribution mode">
             <button
               type="button"
@@ -404,29 +404,22 @@ function renderControlsBar(allBreakthroughs) {
               title="Awards full 1.0 credit to each contributing AI system on joint or independently reproduced breakthroughs"
             >Full Co-Credit</button>
           </div>
+
+          <button
+            type="button"
+            class="tuner-toggle"
+            id="models-analytics-toggle"
+            aria-expanded="${state.showAnalytics ? 'true' : 'false'}"
+            title="Show or hide Paradigm Share and Volume × Impact charts"
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="2.5"/><circle cx="15" cy="9" r="3"/><circle cx="19" cy="16" r="2"/><path d="M3 3v18h18"/></svg>
+            <span>Charts</span>
+          </button>
         </div>
       </div>
 
-      <div class="models-rank-strip" role="group" aria-label="Rank AI systems by metric">
-        <span class="viz-ctrl-label">Rank By</span>
-        <div class="models-rank-pills">
-          ${RANK_BY_OPTIONS.map(
-            (opt) => `
-            <button
-              type="button"
-              class="disc-pill"
-              data-sort-by="${opt.id}"
-              aria-pressed="${state.sortBy === opt.id ? 'true' : 'false'}"
-            >
-              <span>${escapeHtml(opt.label)}</span>
-            </button>
-          `
-          ).join('')}
-        </div>
-      </div>
-
-      <div class="filter-row">
-        <div class="search-box">
+      <div class="filter-primary-row models-filter-row">
+        <div class="search-box search-box--compact">
           <svg class="search-box__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
           <input
             type="search"
@@ -436,7 +429,19 @@ function renderControlsBar(allBreakthroughs) {
             value="${escapeHtml(state.search)}"
             aria-label="Search AI systems and models"
           />
+          ${
+            state.search.trim()
+              ? `<button type="button" class="search-box__clear" id="models-search-clear" aria-label="Clear search" title="Clear search">×</button>`
+              : ''
+          }
         </div>
+
+        <select id="models-sort-select" class="filter-select" aria-label="Rank AI systems by metric">
+          ${RANK_BY_OPTIONS.map(
+            (opt) =>
+              `<option value="${opt.id}" ${state.sortBy === opt.id ? 'selected' : ''}>Rank: ${escapeHtml(opt.label)}</option>`
+          ).join('')}
+        </select>
 
         <select id="models-filter-discipline" class="filter-select" aria-label="Filter by scientific discipline">
           <option value="all" ${state.discipline === 'all' ? 'selected' : ''}>All Disciplines (${allBreakthroughs.length})</option>
@@ -460,9 +465,9 @@ function renderControlsBar(allBreakthroughs) {
 
         <select id="models-filter-era" class="filter-select" aria-label="Filter by historical era">
           <option value="all" ${state.era === 'all' ? 'selected' : ''}>All Eras (1969–2026)</option>
-          <option value="2024-2026" ${state.era === '2024-2026' ? 'selected' : ''}>2024–2026 Modern Wave</option>
-          <option value="2020-2023" ${state.era === '2020-2023' ? 'selected' : ''}>2020–2023 Early Wave</option>
-          <option value="pre-2020" ${state.era === 'pre-2020' ? 'selected' : ''}>Pre-2020 Pioneers (1969–2019)</option>
+          <option value="2024-2026" ${state.era === '2024-2026' ? 'selected' : ''}>2024–2026 Surge</option>
+          <option value="2020-2023" ${state.era === '2020-2023' ? 'selected' : ''}>2020–2023 Early</option>
+          <option value="pre-2020" ${state.era === 'pre-2020' ? 'selected' : ''}>Pre-2020 Pioneers</option>
         </select>
 
         <select id="models-rubric-preset" class="filter-select" aria-label="Impact scoring rubric weights">
@@ -479,15 +484,15 @@ function renderControlsBar(allBreakthroughs) {
           aria-pressed="${state.minBreakthroughs >= 2 ? 'true' : 'false'}"
           title="Filter to AI systems with 2 or more breakthroughs (useful when ranking by Average Impact)"
         >
-          <span>2+ Results Only</span>
+          <span>2+ Hits</span>
         </button>
 
         <button
           type="button"
-          class="clear-btn"
+          class="nav-btn nav-btn--xs"
           id="models-clear-filters"
           ${hasFilters ? '' : 'hidden'}
-        >Reset Filters</button>
+        >Reset</button>
       </div>
     </div>
   `;
@@ -502,7 +507,7 @@ function renderChartsCard(rows) {
       <div class="viz-card__header">
         <div>
           <h2 class="viz-card__title">${isQuad ? `Volume × Impact Landscape (${escapeHtml(groupLabel)})` : `Top 15 Ranked ${escapeHtml(groupLabel)}`}</h2>
-          <p class="viz-card__sub">
+          <p class="viz-card__desc">
             ${
               isQuad
                 ? 'Separates high-volume frontier workhorses (right) from landmark single-breakthrough specialists like AlphaFold 2, RFdiffusion, and EQP (top-left).'
@@ -553,10 +558,12 @@ function renderChartsCard(rows) {
 function renderModelLeaderboard(rows) {
   if (!rows.length) {
     return `
-      <div class="empty-state">
-        <h3 class="empty-state__title">No matching AI systems</h3>
-        <p class="empty-state__text">Try clearing search or relaxing the paradigm, discipline, era, or 2+ results filter.</p>
-        <button type="button" class="nav-btn" id="models-empty-reset" style="margin-top: 0.85rem;">Reset all filters</button>
+      <div class="leaderboard">
+        <div class="empty-state">
+          <h3>No matching AI systems</h3>
+          <p>Try clearing search or relaxing the paradigm, discipline, era, or 2+ hits filter.</p>
+          <button type="button" class="nav-btn" id="models-empty-reset" style="margin-top: 0.85rem;">Reset all filters</button>
+        </div>
       </div>
     `;
   }
@@ -567,6 +574,14 @@ function renderModelLeaderboard(rows) {
   const remaining = Math.max(0, rows.length - visibleRows.length);
   const nextChunk = Math.min(MODELS_PAGE_SIZE, remaining);
 
+  const avgPeakNext = state.sortBy === 'avgImpact' ? 'peakImpact' : 'avgImpact';
+  const avgPeakLabel =
+    state.sortBy === 'avgImpact'
+      ? 'Avg ↓ / Peak'
+      : state.sortBy === 'peakImpact'
+        ? 'Avg / Peak ↓'
+        : 'Avg / Peak';
+
   return `
     <section class="models-ledger" aria-labelledby="models-ledger-heading">
       <div class="models-section-head">
@@ -575,27 +590,47 @@ function renderModelLeaderboard(rows) {
             Ranked Ledger · ${rows.length} ${rows.length === 1 ? 'Entry' : 'Entries'} by ${escapeHtml(activeRankMeta.label)}
           </h2>
           <p class="models-section-sub">
-            Click any row to inspect its breakthroughs and open full dossiers on the main Index.
+            Click any column header to re-rank, or click any row to inspect attributed breakthroughs.
           </p>
         </div>
         <div class="models-expand-actions">
-          <button type="button" class="clear-btn" id="models-expand-top">Expand Top 3</button>
+          <button type="button" class="nav-btn nav-btn--xs" id="models-expand-top">Expand Top 3</button>
           ${
             state.expandedIds.size > 0
-              ? `<button type="button" class="clear-btn" id="models-collapse-all">Collapse All</button>`
+              ? `<button type="button" class="nav-btn nav-btn--xs" id="models-collapse-all">Collapse All</button>`
               : ''
           }
         </div>
       </div>
 
       <div class="models-table-wrap">
-        <div class="models-table-head" aria-hidden="true">
+        <div class="models-table-head">
           <span>Rank</span>
           <span>AI System / Lineage</span>
-          <span class="models-col-num">Cum. Impact</span>
-          <span class="models-col-num">Volume</span>
-          <span class="models-col-num">Avg / Peak</span>
-          <span class="models-col-num">Rigor &amp; Autonomy</span>
+          <button
+            type="button"
+            class="table-sort-btn table-sort-btn--right ${state.sortBy === 'cumulativeImpact' ? 'table-sort-btn--active' : ''}"
+            data-sort-by="cumulativeImpact"
+            title="Rank by Cumulative Impact"
+          >Cum. Impact${state.sortBy === 'cumulativeImpact' ? ' ↓' : ''}</button>
+          <button
+            type="button"
+            class="table-sort-btn table-sort-btn--right ${state.sortBy === 'volume' ? 'table-sort-btn--active' : ''}"
+            data-sort-by="volume"
+            title="Rank by Breakthrough Volume"
+          >Volume${state.sortBy === 'volume' ? ' ↓' : ''}</button>
+          <button
+            type="button"
+            class="table-sort-btn table-sort-btn--right ${state.sortBy === 'avgImpact' || state.sortBy === 'peakImpact' ? 'table-sort-btn--active' : ''}"
+            data-sort-by="${avgPeakNext}"
+            title="Click to toggle ranking between Average Impact and Peak Breakthrough"
+          >${avgPeakLabel}</button>
+          <button
+            type="button"
+            class="table-sort-btn table-sort-btn--right ${state.sortBy === 'verifiedCount' ? 'table-sort-btn--active' : ''}"
+            data-sort-by="verifiedCount"
+            title="Rank by Formally Verified breakthrough count"
+          >Rigor &amp; Auto${state.sortBy === 'verifiedCount' ? ' ↓' : ''}</button>
           <span>Disciplines</span>
         </div>
 
@@ -824,27 +859,32 @@ function renderResultsRegion() {
   const stageEl = document.getElementById('models-results-stage');
   if (stageEl) {
     stageEl.innerHTML = `
-      ${renderParadigmStrip(filteredBreakthroughs)}
-      ${renderChartsCard(rows)}
+      ${
+        state.showAnalytics
+          ? `${renderParadigmStrip(filteredBreakthroughs)}${renderChartsCard(rows)}`
+          : ''
+      }
       ${renderModelLeaderboard(rows)}
     `;
 
-    const rowMap = new Map(rows.map((r) => [r.id, r]));
-    const svg = document.getElementById('models-chart-svg');
-    bindModelChartInteractions(svg, rowMap, state, {
-      showTooltip,
-      hideTooltip,
-      onSelectModel: (id) => {
-        const idx = rows.findIndex((r) => r.id === id);
-        if (idx >= state.visibleLimit) state.visibleLimit = idx + 10;
-        state.expandedIds.add(id);
-        renderResultsRegion();
-        const targetEl = document.getElementById(`model-row-${id}`);
-        if (targetEl) {
-          targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }
-      },
-    });
+    if (state.showAnalytics) {
+      const rowMap = new Map(rows.map((r) => [r.id, r]));
+      const svg = document.getElementById('models-chart-svg');
+      bindModelChartInteractions(svg, rowMap, state, {
+        showTooltip,
+        hideTooltip,
+        onSelectModel: (id) => {
+          const idx = rows.findIndex((r) => r.id === id);
+          if (idx >= state.visibleLimit) state.visibleLimit = idx + 10;
+          state.expandedIds.add(id);
+          renderResultsRegion();
+          const targetEl = document.getElementById(`model-row-${id}`);
+          if (targetEl) {
+            targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        },
+      });
+    }
   }
 }
 
@@ -888,8 +928,11 @@ function renderPage() {
         ${renderControlsBar(allRanked)}
 
         <div id="models-results-stage">
-          ${renderParadigmStrip(filteredBreakthroughs)}
-          ${renderChartsCard(rows)}
+          ${
+            state.showAnalytics
+              ? `${renderParadigmStrip(filteredBreakthroughs)}${renderChartsCard(rows)}`
+              : ''
+          }
           ${renderModelLeaderboard(rows)}
         </div>
 
@@ -898,7 +941,7 @@ function renderPage() {
             <p class="hero__kicker" style="margin-bottom: 0.25rem;">Attribution &amp; Accounting Notes</p>
             <h2 id="models-notes-heading" class="methodology-callout__title">How multi-model papers, specialized neural nets, and symbolic provers are credited</h2>
             <p class="methodology-callout__desc">
-              <strong>Cumulative Impact</strong> sums each breakthrough’s 4-axis impact score multiplied by its credit share, rewarding both sustained volume and scientific significance. Switch to <strong>Average Impact</strong> or <strong>Peak Breakthrough</strong> to spotlight landmark domain specialists (like AlphaFold 2, RFdiffusion, or EQP) alongside high-volume frontier model lineages. Under <strong>Fractional (1/k)</strong> mode, joint breakthroughs (e.g., GPT-6.2 Astra &amp; Claude Opus 5.5, or Gemini Deep Think &amp; OpenAI at IMO 2025) split credit evenly so totals never double-count.
+              <strong>Cumulative Impact</strong> sums each breakthrough’s 4-axis impact score multiplied by its credit share, rewarding both sustained volume and scientific significance. Switch to <strong>Average Impact</strong> or <strong>Peak Breakthrough</strong> to spotlight landmark domain specialists (like AlphaFold 2, RFdiffusion, or EQP) alongside high-volume frontier model lineages. Under <strong>Fractional (1/k)</strong> mode, joint breakthroughs split credit evenly so totals never double-count.
             </p>
           </div>
           <div class="models-callout-actions">
@@ -923,20 +966,22 @@ function renderPage() {
     </footer>
   `;
 
-  const rowMap = new Map(rows.map((r) => [r.id, r]));
-  const svg = document.getElementById('models-chart-svg');
-  bindModelChartInteractions(svg, rowMap, state, {
-    showTooltip,
-    hideTooltip,
-    onSelectModel: (id) => {
-      state.expandedIds.add(id);
-      renderResultsRegion();
-      const targetEl = document.getElementById(`model-row-${id}`);
-      if (targetEl) {
-        targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
-    },
-  });
+  if (state.showAnalytics) {
+    const rowMap = new Map(rows.map((r) => [r.id, r]));
+    const svg = document.getElementById('models-chart-svg');
+    bindModelChartInteractions(svg, rowMap, state, {
+      showTooltip,
+      hideTooltip,
+      onSelectModel: (id) => {
+        state.expandedIds.add(id);
+        renderResultsRegion();
+        const targetEl = document.getElementById(`model-row-${id}`);
+        if (targetEl) {
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      },
+    });
+  }
 }
 
 function resetStateForMount() {
@@ -949,6 +994,7 @@ function resetStateForMount() {
   state.era = 'all';
   state.minBreakthroughs = 1;
   state.rubricPreset = 'balanced';
+  state.showAnalytics = true;
   state.search = '';
   state.visibleLimit = MODELS_PAGE_SIZE;
   state.expandedIds.clear();
@@ -964,6 +1010,20 @@ function attachListeners(signal) {
         state.theme = state.theme === 'dark' ? 'light' : 'dark';
         applyTheme(state.theme, { persist: true });
         renderPage();
+        return;
+      }
+
+      if (e.target.closest('#models-analytics-toggle')) {
+        state.showAnalytics = !state.showAnalytics;
+        renderPage();
+        return;
+      }
+
+      if (e.target.closest('#models-search-clear')) {
+        state.search = '';
+        state.visibleLimit = MODELS_PAGE_SIZE;
+        renderPage();
+        document.getElementById('models-search-input')?.focus();
         return;
       }
 
@@ -1155,7 +1215,11 @@ function attachListeners(signal) {
   app.addEventListener(
     'change',
     (e) => {
-      if (e.target.id === 'models-filter-discipline') {
+      if (e.target.id === 'models-sort-select') {
+        state.sortBy = e.target.value;
+        state.visibleLimit = MODELS_PAGE_SIZE;
+        renderPage();
+      } else if (e.target.id === 'models-filter-discipline') {
         state.discipline = e.target.value;
         state.visibleLimit = MODELS_PAGE_SIZE;
         renderPage();

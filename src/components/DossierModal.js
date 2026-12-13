@@ -9,11 +9,25 @@ import { renderStatusBadge } from './Leaderboard.js';
 
 const REPO_URL = 'https://github.com/cole-dexter/novum-index';
 
+function caveatToneClass(status) {
+  switch (status) {
+    case 'Formally Verified':
+      return 'dossier__caveat--verified';
+    case 'Peer-Reviewed':
+      return 'dossier__caveat--reviewed';
+    case 'Contested / Partial':
+      return 'dossier__caveat--contested';
+    default:
+      return 'dossier__caveat--preprint';
+  }
+}
+
 export function renderDossierModal(item, allRanked, weights, navList = null, detail = null) {
   if (!item) return '';
 
   const merged = detail ? { ...item, ...detail } : item;
   const hasDetail = Boolean(merged.summary && Array.isArray(merged.sources));
+  const primarySource = hasDetail && merged.sources.length > 0 ? merged.sources[0] : null;
 
   const disc = DISCIPLINE_META[merged.discipline];
   const norm = normalizeWeights(weights);
@@ -46,7 +60,7 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
   const xText = `${merged.title}${timeFeat} — tracked on Novum Index`;
   const xIntentUrl = `https://x.com/intent/tweet?text=${encodeURIComponent(xText)}&url=${encodeURIComponent(shareUrl)}`;
   const primarySystemQuery = (merged.aiSystem || '')
-    .split(/[+,]/)[0]
+    .split(/[+,&]/)[0]
     .replace(/\s*\([^)]*\)/g, '')
     .trim();
 
@@ -116,7 +130,7 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
         </div>
 
         <div class="dossier__body">
-          <header>
+          <header class="dossier__header">
             <div class="dossier__badges">
               <span class="disc-tag" style="color: ${disc.colorVar}; background: ${disc.bgVar};">
                 <span class="disc-tag__dot" style="background: ${disc.colorVar};"></span>
@@ -136,30 +150,56 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
             </div>
             <h2 class="dossier__title" id="dossier-title">${escapeHtml(merged.title)}</h2>
             <p class="dossier__why">${escapeHtml(merged.whyItMatters)}</p>
+
+            ${
+              primarySource || (Array.isArray(merged.subfields) && merged.subfields.length > 0)
+                ? `
+              <div class="dossier__quick-row">
+                ${
+                  primarySource
+                    ? `
+                  <a
+                    href="${escapeHtml(primarySource.url)}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="nav-btn nav-btn--primary dossier__primary-cta"
+                  >
+                    <span>Open Primary Source</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>`
+                    : ''
+                }
+                ${
+                  Array.isArray(merged.subfields) && merged.subfields.length > 0
+                    ? `<div class="dossier__subfields">${merged.subfields.map((sf) => `<span class="dossier__subfield">${escapeHtml(sf)}</span>`).join('')}</div>`
+                    : ''
+                }
+              </div>`
+                : ''
+            }
           </header>
 
           <dl class="dossier__meta-grid">
             <div>
               <dt class="dossier__meta-label">Date Announced / Published</dt>
-              <dd class="dossier__meta-value mono" style="margin: 0;">${formatDate(merged.date)}</dd>
+              <dd class="dossier__meta-value mono">${formatDate(merged.date)}</dd>
             </div>
             <div>
-              <dt class="dossier__meta-label">AI System &amp; Paradigm</dt>
-              <dd class="dossier__meta-value" style="margin: 0;">
+              <dt class="dossier__meta-label">AI System</dt>
+              <dd class="dossier__meta-value">
                 ${
                   primarySystemQuery
                     ? `<a href="./models.html?search=${encodeURIComponent(primarySystemQuery)}" class="dossier__system-link" title="Inspect this AI system on the AI Systems page">${escapeHtml(merged.aiSystem || merged.aiRole)} ↗</a>`
                     : escapeHtml(merged.aiSystem || merged.aiRole)
                 }
-                <span style="color: var(--ink-muted);">(${escapeHtml(merged.aiParadigm)})</span>
               </dd>
             </div>
             ${
               merged.yearsUnsolved || merged.aiTimeToSolve
                 ? `
             <div style="grid-column: 1 / -1;">
-              <dt class="dossier__meta-label">Human Wait vs. AI Time to Solution</dt>
-              <dd class="dossier__meta-value mono" style="margin: 0;">${
+              <dt class="dossier__meta-label">Human Wait vs. AI Turnaround</dt>
+              <dd class="dossier__meta-value mono">${
                 merged.yearsUnsolved && merged.aiTimeToSolve
                   ? `${merged.yearsUnsolved} human years unsolved → ${escapeHtml(merged.aiTimeToSolve)} with AI`
                   : merged.yearsUnsolved
@@ -170,43 +210,64 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
                 : ''
             }
             <div>
-              <dt class="dossier__meta-label">Key Contributors</dt>
-              <dd class="dossier__meta-value" style="margin: 0;">${escapeHtml(merged.contributors.join(', '))}</dd>
+              <dt class="dossier__meta-label">Contributors</dt>
+              <dd class="dossier__meta-value">${escapeHtml(merged.contributors.join(', '))}</dd>
             </div>
             <div>
               <dt class="dossier__meta-label">Institutions</dt>
-              <dd class="dossier__meta-value" style="margin: 0;">${escapeHtml(merged.institutions.join(', '))}</dd>
+              <dd class="dossier__meta-value">${escapeHtml(merged.institutions.join(', '))}</dd>
             </div>
           </dl>
 
           ${
             hasDetail
               ? `
-          <section>
+          <section class="dossier__prose-section">
             <h3 class="dossier__section-title">Overview</h3>
             <p class="dossier__summary">${escapeHtml(merged.summary)}</p>
           </section>
 
-          <section>
-            <h3 class="dossier__section-title">Technical Milestones</h3>
+          <section class="dossier__prose-section">
+            <h3 class="dossier__section-title">Key Technical Milestones</h3>
             <ul class="dossier__highlights">
               ${merged.technicalHighlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('')}
             </ul>
           </section>
 
-          <section class="dossier__caveat" aria-label="Verification notes and caveats">
-            <div class="dossier__caveat-title">Verification Notes &amp; Caveats</div>
+          <section class="dossier__caveat ${caveatToneClass(merged.verificationStatus)}" aria-label="Verification notes and caveats">
+            <div class="dossier__caveat-title">Verification Notes &amp; Scope Caveats</div>
             <p>${escapeHtml(merged.caveats)}</p>
+          </section>
+
+          <section>
+            <h3 class="dossier__section-title">Primary Sources &amp; Verification</h3>
+            <div class="source-list">
+              ${merged.sources
+                .map(
+                  (src) => `
+                <a
+                  href="${escapeHtml(src.url)}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="source-link"
+                >
+                  <span class="source-link__label">${escapeHtml(src.label)} <span aria-hidden="true">↗</span></span>
+                  <span class="source-link__type">${escapeHtml(src.type)}</span>
+                </a>
+              `
+                )
+                .join('')}
+            </div>
           </section>`
               : `
-          <section>
+          <section class="dossier__prose-section">
             <h3 class="dossier__section-title">Overview</h3>
             <p class="dossier__summary" style="color: var(--ink-muted);">Loading full breakthrough dossier, verification notes, and primary sources…</p>
           </section>`
           }
 
           <section>
-            <h3 class="dossier__section-title">Transparent Impact Breakdown</h3>
+            <h3 class="dossier__section-title">Transparent 4-Axis Impact Breakdown</h3>
             <div class="score-breakdown">
               <div class="score-breakdown__total">
                 <div>
@@ -288,39 +349,14 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
               : ''
           }
 
-          ${
-            hasDetail
-              ? `
-          <section>
-            <h3 class="dossier__section-title">Primary Sources &amp; Verification</h3>
-            <div class="source-list">
-              ${merged.sources
-                .map(
-                  (src) => `
-                <a
-                  href="${escapeHtml(src.url)}"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="source-link"
-                >
-                  <span>${escapeHtml(src.label)} ↗</span>
-                  <span class="source-link__type">${escapeHtml(src.type)}</span>
-                </a>
-              `
-                )
-                .join('')}
-            </div>`
-              : '<section>'
-          }
-            <div style="margin-top: 0.85rem; font-size: 0.78rem; color: var(--ink-muted);">
-              Disagree with this score or have a verification update?
-              <a
-                href="${REPO_URL}/issues/new?template=challenge-score.yml&title=${encodeURIComponent(`Score / Status Review: ${item.shortTitle}`)}"
-                target="_blank"
-                rel="noopener noreferrer"
-              >Open a community review on GitHub →</a>
-            </div>
-          </section>
+          <footer class="dossier__footer-note">
+            Disagree with this score or have a verification update?
+            <a
+              href="${REPO_URL}/issues/new?template=challenge-score.yml&title=${encodeURIComponent(`Score / Status Review: ${item.shortTitle}`)}"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Open a community review on GitHub →</a>
+          </footer>
         </div>
       </aside>
     </div>

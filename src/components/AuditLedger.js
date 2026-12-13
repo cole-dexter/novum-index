@@ -7,9 +7,29 @@ function formatCount(n) {
 
 function logBarPct(value, maxValue) {
   if (typeof value !== 'number' || value <= 0 || maxValue <= 0) return 0;
-  // Log10(x + 1) scale so campaigns spanning 100 → 28,000 remain visually readable side-by-side
   const pct = (Math.log10(value + 1) / Math.log10(maxValue + 1)) * 100;
   return Math.max(4, Math.min(100, Math.round(pct * 10) / 10));
+}
+
+export function renderAuditSummaryBanner(audits = []) {
+  if (!Array.isArray(audits) || audits.length === 0) return '';
+  const totalFormalized = audits.reduce((sum, a) => sum + (a.formalizedCount || 0), 0);
+  const totalConfirmed = audits.reduce((sum, a) => sum + (a.confirmedErrors || 0), 0);
+
+  return `
+    <section class="audit-banner" aria-label="Companion Literature Audits summary">
+      <div class="audit-banner__body">
+        <div class="audit-banner__eyebrow">Companion Ledger · ${audits.length} Tracked Campaigns</div>
+        <div class="audit-banner__headline">
+          AI Literature Audits &amp; Autoformalization: <strong class="mono">${formatCount(totalFormalized)}</strong> artifacts formalized · <strong class="mono audit-banner__confirmed">${formatCount(totalConfirmed)}</strong> human-confirmed source errors
+        </div>
+      </div>
+      <button type="button" class="nav-btn" data-view="audits">
+        <span>Explore Literature Audits</span>
+        <span aria-hidden="true">→</span>
+      </button>
+    </section>
+  `;
 }
 
 export function renderAuditLedger(audits = [], activeDomain = 'all') {
@@ -31,7 +51,7 @@ export function renderAuditLedger(audits = [], activeDomain = 'all') {
           <div class="audit-ledger__eyebrow">Companion Ledger · Verification &amp; Literature Audits</div>
           <h2 class="audit-ledger__title" id="audit-ledger-heading">AI Literature Audits &amp; Autoformalization</h2>
           <p class="audit-ledger__subtitle">
-            Tracking large-scale AI formalization and error-hunting campaigns separately from the core breakthrough index—distinguishing <strong>corpus volume</strong> and <strong>AI-flagged discrepancies</strong> from <strong>human-confirmed source errors</strong>.
+            Tracked separately so bulk formalization and automated error-hunting sweeps never dilute the breakthrough rubric—separating <strong>corpus volume</strong> and <strong>AI-flagged discrepancies</strong> from <strong>human-confirmed source errors</strong>.
           </p>
         </div>
 
@@ -46,11 +66,11 @@ export function renderAuditLedger(audits = [], activeDomain = 'all') {
           </div>
           <div class="audit-kpi audit-kpi--accent">
             <div class="audit-kpi__value mono">${formatCount(totalConfirmed)}</div>
-            <div class="audit-kpi__label">Human-Confirmed Errors</div>
+            <div class="audit-kpi__label">Confirmed Errors</div>
           </div>
           <div class="audit-kpi">
             <div class="audit-kpi__value mono">${audits.length}</div>
-            <div class="audit-kpi__label">Tracked Campaigns</div>
+            <div class="audit-kpi__label">Campaigns</div>
           </div>
         </div>
       </div>
@@ -78,9 +98,9 @@ export function renderAuditLedger(audits = [], activeDomain = 'all') {
         </div>
 
         <div class="audit-funnel-legend" aria-label="Verification funnel legend">
-          <span class="audit-legend-item"><span class="audit-swatch audit-swatch--scanned"></span>Scanned / Formalized (log scale)</span>
+          <span class="audit-legend-item"><span class="audit-swatch audit-swatch--scanned"></span>Scanned / Formalized (log)</span>
           <span class="audit-legend-item"><span class="audit-swatch audit-swatch--flagged"></span>AI-Flagged</span>
-          <span class="audit-legend-item"><span class="audit-swatch audit-swatch--confirmed"></span>Human-Confirmed Errors</span>
+          <span class="audit-legend-item"><span class="audit-swatch audit-swatch--confirmed"></span>Human-Confirmed</span>
         </div>
       </div>
 
@@ -152,7 +172,11 @@ export function renderAuditLedger(audits = [], activeDomain = 'all') {
                 </div>
 
                 <p class="audit-card__summary">${escapeHtml(a.summary)}</p>
-                <p class="audit-card__caveat"><strong>Audit note:</strong> ${escapeHtml(a.caveat)}</p>
+
+                <details class="audit-card__details">
+                  <summary class="audit-card__details-toggle">Audit &amp; methodology caveat</summary>
+                  <p class="audit-card__caveat">${escapeHtml(a.caveat)}</p>
+                </details>
 
                 <div class="audit-card__footer">
                   <a

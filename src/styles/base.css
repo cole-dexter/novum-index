@@ -19,8 +19,8 @@ html {
 body {
   margin: 0;
   font-family: var(--font-sans);
-  font-size: 0.9625rem;
-  line-height: 1.6;
+  font-size: 0.96875rem;
+  line-height: 1.64;
   color: var(--ink-primary);
   background-color: var(--bg-canvas);
   transition: background-color 120ms ease, color 120ms ease;
@@ -34,7 +34,7 @@ body::before {
   inset: 0;
   pointer-events: none;
   z-index: 0;
-  opacity: 0.028;
+  opacity: 0.025;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
@@ -49,13 +49,30 @@ h3,
 h4 {
   margin: 0;
   font-family: var(--font-serif);
+  font-optical-sizing: auto;
   font-weight: 500;
   color: var(--ink-primary);
   letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
 }
 
 p {
   margin: 0;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.83em;
+  padding: 0.11em 0.38em;
+  background: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xs);
+  color: var(--ink-primary);
 }
 
 a {

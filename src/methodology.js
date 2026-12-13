@@ -19,6 +19,8 @@ let dataset = null;
 let DEFAULT_WEIGHTS = { foundational: 35, ripple: 25, verification: 20, velocity: 20 };
 
 let currentTheme = loadInitialTheme();
+let expandTimeTable = false;
+let expandAnchorsTable = false;
 
 const RUBRIC_BANDS = {
   foundational: [
@@ -139,12 +141,12 @@ function renderMethodologyPage() {
           Named after <em>novum</em>—Latin for “the genuinely new thing,” echoing Francis Bacon’s 1620 <em>Novum Organum</em>—Novum Index scores every breakthrough with an explicit, auditable rubric you can re-weight live.
         </p>
 
-        <nav class="meth-toc" aria-label="Methodology sections">
+        <nav class="meth-toc meth-toc--mobile" aria-label="Methodology sections">
           <a href="#scope">1. Scope &amp; Inclusion</a>
-          <a href="#rubric">2. 4-Axis Scoring Rubric</a>
+          <a href="#rubric">2. 4-Axis Rubric</a>
           <a href="#presets">3. Weight Presets</a>
           <a href="#verification">4. Verification Tiers</a>
-          <a href="#paradigms">5. AI Paradigm &amp; Role</a>
+          <a href="#paradigms">5. AI Paradigms</a>
           <a href="#time-compression">6. Human vs. AI Time</a>
           <a href="#anchors">7. Calibration Anchors</a>
           <a href="#visualizations">8. Visualizations</a>
@@ -154,7 +156,25 @@ function renderMethodologyPage() {
     </section>
 
     <main class="workspace">
-      <div class="container meth-layout">
+      <div class="container meth-page-grid">
+        <aside class="meth-rail" aria-label="On this page">
+          <div class="meth-rail__sticky">
+            <div class="meth-rail__title">Contents</div>
+            <nav class="meth-rail__nav" aria-label="Methodology table of contents">
+              <a href="#scope"><span>01</span>Scope &amp; Inclusion</a>
+              <a href="#rubric"><span>02</span>4-Axis Scoring Rubric</a>
+              <a href="#presets"><span>03</span>Weight Presets</a>
+              <a href="#verification"><span>04</span>Verification Tiers</a>
+              <a href="#paradigms"><span>05</span>AI Paradigm &amp; Role</a>
+              <a href="#time-compression"><span>06</span>Human vs. AI Time</a>
+              <a href="#anchors"><span>07</span>Calibration Anchors</a>
+              <a href="#visualizations"><span>08</span>Visualizations</a>
+              <a href="#governance"><span>09</span>Open Governance</a>
+            </nav>
+          </div>
+        </aside>
+
+        <div class="meth-layout">
         <!-- 1. Scope & Inclusion -->
         <section class="meth-section" id="scope" aria-labelledby="h-scope">
           <div class="meth-section__eyebrow">Section 01</div>
@@ -375,13 +395,13 @@ function renderMethodologyPage() {
                 </tr>
               </thead>
               <tbody>
-                ${pairedTimeItems
+                ${(expandTimeTable ? pairedTimeItems : pairedTimeItems.slice(0, 12))
                   .map(
                     (b) => `
                   <tr>
                     <td><a class="meth-link" href="./#breakthrough/${encodeURIComponent(b.id)}">${escapeHtml(b.shortTitle.replace(' (Anchor)', ''))}</a></td>
                     <td class="mono">${b.yearsUnsolved} yrs open</td>
-                    <td><span class="time-tag">${escapeHtml(b.aiTimeToSolve)}</span></td>
+                    <td><span class="time-tag time-tag--solved">${escapeHtml(b.aiTimeToSolve)}</span></td>
                     <td class="mono" style="font-size:0.74rem;color:var(--ink-secondary);">${escapeHtml(b.aiParadigm)}</td>
                     <td>${renderStatusBadge(b.verificationStatus)}</td>
                   </tr>
@@ -390,6 +410,17 @@ function renderMethodologyPage() {
                   .join('')}
               </tbody>
             </table>
+            ${
+              pairedTimeItems.length > 12
+                ? `
+              <div class="meth-table-footer">
+                <span class="mono meth-table-footer__info">Showing ${expandTimeTable ? pairedTimeItems.length : 12} of ${pairedTimeItems.length} documented time-compression breakthroughs</span>
+                <button type="button" class="nav-btn nav-btn--xs" data-toggle-meth-table="time">
+                  ${expandTimeTable ? 'Show top 12 ▴' : `Show all ${pairedTimeItems.length} entries ▾`}
+                </button>
+              </div>`
+                : ''
+            }
           </div>
         </section>
 
@@ -416,7 +447,14 @@ function renderMethodologyPage() {
                 </tr>
               </thead>
               <tbody>
-                ${anchors
+                ${(
+                  expandAnchorsTable
+                    ? anchors
+                    : [...anchors]
+                        .sort((a, b) => b.compositeScore - a.compositeScore)
+                        .slice(0, 12)
+                        .sort((a, b) => a.date.localeCompare(b.date))
+                )
                   .map((a) => {
                     const disc = DISCIPLINE_META[a.discipline];
                     return `
@@ -432,6 +470,21 @@ function renderMethodologyPage() {
                   .join('')}
               </tbody>
             </table>
+            ${
+              anchors.length > 12
+                ? `
+              <div class="meth-table-footer">
+                <span class="mono meth-table-footer__info">${
+                  expandAnchorsTable
+                    ? `Showing all ${anchors.length} historical calibration anchors (1969–2023)`
+                    : `Showing 12 flagship anchors of ${anchors.length} total historical calibration anchors`
+                }</span>
+                <button type="button" class="nav-btn nav-btn--xs" data-toggle-meth-table="anchors">
+                  ${expandAnchorsTable ? 'Collapse to 12 flagship anchors ▴' : `Show all ${anchors.length} calibration anchors ▾`}
+                </button>
+              </div>`
+                : ''
+            }
           </div>
         </section>
 
@@ -442,7 +495,7 @@ function renderMethodologyPage() {
           <div class="meth-two-col">
             <div class="meth-card">
               <h3>Impact Index (Leaderboard)</h3>
-              <p class="meth-prose-sm">Ranks all matching breakthroughs live from your active weights, with one-click switching to reverse-chronological (<code>Most Recent</code>) or chronological order. Mini vertical bars visualize each entry’s 4 sub-scores (<code>D · R · V · A</code>) inline.</p>
+              <p class="meth-prose-sm">Ranks all matching breakthroughs live from your active weights, with one-click switching between <code>Editorial</code> and <code>Compact</code> reading density or chronological sorting. Sparkline bars visualize each entry’s 4 sub-scores (<code>D · R · V · A</code>) inline.</p>
               <a class="meth-link" href="./">Open Impact Index →</a>
             </div>
             <div class="meth-card">
@@ -463,7 +516,7 @@ function renderMethodologyPage() {
             <div class="meth-card">
               <h3>Companion Ledger: Literature Audits &amp; Autoformalization</h3>
               <p class="meth-prose-sm">Tracked separately in <code>data/audits.json</code> so bulk formalization sweeps (e.g., DeepMind’s <code>formal-papers</code>) and automated error audits (ETH math audit, Refine economics audit, CPython Lean, FuzzTLA) do not dilute the breakthrough rubric. Each campaign visualizes a three-stage verification funnel separating <em>scanned/formalized volume</em> and <em>AI-flagged discrepancies</em> from <em>human-confirmed source errors</em>.</p>
-              <a class="meth-link" href="./#audit-ledger">Open Audit Ledger →</a>
+              <a class="meth-link" href="./?view=audits">Open Literature Audits →</a>
             </div>
           </div>
         </section>
@@ -483,6 +536,7 @@ function renderMethodologyPage() {
             <a class="nav-btn" href="./">← Return to Live Index</a>
           </div>
         </section>
+        </div>
       </div>
     </main>
 
@@ -507,6 +561,8 @@ export function mountMethodologyPage(loadedDataset) {
   dataset = loadedDataset;
   DEFAULT_WEIGHTS = { ...dataset.meta.defaultWeights };
   currentTheme = loadInitialTheme();
+  expandTimeTable = false;
+  expandAnchorsTable = false;
   applyTheme(currentTheme);
 
   const controller = new AbortController();
@@ -522,6 +578,15 @@ export function mountMethodologyPage(loadedDataset) {
       if (themeBtn) {
         currentTheme = currentTheme === 'dark' ? 'light' : 'dark';
         applyTheme(currentTheme, { persist: true });
+        if (dataset) renderMethodologyPage();
+        return;
+      }
+
+      const tableToggle = e.target.closest('[data-toggle-meth-table]');
+      if (tableToggle) {
+        const which = tableToggle.dataset.toggleMethTable;
+        if (which === 'time') expandTimeTable = !expandTimeTable;
+        else if (which === 'anchors') expandAnchorsTable = !expandAnchorsTable;
         if (dataset) renderMethodologyPage();
       }
     },

@@ -25,6 +25,17 @@ export function renderHeader(meta, allItems, theme, state = null) {
   const isAutoActive = state?.aiRole === 'Autonomous AI';
   const isVelocityActive = state?.view === 'velocity';
 
+  const isAllDefault =
+    state &&
+    state.view === 'leaderboard' &&
+    state.discipline === 'all' &&
+    state.paradigm === 'all' &&
+    state.aiRole === 'all' &&
+    state.status === 'all' &&
+    state.year === 'all' &&
+    !state.openOnly &&
+    !state.search?.trim();
+
   return `
     ${renderNavbar({ activePage: 'index', theme, editionLabel: `Updated ${meta.lastUpdated}` })}
 
@@ -54,13 +65,13 @@ export function renderHeader(meta, allItems, theme, state = null) {
         <div class="pulse-strip" role="group" aria-label="Interactive index highlights — click any metric to filter">
           <button
             type="button"
-            class="pulse-stat pulse-stat--btn"
+            class="pulse-stat pulse-stat--btn ${isAllDefault ? 'pulse-stat--current' : ''}"
             data-pulse-action="all"
-            title="Show all ${totalCount} breakthroughs"
+            title="Show all ${totalCount} breakthroughs (${waveCount} in 2024–26, ${earlyNeuralCount} in 2020–23, ${pioneerCount} pre-2020)"
           >
             <div class="pulse-stat__value">${totalCount}</div>
             <div class="pulse-stat__label">AI Breakthroughs</div>
-            <div class="pulse-stat__note">${waveCount} in 2024–26 · ${earlyNeuralCount} in 2020–23 · ${pioneerCount} pre-2020</div>
+            <div class="pulse-stat__note">${waveCount} since 2024 · ${pioneerCount + earlyNeuralCount} anchors</div>
           </button>
 
           <button
@@ -72,7 +83,7 @@ export function renderHeader(meta, allItems, theme, state = null) {
           >
             <div class="pulse-stat__value">${totalOpenYears.toLocaleString('en-US')}+ yrs</div>
             <div class="pulse-stat__label">Years Unsolved <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
-            <div class="pulse-stat__note">${openProblemCount} open problems cracked with AI</div>
+            <div class="pulse-stat__note">${openProblemCount} open problems cracked</div>
           </button>
 
           <button
@@ -84,7 +95,7 @@ export function renderHeader(meta, allItems, theme, state = null) {
           >
             <div class="pulse-stat__value">${formallyVerifiedCount}</div>
             <div class="pulse-stat__label">Formally Verified <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
-            <div class="pulse-stat__note">Machine-checked in Lean / Rocq</div>
+            <div class="pulse-stat__note">Lean 4 · Rocq · Coq · SAT</div>
           </button>
 
           <button
@@ -92,7 +103,7 @@ export function renderHeader(meta, allItems, theme, state = null) {
             class="pulse-stat pulse-stat--btn ${isAutoActive ? 'pulse-stat--active' : ''}"
             data-pulse-action="autonomous"
             aria-pressed="${isAutoActive ? 'true' : 'false'}"
-            title="Filter to ${autonomousCount} autonomous AI-led discoveries"
+            title="Filter to ${autonomousCount} autonomous AI-led discoveries (${assistedCount} AI-assisted)"
           >
             <div class="pulse-stat__value">${autonomousPct}%</div>
             <div class="pulse-stat__label">Autonomous AI <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
@@ -108,7 +119,7 @@ export function renderHeader(meta, allItems, theme, state = null) {
           >
             <div class="pulse-stat__value">${accelFactor}</div>
             <div class="pulse-stat__label">2026 vs. 2024 Pace <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
-            <div class="pulse-stat__note">${count2026} in 2026 vs. ${count2024} in 2024</div>
+            <div class="pulse-stat__note">${count2026} in ’26 vs. ${count2024} in ’24</div>
           </button>
         </div>
       </div>
