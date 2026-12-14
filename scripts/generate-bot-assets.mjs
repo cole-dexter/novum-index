@@ -1,11 +1,13 @@
 /**
- * Generates zero-JavaScript static HTML, Markdown, LLMs.txt, OpenAPI, Atom feed,
- * Sitemap, Robots.txt, and pre-computed model analytics JSON for AI agents,
- * search crawlers, RAG indexers, and non-JS HTTP clients:
+ * Generates zero-JavaScript static HTML, Topic & Question Hubs, Markdown, LLMs.txt,
+ * OpenAPI, Atom feed, Sitemap, Robots.txt, IndexNow key, Web App Manifest, and
+ * pre-computed model analytics JSON for search engines, LLM chat search retrievers
+ * (ChatGPT Search, Perplexity, Claude, Google AI Overviews), RAG indexers, and researchers:
  *
  *   - public/ai.html                  Complete zero-JS static HTML AI & Bot Edition
- *   - public/entries/<id>.html        517 standalone zero-JS static HTML breakthrough pages (+ JSON-LD)
- *   - public/entries/<id>.md          517 standalone Markdown breakthrough dossiers
+ *   - public/topics.html              Directory of 10 high-intent AI-for-science topic guides
+ *   - public/topics/<slug>.html/.md   10 query-targeted Topic & Question Hub pages (+ FAQPage JSON-LD)
+ *   - public/entries/<id>.html/.md    517 standalone zero-JS HTML & Markdown breakthrough dossiers
  *   - public/llms.txt                 Compact llmstxt.org Markdown index of the entire corpus
  *   - public/llms-full.txt            Complete single-file Markdown dump of all breakthroughs & audits
  *   - public/data/models.json         Pre-computed AI model family, model, architecture & lab rankings
@@ -13,8 +15,10 @@
  *   - public/data/schema.json         JSON Schema (2020-12) served at its canonical $id URL
  *   - public/openapi.json             OpenAPI 3.1.0 specification for tool-using AI agents
  *   - public/feed.xml                 Atom 1.0 XML feed of latest breakthroughs
- *   - public/sitemap.xml              XML sitemap covering all primary & per-entry pages
+ *   - public/sitemap.xml              XML sitemap covering all canonical HTML, topic & per-entry URLs
  *   - public/robots.txt               Crawler-friendly robots policy welcoming search & AI bots
+ *   - public/manifest.webmanifest     Web App Manifest for brand & mobile indexing signals
+ *   - public/<INDEXNOW_KEY>.txt       IndexNow instant search-engine verification key
  *   - public/_headers                 Cloudflare CORS, MIME, and HTTP Link discovery headers
  */
 import fs from 'node:fs';
@@ -31,9 +35,19 @@ import {
   computeParadigmComparison,
   formatVolume,
 } from '../src/modelAnalytics.js';
+import { buildTopicsPages } from './topic-hubs.mjs';
 
-const SITE_URL = 'https://novumindex.org';
-const REPO_URL = 'https://github.com/cole-dexter/novum-index';
+export const SITE_URL = 'https://novumindex.org';
+export const REPO_URL = 'https://github.com/cole-dexter/novum-index';
+export const INDEXNOW_KEY = 'd84f92a1c73e4b509a6e1f2c8d4b7e3a';
+
+const DISCIPLINE_TOPIC_MAP = {
+  Mathematics: { slug: 'math-problems-solved-by-ai', label: 'Math Problems Solved by AI' },
+  'Computer Science & AI': { slug: 'lean-formal-verification-ai-proofs', label: 'Formal Verification & CS Proofs' },
+  'Physics & Quantum': { slug: 'ai-physics-quantum-computing', label: 'AI in Physics & Quantum' },
+  'Biology & Medicine': { slug: 'ai-biology-medicine-protein-design', label: 'AI in Biology & Medicine' },
+  'Chemistry & Materials': { slug: 'ai-chemistry-materials-discovery', label: 'AI in Chemistry & Materials' },
+};
 
 function escapeXml(str) {
   return String(str ?? '')
@@ -48,7 +62,7 @@ function yamlQuote(str) {
   return JSON.stringify(String(str ?? ''));
 }
 
-const BOT_PAGE_STYLES = `
+export const BOT_PAGE_STYLES = `
   :root {
     color-scheme: light dark;
     --bg: #f7f4ee;
@@ -137,7 +151,7 @@ const BOT_PAGE_STYLES = `
   .nav-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem 1rem;
+    gap: 0.5rem 0.75rem;
     margin-top: 0.75rem;
     font-size: 0.88rem;
   }
@@ -267,7 +281,7 @@ const BOT_PAGE_STYLES = `
   }
 `;
 
-function computeCorpusStats(ranked) {
+export function computeCorpusStats(ranked) {
   const openProblems = ranked.filter((b) => typeof b.yearsUnsolved === 'number' && b.yearsUnsolved > 0);
   const totalYearsUnsolved = openProblems.reduce((s, b) => s + b.yearsUnsolved, 0);
   const anchors = ranked.filter((b) => b.isAnchor);
@@ -299,6 +313,25 @@ function computeCorpusStats(ranked) {
   };
 }
 
+function getRelatedEntries(item, ranked, limit = 6) {
+  const sameDiscipline = [];
+  for (const candidate of ranked) {
+    if (candidate.id === item.id) continue;
+    let score = 0;
+    if (candidate.discipline === item.discipline) score += 4;
+    for (const sf of candidate.subfields || []) {
+      if (item.subfields?.includes(sf)) score += 3;
+    }
+    if (candidate.aiParadigm === item.aiParadigm) score += 1;
+    if (candidate.verificationStatus === item.verificationStatus) score += 1;
+    if (score >= 4) {
+      sameDiscipline.push({ candidate, score });
+    }
+  }
+  sameDiscipline.sort((a, b) => b.score - a.score || b.candidate.compositeScore - a.candidate.compositeScore);
+  return sameDiscipline.slice(0, limit).map((x) => x.candidate);
+}
+
 function buildEntryMarkdown(item, enabledByIds, idToItem) {
   const lines = [
     '---',
@@ -324,7 +357,7 @@ function buildEntryMarkdown(item, enabledByIds, idToItem) {
     '',
     `# ${item.title}`,
     '',
-    `> **Why It Matters:** ${item.whyItMatters}`,
+    `> **Key Takeaway (Novum Index #${item.rank}, Score ${item.compositeScore.toFixed(1)}/100):** ${item.whyItMatters}`,
     '',
     `- **Rank & Composite Impact Score:** #${item.rank} (${item.compositeScore.toFixed(1)} / 100 under Editorial Default weights 35/25/20/20)`,
     `- **Date:** ${item.date} (${formatDate(item.date)})`,
@@ -398,44 +431,72 @@ function buildEntryMarkdown(item, enabledByIds, idToItem) {
   }
   lines.push('');
   lines.push('---');
-  lines.push(`*Novum Index (${SITE_URL}) — Open-source MIT ledger of AI-enabled scientific breakthroughs. Full index: [llms.txt](${SITE_URL}/llms.txt) | [Static HTML AI Index](${SITE_URL}/ai)*`);
+  lines.push(`*Citation: Novum Index (${SITE_URL}/entries/${item.id}) — Open-source MIT ledger of AI-enabled scientific breakthroughs. Full index: [llms.txt](${SITE_URL}/llms.txt) | [Topic Guides](${SITE_URL}/topics) | [Static HTML AI Index](${SITE_URL}/ai)*`);
   lines.push('');
   return lines.join('\n');
 }
 
-function buildEntryHtml(item, enabledByIds, idToItem, lastUpdated) {
+function buildEntryHtml(item, enabledByIds, idToItem, ranked, lastUpdated) {
   const canonicalUrl = `${SITE_URL}/entries/${item.id}`;
+  const topicHub = DISCIPLINE_TOPIC_MAP[item.discipline] || {
+    slug: 'autonomous-ai-scientific-discoveries',
+    label: item.discipline,
+  };
+  const related = getRelatedEntries(item, ranked, 6);
+
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'ScholarlyArticle',
-    '@id': canonicalUrl,
-    headline: item.title,
-    alternativeHeadline: item.shortTitle,
-    datePublished: item.date,
-    dateModified: lastUpdated,
-    about: [item.discipline, ...item.subfields],
-    keywords: [item.discipline, ...item.subfields, item.aiParadigm, item.aiRole, item.aiSystem, item.verificationStatus].join(', '),
-    description: item.whyItMatters,
-    abstract: item.summary,
-    author: item.contributors.map((name) => ({ '@type': 'Person', name })),
-    sourceOrganization: item.institutions.map((name) => ({ '@type': 'Organization', name })),
-    isPartOf: {
-      '@type': 'Dataset',
-      name: 'Novum Index — AI-Enabled Scientific Breakthroughs (1969–2026)',
-      url: SITE_URL,
-    },
-    citation: (item.sources || []).map((s) => s.url),
-    sameAs: (item.sources || []).map((s) => s.url),
+    '@graph': [
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Novum Index', item: `${SITE_URL}/` },
+          { '@type': 'ListItem', position: 2, name: topicHub.label, item: `${SITE_URL}/topics/${topicHub.slug}` },
+          { '@type': 'ListItem', position: 3, name: item.shortTitle || item.title, item: canonicalUrl },
+        ],
+      },
+      {
+        '@type': 'ScholarlyArticle',
+        '@id': canonicalUrl,
+        url: canonicalUrl,
+        headline: item.title,
+        alternativeHeadline: item.shortTitle,
+        datePublished: item.date,
+        dateModified: lastUpdated,
+        about: [item.discipline, ...item.subfields],
+        keywords: [
+          item.discipline,
+          ...item.subfields,
+          item.aiParadigm,
+          item.aiRole,
+          item.aiSystem,
+          item.verificationStatus,
+        ].join(', '),
+        description: item.whyItMatters,
+        abstract: item.summary,
+        author: item.contributors.map((name) => ({ '@type': 'Person', name })),
+        sourceOrganization: item.institutions.map((name) => ({ '@type': 'Organization', name })),
+        publisher: { '@type': 'Organization', name: 'Novum Index', url: SITE_URL },
+        isPartOf: {
+          '@type': 'Dataset',
+          name: 'Novum Index — AI-Enabled Scientific Breakthroughs (1969–2026)',
+          url: SITE_URL,
+        },
+        citation: (item.sources || []).map((s) => s.url),
+        sameAs: (item.sources || []).map((s) => s.url),
+      },
+    ],
   };
 
   const enablesList = (item.enables || []).filter((id) => idToItem.has(id));
+  const seoTitle = `${item.title} (${item.date.slice(0, 4)}) — AI Breakthrough Analysis | Novum Index`;
 
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>${escapeHtml(item.title)} — Novum Index Dossier (#${item.rank})</title>
+  <title>${escapeHtml(seoTitle)}</title>
   <meta name="description" content="${escapeHtml(item.whyItMatters)}" />
   <link rel="canonical" href="${escapeHtml(canonicalUrl)}" />
   <link rel="alternate" type="text/markdown" title="Markdown Dossier" href="${SITE_URL}/entries/${escapeHtml(item.id)}.md" />
@@ -443,25 +504,34 @@ function buildEntryHtml(item, enabledByIds, idToItem, lastUpdated) {
   <link rel="alternate" type="text/markdown" title="Novum Index LLMs.txt" href="${SITE_URL}/llms.txt" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
-  <meta property="og:title" content="${escapeHtml(item.title)} — Novum Index" />
+  <meta property="og:title" content="${escapeHtml(item.title)} — Novum Index (#${item.rank})" />
   <meta property="og:description" content="${escapeHtml(item.whyItMatters)}" />
   <meta property="og:image" content="${SITE_URL}/og-card.jpg" />
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${escapeHtml(item.title)} — Novum Index" />
+  <meta name="twitter:description" content="${escapeHtml(item.whyItMatters)}" />
+  <meta name="twitter:image" content="${SITE_URL}/og-card.jpg" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <style>${BOT_PAGE_STYLES}</style>
   <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/<\//g, '<\\/')}</script>
 </head>
 <body>
   <div class="wrap">
     <header class="top">
-      <p class="eyebrow">Novum Index · Static Crawlable Dossier · Rank #${item.rank} · Composite ${item.compositeScore.toFixed(1)}/100</p>
+      <nav class="eyebrow" aria-label="Breadcrumb">
+        <a href="/">Novum Index</a> / <a href="/topics/${encodeURIComponent(topicHub.slug)}">${escapeHtml(topicHub.label)}</a> / <span>Rank #${item.rank} (${item.compositeScore.toFixed(1)}/100)</span>
+      </nav>
       <h1>${escapeHtml(item.title)}</h1>
-      <p><strong>Why It Matters:</strong> ${escapeHtml(item.whyItMatters)}</p>
+      <div class="entry-card" style="margin-top:0.75rem;border-left:3px solid var(--accent);">
+        <div class="eyebrow" style="margin-bottom:0.2rem;">Key Takeaway · ${escapeHtml(item.verificationStatus)} · ${escapeHtml(formatDate(item.date))}</div>
+        <p style="margin:0;color:var(--ink);"><strong>Why It Matters:</strong> ${escapeHtml(item.whyItMatters)}</p>
+      </div>
       <nav class="nav-links" aria-label="Dossier navigation">
-        <a class="btn-link btn-link--primary" href="../#breakthrough/${encodeURIComponent(item.id)}">Open in Interactive Novum Index →</a>
-        <a class="btn-link" href="../ai.html">← All Breakthroughs (AI / Bot Index)</a>
-        <a class="btn-link" href="./${encodeURIComponent(item.id)}.md">Raw Markdown (.md)</a>
-        <a class="btn-link" href="../data/dossiers/${encodeURIComponent(item.id)}.json">Raw JSON (.json)</a>
-        <a class="btn-link" href="../llms.txt">llms.txt</a>
+        <a class="btn-link btn-link--primary" href="/#breakthrough/${encodeURIComponent(item.id)}">Open in Interactive Novum Index →</a>
+        <a class="btn-link" href="/topics/${encodeURIComponent(topicHub.slug)}">More in ${escapeHtml(topicHub.label)}</a>
+        <a class="btn-link" href="/ai">All ${ranked.length} Breakthroughs</a>
+        <a class="btn-link" href="/entries/${encodeURIComponent(item.id)}.md">Raw Markdown (.md)</a>
+        <a class="btn-link" href="/data/dossiers/${encodeURIComponent(item.id)}.json">Raw JSON (.json)</a>
       </nav>
     </header>
 
@@ -473,7 +543,7 @@ function buildEntryHtml(item, enabledByIds, idToItem, lastUpdated) {
           <dt>Date</dt>
           <dd><time datetime="${escapeHtml(item.date)}" itemprop="datePublished">${escapeHtml(item.date)}</time> (${escapeHtml(formatDate(item.date))})</dd>
           <dt>Composite Impact</dt>
-          <dd class="mono"><strong>${item.compositeScore.toFixed(1)}</strong> / 100 (Rank #${item.rank})</dd>
+          <dd class="mono"><strong>${item.compositeScore.toFixed(1)}</strong> / 100 (Global Rank #${item.rank} of ${ranked.length})</dd>
           <dt>Discipline &amp; Subfields</dt>
           <dd>${escapeHtml(item.discipline)} — ${escapeHtml(item.subfields.join(', '))}</dd>
           <dt>AI System</dt>
@@ -482,7 +552,7 @@ function buildEntryHtml(item, enabledByIds, idToItem, lastUpdated) {
           <dd>${escapeHtml(item.aiRole)} · ${escapeHtml(item.aiParadigm)}${item.isAnchor ? ' · <em>Historical Calibration Anchor</em>' : ''}</dd>
           <dt>Verification Status</dt>
           <dd><span class="badge ${item.verificationStatus === 'Formally Verified' ? 'badge--verified' : ''}">${escapeHtml(item.verificationStatus)}</span></dd>
-          ${item.yearsUnsolved != null ? `<dt>Years Unsolved</dt><dd class="mono">${item.yearsUnsolved} years</dd>` : ''}
+          ${item.yearsUnsolved != null ? `<dt>Years Unsolved</dt><dd class="mono">${item.yearsUnsolved} years prior to resolution</dd>` : ''}
           ${item.aiTimeToSolve ? `<dt>AI Solve Time</dt><dd class="mono">${escapeHtml(item.aiTimeToSolve)}</dd>` : ''}
           <dt>Contributors</dt>
           <dd>${escapeHtml(item.contributors.join(', '))}</dd>
@@ -553,7 +623,7 @@ function buildEntryHtml(item, enabledByIds, idToItem, lastUpdated) {
             .map((upId) => {
               const up = idToItem.get(upId);
               return up
-                ? `<li><a href="./${encodeURIComponent(up.id)}.html">${escapeHtml(up.title)}</a> <span class="mono">(${escapeHtml(up.date)} · ${up.compositeScore.toFixed(1)})</span></li>`
+                ? `<li><a href="/entries/${encodeURIComponent(up.id)}">${escapeHtml(up.title)}</a> <span class="mono">(${escapeHtml(up.date)} · ${up.compositeScore.toFixed(1)})</span></li>`
                 : '';
             })
             .join('\n          ')}
@@ -568,7 +638,7 @@ function buildEntryHtml(item, enabledByIds, idToItem, lastUpdated) {
             .map((downId) => {
               const down = idToItem.get(downId);
               return down
-                ? `<li><a href="./${encodeURIComponent(down.id)}.html">${escapeHtml(down.title)}</a> <span class="mono">(${escapeHtml(down.date)} · ${down.compositeScore.toFixed(1)})</span></li>`
+                ? `<li><a href="/entries/${encodeURIComponent(down.id)}">${escapeHtml(down.title)}</a> <span class="mono">(${escapeHtml(down.date)} · ${down.compositeScore.toFixed(1)})</span></li>`
                 : '';
             })
             .join('\n          ')}
@@ -587,15 +657,38 @@ function buildEntryHtml(item, enabledByIds, idToItem, lastUpdated) {
             )
             .join('\n          ')}
         </ul>
+
+        ${
+          related.length > 0
+            ? `
+        <h2>Related Breakthroughs in ${escapeHtml(item.discipline)}</h2>
+        <ul>
+          ${related
+            .map(
+              (rel) =>
+                `<li><a href="/entries/${encodeURIComponent(rel.id)}"><strong>${escapeHtml(rel.title)}</strong></a> <span class="mono">(${escapeHtml(rel.date)} · Score ${rel.compositeScore.toFixed(1)} · ${escapeHtml(rel.verificationStatus)})</span> — ${escapeHtml(rel.whyItMatters)}</li>`
+            )
+            .join('\n          ')}
+        </ul>`
+            : ''
+        }
+
+        <h2>How to Cite This Dossier</h2>
+        <p class="mono" style="font-size:0.81rem;background:var(--surface);padding:0.7rem 0.85rem;border:1px solid var(--border);border-radius:6px;">
+          Novum Index (${lastUpdated.slice(0, 4)}). "${escapeHtml(item.title)} (${escapeHtml(item.date)})." Impact Score ${item.compositeScore.toFixed(1)}/100, Rank #${item.rank}. Retrieved from ${escapeHtml(canonicalUrl)}
+        </p>
       </article>
     </main>
 
     <footer class="foot">
       <strong>Novum Index</strong> · Open-source AI-for-science ledger (MIT License) · Edition ${escapeHtml(lastUpdated)} ·
-      <a href="../ai.html">AI / Bot Index</a> ·
-      <a href="../llms.txt">llms.txt</a> ·
-      <a href="../data/breakthroughs.json">Full JSON</a> ·
-      <a href="../">Interactive App</a>
+      <a href="/">Interactive Suite</a> ·
+      <a href="/topics">Topic Guides</a> ·
+      <a href="/models">AI Systems</a> ·
+      <a href="/methodology">Methodology</a> ·
+      <a href="/ai">AI / Bot Index</a> ·
+      <a href="/llms.txt">llms.txt</a> ·
+      <a href="/data/breakthroughs.json">Full JSON</a>
     </footer>
   </div>
 </body>
@@ -603,15 +696,23 @@ function buildEntryHtml(item, enabledByIds, idToItem, lastUpdated) {
 `;
 }
 
-function buildLlmsTxt({ meta, ranked, stats, topFamilies, topLabs, audits }) {
+function buildLlmsTxt({ meta, ranked, stats, topFamilies, topLabs, audits, topics }) {
   const lines = [
     '# Novum Index',
     '',
     `> Novum Index (${SITE_URL}) is an open-source (MIT), primary-source-verified ledger, impact ranking, and scientific cartography of ${stats.total} AI-assisted and autonomous AI breakthroughs across Mathematics, Computer Science & AI, Physics & Quantum, Biology & Medicine, and Chemistry & Materials (${stats.minDate.slice(0, 4)}–${stats.maxDate.slice(0, 4)}; updated ${meta.lastUpdated}). It tracks ${stats.openProblemsCount} cracked open problems (${stats.totalYearsUnsolved.toLocaleString('en-US')} cumulative years unsolved), ${stats.byVerification['Formally Verified'] || 0} formally verified proofs, ${stats.anchorsCount} historical calibration anchors, and ${audits.length} companion AI literature & formal-verifier audit campaigns.`,
     '',
+    '## Curated Topic & Question Trackers (Citation-Ready Digests)',
+    '',
+    `- [All Topic Trackers Directory](${SITE_URL}/topics): Overview of all 10 high-intent AI-for-science research guides.`,
+    ...topics.map(
+      (t) =>
+        `- [${t.shortTitle} (${t.entries.length} entries)](${SITE_URL}/topics/${t.slug}) ([Markdown](${SITE_URL}/topics/${t.slug}.md)): ${t.metaDescription}`
+    ),
+    '',
     '## Quick Start for AI Agents, Crawlers & Researchers',
     '',
-    '- Prefer zero-JavaScript or structured endpoints below when indexing, answering questions, or performing RAG—the main homepage (`/`) is an interactive client-side visualization app, whereas `/ai`, `/llms.txt`, `/llms-full.txt`, `/entries/<id>.md`, and `/data/*.json` require zero JavaScript.',
+    '- Prefer zero-JavaScript or structured endpoints below when indexing, answering questions, or performing RAG—the main homepage (`/`) is an interactive client-side visualization app (with pre-rendered HTML), whereas `/ai`, `/topics/*`, `/llms.txt`, `/llms-full.txt`, `/entries/<id>.md`, and `/data/*.json` require zero JavaScript.',
     `- [AI & Bot Static HTML Edition](${SITE_URL}/ai): Complete zero-JS semantic HTML catalog of all ${stats.total} breakthroughs, model rankings, and audits.`,
     `- [Complete Single-File Markdown Corpus (llms-full.txt)](${SITE_URL}/llms-full.txt): Full summaries, technical highlights, caveats, 4-axis score rationales, and primary source URLs for every breakthrough and audit.`,
     `- [Full Breakthroughs & Audits JSON](${SITE_URL}/data/breakthroughs.json): Single-file MIT open-data snapshot containing all fields.`,
@@ -621,7 +722,7 @@ function buildLlmsTxt({ meta, ranked, stats, topFamilies, topLabs, audits }) {
     `- [JSON Schema (Draft 2020-12)](${SITE_URL}/data/schema.json): Validation schema governing every entry.`,
     `- [OpenAPI 3.1 Specification](${SITE_URL}/openapi.json): Machine-readable API description for tool-calling agents.`,
     `- [Atom 1.0 XML Feed](${SITE_URL}/feed.xml): Latest 60 indexed breakthroughs.`,
-    `- [XML Sitemap](${SITE_URL}/sitemap.xml): Complete list of canonical HTML & dossier URLs.`,
+    `- [XML Sitemap](${SITE_URL}/sitemap.xml): Complete list of canonical HTML, topic, and dossier URLs.`,
     '',
     '## Scoring Methodology (4-Axis Composite Impact, 0–100)',
     '',
@@ -657,7 +758,7 @@ function buildLlmsTxt({ meta, ranked, stats, topFamilies, topLabs, audits }) {
     '',
     `## Complete Ranked Breakthrough Directory (${stats.total} Entries)`,
     '',
-    'Each entry links to its standalone Markdown dossier (`/entries/<id>.md`); replace `.md` with `.html` for static HTML or `/data/dossiers/<id>.json` for JSON:',
+    'Each entry links to its standalone Markdown dossier (`/entries/<id>.md`); omit `.md` (`/entries/<id>`) for canonical HTML or `/data/dossiers/<id>.json` for JSON:',
     '',
   ];
 
@@ -752,7 +853,7 @@ function buildLlmsFullTxt({ meta, ranked, stats, topFamilies, topLabs, paradigmR
   return header.join('\n') + entrySections.join('\n');
 }
 
-function buildAiHtml({ meta, ranked, stats, topFamilies, topLabs, paradigmRows, audits }) {
+function buildAiHtml({ meta, ranked, stats, topFamilies, topLabs, paradigmRows, audits, topics }) {
   const datasetJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Dataset',
@@ -839,7 +940,7 @@ function buildAiHtml({ meta, ranked, stats, topFamilies, topLabs, paradigmRows, 
   <meta property="og:title" content="Novum Index — AI, Bot &amp; Crawler Edition (${stats.total} Breakthroughs)" />
   <meta property="og:description" content="Zero-JavaScript static HTML &amp; API directory for LLMs, search crawlers, and researchers indexing ${stats.total} AI-enabled scientific breakthroughs." />
   <meta property="og:image" content="${SITE_URL}/og-card.jpg" />
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <style>${BOT_PAGE_STYLES}</style>
   <script type="application/ld+json">${JSON.stringify(datasetJsonLd).replace(/<\//g, '<\\/')}</script>
 </head>
@@ -852,18 +953,19 @@ function buildAiHtml({ meta, ranked, stats, topFamilies, topLabs, paradigmRows, 
         Welcome, crawlers, AI agents, RAG pipelines, and researchers. Unlike the main interactive visualization suite, this page and every linked dossier require <strong>zero JavaScript</strong> and expose the complete primary-source-verified Novum Index ledger directly in semantic HTML, Markdown (<code>llms.txt</code>), JSON, Atom XML, and OpenAPI 3.1.
       </p>
       <nav class="nav-links" aria-label="Section &amp; format navigation">
-        <a class="btn-link btn-link--primary" href="./">Open Interactive Visualization Suite →</a>
-        <a class="btn-link" href="./llms.txt">llms.txt</a>
-        <a class="btn-link" href="./llms-full.txt">llms-full.txt</a>
-        <a class="btn-link" href="./data/breakthroughs.json">breakthroughs.json</a>
-        <a class="btn-link" href="./data/models.json">models.json</a>
-        <a class="btn-link" href="./openapi.json">openapi.json</a>
-        <a class="btn-link" href="./feed.xml">feed.xml</a>
-        <a class="btn-link" href="#endpoints">1. Endpoints</a>
-        <a class="btn-link" href="#summary">2. Summary Stats</a>
-        <a class="btn-link" href="#models">3. AI System Rankings</a>
-        <a class="btn-link" href="#audits">4. Literature Audits</a>
-        <a class="btn-link" href="#catalog">5. All ${stats.total} Breakthroughs</a>
+        <a class="btn-link btn-link--primary" href="/">Open Interactive Visualization Suite →</a>
+        <a class="btn-link" href="/topics">10 Topic Guides</a>
+        <a class="btn-link" href="/llms.txt">llms.txt</a>
+        <a class="btn-link" href="/llms-full.txt">llms-full.txt</a>
+        <a class="btn-link" href="/data/breakthroughs.json">breakthroughs.json</a>
+        <a class="btn-link" href="/data/models.json">models.json</a>
+        <a class="btn-link" href="/openapi.json">openapi.json</a>
+        <a class="btn-link" href="/feed.xml">feed.xml</a>
+        <a class="btn-link" href="#topics">Topic Guides</a>
+        <a class="btn-link" href="#endpoints">Endpoints</a>
+        <a class="btn-link" href="#models">AI System Rankings</a>
+        <a class="btn-link" href="#audits">Literature Audits</a>
+        <a class="btn-link" href="#catalog">All ${stats.total} Breakthroughs</a>
       </nav>
     </header>
 
@@ -891,6 +993,19 @@ function buildAiHtml({ meta, ranked, stats, topFamilies, topLabs, paradigmRows, 
         </div>
       </div>
 
+      <section id="topics">
+        <h2>Curated Topic &amp; Question Trackers</h2>
+        <p>Focused, answer-first guides answering common research and LLM search queries:</p>
+        <ul>
+          ${topics
+            .map(
+              (t) =>
+                `<li><a href="/topics/${encodeURIComponent(t.slug)}"><strong>${escapeHtml(t.shortTitle)}</strong></a> <span class="mono">(${t.entries.length} entries · <a href="/topics/${encodeURIComponent(t.slug)}.md">.md</a>)</span> — ${escapeHtml(t.metaDescription)}</li>`
+            )
+            .join('\n          ')}
+        </ul>
+      </section>
+
       <section id="endpoints">
         <h2>1. Machine-Readable Endpoints &amp; Formats</h2>
         <p>All endpoints are publicly accessible without authentication, CORS-enabled (<code>Access-Control-Allow-Origin: *</code>), and MIT-licensed.</p>
@@ -906,43 +1021,49 @@ function buildAiHtml({ meta, ranked, stats, topFamilies, topLabs, paradigmRows, 
             </thead>
             <tbody>
               <tr>
-                <td><a href="./llms.txt"><code>/llms.txt</code></a></td>
+                <td><a href="/llms.txt"><code>/llms.txt</code></a></td>
                 <td class="mono">text/markdown</td>
                 <td>LLM context windows &amp; web-search agents</td>
-                <td>Compact <code>llmstxt.org</code> index: rubric, top AI systems, ${audits.length} audits, and 1-line summary + link for all ${stats.total} breakthroughs.</td>
+                <td>Compact <code>llmstxt.org</code> index: topic guides, rubric, top AI systems, ${audits.length} audits, and 1-line summary + link for all ${stats.total} breakthroughs.</td>
               </tr>
               <tr>
-                <td><a href="./llms-full.txt"><code>/llms-full.txt</code></a></td>
+                <td><a href="/llms-full.txt"><code>/llms-full.txt</code></a></td>
                 <td class="mono">text/markdown</td>
                 <td>Deep RAG ingestion &amp; offline synthesis</td>
                 <td>Complete single-file Markdown dump containing full prose, technical highlights, caveats, score rationales, and source URLs.</td>
               </tr>
               <tr>
-                <td><a href="./data/breakthroughs.json"><code>/data/breakthroughs.json</code></a></td>
+                <td><a href="/topics"><code>/topics/{slug}</code></a> &amp; <code>.md</code></td>
+                <td class="mono">HTML / Markdown</td>
+                <td>Topic-specific research &amp; LLM Q&amp;A citations</td>
+                <td>10 answer-first topic trackers (Math, Erdős, Millennium, Lean 4, OpenAI vs. Claude vs. DeepMind, Autonomous AI, Biology, Physics, Chemistry, Paper Audits).</td>
+              </tr>
+              <tr>
+                <td><a href="/data/breakthroughs.json"><code>/data/breakthroughs.json</code></a></td>
                 <td class="mono">application/json</td>
                 <td>Data science, Python/R notebooks &amp; bulk indexing</td>
                 <td>Full combined JSON snapshot (<code>meta</code>, all ${stats.total} full <code>breakthroughs</code> records, and ${audits.length} <code>audits</code>).</td>
               </tr>
               <tr>
-                <td><a href="./data/index.json"><code>/data/index.json</code></a></td>
+                <td><a href="/data/index.json"><code>/data/index.json</code></a></td>
                 <td class="mono">application/json</td>
                 <td>Fast catalog filtering &amp; custom score calculation</td>
                 <td>Lightweight catalog (~550 kB) with metadata, 4-axis scores, dates, contributors, institutions, and <code>whyItMatters</code>.</td>
               </tr>
               <tr>
-                <td><a href="./data/models.json"><code>/data/models.json</code></a></td>
+                <td><a href="/data/models.json"><code>/data/models.json</code></a></td>
                 <td class="mono">application/json</td>
                 <td>AI system, model family &amp; lab benchmarking</td>
                 <td>Pre-computed fractional &amp; full-presence impact rankings across model families, specific models, architectures, and labs.</td>
               </tr>
               <tr>
-                <td><a href="./data/audits.json"><code>/data/audits.json</code></a></td>
+                <td><a href="/data/audits.json"><code>/data/audits.json</code></a></td>
                 <td class="mono">application/json</td>
                 <td>Literature error &amp; formal-verifier audit tracking</td>
                 <td>Companion ledger of ${audits.length} automated paper-auditing, autoformalization, and verifier-testing campaigns.</td>
               </tr>
               <tr>
-                <td><code>/entries/{id}.html</code> &amp; <code>/entries/{id}.md</code></td>
+                <td><code>/entries/{id}</code> &amp; <code>/entries/{id}.md</code></td>
                 <td class="mono">HTML / Markdown</td>
                 <td>Per-breakthrough deep lookup &amp; search indexing</td>
                 <td>${stats.total} standalone zero-JS HTML pages (with <code>Schema.org/ScholarlyArticle</code> JSON-LD) and clean YAML+Markdown dossiers.</td>
@@ -954,22 +1075,22 @@ function buildAiHtml({ meta, ranked, stats, topFamilies, topLabs, paradigmRows, 
                 <td>Per-entry prose summary, technical highlights, verification caveats, 4-axis score rationales, and primary sources.</td>
               </tr>
               <tr>
-                <td><a href="./data/schema.json"><code>/data/schema.json</code></a></td>
+                <td><a href="/data/schema.json"><code>/data/schema.json</code></a></td>
                 <td class="mono">application/schema+json</td>
                 <td>Automated schema validation</td>
                 <td>JSON Schema (Draft 2020-12) enforced on every commit via CI.</td>
               </tr>
               <tr>
-                <td><a href="./openapi.json"><code>/openapi.json</code></a></td>
+                <td><a href="/openapi.json"><code>/openapi.json</code></a></td>
                 <td class="mono">application/json</td>
                 <td>Tool-calling agents &amp; MCP/Action wrappers</td>
                 <td>OpenAPI 3.1.0 specification describing all static read-only JSON &amp; Markdown endpoints.</td>
               </tr>
               <tr>
-                <td><a href="./feed.xml"><code>/feed.xml</code></a> &amp; <a href="./sitemap.xml"><code>/sitemap.xml</code></a></td>
+                <td><a href="/feed.xml"><code>/feed.xml</code></a> &amp; <a href="/sitemap.xml"><code>/sitemap.xml</code></a></td>
                 <td class="mono">XML (Atom / Sitemap)</td>
                 <td>RSS/Atom monitors &amp; search crawlers</td>
-                <td>Atom 1.0 feed of the 60 most recent breakthroughs + complete XML sitemap of all ${stats.total + 4} canonical URLs.</td>
+                <td>Atom 1.0 feed of the 60 most recent breakthroughs + complete XML sitemap of all ${stats.total + topics.length + 6} canonical URLs.</td>
               </tr>
             </tbody>
           </table>
@@ -1026,7 +1147,7 @@ function buildAiHtml({ meta, ranked, stats, topFamilies, topLabs, paradigmRows, 
 
       <section id="models">
         <h2>3. AI Model Families &amp; Research Labs Leaderboard</h2>
-        <p>Pre-computed fractional-credit attribution (<code>1/k</code> split on multi-model entries so totals never double-count). Full tables across all 4 grouping lenses are available in <a href="./data/models.json"><code>/data/models.json</code></a> and interactively at <a href="./models.html"><code>/models</code></a>.</p>
+        <p>Pre-computed fractional-credit attribution (<code>1/k</code> split on multi-model entries so totals never double-count). Full tables across all 4 grouping lenses are available in <a href="/data/models.json"><code>/data/models.json</code></a> and interactively at <a href="/models"><code>/models</code></a>.</p>
         <h3>Top 25 AI Model Families by Cumulative Scientific Impact</h3>
         <div class="table-scroll">
           <table>
@@ -1106,7 +1227,7 @@ function buildAiHtml({ meta, ranked, stats, topFamilies, topLabs, paradigmRows, 
 
       <section id="audits">
         <h2>4. Companion Ledger: ${audits.length} AI Literature &amp; Formal-Verifier Audit Campaigns</h2>
-        <p>Tracked separately in <a href="./data/audits.json"><code>/data/audits.json</code></a> to distinguish scanned/autoformalized volume and AI-flagged discrepancies from human-confirmed source-paper or verifier bugs.</p>
+        <p>Tracked separately in <a href="/data/audits.json"><code>/data/audits.json</code></a> to distinguish scanned/autoformalized volume and AI-flagged discrepancies from human-confirmed source-paper or verifier bugs.</p>
         <div class="table-scroll">
           <table>
             <thead>
@@ -1142,7 +1263,7 @@ function buildAiHtml({ meta, ranked, stats, topFamilies, topLabs, paradigmRows, 
           .map(
             (b) => `<article class="entry-card" id="entry-${escapeHtml(b.id)}">
           <div class="entry-head">
-            <h3>#${b.rank} · <a href="./entries/${encodeURIComponent(b.id)}.html">${escapeHtml(b.title)}</a></h3>
+            <h3>#${b.rank} · <a href="/entries/${encodeURIComponent(b.id)}">${escapeHtml(b.title)}</a></h3>
             <span class="mono"><strong>${b.compositeScore.toFixed(1)}</strong> / 100 (D:${b.scores.foundational} R:${b.scores.ripple} V:${b.scores.verification} A:${b.scores.velocity})</span>
           </div>
           <div class="entry-meta">
@@ -1155,10 +1276,10 @@ function buildAiHtml({ meta, ranked, stats, topFamilies, topLabs, paradigmRows, 
           ${b.caveats ? `<p style="font-size:0.83rem;"><em>Caveat:</em> ${escapeHtml(b.caveats)}</p>` : ''}
           <div class="entry-links">
             <span class="mono">ID: ${escapeHtml(b.id)}</span>
-            <a href="./entries/${encodeURIComponent(b.id)}.html">HTML Dossier</a>
-            <a href="./entries/${encodeURIComponent(b.id)}.md">Markdown (.md)</a>
-            <a href="./data/dossiers/${encodeURIComponent(b.id)}.json">JSON (.json)</a>
-            <a href="./#breakthrough/${encodeURIComponent(b.id)}">Interactive View</a>
+            <a href="/entries/${encodeURIComponent(b.id)}">HTML Dossier</a>
+            <a href="/entries/${encodeURIComponent(b.id)}.md">Markdown (.md)</a>
+            <a href="/data/dossiers/${encodeURIComponent(b.id)}.json">JSON (.json)</a>
+            <a href="/#breakthrough/${encodeURIComponent(b.id)}">Interactive View</a>
             ${b.sources?.[0] ? `<a href="${escapeHtml(b.sources[0].url)}" rel="noopener noreferrer">Primary Source ↗</a>` : ''}
           </div>
         </article>`
@@ -1169,12 +1290,13 @@ function buildAiHtml({ meta, ranked, stats, topFamilies, topLabs, paradigmRows, 
 
     <footer class="foot">
       <strong>Novum Index</strong> · Open-source AI-for-science ledger (MIT License) · Edition ${escapeHtml(meta.lastUpdated)} ·
-      <a href="./">Interactive Suite</a> ·
-      <a href="./models.html">AI Systems</a> ·
-      <a href="./methodology.html">Methodology</a> ·
-      <a href="./llms.txt">llms.txt</a> ·
-      <a href="./llms-full.txt">llms-full.txt</a> ·
-      <a href="./openapi.json">OpenAPI 3.1</a> ·
+      <a href="/">Interactive Suite</a> ·
+      <a href="/topics">Topic Guides</a> ·
+      <a href="/models">AI Systems</a> ·
+      <a href="/methodology">Methodology</a> ·
+      <a href="/llms.txt">llms.txt</a> ·
+      <a href="/llms-full.txt">llms-full.txt</a> ·
+      <a href="/openapi.json">OpenAPI 3.1</a> ·
       <a href="${REPO_URL}">GitHub Repository</a>
     </footer>
   </div>
@@ -1223,18 +1345,25 @@ ${entriesXml}
 `;
 }
 
-function buildSitemapXml({ meta, ranked }) {
+function buildSitemapXml({ meta, ranked, topics }) {
   const corePages = [
     { loc: `${SITE_URL}/`, priority: '1.0', changefreq: 'daily', lastmod: meta.lastUpdated },
-    { loc: `${SITE_URL}/ai`, priority: '0.95', changefreq: 'daily', lastmod: meta.lastUpdated },
-    { loc: `${SITE_URL}/models`, priority: '0.9', changefreq: 'weekly', lastmod: meta.lastUpdated },
-    { loc: `${SITE_URL}/methodology`, priority: '0.85', changefreq: 'weekly', lastmod: meta.lastUpdated },
+    { loc: `${SITE_URL}/topics`, priority: '0.96', changefreq: 'daily', lastmod: meta.lastUpdated },
+    ...topics.map((t) => ({
+      loc: `${SITE_URL}/topics/${t.slug}`,
+      priority: '0.94',
+      changefreq: 'daily',
+      lastmod: meta.lastUpdated,
+    })),
+    { loc: `${SITE_URL}/models`, priority: '0.92', changefreq: 'weekly', lastmod: meta.lastUpdated },
+    { loc: `${SITE_URL}/ai`, priority: '0.92', changefreq: 'daily', lastmod: meta.lastUpdated },
+    { loc: `${SITE_URL}/methodology`, priority: '0.88', changefreq: 'weekly', lastmod: meta.lastUpdated },
     { loc: `${SITE_URL}/llms.txt`, priority: '0.9', changefreq: 'daily', lastmod: meta.lastUpdated },
   ];
 
   const entryPages = ranked.map((b) => ({
     loc: `${SITE_URL}/entries/${b.id}`,
-    priority: b.compositeScore >= 90 ? '0.8' : '0.7',
+    priority: b.compositeScore >= 90 ? '0.82' : '0.72',
     changefreq: 'monthly',
     lastmod: meta.lastUpdated,
   }));
@@ -1259,9 +1388,10 @@ ${urlsXml}
 
 function buildRobotsTxt() {
   return `# Novum Index (https://novumindex.org) — Open-Source AI-for-Science Ledger (MIT License)
-# AI agents, LLM crawlers, and search indexers are explicitly welcome.
+# AI agents, LLM chat search engines, and web crawlers are explicitly welcome.
 #
-# Recommended zero-JavaScript & structured endpoints for AI / bots:
+# Recommended zero-JavaScript & structured endpoints for AI / bots / search:
+#   Curated Topic & Q&A Guides: ${SITE_URL}/topics
 #   LLMs.txt summary index:     ${SITE_URL}/llms.txt
 #   LLMs-full Markdown corpus:  ${SITE_URL}/llms-full.txt
 #   Zero-JS Static HTML Index:  ${SITE_URL}/ai
@@ -1299,13 +1429,22 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
+User-agent: Bingbot
+Allow: /
+
 User-agent: PerplexityBot
 Allow: /
 
 User-agent: Perplexity-User
 Allow: /
 
+User-agent: Applebot
+Allow: /
+
 User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckDuckBot
 Allow: /
 
 User-agent: CCBot
@@ -1324,7 +1463,7 @@ function buildOpenApiJson(meta, totalCount, auditsCount) {
     info: {
       title: 'Novum Index Open Data & AI Read API',
       version: meta.version || '1.0.0',
-      description: `Read-only static JSON and Markdown endpoints serving ${totalCount} primary-source-verified AI-enabled scientific breakthroughs (1969–2026), pre-computed AI model/lab impact rankings, and ${auditsCount} companion literature & verifier audit campaigns.`,
+      description: `Read-only static JSON and Markdown endpoints serving ${totalCount} primary-source-verified AI-enabled scientific breakthroughs (1969–2026), 10 curated topic trackers, pre-computed AI model/lab impact rankings, and ${auditsCount} companion literature & verifier audit campaigns.`,
       license: {
         name: 'MIT',
         url: 'https://opensource.org/licenses/MIT',
@@ -1335,7 +1474,7 @@ function buildOpenApiJson(meta, totalCount, auditsCount) {
       '/llms.txt': {
         get: {
           operationId: 'getLlmsIndex',
-          summary: 'Get compact llmstxt.org Markdown overview and ranked breakthrough directory',
+          summary: 'Get compact llmstxt.org Markdown overview, topic guides, and ranked breakthrough directory',
           responses: {
             '200': { description: 'Markdown index of Novum Index', content: { 'text/markdown': {} } },
           },
@@ -1347,6 +1486,24 @@ function buildOpenApiJson(meta, totalCount, auditsCount) {
           summary: 'Get complete single-file Markdown corpus of all breakthroughs, rationales, caveats, and audits',
           responses: {
             '200': { description: 'Complete Markdown corpus', content: { 'text/markdown': {} } },
+          },
+        },
+      },
+      '/topics/{slug}.md': {
+        get: {
+          operationId: 'getTopicGuideMarkdown',
+          summary: 'Get answer-first Markdown digest and ranked entries for a specific research topic',
+          parameters: [
+            {
+              name: 'slug',
+              in: 'path',
+              required: true,
+              description: 'Topic slug (e.g. math-problems-solved-by-ai, erdos-problems-solved-by-ai, millennium-prize-problems-ai, openai-vs-anthropic-vs-deepmind-science)',
+              schema: { type: 'string' },
+            },
+          ],
+          responses: {
+            '200': { description: 'Topic tracker Markdown', content: { 'text/markdown': {} } },
           },
         },
       },
@@ -1436,32 +1593,72 @@ function buildOpenApiJson(meta, totalCount, auditsCount) {
   return JSON.stringify(spec, null, 2) + '\n';
 }
 
+function buildWebManifest() {
+  return (
+    JSON.stringify(
+      {
+        name: 'Novum Index — AI-Enabled Scientific Breakthroughs',
+        short_name: 'Novum Index',
+        description:
+          'Open-source, primary-source-verified tracker and 4-axis impact ranking of AI-assisted and autonomous scientific breakthroughs across Math, CS, Physics, Biology, and Chemistry.',
+        start_url: '/',
+        display: 'standalone',
+        background_color: '#f7f4ee',
+        theme_color: '#1e4b8f',
+        icons: [
+          {
+            src: '/favicon.svg',
+            sizes: 'any',
+            type: 'image/svg+xml',
+          },
+        ],
+      },
+      null,
+      2
+    ) + '\n'
+  );
+}
+
 function buildCloudflareHeaders() {
   const discoveryLink =
-    '</llms.txt>; rel="alternate"; type="text/markdown"; title="LLMs.txt", </ai>; rel="alternate"; type="text/html"; title="AI and Bot Static HTML Edition", </data/breakthroughs.json>; rel="describedby"; type="application/json", </openapi.json>; rel="service-desc"; type="application/openapi+json", </feed.xml>; rel="alternate"; type="application/atom+xml"';
+    '</llms.txt>; rel="alternate"; type="text/markdown"; title="LLMs.txt", </topics>; rel="related"; type="text/html"; title="Topic Guides", </ai>; rel="alternate"; type="text/html"; title="AI and Bot Static HTML Edition", </data/breakthroughs.json>; rel="describedby"; type="application/json", </openapi.json>; rel="service-desc"; type="application/openapi+json", </feed.xml>; rel="alternate"; type="application/atom+xml"';
 
   return `/
   Link: ${discoveryLink}
+  X-Robots-Tag: all
 
 /models
   Link: ${discoveryLink}
+  X-Robots-Tag: all
 
 /methodology
   Link: ${discoveryLink}
+  X-Robots-Tag: all
+
+/topics*
+  Access-Control-Allow-Origin: *
+  X-Robots-Tag: all
 
 /ai
   Access-Control-Allow-Origin: *
+  X-Robots-Tag: all
   Link: </llms.txt>; rel="alternate"; type="text/markdown", </data/breakthroughs.json>; rel="alternate"; type="application/json"
 
 /llms.txt
   Content-Type: text/markdown; charset=utf-8
   Access-Control-Allow-Origin: *
+  X-Robots-Tag: all
 
 /llms-full.txt
   Content-Type: text/markdown; charset=utf-8
   Access-Control-Allow-Origin: *
+  X-Robots-Tag: all
 
 /entries/*.md
+  Content-Type: text/markdown; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/topics/*.md
   Content-Type: text/markdown; charset=utf-8
   Access-Control-Allow-Origin: *
 
@@ -1529,23 +1726,24 @@ export function generateBotAssets({ rootDir, meta, fullBreakthroughs, audits }) 
       : null,
   }));
 
-  const modelsJson = JSON.stringify(
-    {
-      meta: {
-        lastUpdated: meta.lastUpdated,
-        attributionDefault: 'fractional',
-        weights: meta.defaultWeights,
-        totalBreakthroughs: stats.total,
+  const modelsJson =
+    JSON.stringify(
+      {
+        meta: {
+          lastUpdated: meta.lastUpdated,
+          attributionDefault: 'fractional',
+          weights: meta.defaultWeights,
+          totalBreakthroughs: stats.total,
+        },
+        paradigms: paradigmRows,
+        byFamily: topFamilies.map(sanitizeModelRow),
+        byModel: topModels.map(sanitizeModelRow),
+        byArchitecture: topArchitectures.map(sanitizeModelRow),
+        byLab: topLabs.map(sanitizeModelRow),
       },
-      paradigms: paradigmRows,
-      byFamily: topFamilies.map(sanitizeModelRow),
-      byModel: topModels.map(sanitizeModelRow),
-      byArchitecture: topArchitectures.map(sanitizeModelRow),
-      byLab: topLabs.map(sanitizeModelRow),
-    },
-    null,
-    2
-  ) + '\n';
+      null,
+      2
+    ) + '\n';
   fs.writeFileSync(path.join(outDataDir, 'models.json'), modelsJson, 'utf8');
 
   // Copy schema.json and write standalone audits.json into public/data/
@@ -1559,6 +1757,18 @@ export function generateBotAssets({ rootDir, meta, fullBreakthroughs, audits }) 
     'utf8'
   );
 
+  // Build 10 Topic & Question Hub Pages + /topics.html
+  const topics = buildTopicsPages({
+    publicDir,
+    meta,
+    ranked,
+    stats,
+    topFamilies,
+    topLabs,
+    audits,
+    botPageStyles: BOT_PAGE_STYLES,
+  });
+
   // Write per-entry static HTML & Markdown dossiers
   for (const item of ranked) {
     const enabledByIds = enabledByMap.get(item.id) || [];
@@ -1569,16 +1779,16 @@ export function generateBotAssets({ rootDir, meta, fullBreakthroughs, audits }) 
     );
     fs.writeFileSync(
       path.join(outEntriesDir, `${item.id}.html`),
-      buildEntryHtml(item, enabledByIds, idToItem, meta.lastUpdated),
+      buildEntryHtml(item, enabledByIds, idToItem, ranked, meta.lastUpdated),
       'utf8'
     );
   }
 
-  // Write /ai.html, /llms.txt, /llms-full.txt, /openapi.json, /feed.xml, /sitemap.xml, /robots.txt, /_headers
-  const aiHtml = buildAiHtml({ meta, ranked, stats, topFamilies, topLabs, paradigmRows, audits });
+  // Write /ai.html, /llms.txt, /llms-full.txt, /openapi.json, /feed.xml, /sitemap.xml, /robots.txt, /manifest.webmanifest, IndexNow key, /_headers
+  const aiHtml = buildAiHtml({ meta, ranked, stats, topFamilies, topLabs, paradigmRows, audits, topics });
   fs.writeFileSync(path.join(publicDir, 'ai.html'), aiHtml, 'utf8');
 
-  const llmsTxt = buildLlmsTxt({ meta, ranked, stats, topFamilies, topLabs, audits });
+  const llmsTxt = buildLlmsTxt({ meta, ranked, stats, topFamilies, topLabs, audits, topics });
   fs.writeFileSync(path.join(publicDir, 'llms.txt'), llmsTxt, 'utf8');
 
   const llmsFullTxt = buildLlmsFullTxt({
@@ -1600,15 +1810,17 @@ export function generateBotAssets({ rootDir, meta, fullBreakthroughs, audits }) 
     return cmp !== 0 ? cmp : b.compositeScore - a.compositeScore;
   });
   fs.writeFileSync(path.join(publicDir, 'feed.xml'), buildAtomFeed({ meta, chronological }), 'utf8');
-  fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), buildSitemapXml({ meta, ranked }), 'utf8');
+  fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), buildSitemapXml({ meta, ranked, topics }), 'utf8');
   fs.writeFileSync(path.join(publicDir, 'robots.txt'), buildRobotsTxt(), 'utf8');
   fs.writeFileSync(path.join(publicDir, 'openapi.json'), buildOpenApiJson(meta, stats.total, audits.length), 'utf8');
+  fs.writeFileSync(path.join(publicDir, 'manifest.webmanifest'), buildWebManifest(), 'utf8');
+  fs.writeFileSync(path.join(publicDir, `${INDEXNOW_KEY}.txt`), `${INDEXNOW_KEY}\n`, 'utf8');
   fs.writeFileSync(path.join(publicDir, '_headers'), buildCloudflareHeaders(), 'utf8');
 
   const llmsKb = (Buffer.byteLength(llmsTxt, 'utf8') / 1024).toFixed(1);
   const llmsFullKb = (Buffer.byteLength(llmsFullTxt, 'utf8') / 1024).toFixed(1);
   const aiHtmlKb = (Buffer.byteLength(aiHtml, 'utf8') / 1024).toFixed(1);
   console.log(
-    `✓ Generated AI/Bot layer → ai.html (${aiHtmlKb} kB), llms.txt (${llmsKb} kB), llms-full.txt (${llmsFullKb} kB), ${ranked.length} HTML/MD dossiers, models.json, openapi.json, feed.xml, sitemap.xml, robots.txt`
+    `✓ Generated SEO/GEO/Bot layer → ai.html (${aiHtmlKb} kB), ${topics.length} topic hubs, llms.txt (${llmsKb} kB), llms-full.txt (${llmsFullKb} kB), ${ranked.length} HTML/MD dossiers, sitemap.xml (${ranked.length + topics.length + 6} URLs)`
   );
 }

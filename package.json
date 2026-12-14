@@ -7,10 +7,11 @@
   "scripts": {
     "build:data": "node scripts/build-data.mjs",
     "dev": "node scripts/build-data.mjs && vite",
-    "build": "node scripts/build-data.mjs && vite build",
+    "build": "node scripts/build-data.mjs && vite build && node scripts/prerender-seo.mjs",
     "preview": "vite preview",
     "validate": "node scripts/validate-data.mjs",
-    "plate": "node scripts/generate-plate.mjs"
+    "plate": "node scripts/generate-plate.mjs",
+    "indexnow": "node scripts/ping-indexnow.mjs"
   },
   "keywords": [
     "science",

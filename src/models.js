@@ -773,7 +773,7 @@ function renderModelLeaderboard(rows) {
                                       <div class="models-drawer__top">
                                         <span class="viz-legend__dot" style="background: ${discMeta?.colorVar || 'var(--ink-muted)'};"></span>
                                         <a
-                                          href="./index.html#breakthrough/${encodeURIComponent(item.id)}"
+                                          href="/#breakthrough/${encodeURIComponent(item.id)}"
                                           class="models-drawer__title"
                                         >${escapeHtml(item.title)}</a>
                                         ${renderStatusBadge(item.verificationStatus)}
@@ -796,7 +796,7 @@ function renderModelLeaderboard(rows) {
                                     <div class="models-drawer__right">
                                       <span class="models-drawer__score">${item.compositeScore.toFixed(1)}</span>
                                       <a
-                                        href="./index.html#breakthrough/${encodeURIComponent(item.id)}"
+                                        href="/#breakthrough/${encodeURIComponent(item.id)}"
                                         class="models-drawer__link"
                                       >Dossier →</a>
                                     </div>
@@ -945,8 +945,8 @@ function renderPage() {
             </p>
           </div>
           <div class="models-callout-actions">
-            <a href="./" class="nav-btn nav-btn--primary">← Breakthrough Index</a>
-            <a href="./methodology.html" class="nav-btn">Full Scoring Rubric →</a>
+            <a href="/" class="nav-btn nav-btn--primary">← Breakthrough Index</a>
+            <a href="/methodology" class="nav-btn">Full Scoring Rubric →</a>
           </div>
         </section>
       </div>
@@ -958,10 +958,11 @@ function renderPage() {
           <strong>Novum Index</strong> — AI Systems &amp; Model Attribution · Open-source MIT · Edition ${escapeHtml(dataset.meta.lastUpdated)}
         </div>
         <div class="site-footer__links">
-          <a href="./">Breakthrough Index</a>
-          <a href="./methodology.html">Methodology</a>
-          <a href="./ai.html">AI / Bot Index</a>
-          <a href="./llms.txt">llms.txt</a>
+          <a href="/">Breakthrough Index</a>
+          <a href="/topics">Topic Guides</a>
+          <a href="/methodology">Methodology</a>
+          <a href="/ai">AI / Bot Index</a>
+          <a href="/llms.txt">llms.txt</a>
           <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
       </div>

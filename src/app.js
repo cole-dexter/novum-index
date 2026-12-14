@@ -36,6 +36,9 @@ function resolveRoute(pathname) {
   if (
     lastSegment === 'ai' ||
     lastSegment === 'ai.html' ||
+    lastSegment === 'topics' ||
+    lastSegment === 'topics.html' ||
+    normalized.includes('/topics/') ||
     normalized.includes('/entries/') ||
     normalized.includes('/data/') ||
     normalized.includes('/assets/')

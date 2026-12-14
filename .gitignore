@@ -2,6 +2,8 @@ node_modules/
 dist/
 public/data/
 public/entries/
+public/topics/
+public/topics.html
 public/ai.html
 public/llms.txt
 public/llms-full.txt
@@ -9,6 +11,8 @@ public/feed.xml
 public/sitemap.xml
 public/robots.txt
 public/openapi.json
+public/manifest.webmanifest
+public/d84f92a1c73e4b509a6e1f2c8d4b7e3a.txt
 public/_headers
 .DS_Store
 *.log

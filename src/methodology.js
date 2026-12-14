@@ -536,10 +536,11 @@ function renderMethodologyPage() {
           <div class="meth-cta-row">
             <a class="nav-btn nav-btn--primary" href="${REPO_URL}/issues/new?template=submit-breakthrough.yml" target="_blank" rel="noopener noreferrer">Submit a New AI-Enabled Breakthrough</a>
             <a class="nav-btn" href="${REPO_URL}/issues/new?template=challenge-score.yml" target="_blank" rel="noopener noreferrer">Challenge / Update a Score or Audit Status</a>
-            <a class="nav-btn" href="./ai.html">AI / Bot Static HTML Index</a>
-            <a class="nav-btn" href="./llms.txt" target="_blank" rel="noopener noreferrer">llms.txt</a>
-            <a class="nav-btn" href="./data/breakthroughs.json" target="_blank" rel="noopener noreferrer">Download Full JSON</a>
-            <a class="nav-btn" href="./">← Return to Live Index</a>
+            <a class="nav-btn" href="/topics">10 Topic Guides</a>
+            <a class="nav-btn" href="/ai">AI / Bot Static HTML Index</a>
+            <a class="nav-btn" href="/llms.txt" target="_blank" rel="noopener noreferrer">llms.txt</a>
+            <a class="nav-btn" href="/data/breakthroughs.json" target="_blank" rel="noopener noreferrer">Download Full JSON</a>
+            <a class="nav-btn" href="/">← Return to Live Index</a>
           </div>
         </section>
         </div>
@@ -552,12 +553,12 @@ function renderMethodologyPage() {
           <strong>Novum Index</strong> · Open-source AI-for-science ledger (MIT License) · Updated ${escapeHtml(dataset.meta.lastUpdated)}
         </div>
         <div class="site-footer__links">
-          <a href="./">Live Index</a>
-          <a href="./models.html">AI Systems &amp; Models</a>
-          <a href="./ai.html">AI / Bot Index</a>
-          <a href="./llms.txt">llms.txt</a>
-          <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
-          <a href="${REPO_URL}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribute Data</a>
+          <a href="/">Live Index</a>
+          <a href="/topics">Topic Guides</a>
+          <a href="/models">AI Systems &amp; Models</a>
+          <a href="/ai">AI / Bot Index</a>
+          <a href="/llms.txt">llms.txt</a>
+          <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
       </div>
     </footer>

@@ -189,7 +189,7 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
               <dd class="dossier__meta-value">
                 ${
                   primarySystemQuery
-                    ? `<a href="./models.html?search=${encodeURIComponent(primarySystemQuery)}" class="dossier__system-link" title="Inspect this AI system on the AI Systems page">${escapeHtml(merged.aiSystem || merged.aiRole)} ↗</a>`
+                    ? `<a href="/models?search=${encodeURIComponent(primarySystemQuery)}" class="dossier__system-link" title="Inspect this AI system on the AI Systems page">${escapeHtml(merged.aiSystem || merged.aiRole)} ↗</a>`
                     : escapeHtml(merged.aiSystem || merged.aiRole)
                 }
               </dd>
@@ -350,6 +350,11 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
           }
 
           <footer class="dossier__footer-note">
+            <div style="margin-bottom:0.35rem;">
+              Archival permalink:
+              <a href="/entries/${encodeURIComponent(merged.id)}">/entries/${escapeHtml(merged.id)}</a>
+              · <a href="/entries/${encodeURIComponent(merged.id)}.md">Markdown</a>
+            </div>
             Disagree with this score or have a verification update?
             <a
               href="${REPO_URL}/issues/new?template=challenge-score.yml&title=${encodeURIComponent(`Score / Status Review: ${item.shortTitle}`)}"

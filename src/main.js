@@ -428,7 +428,7 @@ function renderMethodologyFooter() {
           Inspect the 4-axis impact rubric, verification tiers, AI paradigm taxonomy, and human-vs-AI time accounting behind every entry.
         </p>
       </div>
-      <a href="./methodology.html" class="nav-btn nav-btn--primary methodology-callout__cta">Read Methodology →</a>
+      <a href="/methodology" class="nav-btn nav-btn--primary methodology-callout__cta">Read Methodology →</a>
     </section>
 
     <footer class="site-footer">
@@ -437,11 +437,12 @@ function renderMethodologyFooter() {
           <strong>Novum Index</strong> · Open-source AI-for-science ledger (MIT License) · Updated ${escapeHtml(dataset.meta.lastUpdated)}
         </div>
         <div class="site-footer__links">
-          <a href="./models.html">AI Systems &amp; Models</a>
-          <a href="./methodology.html">Full Methodology</a>
-          <a href="./ai.html">AI / Bot Index</a>
-          <a href="./llms.txt">llms.txt</a>
-          <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+          <a href="/topics">Topic Guides</a>
+          <a href="/models">AI Systems &amp; Models</a>
+          <a href="/methodology">Full Methodology</a>
+          <a href="/ai">AI / Bot Index</a>
+          <a href="/llms.txt">llms.txt</a>
+          <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="${REPO_URL}/issues/new?template=submit-breakthrough.yml" target="_blank" rel="noopener noreferrer">Submit Breakthrough</a>
         </div>
       </div>

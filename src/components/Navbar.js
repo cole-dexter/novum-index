@@ -27,19 +27,19 @@ export function renderNavbar({ activePage, theme, editionLabel }) {
 
         <nav class="site-nav__pages" aria-label="Primary pages">
           <a
-            href="./"
+            href="/"
             class="site-nav__link ${activePage === 'index' ? 'site-nav__link--active' : ''}"
             ${activePage === 'index' ? 'aria-current="page"' : ''}
             id="nav-index"
           >Index</a>
           <a
-            href="./models.html"
+            href="/models"
             class="site-nav__link ${activePage === 'models' ? 'site-nav__link--active' : ''}"
             ${activePage === 'models' ? 'aria-current="page"' : ''}
             id="nav-models"
           ><span class="nav-label-full">AI Systems</span><span class="nav-label-short">Models</span></a>
           <a
-            href="./methodology.html"
+            href="/methodology"
             class="site-nav__link ${activePage === 'methodology' ? 'site-nav__link--active' : ''}"
             ${activePage === 'methodology' ? 'aria-current="page"' : ''}
             id="nav-methodology"
