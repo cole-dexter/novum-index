@@ -207,6 +207,13 @@ function getInternalRouteAnchor(target) {
   return { anchor, url, route };
 }
 
+function renderLoadError(err) {
+  const app = document.getElementById('app');
+  if (app) {
+    app.innerHTML = `<div class="container" style="padding:3rem 1rem;"><div class="empty-state"><h3>Unable to load Novum Index</h3><p>${escapeHtml(err?.message || String(err))}</p></div></div>`;
+  }
+}
+
 function attachRouterListeners() {
   // Prefetch target page chunk on hover or keyboard focus for 0ms click transitions
   const handlePrefetch = (e) => {
@@ -227,7 +234,7 @@ function attachRouterListeners() {
     if (!match) return;
 
     e.preventDefault();
-    navigateToUrl(match.url.toString(), { push: true });
+    navigateToUrl(match.url.toString(), { push: true }).catch(renderLoadError);
   });
 
   // Support browser Back / Forward smoothly
@@ -236,7 +243,7 @@ function attachRouterListeners() {
     mountRoute(nextRoute, {
       animate: nextRoute !== activeRoute,
       hash: window.location.hash,
-    });
+    }).catch(renderLoadError);
   });
 }
 
@@ -259,10 +266,7 @@ async function boot() {
       window.setTimeout(warmOtherRoutes, 1200);
     }
   } catch (err) {
-    const app = document.getElementById('app');
-    if (app) {
-      app.innerHTML = `<div class="container" style="padding:3rem 1rem;"><div class="empty-state"><h3>Unable to load Novum Index</h3><p>${escapeHtml(err.message)}</p></div></div>`;
-    }
+    renderLoadError(err);
   }
 }
 

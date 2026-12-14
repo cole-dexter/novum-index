@@ -83,10 +83,10 @@ const TIER_DEFINITIONS = [
 const PARADIGM_DEFINITIONS = [
   {
     key: 'Symbolic / Classical',
-    era: '1969 – 2020',
+    era: '1969 – 2024',
     colorVar: 'var(--ink-muted)',
     summary:
-      'Automated theorem provers (SAM V, AURA, EQP, OTTER, FINDER), expert systems (Meta-DENDRAL, MYCIN, PROSPECTOR), inductive logic & robot scientists (Golem, Adam, Eve), symbolic regression (Eureqa, SINDy), formal proof assistants (Coq, HOL Light), SAT solvers (Glucose, Cube-and-Conquer), and exact game solvers (Chinook, Cepheus).',
+      'Automated theorem provers & halting deciders (SAM V, AURA, EQP, OTTER, FINDER, bbchallenge), expert systems (Meta-DENDRAL, MYCIN, PROSPECTOR), inductive logic & robot scientists (Golem, Adam, Eve), symbolic regression (Eureqa, SINDy), formal proof assistants (Coq, Isabelle/HOL, HOL Light, Lean 3), SAT solvers (Glucose, Cube-and-Conquer), and exact game solvers (Chinook, Cepheus).',
   },
   {
     key: 'Neural / Deep Learning',
@@ -427,12 +427,12 @@ function renderMethodologyPage() {
         <!-- 7. Historical Pioneers & Calibration Anchors -->
         <section class="meth-section" id="anchors" aria-labelledby="h-anchors">
           <div class="meth-section__eyebrow">Section 07</div>
-          <h2 class="meth-section__title" id="h-anchors">Historical Pioneers &amp; Calibration Anchors (1969–2023)</h2>
+          <h2 class="meth-section__title" id="h-anchors">Historical Pioneers &amp; Calibration Anchors (1969–2024)</h2>
           <p class="meth-prose">
-            Fast-moving waves suffer from recency and selection bias. To keep composite scores calibrated on an absolute scale—and to ensure the pre-wave baseline cannot be accused of under-counting earlier eras—the index maintains an exhaustive <strong>${anchors.length} historical anchor milestones</strong> (<code>isAnchor: true</code>): <strong>${anchors.filter((a) => a.date < '2020-01-01').length} pre-2020 pioneers (1969–2019)</strong> spanning both <em>Symbolic / Classical AI</em> (SAM V, Meta-DENDRAL, MYCIN, AURA, PROSPECTOR, Graffiti, Golem, FINDER/MGTP, EQP, OTTER, Coq Four Color &amp; Feit–Thompson, NASA ST5, Chinook, Adam, Eureqa, Erdős Discrepancy SAT, Flyspeck, Cepheus, Eve, SINDy, Boolean Pythagorean Triples, Schur Number Five) and <em>Early Neural / ML Science</em> (Qian–Sejnowski, PHD, Behler–Parrinello potentials, Baldi LHC, IBM KnIT, DeepBind, DeepSEA, Dark Reactions, Gulshan, RaptorX-Contact, Esteva, Carleo–Troyer NQS, Hezaveh lensing, Kepler-90i, 3N-MCTS, Moorfields OCT, DeepVariant, AlphaFold 1, SpliceAI, D³M, GENTRL), plus <strong>${anchors.filter((a) => a.date >= '2020-01-01').length} early 2020–2023 landmarks</strong> (starting with Halicin, FermiNet, and AlphaFold 2).
+            Fast-moving waves suffer from recency and selection bias. To keep composite scores calibrated on an absolute scale—and to ensure the pre-wave baseline cannot be accused of under-counting earlier eras—the index maintains an exhaustive <strong>${anchors.length} historical anchor milestones</strong> (<code>isAnchor: true</code>): <strong>${anchors.filter((a) => a.date < '2020-01-01').length} pre-2020 pioneers (1969–2019)</strong> spanning both <em>Symbolic / Classical AI &amp; Formal Proof Assistants</em> (SAM V, Meta-DENDRAL, MYCIN, AURA, PROSPECTOR, Graffiti, Golem, FINDER/MGTP, EQP, OTTER, Coq Four Color, CompCert &amp; Feit–Thompson, NASA ST5, Chinook, Adam, seL4, Eureqa, Erdős Discrepancy SAT, Flyspeck, Cepheus, Eve, SINDy, Boolean Pythagorean Triples, Schur Number Five) and <em>Early Neural / ML Science</em> (Qian–Sejnowski, PHD, Behler–Parrinello potentials, Baldi LHC, IBM KnIT, DeepBind, DeepSEA, Dark Reactions, TADF OLED screening, Gulshan, RaptorX-Contact, Esteva, Carleo–Troyer NQS, Hezaveh lensing, Kepler-90i, 3N-MCTS, Moorfields OCT, DeepVariant, AlphaFold 1, SpliceAI, D³M, GENTRL), plus <strong>${anchors.filter((a) => a.date >= '2020-01-01').length} 2020–2024 calibration landmarks</strong> (including Xenobots, Halicin, FermiNet, AlphaFold 2, Liquid Tensor Experiment, NNPDF4.0, LuxSit, IceCube Galactic Neutrinos, and Coq BB(5)).
           </p>
           <p class="meth-prose" style="margin-top:0.75rem;">
-            <strong>Strict AI-Only Boundary:</strong> To preserve scientific integrity, we intentionally exclude milestones that relied on custom non-AI brute-force computation or numerical verification without AI reasoning/learning (e.g., Appel &amp; Haken’s 1976 Fortran Four Color search, Lam et al.’s 1989 Cray-1A projective-plane search, and Tucker’s 1999 interval-arithmetic Lorenz proof), as well as symbolic AI systems that only rediscovered known textbook laws or theorems (e.g., Logic Theorist 1956, BACON 1981). Every 2024–2026 score is benchmarked against these ${anchors.length} anchors—with AlphaFold 2 (<code>98.3</code>) setting the upper reference ceiling for multi-disciplinary paradigm shifts.
+            <strong>Strict AI-Only Boundary:</strong> To preserve scientific integrity, we intentionally exclude milestones that relied on custom non-AI brute-force computation or numerical verification without AI reasoning, learning, or formal theorem-proving deduction (e.g., Appel &amp; Haken’s 1976 Fortran/assembly Four Color search, Lam et al.’s 1989 Cray-1A projective-plane search, and Tucker’s 1999/2002 interval-arithmetic Lorenz ODE solver), as well as symbolic AI systems that only rediscovered known textbook laws or theorems (e.g., Logic Theorist 1956, BACON 1981). Every 2024–2026 score is benchmarked against these ${anchors.length} anchors—with AlphaFold 2 (<code>98.3</code>) setting the upper reference ceiling for multi-disciplinary paradigm shifts.
           </p>
 
           <div class="meth-table-wrap">
@@ -476,7 +476,7 @@ function renderMethodologyPage() {
               <div class="meth-table-footer">
                 <span class="mono meth-table-footer__info">${
                   expandAnchorsTable
-                    ? `Showing all ${anchors.length} historical calibration anchors (1969–2023)`
+                    ? `Showing all ${anchors.length} historical calibration anchors (1969–2024)`
                     : `Showing 12 flagship anchors of ${anchors.length} total historical calibration anchors`
                 }</span>
                 <button type="button" class="nav-btn nav-btn--xs" data-toggle-meth-table="anchors">
@@ -515,7 +515,7 @@ function renderMethodologyPage() {
             </div>
             <div class="meth-card">
               <h3>Plate I — Interactive Scientific Cartography</h3>
-              <p class="meth-prose-sm">Unites 14 analytical mathematical curves (Riemann &amp; Extended RH critical line, Poincaré geodesics, Mordell–Vojta Diophantine curves, Bernoulli lemniscate, Navier–Stokes vortices, AlphaFold double helix, Evo phage capsid, CellGemma manifold, and Bravais crystal lattice) with Vogel-packed stars for all ${totalCount} breakthroughs, ${(data.audits || []).length || 8} audit verniers, pan/zoom, and a <code>1969–2026</code> time-lapse replay.</p>
+              <p class="meth-prose-sm">Unites 14 analytical mathematical curves (Riemann &amp; Extended RH critical line, Poincaré geodesics, Mordell–Vojta Diophantine curves, Bernoulli lemniscate, Navier–Stokes vortices, AlphaFold double helix, Evo phage capsid, CellGemma manifold, and Bravais crystal lattice) with Vogel-packed stars for all ${totalCount} breakthroughs, ${(dataset.audits || []).length || 8} audit verniers, pan/zoom, and a <code>1969–2026</code> time-lapse replay.</p>
               <a class="meth-link" href="./?view=plate">Open Interactive Plate I →</a>
             </div>
             <div class="meth-card">

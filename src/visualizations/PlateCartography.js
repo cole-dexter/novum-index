@@ -76,7 +76,6 @@ export const PLATE_LOCI = [
       'cfsg-enormous-theorem-lean-2026',
       'liquid-tensor-experiment-lean-2022',
       'four-color-coq-2005',
-      'appel-haken-four-color-1976',
     ],
     labelPos: [316, 266, 'end'],
   },
@@ -231,14 +230,14 @@ export const PLATE_LOCI = [
     discipline: 'Physics & Quantum',
     equation: '∂u/∂t + (u·∇)u = −∇p + νΔu + f  ·  r(θ) = r₀ e^{kθ}',
     description:
-      'Counter-rotating logarithmic vortex spirals and dipole envelopes encoding Lorenz chaotic attractors, 3D Euler and Navier–Stokes PDE blow-up singularities, particle/neutrino ML physics, and global Earth-system forecasting.',
+      'Counter-rotating logarithmic vortex spirals and dipole envelopes encoding 3D Euler and Navier–Stokes PDE blow-up singularities, particle/neutrino ML physics, and global Earth-system forecasting.',
     landmarkIds: [
       'unforced-3d-euler-blowup-lean-2026',
       'navier-stokes-forced-2026',
       'unforced-navier-stokes-claim-2026',
-      'tucker-lorenz-attractor-smale14-2002',
       'icecube-galactic-plane-neutrinos-science-2023',
       'nnpdf-intrinsic-charm-proton-nature-2022',
+      'pangu-weather-3d-ai-2023',
       'graphcast-weather-2023',
       'neuralgcm-hybrid-climate-2024',
     ],
@@ -771,7 +770,7 @@ export function buildPlateSvg({
   matchedIds = null,
   maxYear = 2026,
 } = {}) {
-  const totalCount = breakthroughs.length || 519;
+  const totalCount = breakthroughs.length || 517;
   const auditCount = audits.length || 8;
 
   const styleBlock = standalone
