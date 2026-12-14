@@ -1,0 +1,76 @@
+{
+  "id": "iceberg2-mass-spec-structure-nature-methods-2026",
+  "title": "ICEBERG 2.0: Physics-Informed Geometric Deep Learning for Unknown Molecule Identification via Tandem Mass Spectrometry",
+  "shortTitle": "ICEBERG 2.0 Mass Spec Molecular Elucidation",
+  "date": "2026-12-09",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Analytical Chemistry",
+    "Metabolomics",
+    "Geometric Deep Learning"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "ICEBERG 2.0 (Geometric Fragmentation Neural Network) & GLACIER",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature Methods, MIT & Broad’s physics-informed ICEBERG 2.0 identifies unknown molecules from tandem mass spectra with 92% top-10 accuracy—discovering clinical biomarkers, pesticide breakdown products, and plant pathways.",
+  "summary": "Most small molecules in human blood, environmental water, and medicinal plants lack reference tandem mass spectrometry (MS/MS) library entries, creating a major 'dark metabolome' bottleneck across chemistry and medicine. Publishing in Nature Methods (December 9, 2026), Runzhong Wang, Desirée L. Plata, Clary B. Clish, Connor W. Coley, and collaborators at MIT, the Broad Institute, Northeastern University, ETH Zurich, and UC Riverside introduced ICEBERG 2.0, a two-stage geometric deep-learning model that physically simulates collision-induced bond-breakage graphs and relative fragment intensities while accounting for collision energy and polarity. Achieving 40% top-1 and 92% top-10 structure-retrieval accuracy on NIST’20 (+15% top-1 gain and outperforming SIRIUS on MSnLib), ICEBERG 2.0 enabled real-world discovery of clinical biomarkers for depression and tuberculous meningitis, annotation of an unknown aqueous degradation product of the pesticide thiophanate methyl, disambiguation of pooled reaction mixtures, and mapping of withanolide biosynthetic intermediates in Ashwagandha (Withania somnifera), with a companion NeurIPS 2026 Graphormer architecture (GLACIER) delivering an 8× speedup.",
+  "technicalHighlights": [
+    "Models physical collision-induced dissociation (CID) via a two-stage fragmentation-graph generator and intensity predictor incorporating collision energy metadata and low-m/z fragment sensitivity.",
+    "Achieves 40% top-1 and 92% top-10 compound identification accuracy on NIST’20 [M+H]+ spectra (42% top-1 / 81% top-10 on MassSpecGym), surpassing commercial tools and SIRIUS on MSnLib.",
+    "Validated across four real-world experimental case studies: clinical biomarkers (depression, tuberculous meningitis, cardiovascular fitness), aqueous pesticide degradation, multiplexed reaction products, and Withania somnifera biosynthesis."
+  ],
+  "caveats": "Ranks candidate structures drawn from chemical libraries or virtual reaction enumeration rather than unconstrained de novo structure generation, and is trained primarily on Orbitrap HCD LC-MS/MS spectra (requiring finetuning for QTOF instruments).",
+  "contributors": [
+    "Runzhong Wang",
+    "Mrunali Manjrekar",
+    "Babak A. Mahjour",
+    "Julián Ávila-Pacheco",
+    "Samuel Goldman",
+    "Mingxun Wang",
+    "Jing-Ke Weng",
+    "Desirée L. Plata",
+    "Clary B. Clish",
+    "Connor W. Coley"
+  ],
+  "institutions": [
+    "Massachusetts Institute of Technology",
+    "Broad Institute of MIT and Harvard",
+    "Northeastern University",
+    "ETH Zurich",
+    "University of California, Riverside"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 89,
+    "verification": 97,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Physically grounded neural fragmentation simulation unlocks annotation across the uncatalogued 'dark chemical space' of tandem mass spectrometry.",
+    "ripple": "Open-source tool immediately accelerates metabolomics, environmental pollutant monitoring, natural-product biosynthesis, and high-throughput organic synthesis.",
+    "verification": "Peer-reviewed in Nature Methods (Dec 9, 2026) with four experimental real-world case studies, open-source code (`ms-pred`), and external validation on NIST’20, MassSpecGym, and MSnLib.",
+    "velocity": "Replaces months of custom authentic-standard synthesis with rapid in silico spectral matching (and 8× faster inference in companion NeurIPS 2026 model GLACIER)."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "MIT News (Dec 9, 2026) — A Better Way to Identify Unknown Molecules (ICEBERG 2.0 in Nature Methods)",
+      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "type": "announcement"
+    },
+    {
+      "label": "Wang, Plata, Clish, Coley et al. — Neural Spectral Prediction for Structure Elucidation with Tandem Mass Spectrometry (PMC12154671 / Nature Methods)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12154671/",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — coleygroup/ms-pred (Open-Source ICEBERG Implementation)",
+      "url": "https://github.com/coleygroup/ms-pred",
+      "type": "code"
+    }
+  ]
+}

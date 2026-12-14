@@ -1,0 +1,70 @@
+{
+  "id": "krasnow-liu-ai-redesigned-enzyme-evolution-nature-2026",
+  "title": "AI-Redesigned Protein Starting Points Unlock Continuous Laboratory Enzyme Evolution Beyond Wild-Type Limits",
+  "shortTitle": "AI-Redesigned Starting Points for Evolution",
+  "date": "2026-07-22",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Directed Evolution",
+    "Computational Protein Design",
+    "Therapeutic Enzymes"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "AI Protein Sequence Redesign (ProteinMPNN) + PACE Continuous Evolution",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Demonstrated in Nature that AI-redesigned enzyme starting sequences overcome wild-type stability–activity trade-offs during laboratory evolution—yielding botulinum proteases with >79-fold higher specificity for therapeutic target ataxin-2.",
+  "summary": "Directed laboratory evolution typically begins from natural wild-type proteins, which often sit in evolutionary traps where mutations conferring new catalytic specificity destabilize the fold. Publishing in Nature (July 22, 2026; Vol. 657, pp. 525–538), Nicholas A. Krasnow, Joy A. Xu, David R. Liu, and colleagues at the Broad Institute and Harvard University coupled AI-based protein sequence redesign with phage-assisted continuous evolution (PACE) across four campaigns. Starting from AI-redesigned sequences conferred mutational robustness that unlocked functional trajectories completely inaccessible from wild-type scaffolds—confirmed by the failure of evolved mutations to function when transplanted back into wild-type backgrounds—and produced BoNT/E proteases selectively cleaving the neurodegenerative therapeutic target ataxin-2 with >79-fold greater specificity and higher thermal stability than wild-type-evolved counterparts.",
+  "technicalHighlights": [
+    "Across three distinct AI-redesigned starting enzymes and four PACE campaigns, AI-redesigned starting points consistently evolved higher catalytic activity and faster adaptation rates than wild-type enzymes under identical selections.",
+    "Transplanting mutations evolved from redesigned starting points back into wild-type backbones abolished function, proving AI sequence redesign opens otherwise unreachable epistatic peaks in protein sequence space.",
+    "Evolved AI-redesigned BoNT/E proteases to cleave the therapeutically relevant neurodegeneration target ataxin-2 with >79-fold greater target-over-native specificity than the best wild-type-evolved protease."
+  ],
+  "caveats": "Validated extensively in vitro and in bacterial continuous-evolution protease systems (BoNT/E); generalizability across unrelated enzyme superfamilies and in vivo therapeutic delivery, immunogenicity, and safety remain to be established.",
+  "contributors": [
+    "Nicholas A. Krasnow",
+    "Joy A. Xu",
+    "Emily Zhang",
+    "Gandhar Mahadeshwar",
+    "Allen Tao",
+    "David R. Liu"
+  ],
+  "institutions": [
+    "Broad Institute of MIT and Harvard",
+    "Harvard University",
+    "Howard Hughes Medical Institute"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 88,
+    "verification": 97,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Resolves a core biophysics bottleneck by proving AI sequence redesign expands evolvability and breaks wild-type stability–function trade-offs.",
+    "ripple": "Establishes a general hybrid AI-design + continuous-evolution blueprint for therapeutic proteases, base editors, and industrial biocatalysts.",
+    "verification": "Peer-reviewed in Nature (Vol. 657, 2026) with four independent wet-lab PACE campaigns and reciprocal mutation-swap validation.",
+    "velocity": "AI starting-point redesign accelerated adaptive convergence to high-specificity therapeutic proteases unattainable from wild-type evolution."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Krasnow, Xu, Liu et al. (2026) — AI-Redesigned Starting Points and Outcomes Enhance Protein Evolution, Nature 657, 525–538",
+      "url": "https://doi.org/10.1038/s41586-026-10820-0",
+      "type": "paper"
+    },
+    {
+      "label": "PubMed Record — AI-Redesigned Starting Points and Outcomes Enhance Protein Evolution (PMID: 42486980)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42486980/",
+      "type": "paper"
+    },
+    {
+      "label": "Broad Institute (July 23, 2026) — Combining AI with Laboratory Evolution Yields Improved Proteins",
+      "url": "https://www.broadinstitute.org/news/combining-ai-laboratory-evolution-yields-improved-proteins",
+      "type": "announcement"
+    }
+  ]
+}

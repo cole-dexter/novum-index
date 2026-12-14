@@ -1,0 +1,66 @@
+{
+  "id": "delssome-biophysical-brain-models-nature-methods-2026",
+  "title": "DELSSOME: Deep-Learning Surrogate Optimization Accelerates Biophysical Brain Circuit Modeling 8,000× Across 12,005 Individuals",
+  "shortTitle": "DELSSOME Biophysical Brain Models (12k Cohort)",
+  "date": "2026-12-07",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Computational Neuroscience",
+    "Biophysical Brain Modeling",
+    "Scientific Machine Learning"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "DELSSOME Deep Neural Surrogate + Evolutionary Optimization",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "1,500–8,000× surrogate speedup",
+  "isAnchor": false,
+  "whyItMatters": "Bypassed prohibitive ODE integration in mechanistic whole-brain circuit models by up to 8,000×—enabling the first individual-level normative lifespan map of cortical excitation–inhibition (E/I) balance across 12,005 humans.",
+  "summary": "Mechanistic large-scale biophysical brain models—such as feedback inhibition control (FIC) mean-field circuits linking microscopic synaptic excitation–inhibition (E/I) balance to whole-cortex fMRI dynamics—previously required repeated numerical integration of coupled stochastic differential equations, confining fitting to small cohorts. Publishing in Nature Methods (December 7, 2026), Tong Zeng, Fang Tian, B. T. Thomas Yeo, and international collaborators introduced DELSSOME (Deep Learning for Surrogate Statistics Optimization in Mean field modeling), which uses deep neural networks to directly predict whether candidate circuit parameters produce realistic cortical dynamics. Delivering a 1,500–8,000× evaluation speedup (and 50–100× end-to-end parameter estimation acceleration while matching numerical ODE accuracy), DELSSOME enabled individual-level biophysical circuit fitting across 12,005 participants from 14 datasets, revealing lifespan normative cortical E/I ratio trajectories, sex differences, and sensory-to-association hierarchy patterns.",
+  "technicalHighlights": [
+    "Replaced costly Euler numerical ODE integration of large-scale brain mean-field circuits (FIC, Hopf, and regional-heterogeneity models) with deep neural surrogate realism predictors, achieving a 1,500–8,000× evaluation speedup.",
+    "Paired surrogate filtering with CMA-ES evolutionary optimization to estimate biophysical brain circuit parameters 50–100× faster while matching ground-truth numerical integration fidelity.",
+    "Mapped individual-level cortical excitation–inhibition (E/I) ratio across 12,005 individuals spanning 14 global neuroimaging cohorts, establishing lifespan normative reference charts for neurodevelopment, aging, and psychiatry."
+  ],
+  "caveats": "Surrogate models remain bound to the underlying mean-field biophysical approximations (resting-state fMRI functional connectivity dynamics) and require retraining if extended to fundamentally new circuit equations or invasive electrophysiological modalities.",
+  "contributors": [
+    "Tong Zeng",
+    "Fang Tian",
+    "Shaoshi Zhang",
+    "Xiaolu Li",
+    "Ai Peng Tan",
+    "B. T. Thomas Yeo",
+    "K. Spicer"
+  ],
+  "institutions": [
+    "National University of Singapore",
+    "Massachusetts General Hospital / Harvard Medical School",
+    "LMU Munich"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 85,
+    "verification": 95,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Transforms mechanistic whole-brain biophysical modeling from small-N theoretical studies into a population-scale neuroscience instrument.",
+    "ripple": "Provides open lifespan normative E/I ratio reference trajectories directly applicable to Alzheimer’s, neurodevelopmental, and psychiatric biomarker research.",
+    "verification": "Peer-reviewed in Nature Methods (Dec 7, 2026) with validation across three circuit model families and 12,005 empirical scans from 14 datasets.",
+    "velocity": "Delivers 1,500–8,000× surrogate evaluation speedup and 50–100× end-to-end individual-level brain model optimization."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Zeng, Tian, Yeo et al. (Dec 7, 2026) — Optimizing Biophysical Large-Scale Brain Circuit Models with Deep Neural Networks, Nature Methods",
+      "url": "https://doi.org/10.1038/s41592-026-03292-7",
+      "type": "paper"
+    },
+    {
+      "label": "JClub Summary — DELSSOME Nature Methods (Dec 7, 2026)",
+      "url": "https://jclub.com.au/a/43149753",
+      "type": "explainer"
+    }
+  ]
+}

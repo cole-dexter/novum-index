@@ -1,0 +1,64 @@
+{
+  "id": "sigma-model-mass-gap-openai-2026",
+  "title": "AI Proof of Dynamical Mass Gap in the 2D Nonlinear Sigma Model Quantum Field Theory",
+  "shortTitle": "2D Nonlinear Sigma Model Mass Gap Proof",
+  "date": "2026-10-06",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Mathematical Physics",
+    "Constructive Quantum Field Theory",
+    "Renormalization Group"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Internal Frontier Math Model",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 51,
+  "aiTimeToSolve": "~3 hrs Pro compute",
+  "isAnchor": false,
+  "whyItMatters": "Establishes a complete constructive proof of a positive mass gap in the 2D nonlinear sigma model—the premier asymptotically free warm-up to the 4D Yang–Mills Millennium Prize Problem—sparking an international QFT decoding effort.",
+  "summary": "Conjectured since Alexander Polyakov’s 1975 asymptotic-freedom analysis, proving that the 2-dimensional non-Abelian O(N) nonlinear sigma model (N ≥ 3) possesses a rigorously constructed continuum limit with a strictly positive dynamical mass gap has long stood as the decisive lower-dimensional warm-up to the 4D Yang–Mills Millennium Prize Problem. Released on October 6, 2026 inside OpenAI’s bulk math drop (`github.com/openai/math`) and highlighted in Quanta Magazine (December 9, 2026), a ~250-page AI-generated proof establishes the full mass gap by exploiting the non-commutativity of rotations in three or more target dimensions versus two. Leading constructive QFT experts—including Roland Bauerschmidt (University of Bonn), Antti Kupiainen (University of Helsinki), and Shu-Heng Shao (MIT)—launched an open weekly decoding collaboration, with Kupiainen remarking that having the sigma-model mass-gap proof makes a complete Yang–Mills mass-gap solution look newly within reach.",
+  "technicalHighlights": [
+    "Constructs a complete mass-gap proof for an interacting, asymptotically free non-Abelian quantum field theory (the 2D nonlinear sigma model), going beyond the short-distance existence-only results for 4D Yang–Mills.",
+    "Exploits fundamental geometric differences between non-Abelian SO(3)/SO(N) target-space rotations and Abelian 2D rotations to control long-distance infrared fluctuations and establish exponential decay of correlations.",
+    "Catalyzed an open international constructive-QFT reading group led by Roland Bauerschmidt (Bonn) using AI agents to translate and audit the ~250-page proof line by line."
+  ],
+  "caveats": "Unrefereed ~250-page AI-composed manuscript containing dense, idiosyncratic prose that constructive QFT specialists estimate will take months to fully audit, distill, and verify down to every technical estimate.",
+  "contributors": [
+    "OpenAI Frontier Mathematics Team",
+    "Roland Bauerschmidt",
+    "Antti Kupiainen"
+  ],
+  "institutions": [
+    "OpenAI",
+    "University of Bonn",
+    "University of Helsinki"
+  ],
+  "scores": {
+    "foundational": 94,
+    "ripple": 91,
+    "verification": 74,
+    "velocity": 98
+  },
+  "scoreRationale": {
+    "foundational": "Tackles one of the premier 51-year-old open problems in constructive quantum field theory and directly informs the Yang–Mills mass gap.",
+    "ripple": "Energized the global mathematical-physics community around a potential unified calculus for asymptotically free quantum field theories.",
+    "verification": "Scored conservatively (74): hailed as groundbreaking by Bauerschmidt, Kupiainen, and Shao in Quanta (Dec 9, 2026), but full human verification of the ~250-page AI manuscript is still ongoing.",
+    "velocity": "Produced a complete constructive mass-gap argument in a single automated OpenAI compute run after five decades of human impasse."
+  },
+  "enables": [
+    "yang-mills-existence-2026"
+  ],
+  "sources": [
+    {
+      "label": "Quanta Magazine (Dec 9, 2026) — AI Comes for Quantum Field Theory, Partially Solving Yang–Mills & the Sigma Model Mass Gap",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "type": "explainer"
+    },
+    {
+      "label": "OpenAI — github.com/openai/math (Oct 6, 2026 Release Repository)",
+      "url": "https://github.com/openai/math",
+      "type": "code"
+    }
+  ]
+}

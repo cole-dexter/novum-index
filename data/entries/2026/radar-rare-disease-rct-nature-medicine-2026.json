@@ -1,0 +1,66 @@
+{
+  "id": "radar-rare-disease-rct-nature-medicine-2026",
+  "title": "RaDaR: Open-Source 32B Reasoning Model Nearly Doubles Physician Rare-Disease Diagnostic Accuracy in Nature Medicine Randomized Trial",
+  "shortTitle": "RaDaR Rare-Disease AI Randomized Trial",
+  "date": "2026-12-09",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Clinical AI",
+    "Rare Disease Diagnostics",
+    "Randomized Controlled Trial"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "RaDaR-32B (Open-Source Rare Disease Reasoning LLM)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "~3.8 min / rare-disease case",
+  "isAnchor": false,
+  "whyItMatters": "In a 28-hospital Nature Medicine randomized trial, open-weight 32B reasoning LLM RaDaR lifted physician rare-disease diagnostic accuracy from 28.0% to 49.4% (+21.4 pts, p < 0.0001) while surfacing a key overconfidence caveat.",
+  "summary": "Patients with rare diseases often endure multi-year diagnostic odysseys because clinicians rarely think to include ultra-rare disorders in initial differential diagnoses before ordering decisive genetic or biochemical tests. Published in Nature Medicine on December 9, 2026 (registered trial ChiCTR2500115619), Haichao Chen, Songchi Zhou, Zhengyun Zhao, and collaborators led by Tsinghua University and Peking Union Medical College Hospital developed RaDaR (Rare Disease Navigator)—an open-weight 32-billion-parameter reasoning model (built on DeepSeek-R1-Distill-Qwen-32B and trained on 49,170 real free-text cases plus 104,666 synthetic cases via reasoning distillation and DPO) small enough for local hospital deployment that outperformed 671B DeepSeek-R1 across external rare-disease benchmarks. In a randomized physician-assistance trial of 76 physicians across 28 hospitals solving real pre-diagnosis cases from neurology, internal medicine, and pediatrics, clinicians assisted by RaDaR + web search achieved 49.4% diagnostic accuracy versus 28.0% for web search alone (+21.4 percentage points, p < 0.0001; up from ~12% unaided baseline) with no extra time (~3.8 vs. 3.7 minutes/case).",
+  "technicalHighlights": [
+    "Randomized controlled trial across 76 physicians from 28 hospitals (36 RaDaR arm vs. 40 web-search control arm) demonstrated a +21.4 percentage point accuracy gain (49.4% vs. 28.0%, 95% CI 11.2–31.7, p < 0.0001).",
+    "Compact 32B open-weight reasoning model (weights and datasets released on Hugging Face) outperformed 671B DeepSeek-R1 (66.9% vs. 61.8%) and gpt-oss-120b on external Peking Union hospital rare-disease benchmarks.",
+    "Rigorously measured clinician calibration alongside accuracy, revealing that exploratory high-confidence error rates rose with AI assistance (65.9% vs. 27.1% in control)—establishing a crucial safety benchmark for clinical AI UX."
+  ],
+  "caveats": "Case-based vignette trial on 50 retrospective real cases from a single national referral hospital rather than a prospective live-patient outcomes trial; crucially, among wrong answers, 65.9% of RaDaR-assisted physicians reported high/very high confidence vs. 27.1% in the search-only arm (calibration error 0.48 vs. 0.39), underscoring the need for uncertainty safeguards prior to clinical deployment.",
+  "contributors": [
+    "Haichao Chen",
+    "Songchi Zhou",
+    "Zhengyun Zhao"
+  ],
+  "institutions": [
+    "Tsinghua University",
+    "Peking Union Medical College Hospital"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 88,
+    "verification": 95,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Landmark randomized clinical evaluation showing a compact, hospital-hostable open-source reasoning LLM can dramatically shorten rare-disease differential diagnosis.",
+    "ripple": "Open-weight 32B checkpoint + training data enable privacy-preserving hospital deployment globally, while its overconfidence finding directly shapes safe medical-AI regulation.",
+    "verification": "Peer-reviewed randomized controlled trial in Nature Medicine (Dec 9, 2026; ChiCTR2500115619) with blinded dual-reviewer grading and open weights on Hugging Face.",
+    "velocity": "Lifted specialist accuracy from ~13% unaided to 49.4% within ~3.8 minutes per complex rare-disease case."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Chen, Zhou, Zhao et al. (Dec 9, 2026) — A Reasoning Large Language Model for Rare-Disease Diagnosis: A Randomized AI Physician-Assistance Trial, Nature Medicine",
+      "url": "https://doi.org/10.1038/s41591-026-04765-0",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv Preprint — A Specialized Reasoning Large Language Model for Accelerating Rare Disease Diagnosis (arXiv:2606.24510)",
+      "url": "https://arxiv.org/abs/2606.24510",
+      "type": "paper"
+    },
+    {
+      "label": "Hugging Face — sczzz/RaDaR-32B (Open Weights & Model Card)",
+      "url": "https://huggingface.co/sczzz/RaDaR-32B",
+      "type": "code"
+    }
+  ]
+}
