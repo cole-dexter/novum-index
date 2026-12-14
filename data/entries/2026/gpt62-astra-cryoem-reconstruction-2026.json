@@ -1,0 +1,60 @@
+{
+  "id": "gpt62-astra-cryoem-reconstruction-2026",
+  "title": "Autonomous Cryo-EM 3D Density & Atomic Structure Reconstruction From Raw Microscope Movies via GPT-6.2 Astra",
+  "shortTitle": "GPT-6.2 Astra Autonomous Cryo-EM Structures",
+  "date": "2026-12-10",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Cryo-Electron Microscopy",
+    "Structural Biology",
+    "Autonomous Scientific Agents"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "OpenAI GPT-6.2 Astra Autonomous Coding & Structural Biology Agent",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "Hours (vs. weeks of expert analysis)",
+  "isAnchor": false,
+  "whyItMatters": "Writing its own custom GPU reconstruction code from scratch, GPT-6.2 Astra autonomously turned raw cryo-EM microscope movies into expert-resolution 3D atomic models in hours.",
+  "summary": "Published on December 10, 2026 by OpenAI and Ligo Biosciences alongside the 100-task CryoAnalysisBench evaluation suite, researchers demonstrated that autonomous agents powered by GPT-6.2 Astra can reconstruct 3D electron-density maps directly from raw cryo-electron microscopy (cryo-EM) detector movies and build all-atom macromolecular structures from density maps plus primary protein sequences—without relying on pre-packaged domain software suites such as cryoSPARC or RELION. Instead, the agent wrote, profiled, debugged, and executed its own custom GPU signal-processing, motion-correction, CTF-estimation, particle-picking, 3D Fourier-reconstruction, and atomic-coordinate fitting code, matching human-expert spatial resolution on multiple experimental macromolecular complexes in hours rather than weeks of specialist iteration.",
+  "technicalHighlights": [
+    "Introduces CryoAnalysisBench (100 experimental cryo-EM tasks co-developed with Ligo Biosciences) grading end-to-end raw-movie-to-density and map-to-atomic-model reconstructions against human-expert PDB depositions.",
+    "Operates without specialized structural-biology packages: GPT-6.2 Astra synthesizes custom GPU reconstruction algorithms directly from raw micrograph movies and protein sequences.",
+    "Compresses multi-week manual cryo-EM processing workflows into unattended multi-hour runs while matching expert resolution on well-behaved macromolecular specimens."
+  ],
+  "caveats": "OpenAI technical report and preprint rather than a peer-reviewed journal publication; OpenAI candidly reports that expert-level resolution was achieved primarily on more tractable, rigid complexes, whereas conformationally heterogeneous or ultra-low-SNR datasets and cascading early particle-picking mistakes still degrade reconstruction fidelity.",
+  "contributors": [
+    "OpenAI Science & Applied AI Team",
+    "Ligo Biosciences Research Team"
+  ],
+  "institutions": [
+    "OpenAI",
+    "Ligo Biosciences"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 84,
+    "verification": 77,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates that general frontier reasoning agents can invent and execute end-to-end GPU inverse-imaging pipelines on noisy raw experimental physics/biology data without domain software.",
+    "ripple": "Directly addresses the data-processing bottleneck behind cryo-EM’s exponential growth in structural biology and drug discovery.",
+    "verification": "Graded quantitatively against ground-truth expert reconstructions across 100 experimental CryoAnalysisBench tasks with transparent failure-mode reporting, pending external peer review.",
+    "velocity": "Collapses weeks of specialist cryo-EM image-processing iteration into hours of autonomous GPU code synthesis and execution."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "OpenAI — Reconstructing molecular structures with AI (CryoAnalysisBench & GPT-6.2 Astra, Dec 10, 2026)",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "type": "paper"
+    },
+    {
+      "label": "CMS Critic — OpenAI and Ligo Biosciences build CryoAnalysisBench for cryo-EM tasks (Dec 10, 2026)",
+      "url": "https://cmscritic.com/news/openai/reconstructing-molecular-structures-with-ai",
+      "type": "explainer"
+    }
+  ]
+}

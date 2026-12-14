@@ -1,0 +1,62 @@
+{
+  "id": "anthropic-openai-classical-public-key-crypto-weaknesses-2026",
+  "title": "Independent Frontier-AI Discovery of Mathematical Weaknesses in Classical Public-Key Cryptography",
+  "shortTitle": "AI-Discovered Classical Crypto Weaknesses",
+  "date": "2026-12-05",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Cryptanalysis",
+    "Public-Key Cryptography",
+    "AI Safety & Frontier Evaluation"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Unreleased Anthropic & OpenAI Frontier Models (Independent Pre-Deployment Evaluations)",
+  "verificationStatus": "Contested / Partial",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Anthropic and OpenAI disclosed that unreleased frontier models independently found unknown mathematical weaknesses in classical internet public-key cryptography, accelerating PQC migration to 2027.",
+  "summary": "In a rare coordinated joint statement published on December 5, 2026—three days after a December 2 US Government / NSA advisory calling for accelerated post-quantum migration—Anthropic and OpenAI disclosed that researchers testing unreleased frontier models at each laboratory had separately discovered previously unknown mathematical weaknesses in classical public-key cryptography currently protecting internet traffic. According to the joint disclosure, the weaknesses reside in the underlying mathematics and have always existed, are unrelated to Anthropic’s autumn 2026 lattice-cryptography papers, do not affect NIST’s post-quantum cryptography (PQC) standards, and do not pose an immediate public exploit threat, but were sufficiently consequential that both labs reported them promptly to US federal authorities, tightened commercial and internal cryptanalysis safeguards, withheld technical methods and exact timelines under coordinated responsible disclosure, and compressed their own enterprise PQC migrations from multi-year schedules into the first half of 2027.",
+  "technicalHighlights": [
+    "Two competing frontier labs (Anthropic and OpenAI) independently uncovered previously unknown mathematical weaknesses in deployed classical internet public-key primitives while evaluating unreleased models.",
+    "Confirmed directly to US national-security authorities (referenced in the December 2 federal PQC advisory) while explicitly verifying that NIST post-quantum standards rely on unaffected mathematical foundations.",
+    "Triggered immediate industry-wide compression of post-quantum migration timelines—including Anthropic, OpenAI, and major cloud/CDN providers advancing PQC cutovers to H1 2027—and stricter model cryptanalysis guardrails."
+  ],
+  "caveats": "Categorized as Contested / Partial with a conservative verification score because, under coordinated national-security responsible disclosure, neither Anthropic, OpenAI, nor the NSA has published the affected algorithms/parameter regimes, asymptotic complexity bounds, or mathematical proofs for independent academic inspection.",
+  "contributors": [
+    "Anthropic Frontier Red Team & Cryptography Researchers",
+    "OpenAI Safety & Cryptography Researchers"
+  ],
+  "institutions": [
+    "Anthropic",
+    "OpenAI"
+  ],
+  "scores": {
+    "foundational": 88,
+    "ripple": 94,
+    "verification": 52,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Marks a watershed moment where two independent frontier models uncovered latent mathematical weaknesses in classical internet cryptography that decades of human cryptanalysis had missed.",
+    "ripple": "Directly catalyzed a December 2026 US Government / NSA advisory and compressed global enterprise post-quantum migration schedules by years into H1 2027.",
+    "verification": "Jointly attested by Anthropic, OpenAI, and US government advisories, but scored conservatively (52) because all technical proofs and algorithmic specifics remain classified/withheld from academic peer review.",
+    "velocity": "Independent discovery by unreleased frontier models during pre-deployment capability testing compressed years of open cryptanalytic risk into an actionable defensive window."
+  },
+  "enables": [
+    "aristotle-libcrux-ml-kem-fips203-lean-2026"
+  ],
+  "sources": [
+    {
+      "label": "Anthropic & OpenAI — Joint statement on recent advances in cryptography (Dec 5, 2026)",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "type": "announcement"
+    },
+    {
+      "label": "Quanta Magazine — The AI Avalanche Continues to Sweep Over Math (Context on Dec 2026 Crypto & Math Wave)",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "type": "explainer"
+    }
+  ]
+}

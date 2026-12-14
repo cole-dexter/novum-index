@@ -1,0 +1,60 @@
+{
+  "id": "vc-dimension-polygon-visibility-six-lean-2026",
+  "title": "Exact VC-Dimension of Visibility in Simple Polygons Is Six via Gemini 4 Carbon, SAT & Lean 4",
+  "shortTitle": "Polygon Visibility VC-Dimension Is 6 (Lean)",
+  "date": "2026-11-24",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Computational Geometry",
+    "Discrete Geometry",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Google Gemini 4 Carbon + SAT Solver + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 28,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Settles a 28-year-old computational geometry problem by proving no simple polygon shatters seven visibility targets—pinning maximum visibility VC-dimension to 6 via SAT and Lean 4.",
+  "summary": "Submitted to arXiv on November 24, 2026 (arXiv:2611.31760) by Dror Aiger (Google Research) and Sariel Har-Peled (University of Illinois Urbana-Champaign), this work resolves a longstanding open problem in discrete and computational geometry dating back to Pavel Valtr’s 1998 construction showing that six points in a simple polygon can be shattered by visibility guards (while previous upper bounds stood at 23 and later 14 by Gilbers and Klein, 2014). Using an AI solver built on Gemini 4 Carbon to derive the geometric upper-bound reduction, the authors prove that no simple polygon—even with targets in strictly convex position—can shatter seven targets, pinning the maximum visibility Vapnik–Chervonenkis (VC) dimension of a simple polygon to exactly 6. The proof classifies the convex-hull configurations of seven hypothetical shattered targets into 74 cases, encodes hole-freeness and chord-visibility obstructions as Boolean constraints on links and triple orientations, and excludes all 74 cases via independently checkable SAT refutations alongside an independent Lean 4 formalization.",
+  "technicalHighlights": [
+    "Determines the exact maximum visibility VC-dimension of simple polygons to be 6 (matching Valtr’s 1998 lower bound and closing the gap from Gilbers–Klein’s 2014 upper bound of 14).",
+    "AI-derived reduction decomposes any seven-point visibility shattering configuration into 74 convex-hull cases encoded via hole-free link and orientation axioms.",
+    "Double-verified by independently checkable SAT unsatisfiability certificates across all 74 cases and a standalone Lean 4 formalization against an axiomatic simple-polygon interface."
+  ],
+  "caveats": "ArXiv preprint awaiting journal peer review; the Lean 4 formalization verifies the combinatorial upper-bound deduction relative to an explicit axiomatic interface for simple-polygon visibility rather than a full Jordan-curve topological development in Mathlib.",
+  "contributors": [
+    "Dror Aiger",
+    "Sariel Har-Peled"
+  ],
+  "institutions": [
+    "Google Research",
+    "University of Illinois Urbana-Champaign"
+  ],
+  "scores": {
+    "foundational": 81,
+    "ripple": 79,
+    "verification": 91,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Pins down the exact fundamental VC-dimension constant (6) for simple-polygon visibility after 28 years of incremental upper-bound improvements.",
+    "ripple": "Directly tightens ε-net sampling constants and approximation bounds for art-gallery guarding and geometric range-space algorithms in simple polygons.",
+    "verification": "Backed by an arXiv preprint, reproducible SAT refutations for all 74 cases, and an independent Lean 4 formalization over explicit polygon-visibility axioms.",
+    "velocity": "AI-derived case reduction and automated SAT/Lean certification collapsed a 14-down-to-6 combinatorial gap that had stalled manual geometric casework since 2014."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv — The VC-Dimension of Visibility in Simple Polygons Is Six (arXiv:2611.31760, Nov 24, 2026)",
+      "url": "https://arxiv.org/abs/2611.31760",
+      "type": "paper"
+    },
+    {
+      "label": "Google Research Author Portal — Dror Aiger (Visibility VC-Dimension & Lean 4 Verification)",
+      "url": "https://research.google/people/droraiger/",
+      "type": "code"
+    }
+  ]
+}

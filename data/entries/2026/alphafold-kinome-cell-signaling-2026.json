@@ -1,0 +1,74 @@
+{
+  "id": "alphafold-kinome-cell-signaling-2026",
+  "title": "AlphaFold Kinome: 3D Structural Mapping of Cellular Kinase Signaling Networks & Zero-Shot Pathway Discovery",
+  "shortTitle": "AlphaFold Kinome: 3D Cell Signaling Atlas",
+  "date": "2026-12-10",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Systems & Network Biology",
+    "Structural Biology",
+    "Cell Signaling"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "AlphaFold Kinome (Built on AlphaFold 3 + Google Antigravity Science Skill)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Models full-length 3D kinase–substrate complexes to map 154M+ phosphorylation links across 6 species, outperforming wet-lab peptide screens and discovering live-cell yeast division targets.",
+  "summary": "Introduced on December 10, 2026 by Google DeepMind in collaboration with Sir Paul Nurse’s laboratory at the Francis Crick Institute and EMBL-EBI, AlphaFold Kinome extends AlphaFold 3 from static biomolecular structure prediction to dynamic cellular signaling networks. More than 95% of known eukaryotic protein phosphorylation sites previously lacked an identified upstream kinase because wet-lab short-peptide screens miss distal 3D docking interactions on folded full-length substrates. By modeling the kinase, full-length target protein, and essential chemical cofactors jointly in 3D space—paired with a pairwise interaction probability and a five-tier Site Trust Score with calibrated abstention—AlphaFold Kinome ranked true upstream kinases at a median rank of 12 out of all 372 active human serine/threonine kinases on unseen sites (versus median rank 33 for wet-lab peptide screens, and rank 5 in the Very High trust tier). Trained solely on human and mouse data, the model generalized zero-shot across >1 billion years of evolution to fission yeast (Schizosaccharomyces pombe), achieving median rank 4 across 109 active kinases; rapid live-cell switch-off experiments of the essential cell-division kinase Ark1 in Sir Paul Nurse’s lab confirmed previously unannotated phosphorylation targets in chromosome separation and nuclear RNA processing. Over 154 million predictions across six species were released openly in the EMBL-EBI AlphaFold Database.",
+  "technicalHighlights": [
+    "Jointly models full-length substrate proteins, active kinases, and cofactors in 3D atop AlphaFold 3, cutting candidate shortlists across 372 human Ser/Thr kinases by nearly two-thirds over wet-lab peptide screens (median rank 12 vs. 33; median rank 5 on Very High trust sites).",
+    "Generalizes zero-shot across >1 billion years of evolution to S. pombe (median rank 4 across 109 yeast kinases), reconstructing canonical pathways and predicting novel Ark1 cell-division targets validated within minutes in live-cell switch-off assays at the Francis Crick Institute.",
+    "Introduces a five-tier Site Trust Score covering ~80% of catalogued human phosphosites in trusted tiers while flagging noisy mass-spectrometry artifacts for abstention.",
+    "Releases 154M+ open kinase-signaling predictions across human, mouse, fruit fly, C. elegans, budding yeast, and fission yeast in the EMBL-EBI AlphaFold Database alongside an Antigravity agent skill."
+  ],
+  "caveats": "Preprint release not yet peer-reviewed in a journal; 3D structural compatibility predicts biochemical capacity to phosphorylate a site rather than guaranteeing co-expression, subcellular co-localization, or temporal encounter inside a specific tissue without downstream multi-omic filtering.",
+  "contributors": [
+    "Souradeep Basu",
+    "Michal Zielinski",
+    "Yannis Assael",
+    "Joseph Curran",
+    "Paul Nurse",
+    "John Jumper",
+    "Pushmeet Kohli",
+    "Demis Hassabis"
+  ],
+  "institutions": [
+    "Google DeepMind",
+    "Francis Crick Institute",
+    "EMBL-EBI",
+    "Isomorphic Labs"
+  ],
+  "scores": {
+    "foundational": 87,
+    "ripple": 91,
+    "verification": 81,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Bridges the longstanding gap between static 3D structural biology and proteome-wide post-translational signaling networks, where >95% of known phosphosites lacked assigned kinases.",
+    "ripple": "Immediate open integration of 154M+ ranked signaling links across six flagship organisms into the EMBL-EBI AlphaFold Database accelerates oncology, cell-cycle, and drug-mechanism discovery globally.",
+    "verification": "Backed by prospective live-cell Ark1 kinase switch-off validation in Sir Paul Nurse’s Francis Crick lab and open EMBL-EBI predictions, while formal journal peer review of the preprint remains underway.",
+    "velocity": "Compresses months of kinome-wide peptide screening across evolutionarily distant species into precomputed 3D structural rankings."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Google DeepMind — AlphaFold Kinome: Mapping the internal wiring of the cell (Dec 10, 2026)",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "type": "announcement"
+    },
+    {
+      "label": "EMBL-EBI AlphaFold Protein Structure Database — AlphaFold Kinome Annotations",
+      "url": "https://alphafold.ebi.ac.uk/",
+      "type": "code"
+    },
+    {
+      "label": "MLQ.ai — DeepMind’s AlphaFold Kinome maps cellular kinase signaling networks (Dec 10, 2026)",
+      "url": "https://mlq.ai/news/google-deepmind-introduces-alphafold-kinome-to-map-cellular-kinase-signaling-networks/",
+      "type": "explainer"
+    }
+  ]
+}

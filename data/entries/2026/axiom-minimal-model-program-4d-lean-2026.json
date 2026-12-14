@@ -1,0 +1,58 @@
+{
+  "id": "axiom-minimal-model-program-4d-lean-2026",
+  "title": "Complete Lean 4 Formalization of the Minimal Model Program in Dimensions 2, 3, and 4 (2.1M Lines)",
+  "shortTitle": "Minimal Model Program Formalized (Dim 2–4)",
+  "date": "2026-11-17",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Birational Algebraic Geometry",
+    "Minimal Model Program",
+    "Formal Verification"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Axiom Math Autonomous Proving Agents + Lean 4 (Stacks Project Library)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 38,
+  "aiTimeToSolve": "Days (atop formalized Stacks Project)",
+  "isAnchor": false,
+  "whyItMatters": "Compiles 2.1 million lines of Lean 4 unifying classical 2D/3D birational geometry and BCHM with full formal verification of OpenAI’s 4-dimensional Minimal Model Program manuscripts.",
+  "summary": "Released on November 17, 2026 at github.com/AxiomMath/MMP, Axiom Math published a 2.1-million-line machine-checked Lean 4 library formalizing the Minimal Model Program (MMP) across dimensions 2, 3, and 4. Building directly on Mathlib and Axiom’s prior Lean formalization of Johan de Jong’s Stacks Project, Axiom’s autonomous proving agents unified a century of classical birational geometry—Castelnuovo’s contraction theorem and the Enriques–Kodaira surface classification in dimension 2, Mori’s Fields-Medal 3-fold flip existence (1988) and Shokurov’s 3-fold flip termination (1992), and Birkar–Cascini–Hacon–McKernan (BCHM) log-flips with scaling—with machine-checked verification of OpenAI’s October 2026 manuscripts claiming to resolve the remaining open cases of the 4-dimensional Minimal Model Program (specifically unconditional termination of flips for projective log canonical fourfolds with rational boundary). Because intricate 4-fold singularity discrepancy casework previously lacked any scheme-theoretic formal library and would have required years of manual refereeing, compiling the 2D–4D MMP into a single reusable Lean codebase converts unformalized AI manuscripts into composable mathematical infrastructure.",
+  "technicalHighlights": [
+    "Packages 2.1 million lines of machine-checked Lean 4 (github.com/AxiomMath/MMP) built atop Mathlib and Axiom’s formalized Stacks Project APIs for schemes, sheaf cohomology, and birational morphisms.",
+    "Unifies Enriques–Kodaira 2D surfaces, Mori–Shokurov 3D flips and termination, and BCHM log-MMP with scaling in one formal hierarchy.",
+    "Formally verifies OpenAI’s autumn 2026 manuscripts settling the remaining open termination cases for projective log canonical fourfolds with rational boundary, closing the 4-dimensional MMP in Lean 4."
+  ],
+  "caveats": "While all 2.1 million lines compile against the Lean 4 kernel, independent birational geometers must still audit top-level definitions of klt/log-canonical singularities, rational boundaries, and extremal contractions across the Stacks-based interface to confirm zero semantic drift from standard algebraic-geometry conventions.",
+  "contributors": [
+    "Axiom Math Research & Formalization Team"
+  ],
+  "institutions": [
+    "Axiom Math"
+  ],
+  "scores": {
+    "foundational": 94,
+    "ripple": 92,
+    "verification": 90,
+    "velocity": 96
+  },
+  "scoreRationale": {
+    "foundational": "Completes and machine-verifies the 4-dimensional Minimal Model Program (open in full generality since Mori’s 1988 3-fold breakthrough) while formalizing a century of 2D/3D/BCHM birational geometry.",
+    "ripple": "Establishes permanent, reusable Lean 4 scheme-and-singularity infrastructure enabling higher-dimensional birational geometry and cross-lab verification of AI-generated manuscripts.",
+    "verification": "Open-source 2.1M-line Lean 4 repository (AxiomMath/MMP) checked by the Lean kernel, docked slightly pending external mathematician review of top-level algebraic-geometry definitions.",
+    "velocity": "Closed a 2.1-million-line formalization gap within weeks of OpenAI’s October 6 unformalized 4-fold MMP preprints."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Axiom Math — The Minimal Model Program, Formalized in Lean (Nov 17, 2026)",
+      "url": "https://axiommath.ai/research/the-minimal-model-program-formalized/",
+      "type": "announcement"
+    },
+    {
+      "label": "GitHub — AxiomMath/MMP (2.1M-Line Lean 4 Formalization)",
+      "url": "https://github.com/AxiomMath/MMP",
+      "type": "formal-verification"
+    }
+  ]
+}

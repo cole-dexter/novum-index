@@ -87,8 +87,9 @@ export const PLATE_LOCI = [
     landmarkIds: [
       'openai-abc-vojta-zilber-pink-lean-2026',
       'openai-arithmetic-tensor-schanuel-2026',
+      'resolution-of-singularities-pos-mixed-char-lean-2026',
+      'axiom-minimal-model-program-4d-lean-2026',
       'euclidean-asymptotic-spectrum-tensors-2026',
-      'jacobian-conjecture-disproof-2026',
       'cohen-lenstra-5-torsion-deepmind-2026',
     ],
     labelPos: [528, 378, 'middle'],
@@ -105,6 +106,7 @@ export const PLATE_LOCI = [
       'reinhardt-conjecture-lean-2026',
       'hadwiger-nelson-plane-6colors-2026',
       'hadwiger-covering-3d-2026',
+      'vc-dimension-polygon-visibility-six-lean-2026',
       'petty-equilateral-dim5-hyprover-2026',
       'flyspeck-kepler-conjecture-2014',
     ],
@@ -134,39 +136,44 @@ export const PLATE_LOCI = [
     discipline: 'Computer Science & AI',
     equation: 'T(n) = O(n²⁻δ)  ·  Size(TC⁰-Frege) ≤ 2^{n^ε}',
     description:
-      'Coaxial teal Steiner lunes and inscribed 8-vertex hypercube octagrams representing subquadratic fine-grained algorithms, subexponential proof complexity, and large-scale formal software verification.',
+      'Coaxial teal Steiner lunes and inscribed 8-vertex hypercube octagrams representing subquadratic fine-grained algorithms, hypercube noise stability, subexponential proof complexity, and formal cryptographic verification.',
     landmarkIds: [
       'subquadratic-3sum-subcubic-apsp-2026',
+      'symmetric-q-noise-stability-boolean-lean-2026',
+      'aristotle-libcrux-ml-kem-fips203-lean-2026',
       'claude-oss-fuzz-formal-verification-2026',
       'tc0-frege-subexponential-lean-2026',
       'set-cover-conjecture-refutation-2026',
-      'sdp-extended-formulations-csp-gpt6-2026',
     ],
     labelPos: [718, 556, 'middle'],
   },
   {
     id: 'audit-vernier',
-    title: 'Central Vernier Ring: 7 AI Literature Audit Campaigns',
-    shortLabel: '7 Literature Audit Sweeps',
+    title: 'Central Vernier Ring: 8 AI Literature & Verifier Audits',
+    shortLabel: '8 Literature & Verifier Audits',
     discipline: 'Computer Science & AI',
     equation: 'Scanned → AI-Flagged → Human-Confirmed',
     description:
-      'Graduated r = 118 meridian circle bearing 7 compass vernier diamonds for the companion ledger of bulk autoformalization (PaperLib, CPython Lean 4) and AI error-hunting audits across math, physics, verifiers, and economics.',
-    landmarkIds: ['deepmind-formal-papers-paperlib-2026'],
+      'Graduated r = 118 meridian circle bearing 8 compass vernier diamonds for the companion ledger of multi-kernel Lean verification (MIT 1.86M-line audit), bulk autoformalization (PaperLib, CPython Lean 4), and AI literature error audits.',
+    landmarkIds: [
+      'openai-erh-dedekind-hecke-artin-lean-2026',
+      'deepmind-formal-papers-paperlib-2026',
+    ],
     isAuditLocus: true,
     labelPos: [800, 588, 'middle'],
   },
   {
     id: 'biomolecular-helix',
     title: 'Parametric Double-Helical Protein & Genome Ribbon',
-    shortLabel: 'AlphaFold · RFdiffusion · Evo',
+    shortLabel: 'AlphaFold · Kinome · Evo',
     discipline: 'Biology & Medicine',
     equation: 'r(t) = γ(t) ± A(t) sin(7πt) n̂(t)',
     description:
-      'Conjugate double-stranded helical ribbon weaving from the central singularity through the upper biological focus to the eastern pole, encoding atomic biomolecular structure prediction and de novo protein/genome design.',
+      'Conjugate double-stranded helical ribbon weaving from the central singularity through the upper biological focus to the eastern pole, encoding atomic biomolecular structure prediction, 3D kinome signaling, and de novo protein/genome design.',
     landmarkIds: [
       'alphafold-2-2020',
       'alphafold-3-2024',
+      'alphafold-kinome-cell-signaling-2026',
       'rfdiffusion-protein-design-2023',
       'proteinmpnn-sequence-design-2022',
       'evo-2-genome-design-2025',
@@ -175,15 +182,16 @@ export const PLATE_LOCI = [
   },
   {
     id: 'cellular-capsid-shell',
-    title: 'Icosahedral Phage Capsid & CellGemma Perturbation Manifold',
-    shortLabel: 'Evo Phage & CellGemma',
+    title: 'Icosahedral Phage Capsid & Single-Cell Perturbation Manifold',
+    shortLabel: 'Evo Phage · CellGemma · scDORI',
     discipline: 'Biology & Medicine',
     equation: 'T = 1 Icosahedral Symmetry  ·  ∂x/∂t = f_θ(x, u_pert)',
     description:
-      'Orthographic 20-facet icosahedral viral capsid and single-cell perturbation response trajectories at (1106, 264), representing viable AI-designed bacteriophages, CellGemma cellular perturbation modeling, and clinical AI.',
+      'Orthographic 20-facet icosahedral viral capsid and single-cell perturbation trajectories at (1106, 264), representing viable AI-designed bacteriophages, CellGemma and scDORI cancer plasticity manifolds, and clinical AI.',
     landmarkIds: [
       'evo-viable-bacteriophages-2026',
       'cellgemma-perturbation-cancer-2026',
+      'scdori-glioblastoma-myt1l-plasticity-nature-2026',
       'rf409-insulin-receptor-agonist-2026',
       'screentrustmri-lancet-breast-ai-2026',
       'sted-fm-super-resolution-microscopy-2026',
@@ -243,18 +251,18 @@ export const PLATE_LOCI = [
   {
     id: 'crystal-lattice',
     title: 'Bravais Hexagonal Crystal Shell & Reaction PES Loop',
-    shortLabel: 'GNoME · MatterGen · MLFF',
+    shortLabel: 'GNoME · MatterGen · AI-Chemist',
     discipline: 'Chemistry & Materials',
     equation: 'E_tot = ∑ᵢ E_θ({rᵢⱼ})  ·  a₁·a₂ = |a|² cos(120°)',
     description:
-      'Two-shell hexagonal Bravais coordination lattice and potential-energy-surface osculating loop at (1134, 650) representing universal machine-learning force fields, generative crystal diffusion, and solid-state Li⁺ electrolytes.',
+      'Two-shell hexagonal Bravais coordination lattice and potential-energy-surface osculating loop at (1134, 650) representing universal machine-learning force fields, generative crystal diffusion, solid-state Li⁺ electrolytes, and autonomous robotic electrocatalysis.',
     landmarkIds: [
       'gnome-materials-2023',
       'mattergen-materials-2025',
       'behler-parrinello-nn-potentials-2007',
       'm3gnet-universal-periodic-table-iap-2022',
       'multi-li-clustering-mlff-nature-2026',
-      'discovery-learning-battery-life-2026',
+      'autonomous-ai-chemist-hec-urea-oxidation-jacs-2026',
     ],
     labelPos: [1170, 712, 'start'],
   },
@@ -748,8 +756,8 @@ export function buildPlateSvg({
   matchedIds = null,
   maxYear = 2026,
 } = {}) {
-  const totalCount = breakthroughs.length || 490;
-  const auditCount = audits.length || 7;
+  const totalCount = breakthroughs.length || 501;
+  const auditCount = audits.length || 8;
 
   const styleBlock = standalone
     ? `

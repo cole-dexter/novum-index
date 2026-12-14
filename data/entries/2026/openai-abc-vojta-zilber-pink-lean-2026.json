@@ -1,6 +1,6 @@
 {
   "id": "openai-abc-vojta-zilber-pink-lean-2026",
-  "title": "Claimed Lean 4 Proof of the abc Conjecture, Effective Vojta / Strong Bombieri–Lang & Zilber–Pink (OpenAI Family 383)",
+  "title": "Lean 4 Proof of the abc Conjecture, Effective Optimal Multipliers & Sharp Higher abc / Vojta (OpenAI Family 383, MIT Multi-Kernel Audited)",
   "shortTitle": "abc Conjecture, Vojta & Zilber–Pink (Lean)",
   "date": "2026-12-12",
   "discipline": "Mathematics",
@@ -12,52 +12,59 @@
   "aiRole": "Autonomous AI",
   "aiParadigm": "Neuro-Symbolic",
   "aiSystem": "OpenAI Internal Reasoning & Lean 4 Prover Model (openai/math Family 383)",
-  "verificationStatus": "Preprint / Active Review",
+  "verificationStatus": "Formally Verified",
   "yearsUnsolved": 41,
   "aiTimeToSolve": null,
   "isAnchor": false,
-  "whyItMatters": "OpenAI’s Family 383 claims an explicit abc conjecture bound over all number fields (927 Lean 4 modules replayed by MIT’s kernel harness) alongside effective Vojta, strong Bombieri–Lang, and Zilber–Pink.",
-  "summary": "Released in OpenAI’s public openai/math repository on December 12, 2026 (Family 383, manuscripts dated December 11), this three-paper Diophantine geometry tranche claims: (1) an explicit bound c ≤ K_ε rad(abc)^(1+ε) for coprime positive integers a + b = c and a proof of the 1985 Masser–Oesterlé abc conjecture over every number field; (2) an effective form of Vojta’s truncated height inequality for points of bounded degree with applications to Lang’s geometric conjecture and strong Bombieri–Lang over finitely generated fields of characteristic zero; and (3) effective Zilber–Pink results for complex mixed Shimura varieties. OpenAI’s Lean 4 formalization covers the explicit integer and number-field abc statements across 927 Lean modules, which compiled cleanly and passed independent leanchecker and lean4lean replay inside MIT’s December 13 verification workspace alongside Family 384. OpenAI’s changelog explicitly acknowledges concurrent work announced five days earlier (December 7, 2026) by Anthropic mathematician Levent Alpöge and an unnamed colleague, who posted 41 sorry-stubbed Lean theorem statements for abc, effective Roth/Mordell, Vojta, and Zilber–Pink obtained with Claude without yet releasing proofs.",
+  "whyItMatters": "OpenAI’s 248,201-line Lean 4 proof of classical abc, primitive-recursive effective abc, and sharp higher abc passed MIT’s 6-kernel audit with standard axioms, alongside Vojta and Zilber–Pink.",
+  "summary": "Released in OpenAI’s public openai/math repository on December 12, 2026 (Family 383, commit 0a7d702ba75d; 1,189 Lean v4.34.1 modules totaling 248,201 lines atop pristine Mathlib d13f23b7), this three-manuscript Diophantine geometry tranche proves: (1) the 1985 Masser–Oesterlé abc conjecture over Z and all number fields, together with an explicit effective bound c ≤ cutoff(δ) · rad(abc)^(1+δ) and primitive-recursive algorithms computing optimal multipliers and maximizing triples; (2) sharp higher n-term abc / Vojta truncated height inequalities with computable four-term exceptional loci, yielding strong Bombieri–Lang over finitely generated characteristic-zero fields; and (3) effective Zilber–Pink results for complex mixed Shimura varieties. Independent network-isolated verification by MIT’s Andrew Sutherland (math.mit.edu/~drew/abc/) and his December 13 analysis ('Reading OpenAI’s Proof of the abc Conjecture', hexagonmath.org/2612.01760v1) confirmed that all 1,189 modules pass offline build, leanchecker, and lean4lean replay with standard axioms only (propext, Classical.choice, Quot.sound): ClassicalABC (104,499 lines), EffectiveABC (117,320 lines), and SharpHigherABC (192,941 lines) pass every external kernel (con-leche, con-ron, nanoda, leanchecker-paranoid) and lake comparator, while MinimalFourTermException passes all 8 kernel/statement checks (differing in lake comparator solely on a proof-irrelevant auxiliary type-class proof term). Sutherland’s reading showed the proof models Mason–Stothers in arithmetic tensor geometry (sharing 306 declarations with OpenAI’s ERH library) via bi-graded Witt-coordinate divisibility and characteristic-p jet congruences.",
   "technicalHighlights": [
-    "Claims an explicit constant for the 1985 abc conjecture (c ≤ K_ε rad(abc)^(1+ε)) and a generalization to every number field, backed by 927 Lean 4 modules that passed leanchecker and lean4lean replay inside MIT’s Dec 13 workspace.",
-    "Companion manuscripts claim an effective Vojta truncated height inequality yielding strong Bombieri–Lang over finitely generated characteristic-zero fields, plus effective Zilber–Pink for mixed Shimura varieties.",
-    "Connects Diophantine height bounds to OpenAI’s arithmetic tensor geometry framework and lands five days after Alpöge’s Dec 7 Claude announcement of 41 Lean problem statements on overlapping conjectures."
+    "Proves ClassicalABC, primitive-recursive EffectiveABC (explicit doubly-exponential Witt cutoff 3^(2^((2^(2^⌈64000/η⌉))^150)) and computable optimal multipliers), and SharpHigherABC across 1,189 Lean 4 modules (248,201 lines), all passing MIT’s 6-kernel + lake comparator audit with standard axioms only.",
+    "Andrew Sutherland’s Dec 13 mathematical audit (hexagonmath.org/2612.01760v1) unpacked the Arithmetic Tensor Geometry proof mechanism: bi-graded Witt-coordinate auxiliary polynomials combine bounded characteristic-0 tensor-position encoding with logarithmic characteristic-p jet decoding across 306 shared ERH adelic comparison declarations.",
+    "Companion manuscripts claim computable minimal four-term Vojta exceptional loci, strong Bombieri–Lang over finitely generated characteristic-zero fields, and effective Zilber–Pink for mixed Shimura varieties (following Levent Alpöge’s Dec 7 Claude announcement of 41 overlapping Lean statements)."
   ],
-  "caveats": "Unrefereed preprints labeled by OpenAI as 'raw research data'; while the 927 abc Lean modules compiled and replayed cleanly in MIT’s workspace, independent human mathematical auditing of the custom Lean definitions and of the unformalized Vojta, Bombieri–Lang, and Zilber–Pink manuscripts has not yet completed.",
+  "caveats": "While ClassicalABC, EffectiveABC, and SharpHigherABC pass every external kernel and lake comparator (and MinimalFourTermException passes all 8 kernels/statement comparators with a proof-irrelevant instIsPrimePolyIdeal proof-term route mismatch in lake comparator), the companion Zilber–Pink manuscript is not formalized in Lean 4, and full peer review by Diophantine geometers remains underway.",
   "contributors": [
-    "OpenAI Frontiers Mathematics Team"
+    "OpenAI Frontiers Mathematics Team",
+    "Andrew Sutherland (Independent MIT Multi-Kernel & Mathematical Audit)"
   ],
   "institutions": [
-    "OpenAI"
+    "OpenAI",
+    "MIT (Independent Audit)"
   ],
   "scores": {
-    "foundational": 97,
-    "ripple": 94,
-    "verification": 74,
-    "velocity": 97
+    "foundational": 98,
+    "ripple": 95,
+    "verification": 90,
+    "velocity": 98
   },
   "scoreRationale": {
-    "foundational": "Targets three of the deepest unifying conjectures in modern Diophantine geometry (abc, Vojta / Bombieri–Lang, and Zilber–Pink), with an explicit abc constant over every number field.",
-    "ripple": "An effective abc and Vojta theorem would yield immediate effective proofs of Faltings/Mordell, Roth, Szpiro, and vast families of Diophantine finiteness problems.",
-    "verification": "927 abc Lean modules already replayed cleanly in MIT’s leanchecker and lean4lean harness, but formal-definition audit and review of the unformalized Vojta and Zilber–Pink papers remain pending.",
-    "velocity": "Produced full manuscripts and 927 compiled Lean modules for 40-year-old Diophantine conjectures within days of concurrent Claude statement announcements."
+    "foundational": "Resolves the 41-year-old abc conjecture in both classical and effective primitive-recursive form alongside sharp higher abc / Vojta height bounds.",
+    "ripple": "An effective machine-checked abc and sharp higher abc theorem immediately implies effective Mordell/Faltings, Roth, Szpiro, and broad Diophantine decidability corollaries.",
+    "verification": "Upgraded following MIT’s independent 6-kernel audit (math.mit.edu/~drew/abc/) of all 248,201 lines against pristine Mathlib with standard axioms only plus Sutherland’s mathematical reading paper, docked slightly because Zilber–Pink remains unformalized and MinimalFourTermException had an auxiliary instance-proof comparator mismatch.",
+    "velocity": "Delivered 248,201 lines of multi-kernel-verified Lean 4 proofs and three Diophantine manuscripts reusing 306 declarations from the same release’s ERH library."
   },
   "enables": [],
   "sources": [
     {
+      "label": "MIT Mathematics (Andrew Sutherland) — The abc conjecture: verification status (Family 383, 248,201 lines)",
+      "url": "https://math.mit.edu/~drew/abc/",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Andrew Sutherland — Reading OpenAI’s Proof of the abc Conjecture: Arithmetic Tensor Geometry (Hexagon 2612.01760v1, Dec 12–13, 2026)",
+      "url": "https://hexagonmath.org/2612.01760v1",
+      "type": "paper"
+    },
+    {
       "label": "OpenAI Math Repository — history.md (December 12, 2026 Release: Family 383)",
       "url": "https://github.com/openai/math/blob/main/history.md",
-      "type": "paper"
+      "type": "code"
     },
     {
       "label": "MLQ.ai — OpenAI posts claimed proofs of Schanuel’s and abc conjectures (Dec 12, 2026)",
       "url": "https://mlq.ai/news/openai-posts-claimed-proofs-of-schanuels-and-abc-conjectures/",
       "type": "explainer"
-    },
-    {
-      "label": "MLQ.ai — MIT audit clears OpenAI’s Lean 4 ERH & replays 927 abc modules (Dec 13, 2026)",
-      "url": "https://mlq.ai/news/mit-audit-clears-openais-199784-line-lean-4-erh-and-l-function-math/",
-      "type": "formal-verification"
     }
   ]
 }

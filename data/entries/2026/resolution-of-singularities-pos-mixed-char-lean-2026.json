@@ -1,0 +1,67 @@
+{
+  "id": "resolution-of-singularities-pos-mixed-char-lean-2026",
+  "title": "Claimed 4.5-Million-Line Lean 4 Proof of Resolution of Singularities in Positive and Mixed Characteristics",
+  "shortTitle": "Resolution of Singularities in char p (Lean)",
+  "date": "2026-12-06",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Algebraic Geometry",
+    "Commutative Algebra",
+    "Formal Verification"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Unspecified Frontier LLM + Lean 4 Proving Harness (Shared via IAS / Princeton)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 62,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "A 4.5-million-line AI-generated Lean 4 codebase compiled by IAS/Princeton’s Bhargav Bhatt and János Kollár claims resolution of singularities in positive and mixed characteristics.",
+  "summary": "Posted on December 6, 2026 (updated December 8) at the Institute for Advanced Study by Fields-level algebraic geometers Bhargav Bhatt and János Kollár on behalf of a researcher who requested temporary anonymity, an eight-part Lean 4 archive totaling roughly 4.5 million lines of code claims to resolve one of algebraic geometry’s grandest open problems since Heisuke Hironaka’s 1964 Fields-Medal theorem in characteristic zero: resolution of singularities and semistable reduction in arbitrary dimension across positive and mixed characteristics. Bhatt and Kollár reported that the entire 4.5-million-line Lean codebase compiled cleanly on their computer over several days and published the eight source tarballs alongside nine LLM-generated PDF expositions covering local uniformization of rank-one valuations in characteristic p, resolution of singularities over perfect and F-finite fields and quasi-excellent schemes, log principalization in mixed characteristic over complete local rings, and semistable reduction over discrete valuation rings and curves.",
+  "technicalHighlights": [
+    "Delivers ~4.5 million lines of Lean 4 source code (8 tarballs) that compiled end-to-end over several days on Bhargav Bhatt and János Kollár’s machine at IAS/Princeton.",
+    "Targets arbitrary-dimension resolution of singularities over perfect and F-finite fields of positive characteristic, quasi-excellent schemes, and log principalization / semistable reduction in mixed characteristic.",
+    "Accompanied by nine LLM-extracted PDF expositions detailing local monomialization, stable chart theorems, and rank-one valuation uniformization so human specialists can audit the formal definitions."
+  ],
+  "caveats": "Scored as Preprint / Active Review despite successful Lean compilation at IAS: Bhatt and Kollár explicitly state they have not yet verified whether the formal Lean theorem definitions faithfully encode the classical conjectures without hidden hypotheses or custom axioms, nor whether the LLM-generated PDF expositions accurately reflect the 4.5M-line Lean proof.",
+  "contributors": [
+    "Anonymous Researcher",
+    "Bhargav Bhatt (IAS / Princeton Host & Build Check)",
+    "János Kollár (Princeton Host & Build Check)"
+  ],
+  "institutions": [
+    "Independent / Anonymous",
+    "Institute for Advanced Study (Host)",
+    "Princeton University (Host)"
+  ],
+  "scores": {
+    "foundational": 98,
+    "ripple": 95,
+    "verification": 68,
+    "velocity": 96
+  },
+  "scoreRationale": {
+    "foundational": "Resolution of singularities in positive and mixed characteristics has stood for over six decades since Hironaka (1964) as arguably the single most important foundational open problem in birational and arithmetic algebraic geometry.",
+    "ripple": "If verified, unlocks unconditional theorems across positive-characteristic birational geometry, p-adic cohomology, motivic integration, and mixed-characteristic arithmetic schemes.",
+    "verification": "All 4.5M lines of Lean compiled independently on Bhatt and Kollár’s IAS workstation and are publicly downloadable, but independent multi-kernel axiom checks and expert definition audits of the top-level scheme-theoretic statements are still in their earliest days.",
+    "velocity": "Assembled a 4.5-million-line formal algebraic-geometry proof codebase—larger than Mathlib itself—alongside automated natural-language expositions."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Institute for Advanced Study (Bhargav Bhatt & János Kollár) — Resolutions (4.5M-Line Lean Archive & PDFs, Dec 6–8, 2026)",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Quanta Magazine — The AI Avalanche Continues to Sweep Over Math (Dec 11, 2026)",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "type": "explainer"
+    },
+    {
+      "label": "MACCUS — An anonymous sender’s 4.5 million lines of Lean claim resolution of singularities (Dec 8, 2026)",
+      "url": "https://maccus.fr/en/resolution-singularities-lean/",
+      "type": "explainer"
+    }
+  ]
+}

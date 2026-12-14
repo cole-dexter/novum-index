@@ -1,0 +1,58 @@
+{
+  "id": "canos-physics-constrained-grid-congestion-2026",
+  "title": "CANOS-PST & CANOS-Switch: Millisecond Physics-Constrained Graph Neural Control of AC Power-Grid Congestion",
+  "shortTitle": "CANOS Physics-Constrained Grid Congestion AI",
+  "date": "2026-12-11",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Physics-Constrained ML",
+    "Combinatorial Optimization",
+    "Energy & Power Systems"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "CANOS-PST & CANOS-Switch (GNN + Differentiable AC Power-Flow Solver)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "Milliseconds (100–1,000× faster)",
+  "isAnchor": false,
+  "whyItMatters": "Coupling GNNs with a differentiable AC power-flow solver, DeepMind’s CANOS-PST and CANOS-Switch route around transmission bottlenecks in milliseconds—cutting line overloads up to 31%.",
+  "summary": "Unveiled on December 11, 2026 by Google DeepMind’s Energy Grids Team, CANOS-PST and CANOS-Switch address non-convex AC transmission-grid congestion management—a bottleneck that cost US ratepayers over $17 billion in 2025 and Europe €8.9 billion in 2024 because mixed-integer nonlinear AC topology and phase-shifter optimization is too slow for real-time dispatch. By coupling graph neural networks directly with a differentiable AC power-flow physics layer, CANOS-PST predicts optimal phase-shifting transformer tap angles while CANOS-Switch solves discrete substation bus-splitting and line-switching topology changes in milliseconds (two to three orders of magnitude faster than classical nonlinear/MIP solvers). On realistic synthetic US transmission grids exceeding 1,000 substations, thousands of lines, and 29 phase-shifting transformers (built on ARPA-E Grid Optimization Competition benchmarks), CANOS-PST cut total transmission line overloads by 31%, while CANOS-Switch reduced overloads by 21% on 15-switch networks—surpassing both fast linear DC approximations (10%) and slower high-accuracy classical optimizers (20%).",
+  "technicalHighlights": [
+    "Embeds differentiable AC power-flow equations directly into graph neural networks to enforce Kirchhoff’s laws and nonlinear reactive-power physics during millisecond inference.",
+    "CANOS-PST cuts total transmission line overloads by 31% on >1,000-substation grids with 29 phase-shifting transformers at 100–1,000× speedups over traditional nonlinear optimizers.",
+    "CANOS-Switch cuts line overloads by 21% via discrete substation topology switching, outperforming both fast approximate solvers (10%) and slow high-accuracy combinatorial solvers (20%)."
+  ],
+  "caveats": "Evaluated on high-fidelity ARPA-E and realistic synthetic US transmission-network simulations rather than live utility control-room operations; N-1 contingency certification and regulatory operator-in-the-loop safety qualification remain required before physical grid deployment.",
+  "contributors": [
+    "Google DeepMind Energy Grids Team"
+  ],
+  "institutions": [
+    "Google DeepMind"
+  ],
+  "scores": {
+    "foundational": 78,
+    "ripple": 84,
+    "verification": 78,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Solves coupled non-convex AC power-flow and discrete network-topology switching in milliseconds by unifying GNN message passing with differentiable AC physics.",
+    "ripple": "Offers a zero-new-hardware software pathway to unlock stranded renewable capacity and relieve multi-billion-dollar annual transmission bottlenecks.",
+    "verification": "Benchmarked against classical AC/DC optimal-power-flow solvers on >1,000-substation ARPA-E-derived synthetic grids, pending live utility field trials and journal peer review.",
+    "velocity": "Collapses multi-hour or multi-day AC combinatorial grid-routing studies into millisecond real-time control proposals."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Google DeepMind — Easing Power Grid Congestion with CANOS-PST & CANOS-Switch (Dec 11, 2026)",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "type": "paper"
+    },
+    {
+      "label": "MLQ.ai — Google DeepMind unveils CANOS tools to cut power grid congestion (Dec 11, 2026)",
+      "url": "https://mlq.ai/news/google-deepmind-unveils-canos-pst-and-canos-switch-to-cut-grid-congestion/",
+      "type": "explainer"
+    }
+  ]
+}

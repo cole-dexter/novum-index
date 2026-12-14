@@ -24,7 +24,7 @@
     "70-page companion paper proves the second moment of 3-torsion is bounded for imaginary and (via Scholz’s reflection theorem) real quadratic fields, yielding a positive proportion with class number divisible by 3.",
     "Documents iterative human-AI collaboration: Pagano steered Cogentic through three sequential breakthroughs (polylog bound → bounded average → exact asymptotic 2) and generalized the method to 3-torsion."
   ],
-  "caveats": "Unrefereed GitHub draft preprints not yet uploaded to arXiv or assessed by outside number theorists. Although DeepMind’s README states that Cogentic formalized the main theorems of both papers in Lean 4 without custom axioms, the Lean 4 code had not yet been uploaded as of December 5, 2026.",
+  "caveats": "Unrefereed GitHub preprints awaiting specialist review. On December 12, 2026, DeepMind publicly uploaded two Lean 4 packages and SHA-256 digests (4,534 Lean files for Cl5ExactAsymptotic.thm_main_asymptotic on Lean v4.33.1 and 279 files for the imaginary-quadratic Cl3SecondMoment.cl3_second_moment_upper bound on Lean v4.33.0, pinned to Mathlib 0df444a360); outside independent builds, axiom checks, and review of the prose-only real-quadratic 3-torsion extension remain underway.",
   "contributors": [
     "Carlo Pagano",
     "Google DeepMind Superhuman Reasoning & Cogentic Teams"
@@ -37,21 +37,21 @@
   "scores": {
     "foundational": 91,
     "ripple": 88,
-    "verification": 60,
+    "verification": 68,
     "velocity": 95
   },
   "scoreRationale": {
     "foundational": "If verified, breaks the ℓ = 3 barrier in the 1984 Cohen–Lenstra heuristics over ℚ for the first time in 42 years, resolving a problem considered intractable by experts.",
     "ripple": "Coupling Bhargava-cube parametrizations with homogeneous-dynamics measure rigidity opens a new bridge for higher-prime torsion and Malle’s conjecture.",
-    "verification": "Authored by a domain specialist (Pagano), but scored conservatively because the 261-page drafts are unrefereed and the claimed Lean 4 formalization code is not yet public.",
+    "verification": "Authored by a domain specialist (Pagano) and backed since December 12 by two public Lean 4 archives (4,534 and 279 files pinned to Mathlib), while awaiting independent outside builds, statement-to-paper audits, and review of the unformalized real-quadratic 3-torsion step.",
     "velocity": "Human-steered Gemini 4 Cogentic agents produced three successive breakthroughs plus a 70-page companion paper in a single research sprint."
   },
   "enables": [],
   "sources": [
     {
-      "label": "Google DeepMind — superhuman/cohen_lenstra (Preprints & README, GitHub, Dec 3, 2026)",
+      "label": "Google DeepMind — superhuman/cohen_lenstra (Preprints & Public Lean 4 Archives, Dec 3–12, 2026)",
       "url": "https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra",
-      "type": "code"
+      "type": "formal-verification"
     },
     {
       "label": "Preprint PDF — The average 5-torsion in class groups of imaginary quadratic fields (Carlo Pagano, Dec 3, 2026)",
@@ -59,8 +59,8 @@
       "type": "paper"
     },
     {
-      "label": "Vibe Math Lab — DeepMind says Gemini agents proved Cohen–Lenstra for 5-torsion (Dec 3, 2026)",
-      "url": "https://vibemathlab.com/news/cohen-lenstra-5-torsion-deepmind-gemini-pagano-2026-12",
+      "label": "Gene Dai — Carlo Pagano’s Math Claim Now Has Public Lean Code (Artifact & Scope Audit, Dec 12, 2026)",
+      "url": "https://digidai.github.io/2026/12/12/carlo-pagano-gemini-math-public-check/",
       "type": "explainer"
     }
   ]

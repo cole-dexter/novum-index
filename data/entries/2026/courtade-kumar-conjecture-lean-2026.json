@@ -49,7 +49,9 @@
     "verification": "Machine-checked in Lean 4 with public GitHub repository, arXiv manuscript, and active academic review alongside concurrent independent human work.",
     "velocity": "Compressed a 14-variable analytical partition and unbalanced-function extension that had resisted a decade of manual attacks."
   },
-  "enables": [],
+  "enables": [
+    "symmetric-q-noise-stability-boolean-lean-2026"
+  ],
   "sources": [
     {
       "label": "arXiv — Dictators are most informative (arXiv:2609.24184, Sep 2026)",

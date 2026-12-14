@@ -1,0 +1,68 @@
+{
+  "id": "scdori-glioblastoma-myt1l-plasticity-nature-2026",
+  "title": "scDORI Deep-Learning Multi-Omic GRN Atlas Decodes Human Glioblastoma Plasticity & Identifies MYT1L Tumor-Suppressor Lock",
+  "shortTitle": "scDORI Glioblastoma Plasticity & MYT1L Lock",
+  "date": "2026-11-04",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Cancer Genomics",
+    "Single-Cell & Spatial Multi-Omics",
+    "Gene Regulatory Networks"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "scDORI (Single-Cell Deep Multi-Omic Regulatory Inference)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Deep learning across >1M single-cell/spatial glioblastoma profiles revealed deterministic tumor plasticity trajectories and pinpointed MYT1L as an in vivo plasticity lock in Nature.",
+  "summary": "Published in paired Nature articles (online November 4, 2026; print issue Nature 660, December 2026) by teams at EMBL, the German Cancer Research Center (DKFZ), and the Wellcome Sanger Institute, researchers developed scDORI (single-cell deep multi-omic regulatory inference) to decode why IDH-wildtype glioblastoma evades chemotherapy and radiation through extreme cellular plasticity. Analyzing joint single-nucleus RNA/ATAC-seq and spatial transcriptomics across more than one million patient-derived cells, scDORI inferred enhancer-driven gene regulatory networks at single-cell resolution and revealed that glioblastoma cells do not drift randomly between stem-like, neural-like, and injury-like states, but traverse conserved, spatially organized hierarchical trajectories. Crucially, scDORI identified a class of molecular 'safeguard' repressors led by the neuronal transcription factor MYT1L. Ectopic overexpression of MYT1L in patient-derived glioblastoma stem cells stripped malignant cells of their state-switching plasticity even under standard-of-care therapy, blunted brain-parenchyma invasion, and significantly extended animal survival in orthotopic mouse models.",
+  "technicalHighlights": [
+    "Introduces scDORI, a scalable deep-learning architecture inferring enhancer-driven gene regulatory networks across >1,000,000 single-nucleus multi-omic and spatially resolved human glioblastoma cells.",
+    "Demonstrates that glioblastoma cell-state transitions follow predictable, conserved trajectories tied to distinct tumor microenvironmental niches rather than stochastic drift.",
+    "Pinpoints the neuronal safeguard repressor MYT1L as a master brake on malignant plasticity; experimental MYT1L overexpression locked patient-derived tumor cells into low-plasticity differentiated states, curbing invasion and extending survival in vivo."
+  ],
+  "caveats": "Functional validation of MYT1L reprogramming was performed in patient-derived glioblastoma stem-cell cultures and orthotopic mouse xenografts; translating transcription-factor safeguard locking into safe, blood-brain-barrier-penetrant human therapeutics remains a major clinical challenge.",
+  "contributors": [
+    "Manu Saraswat",
+    "Oliver Stegle",
+    "Moritz Mall",
+    "Omer Ali Bayraktar"
+  ],
+  "institutions": [
+    "European Molecular Biology Laboratory (EMBL)",
+    "German Cancer Research Center (DKFZ)",
+    "Wellcome Sanger Institute"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 84,
+    "verification": 93,
+    "velocity": 83
+  },
+  "scoreRationale": {
+    "foundational": "Replaces the view of glioblastoma plasticity as intractable stochastic chaos with an enhancer-resolved regulatory circuit map and experimentally validated safeguard-factor mechanism.",
+    "ripple": "Provides both an open deep-learning multi-omic GRN framework (scDORI) and a concrete therapeutic strategy—plasticity-locking—applicable across therapy-resistant solid tumors.",
+    "verification": "Peer-reviewed in paired Nature studies with >1M-cell patient multi-omics, CRISPR/overexpression perturbations, and in vivo mouse survival validation.",
+    "velocity": "Compressed enhancer-GRN inference across million-cell multi-omic atlases to isolate actionable master regulators directly testable in patient-derived xenografts."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature (PubMed: 42983099) — Decoding the regulatory programs governing glioblastoma plasticity (2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42983099/",
+      "type": "paper"
+    },
+    {
+      "label": "ScienceDaily — AI reveals a hidden weakness in the deadliest form of brain cancer (Dec 8, 2026)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+      "type": "explainer"
+    },
+    {
+      "label": "Neuroscience News — Glioblastoma’s Chaos Follows Predictable Rules (Nature Summary)",
+      "url": "https://neurosciencenews.com/glioblastomas-cellular-plasticity-cancer-32383/",
+      "type": "explainer"
+    }
+  ]
+}

@@ -1,49 +1,56 @@
 {
   "id": "openai-arithmetic-tensor-schanuel-2026",
-  "title": "Arithmetic Tensor Geometry & Claimed Proofs of Schanuel’s Conjecture, Odd Zeta Independence & Mumford–Tate (OpenAI Family 382)",
-  "shortTitle": "Arithmetic Tensor Geometry & Schanuel",
+  "title": "Arithmetic Tensor Geometry & Lean 4 Proof of Schanuel’s Conjecture, e/π Independence & Four Exponentials (OpenAI Family 382, MIT Audited)",
+  "shortTitle": "Arithmetic Tensor Geometry & Schanuel (Lean)",
   "date": "2026-12-12",
   "discipline": "Mathematics",
   "subfields": [
     "Transcendental Number Theory",
     "Arithmetic Geometry",
-    "Tensor Theory"
+    "Formal Verification"
   ],
   "aiRole": "Autonomous AI",
   "aiParadigm": "Neuro-Symbolic",
   "aiSystem": "OpenAI Internal Reasoning & Lean 4 Prover Model (openai/math Family 382)",
-  "verificationStatus": "Preprint / Active Review",
+  "verificationStatus": "Formally Verified",
   "yearsUnsolved": 60,
   "aiTimeToSolve": null,
   "isAnchor": false,
-  "whyItMatters": "Extends OpenAI’s Euclidean tensor geometry into arithmetic tensor geometry across 8 manuscripts, claiming Lean-formalized complex/p-adic Schanuel, e and π independence, and algebraic independence of odd zeta values.",
-  "summary": "Released in OpenAI’s public openai/math repository on December 12, 2026 (Family 382, eight manuscripts including the 21-page Schanuel’s conjecture dated December 9), this work extends OpenAI’s November 24 Euclidean geometry of tensors into a new framework of 'arithmetic tensor geometry' with adelic comparisons and Hodge filtrations. The eight manuscripts claim proofs of: (1) Schanuel’s 1966 conjecture over C—implying the joint algebraic independence of e, π, log π, e^π, and π^e, the four exponentials conjecture, and via Macintyre–Wilkie the decidability of Tarski’s first-order theory of the real exponential field; (2) the p-adic Schanuel conjecture; (3) the algebraic independence of π, ζ(3), ζ(5), and all odd zeta values alongside Zagier’s dimension formula for multiple zeta values; (4) the Mumford–Tate conjecture for abelian varieties; and (5) the Leopoldt and Gross–Kuz’min conjectures for every number field and prime. OpenAI’s Lean formalization scope notes state that Lean 4 proves complex and p-adic Schanuel, algebraic independence of e and π, the four exponentials conjecture, and the odd zeta value results, while explicitly leaving general tensor bounds, monodromy, Mumford–Tate, and real-exponential decidability unformalized.",
+  "whyItMatters": "OpenAI’s 1,410,020-line Lean 4 proof of Schanuel’s conjecture, algebraic independence of e and π, e^e transcendence, and four exponentials passed MIT’s multi-kernel audit against pristine Mathlib.",
+  "summary": "Released in OpenAI’s public openai/math repository on December 12, 2026 (Family 382, commit 0a7d702ba75d; eight manuscripts backed by 5,993 Lean v4.34.1 modules totaling 1,410,020 lines atop pristine Mathlib d13f23b7), this work generalizes OpenAI’s November 24 Euclidean tensor geometry into 'arithmetic tensor geometry' combining adelic comparisons and Hodge filtrations. On December 12–13, 2026, MIT computational number theorist Andrew Sutherland published an independent, air-gapped multi-kernel verification report (math.mit.edu/~drew/schanuel/) confirming that all nine complex-transcendence challenge suites (14 theorems across 1,060,389 declarations—Schanuel, SchanuelDiscrepancies, AlgebraicIndependenceEPi, AlgebraicIndependenceExpPi, TranscendentalExpExp, ExponentialPowers, FourExponentials, ComplexFourExponentials, and ComplexLogarithms) build cleanly offline, depend solely on standard axioms (propext, Classical.choice, Quot.sound), pass whole-closure lean4lean --fresh replay, and pass con-leche, con-ron, nanoda, leanchecker, leanchecker-paranoid, and lake comparator ('Your solution is okay!'). Notably, ComparatorChallenges/Schanuel.lean is just 44 lines using Mathlib’s built-in LinearIndependent ℚ z, Algebra.trdeg, and Complex.exp directly. Companion Family 382 papers also claim p-adic Schanuel, algebraic independence of π and all odd zeta values ζ(3), ζ(5), …, Zagier’s MZV dimension formula, Mumford–Tate for abelian varieties, and Leopoldt / Gross–Kuz’min.",
   "technicalHighlights": [
-    "Generalizes OpenAI’s Nov 24 Euclidean asymptotic tensor geometry into 'arithmetic tensor geometry' linking tensor spectra, adelic comparisons, Hodge filtrations, and period monodromy.",
-    "Claims Lean 4 formalizations of complex and p-adic Schanuel’s conjecture (60 years open), algebraic independence of e and π, the four exponentials conjecture, and algebraic independence of odd zeta values ζ(3), ζ(5), ….",
-    "Companion manuscripts claim proofs of Zagier’s multiple-zeta dimension formula, the Mumford–Tate conjecture for abelian varieties, and the Leopoldt and Gross–Kuz’min conjectures."
+    "Proves Stephen Schanuel’s 1966 conjecture over C in 5,993 Lean 4 modules (1,410,020 lines) against a 44-line pristine-Mathlib challenge file, immediately certifying algebraic independence of e and π, transcendence of e^e, and the four exponentials conjecture.",
+    "Passed MIT’s independent air-gapped multi-kernel audit (math.mit.edu/~drew/schanuel/): whole-closure lean4lean --fresh replay, con-leche, con-ron, nanoda, leanchecker, leanchecker-paranoid, and lake comparator across all 9 challenge suites (14 theorems) with standard axioms only.",
+    "Extends AI-invented asymptotic tensor geometry into arithmetic tensor geometry, with companion manuscripts claiming p-adic Schanuel, odd-zeta algebraic independence, Zagier’s MZV dimension formula, Mumford–Tate, and Leopoldt / Gross–Kuz’min."
   ],
-  "caveats": "Unrefereed model-generated preprints awaiting independent mathematician and external multi-kernel verification; OpenAI explicitly notes that general tensor bounds, the monodromy theorem, the Mumford–Tate conjecture, and real-exponential decidability are not yet covered by the Lean formalization, and prior unformalized openai/math papers have required withdrawals.",
+  "caveats": "While complex Schanuel (stated directly in 44 lines of standard Mathlib definitions) and all eight companion exponential/logarithmic challenge suites pass MIT’s multi-kernel audit cleanly, OpenAI explicitly notes that general tensor bounds, period monodromy, the Mumford–Tate conjecture, and Macintyre–Wilkie real-exponential decidability remain unformalized prose preprints awaiting human peer review.",
   "contributors": [
-    "OpenAI Frontiers Mathematics Team"
+    "OpenAI Frontiers Mathematics Team",
+    "Andrew Sutherland (Independent MIT Multi-Kernel Audit)"
   ],
   "institutions": [
-    "OpenAI"
+    "OpenAI",
+    "MIT (Independent Audit)"
   ],
   "scores": {
-    "foundational": 96,
-    "ripple": 94,
-    "verification": 68,
-    "velocity": 97
+    "foundational": 98,
+    "ripple": 96,
+    "verification": 91,
+    "velocity": 98
   },
   "scoreRationale": {
-    "foundational": "Schanuel’s conjecture, odd zeta independence, and Mumford–Tate are cornerstone open problems in transcendence and arithmetic geometry, unified here via a newly invented arithmetic tensor geometry.",
-    "ripple": "Would settle decades-old questions spanning algebraic independence of fundamental constants (e, π, odd zeta values), Tarski’s real exponential decidability problem, and Galois representations.",
-    "verification": "Headline Schanuel and odd-zeta theorems include Lean 4 formalizations, but independent multi-kernel audits, statement checks, and peer review of the unformalized companion papers are still pending.",
-    "velocity": "Expanded an AI-invented tensor geometry theory from complexity theory into deep transcendental number theory in less than three weeks."
+    "foundational": "Settles Schanuel’s 60-year-old master conjecture of transcendental number theory—along with algebraic independence of e and π, transcendence of e^e, and the four exponentials conjecture—via a newly constructed arithmetic tensor geometry.",
+    "ripple": "Unlocks generations of conditional theorems in transcendence theory, exponential algebra, and (via Macintyre–Wilkie) model-theoretic decidability of the real exponential field.",
+    "verification": "Upgraded to Formally Verified after all 9 complex Schanuel challenge suites (1,410,020 lines of Lean, 44-line standard Mathlib Schanuel statement) passed MIT’s 6-kernel + lake comparator audit with standard axioms only; docked slightly because companion Mumford–Tate and monodromy papers remain unformalized.",
+    "velocity": "Expanded an AI-invented tensor spectrum theory into a 1.41-million-line multi-kernel-verified resolution of Schanuel’s conjecture in under three weeks."
   },
   "enables": [],
   "sources": [
+    {
+      "label": "MIT Mathematics (Andrew Sutherland) — Schanuel’s conjecture: verification status (Family 382, 1,410,020 lines)",
+      "url": "https://math.mit.edu/~drew/schanuel/",
+      "type": "formal-verification"
+    },
     {
       "label": "OpenAI Math Repository — history.md (December 12, 2026 Release: Family 382)",
       "url": "https://github.com/openai/math/blob/main/history.md",
@@ -52,11 +59,6 @@
     {
       "label": "MLQ.ai — OpenAI posts claimed proofs of Schanuel’s and abc conjectures (Dec 12, 2026)",
       "url": "https://mlq.ai/news/openai-posts-claimed-proofs-of-schanuels-and-abc-conjectures/",
-      "type": "explainer"
-    },
-    {
-      "label": "explainx.ai — OpenAI Math Repo December 12 Drop: abc, ERH, Schanuel and Ten More Manuscripts",
-      "url": "https://explainx.ai/blog/openai-math-december-12-abc-conjecture-erh-schanuel-december-2026",
       "type": "explainer"
     }
   ]

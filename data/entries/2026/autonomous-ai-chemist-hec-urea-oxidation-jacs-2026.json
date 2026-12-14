@@ -1,0 +1,63 @@
+{
+  "id": "autonomous-ai-chemist-hec-urea-oxidation-jacs-2026",
+  "title": "Autonomous AI-Chemist Robotic Discovery of Quinary High-Entropy Electrocatalyst for Urea-Assisted Hydrogen Production",
+  "shortTitle": "AI-Chemist Robotic High-Entropy UOR Catalyst",
+  "date": "2026-11-23",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Electrocatalysis",
+    "Self-Driving Laboratories",
+    "High-Entropy Materials"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "AI-Chemist (Retrieval-Grounded LLM + DFT-Experiment Hybrid ML + Mobile Robotic Lab)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "40 robotic validation syntheses",
+  "isAnchor": false,
+  "whyItMatters": "Closed-loop mobile robotic AI-Chemist combined LLM knowledge mining, DFT, and automated synthesis to discover a quinary high-entropy catalyst stable for 300 h at 0.5 A cm⁻² in JACS.",
+  "summary": "Published in the Journal of the American Chemical Society (online November 23, 2026; print issue JACS 148 (48), 52817, December 9, 2026) by researchers at the University of Science and Technology of China (USTC) and Anhui University, the autonomous AI-Chemist platform navigated a vast five-metal compositional space to discover an optimal high-entropy Prussian blue analogue (PBA) electrocatalyst for the urea oxidation reaction (UOR)—replacing sluggish oxygen evolution in energy-saving hydrogen production and urea-wastewater remediation. The closed-loop workflow combined retrieval-grounded large language models (with structured evidence auditing) for active-element selection and synthesis-protocol generation, DFT theoretical activity descriptors, a theory–experiment hybrid surrogate with applicability-domain and multilevel uncertainty quantification, and a free-roaming mobile laboratory robot executing automated synthesis and electrochemical testing. Screening just 40 reliability-prioritized compositions identified Fe0.11Co0.35Ni0.33Mn0.16Zn0.05-PBA, which achieved 1.371 V vs. RHE at 10 mA cm⁻², delivered 100 and 300 mA cm⁻² at 1.352 and 1.359 V in a flow electrolyzer paired with Pt/C, and ran stably for 300 hours at an industrial current density of 0.5 A cm⁻².",
+  "technicalHighlights": [
+    "Integrates audited retrieval-augmented LLM reasoning, DFT descriptor calculation, applicability-domain uncertainty modeling, and mobile robotic synthesis/electrochemistry in an end-to-end loop.",
+    "Discovers non-equimolar quinary Fe0.11Co0.35Ni0.33Mn0.16Zn0.05-PBA from 40 prioritized robotic syntheses, outperforming equimolar and 99-run trial-and-error baselines.",
+    "Achieves 100 mA cm⁻² at just 1.352 V (300 mA cm⁻² at 1.359 V) and 300 hours of continuous durability at 0.5 A cm⁻² in a UOR-assisted hydrogen-evolution flow cell, with open code on GitHub."
+  ],
+  "caveats": "Validated specifically on structurally robust Prussian-blue-analogue quinary UOR electrocatalysts under standardized synthesis protocols; extending the workflow to alloy or oxide systems prone to severe phase segregation requires tailored structural descriptors and human problem-formulation oversight.",
+  "contributors": [
+    "Yan Huang",
+    "Yuxuan Li",
+    "Qing Zhu",
+    "Jun Jiang"
+  ],
+  "institutions": [
+    "University of Science and Technology of China (USTC)",
+    "Anhui University",
+    "Hefei JiShu Quantum Technology"
+  ],
+  "scores": {
+    "foundational": 79,
+    "ripple": 83,
+    "verification": 92,
+    "velocity": 88
+  },
+  "scoreRationale": {
+    "foundational": "Advances self-driving materials laboratories beyond blind Bayesian optimization by coupling evidence-audited LLM reasoning and DFT physics descriptors with explicit applicability-domain bounds.",
+    "ripple": "Delivers an industrially durable (300 h at 0.5 A cm⁻²) low-voltage UOR electrocatalyst for low-energy green hydrogen production alongside an open-source modular discovery codebase.",
+    "verification": "Peer-reviewed in JACS with spectroscopic/structural characterization, 300-hour flow-cell durability testing, Zn-boundary ablation checks, and open GitHub code.",
+    "velocity": "Pinpointed a non-intuitive five-metal optimum in 40 robotic validation runs across a combinatorial quinary composition space."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "JACS — Autonomous AI-Robotics Design of High-Entropy Catalysts for the Urea Oxidation Reaction (doi:10.1021/jacs.6c19432)",
+      "url": "https://pubs.acs.org/doi/10.1021/jacs.6c19432",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — lihr1008/urea-oxidation (AI-Chemist High-Entropy UOR Code & Data)",
+      "url": "https://github.com/lihr1008/urea-oxidation",
+      "type": "code"
+    }
+  ]
+}

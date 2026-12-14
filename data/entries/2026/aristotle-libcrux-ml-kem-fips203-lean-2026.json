@@ -1,0 +1,53 @@
+{
+  "id": "aristotle-libcrux-ml-kem-fips203-lean-2026",
+  "title": "Formal Lean 4 Verification of Production Rust Post-Quantum ML-KEM (libcrux-ml-kem) Against NIST FIPS 203 & FIPS 202",
+  "shortTitle": "Aristotle Verifies Rust ML-KEM (FIPS 203)",
+  "date": "2026-12-08",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Post-Quantum Cryptography",
+    "Formal Software Verification",
+    "Systems Security"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Harmonic Aristotle (Rust-to-Lean 4 Formal Verification Engine)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Harmonic’s Aristotle formalized NIST FIPS 202/203 in Lean 4 and proved memory safety, functional correctness, and shared-key agreement for production Rust post-quantum libcrux-ml-kem.",
+  "summary": "Published on December 8, 2026 following the December 2026 NSA and White House advisories accelerating migration to post-quantum cryptography, Harmonic tasked its neuro-symbolic system Aristotle with formally verifying Cryspen’s production Rust post-quantum key-encapsulation crate libcrux-ml-kem. Aristotle formalized the mathematical specifications of NIST FIPS 202 (SHA-3 / SHAKE primitives in libcrux-sha3) and NIST FIPS 203 (Module-Lattice-Based Key-Encapsulation Mechanism, Algorithms 17 and 18) directly in Lean 4, and proved three end-to-end properties for libcrux_ml_kem::mlkem768::portable: (1) memory safety and bit-exact functional equivalence of encapsulate across every 1,184-byte public key and 32-byte randomness input; (2) memory safety and functional equivalence of decapsulate across every 2,400-byte secret key and 1,088-byte ciphertext, including adversarial 'implicit reject' pseudorandom fallback keys; and (3) end-to-end key-agreement soundness guaranteeing honest parties derive identical shared session keys.",
+  "technicalHighlights": [
+    "Formalizes NIST FIPS 202 (SHA3-256, SHA3-512, SHAKE128, SHAKE256) and NIST FIPS 203 (ML-KEM Algorithms 17 & 18) in Lean 4 and discharges functional-equivalence proofs against production Rust code in libcrux-ml-kem and libcrux-sha3.",
+    "Proves total absence of panics/safety violations and exact output equivalence for portable ML-KEM-768 encapsulate and decapsulate, explicitly covering Fujisaki–Okamoto implicit-reject adversarial ciphertexts.",
+    "Proves the end-to-end protocol round-trip corollary that encapsulate and decapsulate agree on the derived shared session key K under valid key-generation preconditions."
+  ],
+  "caveats": "This December 8 verification campaign scoped proofs to the portable Rust implementation of the ML-KEM-768 parameter set (parameterized over SampleNTT) rather than architecture-specific AVX2/NEON SIMD assembly backends or side-channel power/timing leakage models.",
+  "contributors": [
+    "Harmonic Engineering & Formal Verification Team"
+  ],
+  "institutions": [
+    "Harmonic"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 88,
+    "verification": 96,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates automated end-to-end Lean 4 specification and functional-correctness proofs for deployed lattice-based post-quantum Rust cryptography.",
+    "ripple": "Directly hardens libcrux-ml-kem—a core PQC library used in TLS, browser, and messaging stacks—precisely as global PQC migration timelines compress to 2027.",
+    "verification": "Machine-checked in Lean 4 against direct formalizations of NIST FIPS 202 and FIPS 203 Algorithms 17 and 18.",
+    "velocity": "Automated Rust-to-Lean specification and proof discharge tasks that traditionally consumed months of specialist formal-methods PhD effort."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Harmonic — Proving libcrux-ml-kem Against FIPS 203 With Aristotle (Dec 8, 2026)",
+      "url": "https://www.harmonic.fun/news/libcrux-ml-kem-verification/",
+      "type": "formal-verification"
+    }
+  ]
+}

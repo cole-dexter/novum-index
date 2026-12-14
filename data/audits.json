@@ -1,6 +1,30 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-14",
   "audits": [
+    {
+      "id": "mit-sutherland-openai-lean-audit-2026",
+      "title": "MIT Multi-Kernel Audit of OpenAI Lean 4 Proofs (ERH, abc & Schanuel — 1.86M Lines)",
+      "shortTitle": "MIT 6-Kernel Audit of OpenAI Lean",
+      "date": "2026-12-13",
+      "domain": "Formal Verifiers",
+      "category": "Verifier Audit",
+      "aiSystem": "Anthropic Claude Opus 5.5 (Claude Code) + 6 Independent Lean Kernels",
+      "institutions": [
+        "MIT (Andrew Sutherland)"
+      ],
+      "unitLabel": "modules",
+      "scannedCount": 8263,
+      "formalizedCount": 8263,
+      "flaggedCount": 1,
+      "confirmedErrors": 0,
+      "errorVerdict": "17/18 Suites Pass All Kernels (1 Aux Mismatch)",
+      "verdictTone": "verified",
+      "summary": "Network-isolated audit on 192-core EPYC hosts replayed 8,263 Lean v4.34.1 modules (1,858,005 lines across ERH, abc, and Schanuel) against pristine Mathlib using leanchecker, leanchecker-paranoid, lean4lean, con-leche, con-ron, nanoda, and lake comparator: 100% passed every kernel with standard axioms only (1 auxiliary type-class proof-term mismatch in MinimalFourTermException).",
+      "caveat": "Kernel and comparator checks prove logical soundness from challenge definitions without sorry or extra axioms, but human mathematicians must still audit whether custom challenge definitions match every prose claim (and unformalized companion PDFs).",
+      "linkedBreakthroughId": "openai-erh-dedekind-hecke-artin-lean-2026",
+      "sourceLabel": "math.mit.edu/~drew/{erh,abc,schanuel}",
+      "sourceUrl": "https://math.mit.edu/~drew/abc/"
+    },
     {
       "id": "deepmind-formal-papers-2026",
       "title": "Google DeepMind Formal Papers & PaperLib",

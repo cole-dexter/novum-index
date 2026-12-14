@@ -515,7 +515,7 @@ function renderMethodologyPage() {
             </div>
             <div class="meth-card">
               <h3>Plate I — Interactive Scientific Cartography</h3>
-              <p class="meth-prose-sm">Unites 14 analytical mathematical curves (Riemann &amp; Extended RH critical line, Poincaré geodesics, Mordell–Vojta Diophantine curves, Bernoulli lemniscate, Navier–Stokes vortices, AlphaFold double helix, Evo phage capsid, CellGemma manifold, and Bravais crystal lattice) with Vogel-packed stars for all ${totalCount} breakthroughs, 7 audit verniers, pan/zoom, and a <code>1969–2026</code> time-lapse replay.</p>
+              <p class="meth-prose-sm">Unites 14 analytical mathematical curves (Riemann &amp; Extended RH critical line, Poincaré geodesics, Mordell–Vojta Diophantine curves, Bernoulli lemniscate, Navier–Stokes vortices, AlphaFold double helix, Evo phage capsid, CellGemma manifold, and Bravais crystal lattice) with Vogel-packed stars for all ${totalCount} breakthroughs, ${(data.audits || []).length || 8} audit verniers, pan/zoom, and a <code>1969–2026</code> time-lapse replay.</p>
               <a class="meth-link" href="./?view=plate">Open Interactive Plate I →</a>
             </div>
             <div class="meth-card">

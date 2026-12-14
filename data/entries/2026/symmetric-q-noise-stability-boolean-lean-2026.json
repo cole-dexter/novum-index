@@ -1,0 +1,67 @@
+{
+  "id": "symmetric-q-noise-stability-boolean-lean-2026",
+  "title": "Resolution of the Symmetric q-Stability Conjecture for Balanced Boolean Functions on [1/2, 9] via Gemini 4 Neon & Lean 4",
+  "shortTitle": "Symmetric q-Stability on [1/2, 9] (Lean 4)",
+  "date": "2026-12-07",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Boolean Function Analysis",
+    "Information Theory",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Google Gemini 4 Neon + Lean 4 & FLINT/Arb Exact Certificates",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 21,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Proves dictator functions optimize symmetric q-noise stability across the entire sharp range q ∈ [1/2, 9]—settling Yu’s conjecture and integer Mossel–O’Donnell up to q = 9 in Lean 4.",
+  "summary": "Posted to arXiv on December 7, 2026 (arXiv:2612.11578) by Adel Javanmard, Vahab Mirrokni, and David P. Woodruff, followed by a public Lean 4 formalization on December 9 and a Google Research announcement on December 11 crediting Gemini 4 Neon, this work resolves Lei Yu’s symmetric q-stability conjecture for balanced Boolean functions across its entire sharp interval q ∈ [1/2, 1) ∪ (1, 9] for all correlations ρ ∈ [−1, 1]. By establishing dictator and anti-dictator optimality at the two critical endpoints q = 1/2 (also proved concurrently via a degree-32 polynomial profile by Lei Yu’s group in arXiv:2612.13118) and q = 9, and bridging them via [a, b] interval interpolation, the proof recovers the balanced Courtade–Kumar mutual-information inequality as q → 1 and closes the integer-order 2005 Mossel–O’Donnell correlation-distillation problem (previously settled only up to q = 5). Both endpoints are provably sharp: odd majority beats dictators for all 0 < q < 1/2, while 3-bit majority beats dictators at q = 10 (Mossel–O’Donnell, 2005), making q = 9 the exact integer ceiling. All endpoint theorems, interpolation consequences, and ~1.78 billion lines of generated numerical bound certificates were verified in Lean 4 without sorry or native_decide using standard axioms only, with q = 9 certificates cross-checked in exact rational and FLINT/Arb ball arithmetic.",
+  "technicalHighlights": [
+    "Proves sharp dictator/anti-dictator optimality at q = 1/2 and q = 9 and interpolates across all q ∈ [1/2, 1) ∪ (1, 9] and ρ ∈ [−1, 1], unifying Yu’s symmetric q-stability conjecture, balanced Courtade–Kumar (q → 1), and the 2005 integer Mossel–O’Donnell problem up to its sharp q = 9 ceiling.",
+    "Establishes strict characterization of equality cases for 0 < |ρ| < 1 and proves the unbalanced order-1/2 Tsallis mutual-information inequality for |ρ| ∈ [9/10, 1].",
+    "Formally verified in Lean 4 (google-research/symmetric-q-stability-lean) with zero sorry, zero native_decide, and standard axioms only across 30 modular verification runs, plus independent exact rational and FLINT/Arb checks."
+  ],
+  "caveats": "Because the repository includes ~1.78 billion lines of machine-generated numerical bound certificates requiring >220 GiB RAM if loaded into a single Lean process, verification was executed across 30 modular Lean 4 runs (1 core reduction + 29 matched subsidiary lemmas); Lei Yu’s group concurrently and independently proved the q = 1/2 endpoint (arXiv:2612.13118), and journal peer review is pending.",
+  "contributors": [
+    "Adel Javanmard",
+    "Vahab Mirrokni",
+    "David P. Woodruff"
+  ],
+  "institutions": [
+    "Google Research",
+    "University of Southern California",
+    "Carnegie Mellon University"
+  ],
+  "scores": {
+    "foundational": 87,
+    "ripple": 84,
+    "verification": 91,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Closes the sharp [1/2, 9] dictator-optimality regime in hypercube noise stability, settling both Yu’s symmetric q-stability conjecture and the 21-year-old integer Mossel–O’Donnell problem up to the q = 10 counterexample threshold.",
+    "ripple": "Unifies Tsallis/Shannon information inequalities, correlation distillation, and certified computer-assisted hypercube harmonic analysis.",
+    "verification": "Complete Lean 4 formalization (no sorry, no native_decide, standard axioms) cross-checked with exact rational and FLINT/Arb arithmetic, docked slightly for 30-run modular certificate checking and pending journal review.",
+    "velocity": "Gemini 4 Neon assisted both analytical recursion design and automated generation/auditing of billion-line exact numerical certificates within weeks of the Courtade–Kumar formalization."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv — A Proof of the Symmetric q-Stability Conjecture for Boolean Functions on [1/2, 9] (arXiv:2612.11578)",
+      "url": "https://arxiv.org/abs/2612.11578",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — google-research/symmetric-q-stability-lean (Lean 4 Formalization & Certificates)",
+      "url": "https://github.com/google-research/symmetric-q-stability-lean",
+      "type": "formal-verification"
+    },
+    {
+      "label": "The Defiant Frontier — Google Says Gemini Helped Prove a Noise Stability Conjecture (Dec 11, 2026)",
+      "url": "https://thedefiant.io/frontier/ai/google-says-gemini-helped-prove-a-noise-stability-conjecture",
+      "type": "explainer"
+    }
+  ]
+}
