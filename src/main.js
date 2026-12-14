@@ -439,8 +439,9 @@ function renderMethodologyFooter() {
         <div class="site-footer__links">
           <a href="./models.html">AI Systems &amp; Models</a>
           <a href="./methodology.html">Full Methodology</a>
+          <a href="./ai.html">AI / Bot Index</a>
+          <a href="./llms.txt">llms.txt</a>
           <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
-          <a href="${REPO_URL}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribute Data</a>
           <a href="${REPO_URL}/issues/new?template=submit-breakthrough.yml" target="_blank" rel="noopener noreferrer">Submit Breakthrough</a>
         </div>
       </div>

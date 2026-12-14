@@ -1,6 +1,15 @@
 node_modules/
 dist/
 public/data/
+public/entries/
+public/ai.html
+public/llms.txt
+public/llms-full.txt
+public/feed.xml
+public/sitemap.xml
+public/robots.txt
+public/openapi.json
+public/_headers
 .DS_Store
 *.log
 .env

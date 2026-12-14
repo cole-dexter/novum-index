@@ -960,6 +960,8 @@ function renderPage() {
         <div class="site-footer__links">
           <a href="./">Breakthrough Index</a>
           <a href="./methodology.html">Methodology</a>
+          <a href="./ai.html">AI / Bot Index</a>
+          <a href="./llms.txt">llms.txt</a>
           <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
       </div>

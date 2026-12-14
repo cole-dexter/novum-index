@@ -45,6 +45,10 @@
     <meta name="twitter:image" content="https://novumindex.org/og-card.jpg" />
 
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="alternate" type="text/markdown" title="Novum Index LLMs.txt" href="https://novumindex.org/llms.txt" />
+    <link rel="alternate" type="text/html" title="Novum Index Zero-JS AI &amp; Bot Static HTML Edition" href="https://novumindex.org/ai" />
+    <link rel="alternate" type="application/schema+json" title="Novum Index JSON Schema" href="https://novumindex.org/data/schema.json" />
+    <link rel="service-desc" type="application/openapi+json" title="Novum Index OpenAPI 3.1 Specification" href="https://novumindex.org/openapi.json" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -53,7 +57,14 @@
     />
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <noscript>
+        <main style="max-width:860px;margin:2rem auto;padding:1rem;font-family:system-ui,sans-serif;line-height:1.6;">
+          <h1>Methodology — Novum Index</h1>
+          <p>For zero-JavaScript access to the 4-axis scoring rubric, verification tiers, and full catalog, see <a href="./ai.html">AI &amp; Bot Static HTML Edition (/ai)</a>, <a href="./llms.txt">LLMs.txt (/llms.txt)</a>, or <a href="./data/schema.json">JSON Schema (/data/schema.json)</a>.</p>
+        </main>
+      </noscript>
+    </div>
     <script type="module" src="/src/app.js"></script>
   </body>
 </html>

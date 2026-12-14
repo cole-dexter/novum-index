@@ -33,11 +33,18 @@ let navToken = 0;
 function resolveRoute(pathname) {
   const normalized = (pathname || '/').replace(/\/+$/, '') || '/';
   const lastSegment = normalized.split('/').pop() || '';
+  if (
+    lastSegment === 'ai' ||
+    lastSegment === 'ai.html' ||
+    normalized.includes('/entries/') ||
+    normalized.includes('/data/') ||
+    normalized.includes('/assets/')
+  ) {
+    return null;
+  }
   if (lastSegment === 'models' || lastSegment === 'models.html') return 'models';
   if (lastSegment === 'methodology' || lastSegment === 'methodology.html') return 'methodology';
   if (normalized === '/' || lastSegment === 'index.html' || !lastSegment.includes('.')) {
-    // Allow root and directory index paths (e.g. / or /repo/), but skip non-HTML files like /data/...
-    if (normalized.includes('/data/') || normalized.includes('/assets/')) return null;
     if (lastSegment === '' || lastSegment === 'index.html') return 'index';
     // Also support subpath deploy roots like /novum-index
     if (!lastSegment.includes('.')) return 'index';

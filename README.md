@@ -24,9 +24,19 @@
 ```bash
 npm install
 npm run validate   # Validates data/meta.json & data/entries/<year>/<id>.json against the schema & lineage graph
-npm run dev        # Compiles split static JSON to public/data/ and starts local Vite dev server
-npm run build      # Compiles public/data/ (index.json + per-entry dossiers + breakthroughs.json) and builds dist/
+npm run dev        # Compiles split static JSON + AI/bot endpoints to public/ and starts local Vite dev server
+npm run build      # Compiles public/ (JSON + ai.html + llms.txt + entries/*.html/.md + XML/OpenAPI) and builds dist/
 ```
+
+## AI, Bot & Machine-Readable Endpoints
+
+Every build automatically compiles a zero-JavaScript, CORS-enabled (`Access-Control-Allow-Origin: *`) machine-accessibility layer alongside the interactive app:
+
+- **Zero-JS Static HTML Edition**: [`https://novumindex.org/ai`](https://novumindex.org/ai) (complete semantic HTML catalog, model rankings, audits, and `Schema.org/Dataset` JSON-LD)
+- **LLMs.txt & Full Markdown Corpus**: [`/llms.txt`](https://novumindex.org/llms.txt) (compact ranked directory) and [`/llms-full.txt`](https://novumindex.org/llms-full.txt) (complete single-file Markdown dump)
+- **Per-Breakthrough Static Pages & Markdown**: `/entries/<id>` (standalone HTML + `Schema.org/ScholarlyArticle` JSON-LD) and `/entries/<id>.md` (YAML frontmatter + Markdown)
+- **Open JSON & OpenAPI 3.1**: [`/data/breakthroughs.json`](https://novumindex.org/data/breakthroughs.json), [`/data/index.json`](https://novumindex.org/data/index.json), [`/data/models.json`](https://novumindex.org/data/models.json), [`/data/audits.json`](https://novumindex.org/data/audits.json), [`/data/schema.json`](https://novumindex.org/data/schema.json), and [`/openapi.json`](https://novumindex.org/openapi.json)
+- **Feeds & Crawler Discovery**: [`/feed.xml`](https://novumindex.org/feed.xml) (Atom 1.0), [`/sitemap.xml`](https://novumindex.org/sitemap.xml), and [`/robots.txt`](https://novumindex.org/robots.txt)
 
 ## Contributing a Breakthrough or Challenging a Score
 

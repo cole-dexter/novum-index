@@ -45,6 +45,32 @@
     <meta name="twitter:image" content="https://novumindex.org/og-card.jpg" />
 
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="alternate" type="text/markdown" title="Novum Index LLMs.txt" href="https://novumindex.org/llms.txt" />
+    <link rel="alternate" type="text/markdown" title="Novum Index Full Markdown Corpus" href="https://novumindex.org/llms-full.txt" />
+    <link rel="alternate" type="text/html" title="Novum Index Zero-JS AI &amp; Bot Static HTML Edition" href="https://novumindex.org/ai" />
+    <link rel="alternate" type="application/json" title="Novum Index Full Breakthroughs Dataset (JSON)" href="https://novumindex.org/data/breakthroughs.json" />
+    <link rel="alternate" type="application/atom+xml" title="Novum Index Latest Breakthroughs (Atom)" href="https://novumindex.org/feed.xml" />
+    <link rel="service-desc" type="application/openapi+json" title="Novum Index OpenAPI 3.1 Specification" href="https://novumindex.org/openapi.json" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "@id": "https://novumindex.org/#dataset",
+        "name": "Novum Index — AI-Enabled Scientific Breakthroughs (1969–2026)",
+        "description": "Open-source (MIT), primary-source-verified ledger and 4-axis impact ranking of AI-assisted and autonomous AI scientific breakthroughs across Mathematics, Computer Science & AI, Physics & Quantum, Biology & Medicine, and Chemistry & Materials.",
+        "url": "https://novumindex.org/",
+        "license": "https://opensource.org/licenses/MIT",
+        "temporalCoverage": "1969-01-01/2026-12-31",
+        "isAccessibleForFree": true,
+        "distribution": [
+          { "@type": "DataDownload", "name": "AI & Bot Static HTML Edition", "encodingFormat": "text/html", "contentUrl": "https://novumindex.org/ai" },
+          { "@type": "DataDownload", "name": "LLMs.txt Markdown Index", "encodingFormat": "text/markdown", "contentUrl": "https://novumindex.org/llms.txt" },
+          { "@type": "DataDownload", "name": "LLMs-Full.txt Markdown Corpus", "encodingFormat": "text/markdown", "contentUrl": "https://novumindex.org/llms-full.txt" },
+          { "@type": "DataDownload", "name": "Full Breakthroughs & Audits JSON", "encodingFormat": "application/json", "contentUrl": "https://novumindex.org/data/breakthroughs.json" },
+          { "@type": "DataDownload", "name": "AI Systems & Labs Rankings JSON", "encodingFormat": "application/json", "contentUrl": "https://novumindex.org/data/models.json" }
+        ]
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -53,7 +79,24 @@
     />
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <noscript>
+        <main style="max-width:860px;margin:2rem auto;padding:1rem;font-family:system-ui,sans-serif;line-height:1.6;">
+          <h1>Novum Index — AI-Enabled Scientific Breakthroughs (1969–2026)</h1>
+          <p>Novum Index is an open-source (MIT) ledger and 4-axis impact ranking of 515+ verified AI-assisted and autonomous scientific breakthroughs across Mathematics, Computer Science &amp; AI, Physics &amp; Quantum, Biology &amp; Medicine, and Chemistry &amp; Materials.</p>
+          <p><strong>Zero-JavaScript AI, Bot &amp; Crawler Endpoints:</strong></p>
+          <ul>
+            <li><a href="./ai.html">AI &amp; Bot Static HTML Edition (/ai)</a> — Complete zero-JS HTML catalog of all breakthroughs, AI model rankings, and literature audits</li>
+            <li><a href="./llms.txt">LLMs.txt Compact Markdown Index (/llms.txt)</a></li>
+            <li><a href="./llms-full.txt">LLMs-Full.txt Complete Markdown Corpus (/llms-full.txt)</a></li>
+            <li><a href="./data/breakthroughs.json">Full Breakthroughs &amp; Audits Dataset (/data/breakthroughs.json)</a></li>
+            <li><a href="./data/models.json">Pre-Computed AI Systems &amp; Labs Rankings (/data/models.json)</a></li>
+            <li><a href="./openapi.json">OpenAPI 3.1 Specification (/openapi.json)</a></li>
+            <li><a href="./feed.xml">Atom 1.0 Feed (/feed.xml)</a> · <a href="./sitemap.xml">XML Sitemap (/sitemap.xml)</a></li>
+          </ul>
+        </main>
+      </noscript>
+    </div>
     <script type="module" src="/src/app.js"></script>
   </body>
 </html>

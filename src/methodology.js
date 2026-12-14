@@ -536,7 +536,8 @@ function renderMethodologyPage() {
           <div class="meth-cta-row">
             <a class="nav-btn nav-btn--primary" href="${REPO_URL}/issues/new?template=submit-breakthrough.yml" target="_blank" rel="noopener noreferrer">Submit a New AI-Enabled Breakthrough</a>
             <a class="nav-btn" href="${REPO_URL}/issues/new?template=challenge-score.yml" target="_blank" rel="noopener noreferrer">Challenge / Update a Score or Audit Status</a>
-            <a class="nav-btn" href="${REPO_URL}/tree/main/data/entries" target="_blank" rel="noopener noreferrer">Browse Entry Files</a>
+            <a class="nav-btn" href="./ai.html">AI / Bot Static HTML Index</a>
+            <a class="nav-btn" href="./llms.txt" target="_blank" rel="noopener noreferrer">llms.txt</a>
             <a class="nav-btn" href="./data/breakthroughs.json" target="_blank" rel="noopener noreferrer">Download Full JSON</a>
             <a class="nav-btn" href="./">← Return to Live Index</a>
           </div>
@@ -553,8 +554,9 @@ function renderMethodologyPage() {
         <div class="site-footer__links">
           <a href="./">Live Index</a>
           <a href="./models.html">AI Systems &amp; Models</a>
+          <a href="./ai.html">AI / Bot Index</a>
+          <a href="./llms.txt">llms.txt</a>
           <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
-          <a href="${REPO_URL}/blob/main/METHODOLOGY.md" target="_blank" rel="noopener noreferrer">Methodology Markdown</a>
           <a href="${REPO_URL}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribute Data</a>
         </div>
       </div>

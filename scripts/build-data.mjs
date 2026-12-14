@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { generateBotAssets } from './generate-bot-assets.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
@@ -94,6 +95,8 @@ function buildData() {
   console.log(
     `✓ Compiled ${fullBreakthroughs.length} entries + ${audits.length} audits → public/data/index.json (${indexKb} kB vs. ${fullKb} kB full) + ${fullBreakthroughs.length} dossier files`
   );
+
+  generateBotAssets({ rootDir, meta, fullBreakthroughs, audits });
 }
 
 buildData();
