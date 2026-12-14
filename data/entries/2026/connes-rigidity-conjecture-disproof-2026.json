@@ -1,0 +1,64 @@
+{
+  "id": "connes-rigidity-conjecture-disproof-2026",
+  "title": "Disproof of Alain Connes’s 1982 Rigidity Conjecture for ICC Property-(T) Group Von Neumann Algebras",
+  "shortTitle": "Connes’s 1982 Rigidity Conjecture Disproved",
+  "date": "2026-08-01",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Operator Algebras",
+    "Von Neumann Algebras",
+    "Geometric Group Theory"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Astra + Lean 4 (Corroborated by GPT-5.6 Sol)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 44,
+  "aiTimeToSolve": "Autonomous Lean 4 + Astra proof",
+  "isAnchor": false,
+  "whyItMatters": "Refuted Alain Connes’s 1982 rigidity conjecture after 44 years by constructing an infinite family of non-isomorphic ICC property-(T) groups sharing identical group von Neumann algebras—verified in Lean 4 and independent human audit.",
+  "summary": "Formulated by Fields Medalist Alain Connes in 1982 after discovering that Kazhdan’s property (T) forces countable fundamental groups of II₁ factors, Connes’s Rigidity Conjecture proposed that if two infinite-conjugacy-class (ICC) countable groups with property (T) generate isomorphic group von Neumann algebras L(Γ₁) ≅ L(Γ₂), then the underlying groups must themselves be isomorphic (Γ₁ ≅ Γ₂). In Chapter 4 of OpenAI’s August 1, 2026 Ten Advances release, OpenAI Astra autonomously refuted the conjecture—and answered Sorin Popa’s weaker finite-to-one rigidity question in the negative—by constructing an infinite pairwise non-isomorphic family of finitely generated ICC property-(T) central-quotient groups whose group von Neumann algebras are all isomorphic, backed by a sorry-free Lean 4 formalization and independently matched two days later by Sheng-Yin Zhou using GPT-5.6 Sol (arXiv:2608.02327).",
+  "technicalHighlights": [
+    "Constructed an infinite family of pairwise non-isomorphic finitely generated ICC Kazhdan property-(T) groups with pairwise isomorphic II₁ factor group von Neumann algebras L(Γ_k).",
+    "Simultaneously disproved Connes’s 1982 full W*-rigidity conjecture and Sorin Popa’s question on whether the map Γ ↦ L(Γ) on ICC property-(T) groups is at least finite-to-one.",
+    "Formally verified in Lean 4 (`sorry_count: 0` on standard axioms), independently corroborated by Zhou + GPT-5.6 Sol (`arXiv:2608.02327`), and cleared with zero substantive flaws in the 11-mathematician human audit (`arXiv:2608.14673`)."
+  ],
+  "caveats": "Counterexamples exploit twisted central extensions/quotients with nontrivial finite-abelian cocycle freedom; W*-superrigidity remains true for specific torsion-free hyperbolic/wreath-product classes pioneered by Popa, Ioana, Peterson, and Vaes.",
+  "contributors": [
+    "OpenAI Astra",
+    "Sheng-Yin Zhou"
+  ],
+  "institutions": [
+    "OpenAI"
+  ],
+  "scores": {
+    "foundational": 94,
+    "ripple": 91,
+    "verification": 99,
+    "velocity": 98
+  },
+  "scoreRationale": {
+    "foundational": "Settled one of the central guiding conjectures of operator algebras and ergodic group theory open for 44 years since Connes (1982).",
+    "ripple": "Redraws the boundary between W*-rigidity and non-rigidity across II₁ factors and Kazhdan property-(T) group constructions.",
+    "verification": "Machine-checked in Lean 4 (`sorry`-free), independently rediscovered via a second construction (`arXiv:2608.02327`), and audited line-by-line by operator-algebra specialists (`arXiv:2608.14673`).",
+    "velocity": "Generated both the counterexample family and complete Lean 4 formalization autonomously inside OpenAI’s Astra run."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "OpenAI Astra (Aug 1, 2026) — Ten Advances in Mathematics & Theoretical CS, Ch. 4: Connes’s Rigidity Conjecture",
+      "url": "https://cdn.openai.com/pdf/ten-proofs-oai.pdf",
+      "type": "paper"
+    },
+    {
+      "label": "Human Specialist Audit of OpenAI’s Ten Advances (arXiv:2608.14673, Chapter 4 Audit)",
+      "url": "https://arxiv.org/abs/2608.14673",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Zhou (Aug 3, 2026) — Counterexamples to Connes’s Rigidity Conjecture via GPT-5.6 Sol (arXiv:2608.02327)",
+      "url": "https://arxiv.org/abs/2608.02327",
+      "type": "paper"
+    }
+  ]
+}

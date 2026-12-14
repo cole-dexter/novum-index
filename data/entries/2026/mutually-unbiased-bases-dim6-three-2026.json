@@ -1,0 +1,61 @@
+{
+  "id": "mutually-unbiased-bases-dim6-three-2026",
+  "title": "Complete Classification and Maximum Count N(6) = 3 of Mutually Unbiased Bases in Dimension 6",
+  "shortTitle": "Dimension-6 MUB Classification: N(6) = 3",
+  "date": "2026-11-05",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Quantum Measurement Theory",
+    "Quantum Information",
+    "Complex Hadamard Matrices"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Frontier Model + Rigorous Interval-Arithmetic Phase Cover",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 27,
+  "aiTimeToSolve": "2,775-ball interval cover + AI phase map",
+  "isAnchor": false,
+  "whyItMatters": "Resolved the notorious dimension-6 Mutually Unbiased Bases problem (#1 on OpenQuantumProblems) by classifying every MUB triple in C^6 via certified interval-arithmetic phase covers and proving no four mutually unbiased bases exist.",
+  "summary": "Whereas every prime-power Hilbert-space dimension d = p^k admits a complete set of d + 1 mutually unbiased bases (MUBs, Schwinger 1960 / Wootters–Fields 1989), the maximum number N(6) of MUBs in the smallest composite dimension d = 6—conjectured by Gerhard Zauner in 1999 to be just 3 rather than 7, and listed for two decades as Problem #1 on the IQOQI OpenQuantumProblems list—defied algebraic and numerical attack. Following OpenAI’s October 2026 release (which introduced a 249,878-ball phase cover of 6×6 complex Hadamard matrices and a Lean-formalized partial bound N(6) ≤ 5), Mateo Cárdenes Wuttig and Joseph Tindall (arXiv:2611.06917, Nov 5, 2026) compressed and completed the rigorous computer-assisted proof: showing that outside Terence Tao’s isolated spectral matrix S_6, all normalized 6×6 complex Hadamard matrices live on a connected 4-parameter phase manifold covered by just 2,775 certified interval-arithmetic balls, yielding a complete classification of every MUB triple in C^6 and proving none extends to a fourth basis (N(6) = 3).",
+  "technicalHighlights": [
+    "Proved N(6) = 3—settling Zauner’s 1999 conjecture and Problem #1 of OpenQuantumProblems—by demonstrating that no quadruple of mutually unbiased orthonormal bases exists in C^6.",
+    "Certified via rigorous interval arithmetic across a 2,775-ball cover (streamlined ~90× from OpenAI’s initial 249,878-ball cover) that every 6×6 complex Hadamard matrix is either equivalent to Tao’s isolated matrix S_6 or lies inside Karlsson’s connected 4-parameter family.",
+    "Classified all MUB triples in dimension 6 and closed the gap from OpenAI’s earlier Lean-checked N(6) ≤ 5 bound down to the exact maximum N(6) = 3."
+  ],
+  "caveats": "Unrefereed November 2026 preprint (`arXiv:2611.06917`) relying on an external C++/Python interval-arithmetic certification artifact across 2,775 phase balls; while OpenAI’s preliminary N(6) ≤ 5 step had a Lean file, the sharpened 2,775-ball N(6) = 3 proof awaits full end-to-end kernel verification and journal peer review.",
+  "contributors": [
+    "Mateo Cárdenes Wuttig",
+    "Joseph Tindall",
+    "OpenAI Frontier Mathematics Team"
+  ],
+  "institutions": [
+    "Flatiron Institute (Center for Computational Quantum Physics)",
+    "OpenAI"
+  ],
+  "scores": {
+    "foundational": 91,
+    "ripple": 88,
+    "verification": 81,
+    "velocity": 94
+  },
+  "scoreRationale": {
+    "foundational": "Settled the famous dimension-6 Mutually Unbiased Bases problem (#1 on OpenQuantumProblems) and simultaneously classified all 6×6 complex Hadamard matrices.",
+    "ripple": "Demonstrates a fundamental structural rift between prime-power and composite Hilbert spaces for quantum state tomography and quantum cryptography.",
+    "verification": "Publicly inspectable 2,775-ball rigorous interval-arithmetic proof (`arXiv:2611.06917`), scored conservatively (81) pending peer review and end-to-end Lean re-verification of the interval certificate.",
+    "velocity": "AI-discovered phase-ball parameterization broke a 27-year stalemate on 4-parameter non-affine Hadamard manifolds within weeks."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Cárdenes Wuttig & Tindall (Nov 5, 2026) — Classification of Complex Hadamard Matrices and MUBs in Dimension Six (arXiv:2611.06917)",
+      "url": "https://arxiv.org/abs/2611.06917",
+      "type": "paper"
+    },
+    {
+      "label": "OpenAI — github.com/openai/math (Oct 2026 Complex Hadamard Phase-Cover & Lean N(6) ≤ 5 Release)",
+      "url": "https://github.com/openai/math",
+      "type": "code"
+    }
+  ]
+}

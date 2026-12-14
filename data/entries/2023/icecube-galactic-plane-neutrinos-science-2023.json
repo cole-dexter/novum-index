@@ -1,0 +1,64 @@
+{
+  "id": "icecube-galactic-plane-neutrinos-science-2023",
+  "title": "Deep-Learning Discovery of High-Energy Neutrinos from the Milky Way Galactic Plane",
+  "shortTitle": "IceCube ML Milky Way Neutrino Map",
+  "date": "2023-06-29",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Astroparticle Physics",
+    "Neutrino Astronomy",
+    "Scientific Deep Learning"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "IceCube Deep Convolutional Cascade Selection & Reconstruction",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Produced humanity’s first high-energy neutrino portrait of the Milky Way: deep neural network event selection expanded IceCube’s cascade neutrino catalog over 20-fold to elevate Galactic plane emission to a 4.5σ discovery.",
+  "summary": "For a decade after IceCube detected cosmic high-energy neutrinos in 2013, all confirmed astrophysical sources were extragalactic, while diffuse neutrino emission produced by cosmic rays colliding with interstellar gas along our own Milky Way’s Galactic plane remained buried at ~2σ beneath an overwhelming 10^8-to-1 atmospheric muon and neutrino background—especially in the Southern sky containing the Galactic Center. Reporting on the cover of Science (June 29, 2023), the IceCube Collaboration deployed deep convolutional neural networks developed at TU Dortmund and Drexel University across 10 years of Antarctic Cherenkov optical-sensor waveforms to isolate and reconstruct 59,592 contained cascade neutrino events (>20× more events and ~2× sharper angular resolution than classical cuts), achieving a 4.5σ observation of high-energy Galactic plane neutrinos.",
+  "technicalHighlights": [
+    "Trained deep neural networks directly on 3D digital optical module pulse distributions across a cubic kilometer of South Pole ice, expanding the usable cascade sample from ~2,600 to 59,592 events.",
+    "Halved median angular reconstruction uncertainty on roughly spherical cascade showers (down to ~7° at high energies) while running orders of magnitude faster per event than maximum-likelihood ray tracing.",
+    "Rejected the background-only hypothesis at 4.5σ against Fermi-LAT π⁰ diffuse cosmic-ray interaction templates, opening multi-messenger Galactic neutrino astronomy."
+  ],
+  "caveats": "Cascades still have ~7° angular resolution (coarser than ~1° muon tracks), so the 4.5σ measurement establishes diffuse + unresolved source emission along the Galactic plane without yet isolating individual Galactic PeVatron point sources at 5σ.",
+  "contributors": [
+    "Mirco Hünnefeld",
+    "Steve Sclafani",
+    "Naoko Kurahashi Neilson",
+    "Wolfgang Rhode",
+    "IceCube Collaboration"
+  ],
+  "institutions": [
+    "University of Wisconsin–Madison (IceCube)",
+    "TU Dortmund University",
+    "Drexel University"
+  ],
+  "scores": {
+    "foundational": 88,
+    "ripple": 86,
+    "verification": 97,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Delivered mankind’s first non-electromagnetic, high-energy neutrino image of our home galaxy—a landmark milestone in multi-messenger astrophysics.",
+    "ripple": "Proved deep learning can unlock >20× effective sensitivity gains inside existing billion-dollar physics observatories without new hardware.",
+    "verification": "Blind-analyzed across 10 years of detector data and peer-reviewed as the cover feature of Science.",
+    "velocity": "Reconstructed millions of candidate Cherenkov ice events in milliseconds per event where brute-force photon likelihood scans took seconds to minutes."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "IceCube Collaboration (2023) — Observation of High-Energy Neutrinos from the Galactic Plane, Science 380(6652)",
+      "url": "https://www.science.org/doi/10.1126/science.adc9818",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv Preprint — Observation of High-Energy Neutrinos from the Galactic Plane (arXiv:2307.04427)",
+      "url": "https://arxiv.org/abs/2307.04427",
+      "type": "paper"
+    }
+  ]
+}

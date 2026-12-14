@@ -1,0 +1,70 @@
+{
+  "id": "nnpdf-intrinsic-charm-proton-nature-2022",
+  "title": "NNPDF4.0 Machine-Learning Discovery of Intrinsic Charm Quarks in the Proton",
+  "shortTitle": "NNPDF4.0 Intrinsic Charm in the Proton",
+  "date": "2022-08-17",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Particle Physics",
+    "Quantum Chromodynamics",
+    "Scientific Machine Learning"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "NNPDF4.0 Monte Carlo Neural-Network Parton Inference",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": 42,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Resolved a 42-year-old QCD question by applying deep neural-network parton inference (NNPDF4.0) across global collider data to isolate 3σ evidence that protons carry non-perturbative intrinsic charm-anticharm quark pairs.",
+  "summary": "Since Brodsky, Hoyer, Peterson, and Sakai’s 1980 prediction, particle physicists debated whether the proton’s wave function contains an intrinsic non-perturbative charm-anticharm quark component—even though a charm quark alone is heavier than the proton itself—or whether all observed charm arises purely from high-energy gluon splitting. Publishing in Nature, the NNPDF Collaboration used the NNPDF4.0 neural-network parameterization and Monte Carlo replica ensemble across more than 4,000 precision measurements from HERA, the Tevatron, and the Large Hadron Collider to avoid rigid functional-form bias, uncovering a local 3σ valence-like intrinsic charm peak at high Bjorken momentum fraction (x ≈ 0.4–0.5) that grew stronger upon incorporating forward LHCb Z + charm-jet measurements.",
+  "technicalHighlights": [
+    "Trained an ensemble of hundreds of neural-network parton distribution replicas across >4,000 global deep-inelastic and hadron-collider data points without ad hoc polynomial ansatz bias.",
+    "Subtracted NNLO/N3LO perturbative heavy-quark matching terms to isolate the scale-independent intrinsic charm distribution inside the proton.",
+    "Independently corroborated by LHCb Z-boson + charm-jet production data and forecast to directly impact ultra-high-energy prompt atmospheric neutrino backgrounds at IceCube."
+  ],
+  "caveats": "Local statistical significance is ~3 standard deviations (below the 5σ discovery threshold for a new fundamental particle), and competing global PDF groups using narrower parametric forms debate nuclear/higher-twist systematic uncertainties at large x.",
+  "contributors": [
+    "Richard D. Ball",
+    "Alessandro Candido",
+    "Juan Cruz-Martinez",
+    "Stefano Forte",
+    "Tommaso Giani",
+    "Felix Hekhorn",
+    "Kirill Kudashkin",
+    "Giacomo Magni",
+    "Juan Rojo"
+  ],
+  "institutions": [
+    "University of Edinburgh",
+    "Università degli Studi di Milano",
+    "Vrije Universiteit Amsterdam",
+    "Nikhef",
+    "CERN"
+  ],
+  "scores": {
+    "foundational": 85,
+    "ripple": 83,
+    "verification": 92,
+    "velocity": 78
+  },
+  "scoreRationale": {
+    "foundational": "Provided the first model-independent experimental determination of non-perturbative heavy-quark Fock states inside the proton after 42 years of inconclusive fits.",
+    "ripple": "Directly affects precision LHC Higgs/electroweak cross-sections, future Electron-Ion Collider physics, and cosmic-ray prompt neutrino fluxes.",
+    "verification": "Peer-reviewed in Nature with open-source NNPDF4.0 code/grids and independent consistency with LHCb Z+c data, tempered slightly by 3σ (vs. 5σ) significance.",
+    "velocity": "Hyperoptimized neural-network global QCD fitting unlocked flexible functional spaces intractable for classical fixed-polynomial PDF parameterizations."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "The NNPDF Collaboration (2022) — Evidence for Intrinsic Charm Quarks in the Proton, Nature 608, 483–487",
+      "url": "https://www.nature.com/articles/s41586-022-04998-2",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv Preprint — Evidence for Intrinsic Charm Quarks in the Proton (arXiv:2208.08372)",
+      "url": "https://arxiv.org/abs/2208.08372",
+      "type": "paper"
+    }
+  ]
+}

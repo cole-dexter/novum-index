@@ -1,0 +1,78 @@
+{
+  "id": "liquid-tensor-experiment-lean-2022",
+  "title": "Liquid Tensor Experiment: Complete Lean Formalization of Peter Scholze’s Analytic-Ring Challenge",
+  "shortTitle": "Liquid Tensor Experiment in Lean",
+  "date": "2022-07-14",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Condensed Mathematics",
+    "Homological Algebra",
+    "Interactive Theorem Proving"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Symbolic / Classical",
+  "aiSystem": "Lean 3 Proof Assistant & Mathlib Automation",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "18 months in Lean 3",
+  "isAnchor": true,
+  "whyItMatters": "Machine-verified Peter Scholze’s foundational analytic-ring liquid vector space theorem in Lean—the watershed proof that interactive theorem provers can certify frontier Fields-Medal mathematics and the direct catalyst for Mathlib4.",
+  "summary": "In December 2020, Fields Medalist Peter Scholze publicly challenged the formal-verification community to machine-check Theorem 9.1 of his Clausen–Scholze lecture notes on Analytic Geometry (condensed mathematics), calling it his most important theorem to date and confessing lingering doubt over its subtle homological and functional-analytic estimates. Led by Johan Commelin and Adam Topaz alongside dozens of Lean contributors, the Liquid Tensor Experiment verified the key technical heart (Theorem 9.4) within six months—uncovering and simplifying a delicate step via a cleaner Breen–Deligne resolution argument—and completed the entire end-to-end formalization in Lean 3 on July 14, 2022.",
+  "technicalHighlights": [
+    "Formally verified `liquid_tensor_experiment` (Ext^i vanishes on real liquid modules for p-Banach spaces, 0 < p' < p ≤ 1) across ~80,000 lines of Lean 3 building on Mathlib.",
+    "Formalized Breen–Deligne resolutions, normed group completions, Mackey functors, and condensed abelian categories from first principles without unverified axioms.",
+    "Convinced mainstream research mathematicians—including Scholze and Terence Tao—that Lean was ready for live frontier research, setting the stage for Lean 4 and neural-symbolic autoformalization."
+  ],
+  "caveats": "Historical interactive theorem-proving calibration anchor: constructed by human mathematicians assisted by Lean 3 type-class/tactic automation rather than large language models, providing the foundational baseline for 2025–2026 AI-Lean provers.",
+  "contributors": [
+    "Johan Commelin",
+    "Adam Topaz",
+    "Peter Scholze",
+    "Patrick Massot",
+    "Filippo A. E. Nuccio",
+    "Kevin Buzzard",
+    "Sebastien Gouëzel",
+    "Riccardo Brasca",
+    "Lean Community"
+  ],
+  "institutions": [
+    "University of Freiburg",
+    "University of Alberta",
+    "University of Bonn (MPIM)",
+    "Université Paris-Saclay",
+    "Imperial College London"
+  ],
+  "scores": {
+    "foundational": 90,
+    "ripple": 96,
+    "verification": 100,
+    "velocity": 78
+  },
+  "scoreRationale": {
+    "foundational": "First time a newly proved, cutting-edge Fields-Medalist theorem whose author doubted its intricate details was fully verified by computer while still fresh research.",
+    "ripple": "Single-handedly legitimized Lean in pure mathematics, catalyzing Tao’s PFR project, Buzzard’s FLT blueprint, Mathlib4, and every 2025–2026 Lean AI prover.",
+    "verification": "100% kernel-checked in Lean 3 (`sorry`-free on standard foundations) and signed off by Peter Scholze.",
+    "velocity": "Hit Scholze’s core technical milestone in under 6 months and completed full category-theoretic scaffolding in 18 months."
+  },
+  "enables": [
+    "gauss-strong-pnt-lean-2025",
+    "fermat-last-theorem-lean-2026"
+  ],
+  "sources": [
+    {
+      "label": "Lean Community Blog (July 14, 2022) — Completion of the Liquid Tensor Experiment",
+      "url": "https://leanprover-community.github.io/blog/posts/lte-final/",
+      "type": "announcement"
+    },
+    {
+      "label": "GitHub — leanprover-community/lean-liquid (Full Lean 3 Formalization)",
+      "url": "https://github.com/leanprover-community/lean-liquid",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Nature News (2021) — Mathematicians Welcome Computer-Assisted Proof in ‘Grand Unification’ Theory",
+      "url": "https://www.nature.com/articles/d41586-021-01627-2",
+      "type": "explainer"
+    }
+  ]
+}

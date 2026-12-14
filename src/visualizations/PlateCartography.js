@@ -70,9 +70,13 @@ export const PLATE_LOCI = [
       'Orthogonal hyperbolic geodesics inside the left Poincaré disk paired with stereographic Hopf fiber circles at the western pole representing geometric topology, Ricci/4D Poincaré claims, and machine-checked group/graph theorems.',
     landmarkIds: [
       'smooth-4d-poincare-exotic-spheres-2026',
+      'connes-rigidity-conjecture-disproof-2026',
+      'harary-hill-complete-graph-crossing-2026',
       'dying-percolation-conjecture-2026',
       'cfsg-enormous-theorem-lean-2026',
+      'liquid-tensor-experiment-lean-2022',
       'four-color-coq-2005',
+      'appel-haken-four-color-1976',
     ],
     labelPos: [316, 266, 'end'],
   },
@@ -91,6 +95,7 @@ export const PLATE_LOCI = [
       'axiom-minimal-model-program-4d-lean-2026',
       'euclidean-asymptotic-spectrum-tensors-2026',
       'cohen-lenstra-5-torsion-deepmind-2026',
+      'erdos-848-gpt5-sawhney-sellke-2025',
     ],
     labelPos: [528, 378, 'middle'],
   },
@@ -126,24 +131,27 @@ export const PLATE_LOCI = [
       'deepmind-ai-agents-self-govern-2026',
       'funsearch-2023',
       'alphazero-general-selfplay-2018',
+      'busy-beaver-5-coq-2024',
     ],
     labelPos: [800, 314, 'middle'],
   },
   {
     id: 'algorithmic-octagram',
     title: 'Hypercube Octagrams & Proof-Complexity Chord Web',
-    shortLabel: '3SUM · TC⁰-Frege · Verification',
+    shortLabel: '3SUM · CVP · Verification',
     discipline: 'Computer Science & AI',
     equation: 'T(n) = O(n²⁻δ)  ·  Size(TC⁰-Frege) ≤ 2^{n^ε}',
     description:
-      'Coaxial teal Steiner lunes and inscribed 8-vertex hypercube octagrams representing subquadratic fine-grained algorithms, hypercube noise stability, subexponential proof complexity, and formal cryptographic verification.',
+      'Coaxial teal Steiner lunes and inscribed 8-vertex hypercube octagrams representing subquadratic fine-grained algorithms, lattice CVP hardness, hypercube noise stability, and formal systems/cryptographic verification.',
     landmarkIds: [
       'subquadratic-3sum-subcubic-apsp-2026',
+      'cvp-polynomial-factor-np-hardness-lean-2026',
       'symmetric-q-noise-stability-boolean-lean-2026',
       'aristotle-libcrux-ml-kem-fips203-lean-2026',
       'claude-oss-fuzz-formal-verification-2026',
       'tc0-frege-subexponential-lean-2026',
-      'set-cover-conjecture-refutation-2026',
+      'sel4-verified-os-microkernel-2009',
+      'compcert-verified-c-compiler-2006',
     ],
     labelPos: [718, 556, 'middle'],
   },
@@ -175,6 +183,7 @@ export const PLATE_LOCI = [
       'alphafold-3-2024',
       'alphafold-kinome-cell-signaling-2026',
       'rfdiffusion-protein-design-2023',
+      'yeh-baker-denovo-luciferase-nature-2023',
       'proteinmpnn-sequence-design-2022',
       'evo-2-genome-design-2025',
     ],
@@ -187,11 +196,12 @@ export const PLATE_LOCI = [
     discipline: 'Biology & Medicine',
     equation: 'T = 1 Icosahedral Symmetry  ·  ∂x/∂t = f_θ(x, u_pert)',
     description:
-      'Orthographic 20-facet icosahedral viral capsid and single-cell perturbation trajectories at (1106, 264), representing viable AI-designed bacteriophages, CellGemma and scDORI cancer plasticity manifolds, and clinical AI.',
+      'Orthographic 20-facet icosahedral viral capsid and single-cell perturbation trajectories at (1106, 264), representing viable AI-designed bacteriophages, Xenobots synthetic organisms, CellGemma and scDORI cancer plasticity manifolds, and clinical AI.',
     landmarkIds: [
       'evo-viable-bacteriophages-2026',
       'cellgemma-perturbation-cancer-2026',
       'scdori-glioblastoma-myt1l-plasticity-nature-2026',
+      'xenobots-reconfigurable-organisms-2020',
       'rf409-insulin-receptor-agonist-2026',
       'screentrustmri-lancet-breast-ai-2026',
       'sted-fm-super-resolution-microscopy-2026',
@@ -217,17 +227,19 @@ export const PLATE_LOCI = [
   {
     id: 'navier-stokes-vortices',
     title: 'Logarithmic Fluid Vortices & Planetary Operator Geodesics',
-    shortLabel: 'Navier–Stokes & Earth AI',
+    shortLabel: 'Euler · Navier–Stokes · Earth AI',
     discipline: 'Physics & Quantum',
     equation: '∂u/∂t + (u·∇)u = −∇p + νΔu + f  ·  r(θ) = r₀ e^{kθ}',
     description:
-      'Counter-rotating logarithmic vortex spirals and dipole envelopes encoding AI-discovered PDE blow-up singularities, Navier–Stokes analyses, neural operators, and global Earth-system forecasting.',
+      'Counter-rotating logarithmic vortex spirals and dipole envelopes encoding Lorenz chaotic attractors, 3D Euler and Navier–Stokes PDE blow-up singularities, particle/neutrino ML physics, and global Earth-system forecasting.',
     landmarkIds: [
+      'unforced-3d-euler-blowup-lean-2026',
       'navier-stokes-forced-2026',
       'unforced-navier-stokes-claim-2026',
-      'pangu-weather-3d-ai-2023',
+      'tucker-lorenz-attractor-smale14-2002',
+      'icecube-galactic-plane-neutrinos-science-2023',
+      'nnpdf-intrinsic-charm-proton-nature-2022',
       'graphcast-weather-2023',
-      'fourier-neural-operator-2021',
       'neuralgcm-hybrid-climate-2024',
     ],
     labelPos: [956, 514, 'middle'],
@@ -235,13 +247,15 @@ export const PLATE_LOCI = [
   {
     id: 'quantum-stabilizer',
     title: '5-Fold Quantum Stabilizer Stars & Magic-State Polytopes',
-    shortLabel: 'Willow QEC & Magic States',
+    shortLabel: 'Willow QEC · SIC-POVMs · MUBs',
     discipline: 'Physics & Quantum',
-    equation: 'S = ⟨g₁,…,g_{n−k}⟩  ·  χ(|ψ⟩) ≥ exp(Ω(n))',
+    equation: 'S = ⟨g₁,…,g_{n−k}⟩  ·  |⟨ψᵢ|ψⱼ⟩|² = 1/(d+1)',
     description:
-      'Dual pentagram stabilizer rosettes and decagonal error-correction shells on the eastern vertical axis representing below-threshold RL quantum error control, exponential stabilizer-rank bounds, and quantum complexity.',
+      'Dual pentagram stabilizer rosettes and decagonal error-correction shells on the eastern vertical axis representing below-threshold RL quantum error control, all-dimension SIC-POVMs, dimension-6 MUBs, and quantum complexity.',
     landmarkIds: [
       'rl-qec-willow-2026',
+      'zauner-sic-povm-all-dimensions-stark-2026',
+      'mutually-unbiased-bases-dim6-three-2026',
       'stabilizer-rank-magic-states-2026',
       'quantum-parallel-repetition-astra10-2026',
       'anthropic-lattice-quantum-algorithms-2026',
@@ -263,6 +277,7 @@ export const PLATE_LOCI = [
       'm3gnet-universal-periodic-table-iap-2022',
       'multi-li-clustering-mlff-nature-2026',
       'autonomous-ai-chemist-hec-urea-oxidation-jacs-2026',
+      'gomez-bombarelli-ml-tadf-oleds-2016',
     ],
     labelPos: [1170, 712, 'start'],
   },
@@ -756,7 +771,7 @@ export function buildPlateSvg({
   matchedIds = null,
   maxYear = 2026,
 } = {}) {
-  const totalCount = breakthroughs.length || 501;
+  const totalCount = breakthroughs.length || 519;
   const auditCount = audits.length || 8;
 
   const styleBlock = standalone

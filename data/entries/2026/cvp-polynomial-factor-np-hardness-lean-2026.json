@@ -1,0 +1,60 @@
+{
+  "id": "cvp-polynomial-factor-np-hardness-lean-2026",
+  "title": "Polynomial-Factor n^(1/400) NP-Hardness of the Euclidean Closest Vector Problem",
+  "shortTitle": "Polynomial-Factor NP-Hardness of Euclidean CVP",
+  "date": "2026-08-01",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Computational Complexity",
+    "Hardness of Approximation",
+    "Lattice & Coding Theory"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Astra + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 28,
+  "aiTimeToSolve": "Autonomous Lean 4 reduction",
+  "isAnchor": false,
+  "whyItMatters": "Broke Dinur–Kindler–Razborov–Safra’s 1998 sub-polynomial n^(c/log log n) barrier by proving in Lean 4 that approximating the Euclidean Closest Vector Problem within polynomial factor n^(1/400) is NP-hard via a direct 3-SAT reduction.",
+  "summary": "For 28 years following Dinur, Kindler, Razborov, and Safra’s landmark 1998 result establishing NP-hardness of approximating the Closest Vector Problem (CVP) within almost-polynomial factors n^(c/log log n), proving genuine polynomial-factor n^δ deterministic NP-hardness for Euclidean CVP and the Nearest Codeword Problem (NCP) without randomized or ETH assumptions remained a flagship open problem in complexity theory—especially since Aharonov and Regev (2005) showed GapCVP at factor ~√n already lies in NP ∩ coNP. In Chapter 7 of OpenAI’s August 1, 2026 Ten Advances monograph, OpenAI Astra constructed an explicit, PCP-free deterministic polynomial-time reduction directly from 3-SAT proving NP-hardness of GapCVP_2 and binary Nearest Codeword / Syndrome Decoding up to factor n^(1/400), complete with a Lean 4 formalization (`gapCVP400IsNPHard`).",
+  "technicalHighlights": [
+    "Proved deterministic Karp NP-hardness of Euclidean GapCVP in dimension n within polynomial approximation factor n^(1/400), shattering the 1998 n^(c/log log n) barrier.",
+    "Simultaneously established polynomial-factor n^(1/400) NP-hardness for binary Nearest Codeword Problem (NCP) and Syndrome Decoding via an algebraic tensor/reed-solomon-style distance-amplification gadget directly from 3-SAT without invoking the PCP theorem.",
+    "Verified end-to-end in Lean 4 (`gapCVP400IsNPHard`, `sorry_count: 0`) and confirmed error-free in the independent 11-author specialist audit (`arXiv:2608.14673`, which noted the exponent further sharpens toward n^(1/4−ε))."
+  ],
+  "caveats": "Applies to worst-case general lattices at exponent 1/400 (well below the √(n / log n) lattice-cryptography smoothing threshold where GapCVP enters coAM ∩ NP ∩ coNP), so it strengthens worst-case complexity foundations rather than directly breaking average-case LWE/ML-KEM security.",
+  "contributors": [
+    "OpenAI Astra"
+  ],
+  "institutions": [
+    "OpenAI"
+  ],
+  "scores": {
+    "foundational": 94,
+    "ripple": 92,
+    "verification": 99,
+    "velocity": 98
+  },
+  "scoreRationale": {
+    "foundational": "Resolved a 28-year-old textbook open problem in hardness of approximation for lattices and error-correcting codes.",
+    "ripple": "Bypasses the entire classical PCP machinery with a clean direct algebraic reduction from 3-SAT that human researchers promptly generalized toward n^(1/4−ε).",
+    "verification": "Machine-checked in Lean 4 (`gapCVP400IsNPHard`) and independently audited with zero substantive errors by complexity theorists (`arXiv:2608.14673`, Ch. 7).",
+    "velocity": "Discovered the non-PCP algebraic amplification gadget and formalized the entire polynomial-time Karp reduction autonomously."
+  },
+  "enables": [
+    "aristotle-libcrux-ml-kem-fips203-lean-2026"
+  ],
+  "sources": [
+    {
+      "label": "OpenAI Astra (Aug 1, 2026) — Ten Advances in Mathematics & Theoretical CS, Ch. 7: Polynomial-Factor NP-Hardness of CVP",
+      "url": "https://cdn.openai.com/pdf/ten-proofs-oai.pdf",
+      "type": "paper"
+    },
+    {
+      "label": "Human Specialist Audit of OpenAI’s Ten Advances (arXiv:2608.14673, Chapter 7 Audit)",
+      "url": "https://arxiv.org/abs/2608.14673",
+      "type": "formal-verification"
+    }
+  ]
+}

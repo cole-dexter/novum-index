@@ -1,0 +1,77 @@
+{
+  "id": "erdos-848-gpt5-sawhney-sellke-2025",
+  "title": "Resolution of Open Erdős Problem #848 via GPT-5 Pro Key Prime-Density Insight",
+  "shortTitle": "Erdős Problem #848 Solved with GPT-5 Pro",
+  "date": "2025-11-20",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Analytic Number Theory",
+    "Combinatorial Number Theory",
+    "Erdős Problems"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "OpenAI GPT-5 Pro",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 33,
+  "aiTimeToSolve": "Single-session GPT-5 Pro key lemma",
+  "isAnchor": false,
+  "whyItMatters": "Settled Paul Erdős’s 1992 open problem #848 on non-squarefree products ab + 1 after GPT-5 Pro supplied the decisive prime-density constraint—widely recognized as the inflection point igniting the 2026 LLM Erdős discovery wave.",
+  "summary": "Posed by Paul Erdős in 1992 (Erdős Problem #848 on erdosproblems.com), the problem asks whether for sufficiently large N, the maximum-cardinality subset A ⊆ {1, …, N} such that ab + 1 is never squarefree for all a, b ∈ A is achieved exclusively by the residue class {n ≡ 7 (mod 25)} (or {n ≡ 18 (mod 25)}). While Wouter van Doorn had established an approximate asymptotic stability bound leaving an O((log log N / log N) N) gap, Mehtaab Sawhney (Columbia) and Mark Sellke (Harvard/OpenAI) queried GPT-5 Pro during OpenAI’s November 2025 science-acceleration study (arXiv:2511.16072). GPT-5 Pro generated the crucial structural idea: using a single element outside {7 mod 25} alongside Hensel/CRT prime-square divisibility constraints across small primes to severely upper-bound the density of all remaining elements of A, enabling Sawhney and Sellke to close the exact extremal proof for all large N.",
+  "technicalHighlights": [
+    "Proved that for all sufficiently large N, every maximum subset A ⊆ {1,…,N} with ab + 1 non-squarefree satisfies |A| ≤ |{n ≤ N : n ≡ 7 (mod 25)}|, settling Erdős Problem #848.",
+    "GPT-5 Pro proposed the decisive stability-to-exactness bridge: exploiting a single out-of-class element a₀ ∈ A to impose simultaneous p² | (a₀ b + 1) modular exclusions that crush the remaining density below 1/25.",
+    "Documented transparently in Sebastien Bubeck et al.’s 13-author study 'Early science acceleration experiments with GPT-5' and accepted onto Terence Tao and Thomas Bloom’s Erdős Problems ledger."
+  ],
+  "caveats": "AI-assisted rather than autonomous: GPT-5 Pro’s raw transcript contained minor technical inaccuracies around sieve error bounds, and human mathematicians (Sawhney and Sellke) executed the rigorous analytic cleanup for all large N.",
+  "contributors": [
+    "Mehtaab Sawhney",
+    "Mark Sellke",
+    "Sébastien Bubeck",
+    "Christian Coester",
+    "Ronen Eldan",
+    "Timothy Gowers",
+    "Yin Tat Lee",
+    "Alexandru Lupsasca",
+    "Derya Ozkan",
+    "GPT-5 Pro"
+  ],
+  "institutions": [
+    "Columbia University",
+    "Harvard University",
+    "OpenAI"
+  ],
+  "scores": {
+    "foundational": 78,
+    "ripple": 91,
+    "verification": 90,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Clean exact resolution of a genuine 33-year-old extremal number-theory question posed by Paul Erdős.",
+    "ripple": "Historic watershed: first widely publicized open Erdős problem cracked via an off-the-shelf frontier reasoning LLM, directly sparking the 2026 wave of 100+ AI-solved Erdős problems.",
+    "verification": "Audited in detail by Fields Medalist Timothy Gowers, Mehtaab Sawhney, Terence Tao, and Thomas Bloom on erdosproblems.com/848 (`arXiv:2511.16072`).",
+    "velocity": "GPT-5 Pro surfaced the missing prime-square density obstruction in a single interactive session after existing sieve stability arguments stalled."
+  },
+  "enables": [
+    "erdos-728-gpt52-aristotle-2026",
+    "aletheia-erdos-survey-2026"
+  ],
+  "sources": [
+    {
+      "label": "Bubeck, Sawhney, Sellke et al. (Nov 2025) — Early Science Acceleration Experiments with GPT-5 (arXiv:2511.16072)",
+      "url": "https://arxiv.org/abs/2511.16072",
+      "type": "paper"
+    },
+    {
+      "label": "Erdős Problems Database — Problem #848 (Solved Status & Forum Verification)",
+      "url": "https://www.erdosproblems.com/848",
+      "type": "explainer"
+    },
+    {
+      "label": "OpenAI (Nov 20, 2025) — Early Science Acceleration Experiments with GPT-5",
+      "url": "https://openai.com/index/accelerating-science-gpt-5/",
+      "type": "announcement"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "harary-hill-complete-graph-crossing-2026",
+  "title": "Proof of the 1958 Harary–Hill Conjecture on the Crossing Number of Complete Graphs",
+  "shortTitle": "Harary–Hill Complete Graph Crossing Number",
+  "date": "2026-10-06",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Topological Graph Theory",
+    "Extremal Combinatorics",
+    "Discrete Geometry"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Internal Frontier Math Model + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 68,
+  "aiTimeToSolve": "~3 hrs Pro compute + Lean 4",
+  "isAnchor": false,
+  "whyItMatters": "Settled Anthony Hill and Frank Harary’s famous 1958 conjecture that the crossing number of every complete graph K_n equals Z(n), with OpenAI’s algebraic cycle-orthogonality proof independently confirmed by two graph-theory specialists.",
+  "summary": "First conjectured by British artist Anthony Hill in 1958 and published by Frank Harary and Hill in 1963 (alongside Richard Guy’s 1960 upper-bound constructions), the Harary–Hill Conjecture asserts that the minimum number of edge crossings in any planar drawing of the complete graph K_n is exactly Z(n) = (1/4) ⌊n/2⌋ ⌊(n−1)/2⌋ ⌊(n−2)/2⌋ ⌊(n−3)/2⌋. Despite nearly seven decades of intensive effort, human mathematicians had verified the conjecture only up to n ≤ 12 (Pan & Richter 2007) and n = 13 (Ábrego et al. / Balko 2024). Among OpenAI’s October 6, 2026 release (`github.com/openai/math`), an autonomous proof established cr(K_n) ≥ Z(n) for all odd and even n via a striking algebraic argument combining mod-2 cycle-space orthogonality of crossing vectors in good drawings with explicit Lagrange-interpolation rational edge weights—subsequently verified, simplified, and extended to abstract rotation systems in two independent specialist papers by Martin Balko (arXiv:2610.34444) and Gelasio Salazar (arXiv:2611.03515).",
+  "technicalHighlights": [
+    "Proved cr(K_n) = (1/4) ⌊n/2⌋ ⌊(n−1)/2⌋ ⌊(n−2)/2⌋ ⌊(n−3)/2⌋ for every n ≥ 1, jumping directly from the 68-year finite ceiling n ≤ 13 to all integers.",
+    "Replaced massive topological casework with a remarkably compact bilinear-form / cycle-orthogonality lower bound over F₂ lifted to real quadratic forms via Lagrange-interpolated weight assignments.",
+    "Independently audited, confirmed correct, and generalized to abstract topological drawings and rotation systems by crossing-number experts Martin Balko (`arXiv:2610.34444`) and Gelasio Salazar (`arXiv:2611.03515`)."
+  ],
+  "caveats": "While accompanied by an OpenAI Lean 4 formalization and confirmed completely valid by two independent human domain experts on arXiv, formal journal publication of Balko’s and Salazar’s refereed expositions is still in progress.",
+  "contributors": [
+    "OpenAI Frontier Mathematics Team",
+    "Martin Balko",
+    "Gelasio Salazar"
+  ],
+  "institutions": [
+    "OpenAI",
+    "Charles University (Prague)",
+    "Universidad Autónoma de San Luis Potosí"
+  ],
+  "scores": {
+    "foundational": 93,
+    "ripple": 91,
+    "verification": 92,
+    "velocity": 99
+  },
+  "scoreRationale": {
+    "foundational": "Resolved one of the two oldest and most celebrated open problems in topological graph theory after 68 years.",
+    "ripple": "Introduced an algebraic cycle-orthogonality + Lagrange-weight technique already extended by human researchers to abstract rotation systems and related crossing invariants.",
+    "verification": "Highest possible non-journal confidence (92): backed by both a Lean 4 formalization and two independent, self-contained verification preprints by leading human crossing-number specialists.",
+    "velocity": "Generated in ~3 hours of autonomous compute after 68 years during which human case-checking advanced only to n = 13."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Balko (Oct 2026) — Exposition and Verification of the Proof of the Harary–Hill Conjecture (arXiv:2610.34444)",
+      "url": "https://arxiv.org/abs/2610.34444",
+      "type": "paper"
+    },
+    {
+      "label": "Salazar (Nov 2026) — The Harary–Hill Conjecture for Drawings and Rotation Systems (arXiv:2611.03515)",
+      "url": "https://arxiv.org/abs/2611.03515",
+      "type": "paper"
+    },
+    {
+      "label": "OpenAI — github.com/openai/math (Original Oct 6, 2026 Manuscript & Lean 4 Formalization)",
+      "url": "https://github.com/openai/math",
+      "type": "formal-verification"
+    }
+  ]
+}

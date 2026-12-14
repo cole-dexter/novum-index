@@ -1,0 +1,63 @@
+{
+  "id": "xenobots-reconfigurable-organisms-2020",
+  "title": "Xenobots: Evolutionary AI Design of Living Reconfigurable Biological Machines",
+  "shortTitle": "Xenobots: AI-Designed Living Machines",
+  "date": "2020-01-13",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Synthetic Morphology",
+    "Evolutionary Robotics",
+    "Developmental Biophysics"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Symbolic / Classical",
+  "aiSystem": "AFPO Evolutionary Search + VoxCAD Biophysics Simulator",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "100 generations in voxel biophysics sim",
+  "isAnchor": true,
+  "whyItMatters": "First living organisms designed de novo by evolutionary algorithms: in silico biophysics search discovered multicellular frog-cell architectures capable of directed locomotion, collective payload transport, and spontaneous self-repair.",
+  "summary": "Sam Kriegman, Douglas Blackiston, Michael Levin, and Josh Bongard (University of Vermont and Tufts University) reported in PNAS the first computer-designed living biological machines, dubbed Xenobots. Using an evolutionary Pareto-optimization algorithm coupled to a soft-body voxel biophysics simulator (VoxCAD) calibrated to contractile cardiac and passive epidermal embryonic cells of the African clawed frog (Xenopus laevis), the supercomputer autonomously evolved non-intuitive 3D multicellular morphologies for locomotion and object manipulation. When microsurgically assembled from real stem-cell tissues without any genetic modification, the living constructs closely tracked their simulated behavioral trajectories, swept particulate debris into piles, and spontaneously healed severe mechanical lacerations.",
+  "technicalHighlights": [
+    "Evolved 3D distributions of contractile cardiomyocyte and passive epidermal voxels across 100 independent evolutionary runs using Age-Fitness-Pareto Optimization and phase-transferability filtering.",
+    "Transferred AI-evolved body plans directly into living Xenopus laevis embryonic tissues without transgenes or synthetic scaffolds, validating sim-to-real biological transfer.",
+    "Demonstrated coherent aqueous locomotion, emergent collective pellet aggregation, hollow pouch payload carriage, and autonomous wound closure after bisection nearly in half."
+  ],
+  "caveats": "Relied on classical evolutionary Pareto search inside a human-calibrated voxel physics simulator and manual microsurgical shaping by an embryologist to realize the 3D blueprints in vitro.",
+  "contributors": [
+    "Sam Kriegman",
+    "Douglas Blackiston",
+    "Michael Levin",
+    "Josh Bongard"
+  ],
+  "institutions": [
+    "University of Vermont",
+    "Tufts University",
+    "Harvard Wyss Institute"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 86,
+    "verification": 95,
+    "velocity": 80
+  },
+  "scoreRationale": {
+    "foundational": "Opened synthetic morphology as an AI-driven engineering discipline by proving algorithms can design completely novel living multicellular body plans.",
+    "ripple": "Catalyzed follow-on discoveries including kinematic self-replication in Xenobots 3.0 (2021) and human-cell Anthrobots (2023).",
+    "verification": "Peer-reviewed in PNAS with live in vitro construction, behavioral tracking against null controls, and open-source simulation code.",
+    "velocity": "Evaluated thousands of candidate tissue geometries in silico on the Deep Green supercomputer before wet-lab microsurgery."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Kriegman, Blackiston, Levin & Bongard (2020) — A Scalable Pipeline for Designing Reconfigurable Organisms, PNAS 117(4)",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.1910837117",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — skriegman/reconfigurable_organisms (Evolutionary Pipeline & Voxel Simulator)",
+      "url": "https://github.com/skriegman/reconfigurable_organisms",
+      "type": "code"
+    }
+  ]
+}

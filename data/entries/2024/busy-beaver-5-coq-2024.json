@@ -1,0 +1,71 @@
+{
+  "id": "busy-beaver-5-coq-2024",
+  "title": "Exact Determination and Coq Formal Verification of the 5th Busy Beaver Number BB(5) = 47,176,870",
+  "shortTitle": "5th Busy Beaver BB(5) = 47,176,870 (Coq)",
+  "date": "2024-07-02",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Computability Theory",
+    "Automated Theorem Proving",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Symbolic / Classical",
+  "aiSystem": "Automated Halting Deciders + Coq Proof Kernel (bbchallenge)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 62,
+  "aiTimeToSolve": "~30 automated deciders + Coq kernel",
+  "isAnchor": true,
+  "whyItMatters": "Settled Tibor Radó’s 62-year-old 5-state Busy Beaver problem by deploying automated halting/non-halting deciders across 180+ million Turing machines and compiling a complete machine-checked Coq proof that BB(5) = 47,176,870.",
+  "summary": "Posed by Tibor Radó in 1962, the Busy Beaver function BB(n) asks for the maximum number of steps any halting n-state, 2-symbol Turing machine can execute starting from an all-zero tape—an uncomputable sequence growing faster than any computable function, with only BB(1)=1, BB(2)=6, BB(3)=21, and BB(4)=107 previously proved, while Marxen and Buntrock’s 1989 champion machine set the 47,176,870-step lower bound for BB(5). Launched by Tristan Stérin in 2022, the collaborative Busy Beaver Challenge synthesized ~30 automated symbolic deciders (cyclers, translated cyclers, backward reasoning, closed tape-language invariants, and accelerated arithmetic counters for Collatz-like 'Cryptid' holdouts such as Skelet #1) and, led by contributor mxdys, unified every single reduction and non-halting certificate into a standalone machine-checked Coq proof on July 2, 2024.",
+  "technicalHighlights": [
+    "Normalized and proved non-halting or bounded halting across >180 million canonical 5-state, 2-symbol Turing machines using an automated hierarchy of regular/finite-automata and algebraic invariant deciders.",
+    "Resolved notorious long-standing holdout machines including Skelet’s 43 undecidable candidates (notably Skelet #1, whose non-halting period exceeds 10^51 steps).",
+    "Compiled the entire tree exploration and every machine’s non-halting certificate into a single end-to-end Coq proof (`BB5 = 47176870`), later accepted to STOC 2026."
+  ],
+  "caveats": "Calibration anchor for large-scale automated symbolic deduction and formal verification rather than neural LLMs; already at n = 6, 'Antihydra' Collatz-like Cryptids show BB(6) intersects deep open number-theoretic barriers.",
+  "contributors": [
+    "Tristan Stérin",
+    "Justin Blanchard",
+    "mxdys",
+    "Pavel Kropitz",
+    "Shawn Ligocki",
+    "Chris Xu",
+    "Maja Kądziołka",
+    "Busy Beaver Challenge Collaboration"
+  ],
+  "institutions": [
+    "The Busy Beaver Challenge (bbchallenge.org)",
+    "PRGMDEV"
+  ],
+  "scores": {
+    "foundational": 89,
+    "ripple": 88,
+    "verification": 100,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Conquered the 5th value of Radó’s iconic uncomputable Busy Beaver sequence after 62 years—likely the last exact BB(n) value reachable without fundamentally new number theory.",
+    "ripple": "Pioneered massive open-science formal verification workflows uniting automated program-analysis deciders with Coq kernel certification.",
+    "verification": "100% machine-checked in Coq (`coq-bb5`) with zero unverified external solver trust, and peer-reviewed at STOC 2026.",
+    "velocity": "Automated symbolic deciders eliminated >99.9999% of the 180-million-machine search space and compressed two years of distributed analysis into a reproducible Coq build."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "The Busy Beaver Challenge (2025/STOC 2026) — Determination of the Fifth Busy Beaver Value (arXiv:2509.12337)",
+      "url": "https://arxiv.org/abs/2509.12337",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — ccz181078/Coq-BB5 (Complete Coq Formal Proof of BB(5) = 47,176,870)",
+      "url": "https://github.com/ccz181078/Coq-BB5",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Quanta Magazine (July 2, 2024) — Amateur Mathematicians Find Fifth ‘Busy Beaver’ Turing Machine",
+      "url": "https://www.quantamagazine.org/amateur-mathematicians-find-fifth-busy-beaver-turing-machine-20240702/",
+      "type": "explainer"
+    }
+  ]
+}

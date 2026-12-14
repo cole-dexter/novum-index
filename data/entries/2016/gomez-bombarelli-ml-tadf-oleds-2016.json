@@ -1,0 +1,82 @@
+{
+  "id": "gomez-bombarelli-ml-tadf-oleds-2016",
+  "title": "High-Throughput Machine-Learning Virtual Screening and Synthesis of 22%-EQE Blue TADF OLED Materials",
+  "shortTitle": "ML Discovery of 22%-EQE Blue TADF OLEDs",
+  "date": "2016-08-08",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Organic Electronics",
+    "Molecular Virtual Screening",
+    "Computational Chemistry"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Molecular Neural Networks + Active TD-DFT Funnel",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "1.6M molecules screened via NN + TD-DFT",
+  "isAnchor": true,
+  "whyItMatters": "Pioneered closed-loop neural virtual screening in materials chemistry—evaluating 1.6 million candidate organic emitters to synthesize novel thermally activated delayed fluorescence (TADF) blue OLEDs reaching 22% quantum efficiency.",
+  "summary": "Rafael Gómez-Bombarelli, Jorge Aguilera-Iparraguirre, Timothy Hirzel, Marc Baldo, Alán Aspuru-Guzik, and colleagues across Harvard, MIT, and Kyushu University demonstrated one of the earliest end-to-end neural-network materials discovery funnels validated in physical optoelectronic devices (Nature Materials, 2016). Starting from a combinatorial library of 1.6 million donor–acceptor organic molecules, neural networks trained on >400,000 time-dependent density functional theory (TD-DFT) calculations predicted singlet–triplet energy gaps (ΔE_ST) and oscillator strengths to prioritize top thermally activated delayed fluorescence (TADF) emitters, culminating in wet-lab synthesis and fabricated blue/green OLED devices achieving external quantum efficiencies (EQE) over 22%.",
+  "technicalHighlights": [
+    "Trained multi-layer neural networks on Morgan molecular fingerprints and >400,000 TD-DFT quantum-chemical calculations to screen 1.6 million candidate TADF molecules.",
+    "Combined AI scoring, quantum chemistry, and collaborative chemist voting on a web platform to select novel emitters for wet-lab synthesis and vapor-deposited OLED device fabrication.",
+    "Achieved 22%+ external quantum efficiency in fabricated blue-green heavy-metal-free TADF OLEDs, surpassing standard fluorescent efficiency limits."
+  ],
+  "caveats": "Final selection from the top ~1,000 neural-prioritized candidates incorporated human synthetic-chemist intuition regarding synthetic accessibility and chemical stability rather than fully autonomous robotic synthesis.",
+  "contributors": [
+    "Rafael Gómez-Bombarelli",
+    "Jorge Aguilera-Iparraguirre",
+    "Timothy D. Hirzel",
+    "David Duvenaud",
+    "Dougal Maclaurin",
+    "Martin A. Blood-Forsythe",
+    "Hyun Sik Chae",
+    "Markus Einzinger",
+    "Dong-Gwang Ha",
+    "Tony Wu",
+    "Georgios Markopoulos",
+    "Soonok Jeon",
+    "Hayato Mizuno",
+    "Hiroshi Miyazaki",
+    "Masaki Numata",
+    "Song Guo",
+    "Wenjie Zhang",
+    "Chihaya Adachi",
+    "Marc A. Baldo",
+    "Ryan P. Adams",
+    "Alán Aspuru-Guzik"
+  ],
+  "institutions": [
+    "Harvard University",
+    "Massachusetts Institute of Technology",
+    "Kyushu University"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 88,
+    "verification": 96,
+    "velocity": 84
+  },
+  "scoreRationale": {
+    "foundational": "Landmark 2016 demonstration that deep learning + quantum chemistry can discover record-class optoelectronic molecules verified in physical devices.",
+    "ripple": "Established the modern ML-accelerated high-throughput virtual screening and active-learning paradigm for organic materials and catalysts.",
+    "verification": "Peer-reviewed in Nature Materials with physical synthesis, photophysical characterization, and working 22%-EQE OLED device fabrication.",
+    "velocity": "Compressed screening of 1.6 million donor–acceptor molecules by orders of magnitude compared to brute-force TD-DFT."
+  },
+  "enables": [
+    "gnome-materials-2023"
+  ],
+  "sources": [
+    {
+      "label": "Gómez-Bombarelli et al. (2016) — Design of Efficient Molecular Organic Light-Emitting Diodes, Nature Materials 15",
+      "url": "https://www.nature.com/articles/nmat4717",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv Preprint — Design of Efficient Molecular OLEDs by High-Throughput Virtual Screening (arXiv:1603.00798)",
+      "url": "https://arxiv.org/abs/1603.00798",
+      "type": "paper"
+    }
+  ]
+}

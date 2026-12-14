@@ -1,0 +1,79 @@
+{
+  "id": "yeh-baker-denovo-luciferase-nature-2023",
+  "title": "De Novo Design of Bioluminescent Luciferase Enzymes (LuxSit) Using Deep Learning",
+  "shortTitle": "LuxSit De Novo Bioluminescent Luciferase",
+  "date": "2023-02-22",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "De Novo Enzyme Design",
+    "Computational Protein Design",
+    "Synthetic Biology"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Deep-Learning Family-Wide Hallucination + ProteinMPNN + RoseTTAFold",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Created the first efficient, hyperstable de novo enzyme family generated completely outside natural sequence scaffolds—deep-learning hallucination and ProteinMPNN yielded synthetic luciferases rivaling natural bioluminescent enzymes.",
+  "summary": "Andy Hsien-Wei Yeh, Christoffer Norn, David Baker, K. N. Houk, and colleagues at the University of Washington Institute for Protein Design and UCLA reported in Nature the computational creation of LuxSit, an entirely synthetic bioluminescent luciferase enzyme catalyzing the oxidative chemiluminescence of diphenylterazine (DTZ). Whereas earlier computational enzyme designs grafted catalytic triads onto repurposed natural protein backbones with weak initial activity, the team used deep-learning family-wide hallucination to generate thousands of idealized nuclear-transport-factor-2 (NTF2)-like pocket geometries from scratch, positioned catalytic residues around the anionic dioxetanone transition state via RifDock, and designed sequences with ProteinMPNN—yielding a compact (13.9 kDa), hyperthermostable (T_m > 95 °C) luciferase with k_cat/K_m = 10^6 M⁻¹s⁻¹ and far sharper substrate specificity than natural marine luciferases.",
+  "technicalHighlights": [
+    "Used deep-learning family-wide hallucination + trRosetta/RoseTTAFold and ProteinMPNN to invent de novo active-site scaffolds tailored precisely to the diphenylterazine transition state.",
+    "Achieved catalytic efficiency k_cat/K_m = 10^6 M⁻¹s⁻¹ (LuxSit-i) emitting bright blue photons visible to the naked eye, matching natural Renilla luciferase efficiency while maintaining T_m > 95 °C.",
+    "X-ray crystal structures and quantum-mechanical DFT simulations confirmed atomic-level agreement with the AI-designed active site and revealed substrate-Pocket stabilization of the anionic state."
+  ],
+  "caveats": "Initial unfiltered computational designs had modest hit rates (~3 active enzymes out of 7,648 screened genes) and required three targeted active-site substitutions (LuxSit → LuxSit-i) to reach natural-enzyme catalytic turnover.",
+  "contributors": [
+    "Andy Hsien-Wei Yeh",
+    "Christoffer Norn",
+    "Yakov Kipnis",
+    "Doug Tischer",
+    "Samuel J. Pellock",
+    "Declan Evans",
+    "Pengchen Ma",
+    "Gyorgy R. Lee",
+    "Jason Z. Zhang",
+    "Ivan Anishchenko",
+    "Brian Coventry",
+    "Longxing Cao",
+    "Justas Dauparas",
+    "Sam Lim",
+    "M. Alejandra Holguín",
+    "Kendall N. Houk",
+    "David Baker"
+  ],
+  "institutions": [
+    "University of Washington (Institute for Protein Design)",
+    "University of California, Los Angeles",
+    "Howard Hughes Medical Institute"
+  ],
+  "scores": {
+    "foundational": 88,
+    "ripple": 90,
+    "verification": 97,
+    "velocity": 85
+  },
+  "scoreRationale": {
+    "foundational": "Broke the decades-long bottleneck of de novo catalysis by designing high-efficiency enzymes inside completely synthetic AI-hallucinated protein folds.",
+    "ripple": "Paved the way for RFdiffusion2 multi-step serine hydrolases (2025) and custom biosensors/bioluminescent diagnostic reporters.",
+    "verification": "Peer-reviewed in Nature with X-ray crystallography, biochemical kinetics, QM/DFT mechanistic validation, and live mammalian-cell imaging.",
+    "velocity": "End-to-end deep-learning backbone hallucination + ProteinMPNN replaced years of directed-evolution library cycling."
+  },
+  "enables": [
+    "baker-serine-hydrolases-2025",
+    "rfdiffusion2-enzyme-scaffolding-2025"
+  ],
+  "sources": [
+    {
+      "label": "Yeh et al. (2023) — De Novo Design of Luciferases Using Deep Learning, Nature 614, 774–780",
+      "url": "https://www.nature.com/articles/s41586-023-05696-3",
+      "type": "paper"
+    },
+    {
+      "label": "PubMed Record — De Novo Design of Luciferases Using Deep Learning (PMID: 36813896)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36813896/",
+      "type": "paper"
+    }
+  ]
+}

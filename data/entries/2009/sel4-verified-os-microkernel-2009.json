@@ -1,0 +1,74 @@
+{
+  "id": "sel4-verified-os-microkernel-2009",
+  "title": "seL4: First Source-Level Formally Verified General-Purpose Operating System Microkernel",
+  "shortTitle": "seL4 Verified OS Microkernel (Isabelle)",
+  "date": "2009-10-11",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Operating Systems",
+    "Formal Verification",
+    "Systems Security"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Symbolic / Classical",
+  "aiSystem": "Isabelle/HOL Proof Assistant",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "~20 person-yrs + 200k lines Isabelle",
+  "isAnchor": true,
+  "whyItMatters": "First general-purpose operating-system microkernel proved end-to-end functionally correct at the C source level in Isabelle/HOL—eliminating buffer overflows, null-pointer crashes, and specification mismatches across 8,700 lines of C.",
+  "summary": "Gerwin Klein, Kevin Elphinstone, Gernot Heiser, June Andronick, and colleagues at NICTA and UNSW Sydney presented seL4 at SOSP 2009: a high-performance L4-family OS microkernel (8,700 lines of C and 600 lines of ARM assembly) backed by a 200,000-line machine-checked Isabelle/HOL refinement proof from an abstract operational specification through an executable Haskell prototype down to the concrete C implementation. Unlike earlier high-assurance kernels verified only on simplified models, seL4 certified the actual C source code without sacrificing fast-path IPC performance, and subsequent extensions verified ARM/RISC-V binary translation equivalence and confidentiality/integrity information-flow enforcement.",
+  "technicalHighlights": [
+    "Constructed a two-step machine-checked Isabelle/HOL forward-simulation refinement connecting an abstract kernel specification, a Haskell executable design, and 8,700 lines of concrete C code.",
+    "Mathematically ruled out null-pointer dereferences, buffer overflows, arithmetic exceptions, memory leaks, and non-termination inside kernel system calls.",
+    "Deployed in DARPA HACMS autonomous helicopters and defense/aerospace isolation architectures, earning the ACM Software System Award (2022)."
+  ],
+  "caveats": "Historical interactive theorem-proving calibration anchor (~20 person-years of human Isabelle/HOL proof engineering, not neural AI). The initial 2009 SOSP proof assumed correctness of the GCC C compiler, ~600 lines of hand-written boot/context-switch assembly, and underlying ARM hardware semantics (compiler translation validation was added in 2013).",
+  "contributors": [
+    "Gerwin Klein",
+    "Kevin Elphinstone",
+    "Gernot Heiser",
+    "June Andronick",
+    "David Cock",
+    "Philip Derrin",
+    "Dhammika Elkaduwe",
+    "Kai Engelhardt",
+    "Rafal Kolanski",
+    "Michael Norrish",
+    "Thomas Sewell",
+    "Harvey Tuch",
+    "Simon Winwood"
+  ],
+  "institutions": [
+    "NICTA",
+    "UNSW Sydney"
+  ],
+  "scores": {
+    "foundational": 93,
+    "ripple": 95,
+    "verification": 100,
+    "velocity": 66
+  },
+  "scoreRationale": {
+    "foundational": "Landmark achievement in computer science: proved a real-world, high-performance OS kernel completely faithful to its mathematical specification.",
+    "ripple": "Set the gold standard for verified systems security and serves as the primary historical benchmark against which 2026 AI autoformalization systems are measured.",
+    "verification": "200,000+ lines of machine-checked Isabelle/HOL proofs later extended to binary machine code and non-interference security.",
+    "velocity": "Required ~20 person-years of human proof engineering—highlighting the multi-order-of-magnitude velocity leap of 2026 neural-symbolic provers."
+  },
+  "enables": [
+    "alphaproof-code-signal-2026",
+    "aristotle-libcrux-ml-kem-fips203-lean-2026"
+  ],
+  "sources": [
+    {
+      "label": "Klein et al. (2009) — seL4: Formal Verification of an OS Kernel, SOSP 2009",
+      "url": "https://sel4.systems/Research/pdfs/comprehensive-formal-verification-os-microkernel.pdf",
+      "type": "paper"
+    },
+    {
+      "label": "seL4 Foundation & Open-Source Isabelle/HOL Verification Repository (l4v)",
+      "url": "https://github.com/seL4/l4v",
+      "type": "formal-verification"
+    }
+  ]
+}

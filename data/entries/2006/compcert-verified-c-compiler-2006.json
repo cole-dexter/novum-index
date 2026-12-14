@@ -1,0 +1,69 @@
+{
+  "id": "compcert-verified-c-compiler-2006",
+  "title": "CompCert: First Formally Verified Optimizing C Compiler in Coq",
+  "shortTitle": "CompCert Verified C Compiler (Coq)",
+  "date": "2006-01-11",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Formal Verification",
+    "Compilers",
+    "Programming Languages"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Symbolic / Classical",
+  "aiSystem": "Coq Proof Assistant (Interactive & Tactic Deduction)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "~6 person-yrs in Coq",
+  "isAnchor": true,
+  "whyItMatters": "First industrial-strength optimizing C compiler accompanied by a machine-checked Coq proof of semantic preservation—later famous as the only C compiler in Csmith fuzzing where zero wrong-code bugs were found in its verified passes.",
+  "summary": "Xavier Leroy and collaborators at INRIA introduced CompCert at POPL 2006, demonstrating for the first time that a realistic, multi-pass optimizing compiler for a large subset of C (initially Clight/Cminor to PowerPC, later ARM, x86, and RISC-V) can be programmed and proved completely semantics-preserving inside the Coq proof assistant. CompCert’s end-to-end simulation proofs cover register allocation, instruction selection, common subexpression elimination, and constant propagation. In John Regehr’s famous 2011 Csmith randomized differential-testing study (PLDI 2011), researchers discovered 325+ wrong-code bugs across GCC, LLVM, and commercial C compilers—yet zero wrong-code bugs in CompCert’s formally verified core.",
+  "technicalHighlights": [
+    "Proved small-step operational semantic equivalence across over a dozen intermediate languages and optimization passes in Coq, extracting executable OCaml compiler code directly from verified specifications.",
+    "Withstood years of adversarial Csmith random program fuzzing without a single miscompilation discovered inside its Coq-verified middle- and back-end passes.",
+    "Adopted in safety-critical avionics and nuclear control toolchains (Airbus, AbsInt) and received the ACM Software System Award (2021)."
+  ],
+  "caveats": "Historical formal-verification calibration anchor (interactive Coq tactics rather than neural AI). Early versions left the C parser, preprocessor, and assembler/linker unverified, though subsequent work (Jourdan et al.) verified the LR(1) parser as well.",
+  "contributors": [
+    "Xavier Leroy",
+    "Sandrine Blazy",
+    "Zaynah Dargaye",
+    "Jean-Baptiste Tristan"
+  ],
+  "institutions": [
+    "INRIA"
+  ],
+  "scores": {
+    "foundational": 92,
+    "ripple": 95,
+    "verification": 100,
+    "velocity": 68
+  },
+  "scoreRationale": {
+    "foundational": "Ended decades of skepticism about whether real-world optimizing systems software could ever be mathematically verified end-to-end.",
+    "ripple": "Directly inspired seL4, CertiKOS, CakeML, Vellvm, and the 2026 wave of AI-driven verified systems and cryptographic libraries.",
+    "verification": "Machine-checked in the Coq proof kernel and empirically validated across millions of Csmith differential fuzzing tests.",
+    "velocity": "Required multi-year expert human proof engineering—serving as the baseline calibration benchmark for 2026 autonomous Lean verification speedups."
+  },
+  "enables": [
+    "sel4-verified-os-microkernel-2009",
+    "claude-oss-fuzz-formal-verification-2026"
+  ],
+  "sources": [
+    {
+      "label": "Leroy (2006) — Formal Certification of a Compiler Back-End, POPL 2006",
+      "url": "https://xavierleroy.org/bibrefs/Leroy-compcert-06.html",
+      "type": "paper"
+    },
+    {
+      "label": "CompCert Officially Verified C Compiler Project (INRIA)",
+      "url": "https://compcert.org/",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Yang et al. (2011) — Finding and Understanding Bugs in C Compilers (Csmith Study, PLDI 2011)",
+      "url": "https://users.cs.utah.edu/~regehr/papers/pldi11-preprint.pdf",
+      "type": "paper"
+    }
+  ]
+}

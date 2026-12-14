@@ -1,0 +1,70 @@
+{
+  "id": "unforced-3d-euler-blowup-lean-2026",
+  "title": "Finite-Time Singularity Formation for Smooth Unforced 3D Incompressible Euler Flows",
+  "shortTitle": "Unforced 3D Euler Finite-Time Blow-Up (Lean)",
+  "date": "2026-11-20",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Fluid Dynamics",
+    "Nonlinear PDEs",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Anthropic Claude + OpenAI Codex + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 269,
+  "aiTimeToSolve": "Weeks (Claude + Codex + Lean 4)",
+  "isAnchor": false,
+  "whyItMatters": "Constructed a 55-page human-readable proof and Lean 4 formalization of finite-time singularity formation for smooth solutions of Leonhard Euler’s 1757 unforced 3D incompressible fluid equations without physical boundaries.",
+  "summary": "Whether smooth, finite-energy solutions of Leonhard Euler’s 1757 3D incompressible inviscid fluid equations on all of R³ (or the periodic torus T³, with zero external force and no solid boundary) can develop finite-time vorticity blow-up had stood open for 269 years—with landmark recent breakthroughs having required either C^{1,α} limited smoothness (Elgindi, 2021) or physical cylinder boundaries (Chen–Hou, 2022–2023). On November 20, 2026, Levent Alpöge (Anthropic), Tristan Buckmaster (NYU Courant), and Matei P. Coiculescu (NYU Courant) released a 55-page analytical manuscript (`cc.pdf`) accompanied by a Lean 4 formalization establishing finite-time blow-up from smooth C^∞ initial data on R³ and T³ via heavy human-AI collaboration with Anthropic’s Claude and OpenAI Codex—singled out by Fields Medalist Terence Tao as the most complete human-readable + Lean-accompanied proof among the November 20 fluid-dynamics releases.",
+  "technicalHighlights": [
+    "Proves finite-time singularity formation for C^∞ smooth, finite-energy solutions of the unforced 3D incompressible Euler equations on R³ and T³ without solid boundaries.",
+    "Avoids opaque massive black-box float certificates in favor of an explicit 55-page analytical self-similar/asymptotic stability construction developed jointly with Claude and Codex.",
+    "Accompanied by a Lean 4 formalization of the PDE reduction and highlighted by NYU Courant and Terence Tao for pairing an inspectable 55-page human paper with machine-checkable Lean code."
+  ],
+  "caveats": "Unrefereed November 20, 2026 manuscript currently undergoing community PDE audit and Lean specification review to confirm all standard smoothness/decay hypotheses match the classical Beale–Kato–Majda blowup criterion without hidden axioms.",
+  "contributors": [
+    "Levent Alpöge",
+    "Tristan Buckmaster",
+    "Matei P. Coiculescu",
+    "Claude",
+    "OpenAI Codex"
+  ],
+  "institutions": [
+    "New York University (Courant Institute)",
+    "Anthropic"
+  ],
+  "scores": {
+    "foundational": 96,
+    "ripple": 93,
+    "verification": 82,
+    "velocity": 96
+  },
+  "scoreRationale": {
+    "foundational": "Addresses one of the oldest open questions in mathematical physics (1757): smooth, boundary-free, unforced 3D Euler vorticity blow-up.",
+    "ripple": "Directly informs inviscid-limit turbulence and serves as the inviscid backbone for the companion unforced 3D Navier–Stokes blow-up program.",
+    "verification": "Substantially higher transparency (82) than the companion 600K-line Navier–Stokes claim because the 55-page analytical proof (`cc.pdf`) and Lean 4 formalization do not hinge on an unreleased numerical hash, though formal journal peer review is still underway.",
+    "velocity": "Compressed a multi-year nonlinear PDE + Lean 4 formalization campaign into weeks of intensive human–Claude–Codex pair proving."
+  },
+  "enables": [
+    "unforced-navier-stokes-claim-2026"
+  ],
+  "sources": [
+    {
+      "label": "Alpöge, Buckmaster & Coiculescu (Nov 20, 2026) — Smooth Finite-Time Blowup for 3D Incompressible Euler (NYU Courant Manuscript cc.pdf)",
+      "url": "https://cims.nyu.edu/~tristanb/cc.pdf",
+      "type": "paper"
+    },
+    {
+      "label": "NYU Courant Institute Announcement (Nov 2026) — Courant Mathematicians & AI Prove 3D Euler Singularity Formation",
+      "url": "https://courant.nyu.edu/dynamic/news-events/news-announcements/1559/",
+      "type": "announcement"
+    },
+    {
+      "label": "MLQ / Terence Tao Commentary on Nov 20, 2026 Lean + Human-Readable Euler Proof",
+      "url": "https://mlq.ai/news/terence-tao-calls-for-math-20-as-ai-labs-post-claimed-major-proofs/",
+      "type": "explainer"
+    }
+  ]
+}
