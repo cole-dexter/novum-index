@@ -118,6 +118,7 @@ async function mountRoute(route, { animate = false, hash = '' } = {}) {
     document.title = routeConfig.title;
     activeRoute = route;
     activeCleanup = mountFn(dataset);
+    document.documentElement.classList.remove('novum-js-loading');
     applyScrollAfterNavigation(hash);
   };
 
@@ -218,6 +219,7 @@ function getInternalRouteAnchor(target) {
 }
 
 function renderLoadError(err) {
+  document.documentElement.classList.remove('novum-js-loading');
   const app = document.getElementById('app');
   if (app) {
     app.innerHTML = `<div class="container" style="padding:3rem 1rem;"><div class="empty-state"><h3>Unable to load Novum Index</h3><p>${escapeHtml(err?.message || String(err))}</p></div></div>`;

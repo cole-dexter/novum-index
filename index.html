@@ -17,9 +17,16 @@
                 ? 'dark'
                 : 'light';
           document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.classList.add('novum-js-loading');
+          window.setTimeout(function () {
+            document.documentElement.classList.remove('novum-js-loading');
+          }, 3000);
         } catch (e) {}
       })();
     </script>
+    <style>
+      .novum-js-loading .ssr-prerender { display: none !important; }
+    </style>
     <title>Novum Index — AI Scientific Breakthroughs &amp; Solved Math/Science Problems Tracker (1969–2026)</title>
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta

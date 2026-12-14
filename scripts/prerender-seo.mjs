@@ -154,7 +154,7 @@ function runPrerender() {
   };
 
   const homeAppHtml = `
-      <div class="container" style="padding:2rem 1.25rem 3rem;">
+      <div class="container ssr-prerender" style="padding:2rem 1.25rem 3rem;">
         <header style="margin-bottom:1.5rem;">
           <p class="mono" style="font-size:0.76rem;text-transform:uppercase;letter-spacing:0.06em;opacity:0.75;">Novum Index · Open-Source AI-for-Science Ledger · Edition ${escapeHtml(meta.lastUpdated)}</p>
           <h1 style="font-size:2rem;line-height:1.2;margin:0.35rem 0 0.65rem;">AI-Enabled Scientific Breakthroughs Tracker &amp; Impact Ranking (1969–2026)</h1>
@@ -244,7 +244,7 @@ function runPrerender() {
   };
 
   const modelsAppHtml = `
-      <div class="container" style="padding:2rem 1.25rem 3rem;">
+      <div class="container ssr-prerender" style="padding:2rem 1.25rem 3rem;">
         <header style="margin-bottom:1.5rem;">
           <p class="mono" style="font-size:0.76rem;text-transform:uppercase;letter-spacing:0.06em;opacity:0.75;">Novum Index · AI Systems &amp; Model Attribution · Edition ${escapeHtml(meta.lastUpdated)}</p>
           <h1 style="font-size:2rem;line-height:1.2;margin:0.35rem 0 0.65rem;">AI Models, Provers &amp; Research Labs Ranked by Scientific Breakthroughs (1969–2026)</h1>
@@ -310,7 +310,7 @@ function runPrerender() {
   };
 
   const methAppHtml = `
-      <div class="container" style="padding:2rem 1.25rem 3rem;">
+      <div class="container ssr-prerender" style="padding:2rem 1.25rem 3rem;">
         <header style="margin-bottom:1.5rem;">
           <p class="mono" style="font-size:0.76rem;text-transform:uppercase;letter-spacing:0.06em;opacity:0.75;">Open Methodology · Edition ${escapeHtml(meta.lastUpdated)}</p>
           <h1 style="font-size:2rem;line-height:1.2;margin:0.35rem 0 0.65rem;">How Novum Index Vets, Verifies, and Transparently Ranks AI Science</h1>
