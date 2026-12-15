@@ -317,9 +317,9 @@ export function renderVelocityChart(items, opts = {}) {
     <div class="viz-card">
       <div class="viz-card__header">
         <div>
-          <h2 class="viz-card__title">AI Scientific Acceleration Curve</h2>
+          <h2 class="viz-card__title">Acceleration Curve</h2>
           <p class="viz-card__desc">
-            Compare annualized <strong>Pace (/yr)</strong> or <strong>Raw Count</strong> across eras, or switch to a <strong>Log</strong> cumulative scale.
+            Annualized <strong>Pace (/yr)</strong> or <strong>Count</strong> per era · Toggle <strong>Log</strong> scale.
           </p>
         </div>
 

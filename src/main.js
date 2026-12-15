@@ -422,28 +422,27 @@ function renderMethodologyFooter() {
   return `
     <section class="methodology-callout" aria-labelledby="methodology-callout-heading">
       <div>
-        <p class="hero__kicker" style="margin-bottom: 0.25rem;">Open Methodology</p>
-        <h2 id="methodology-callout-heading" class="methodology-callout__title">How breakthroughs are vetted, verified, and scored</h2>
+        <h2 id="methodology-callout-heading" class="methodology-callout__title">Open Methodology</h2>
         <p class="methodology-callout__desc">
-          Inspect the 4-axis impact rubric, verification tiers, AI paradigm taxonomy, and human-vs-AI time accounting behind every entry.
+          4-axis scoring rubric, verification tiers, and human-vs-AI time accounting.
         </p>
       </div>
-      <a href="/methodology" class="nav-btn nav-btn--primary methodology-callout__cta">Read Methodology →</a>
+      <a href="/methodology" class="nav-btn nav-btn--primary methodology-callout__cta">Methodology →</a>
     </section>
 
     <footer class="site-footer">
       <div class="container site-footer__inner">
         <div>
-          <strong>Novum Index</strong> · Open-source AI-for-science ledger (MIT License) · Updated ${escapeHtml(dataset.meta.lastUpdated)}
+          <strong>Novum Index</strong> · MIT · Updated ${escapeHtml(dataset.meta.lastUpdated)}
         </div>
         <div class="site-footer__links">
-          <a href="/topics">Topic Guides</a>
-          <a href="/models">AI Systems &amp; Models</a>
-          <a href="/methodology">Full Methodology</a>
-          <a href="/ai">AI / Bot Index</a>
+          <a href="/topics">Topics</a>
+          <a href="/models">AI Systems</a>
+          <a href="/methodology">Methodology</a>
+          <a href="/ai">AI Index</a>
           <a href="/llms.txt">llms.txt</a>
           <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="${REPO_URL}/issues/new?template=submit-breakthrough.yml" target="_blank" rel="noopener noreferrer">Submit Breakthrough</a>
+          <a href="${REPO_URL}/issues/new?template=submit-breakthrough.yml" target="_blank" rel="noopener noreferrer">Submit</a>
         </div>
       </div>
     </footer>

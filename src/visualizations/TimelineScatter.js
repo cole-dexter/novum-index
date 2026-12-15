@@ -848,9 +848,9 @@ export function renderTimelineScatter(items, opts = {}) {
     <div class="viz-card">
       <div class="viz-card__header">
         <div>
-          <h2 class="viz-card__title">AI Impact × Time Landscape</h2>
+          <h2 class="viz-card__title">Impact × Time</h2>
           <p class="viz-card__desc">
-            Every breakthrough plotted by date and ${escapeHtml(metricMeta.label)}—drag across the chart to box-zoom or pan live, switch time/Y scales, or click any node for its dossier.
+            ${escapeHtml(metricMeta.label)} by date · Drag to zoom or pan · Click any point for its dossier.
           </p>
         </div>
 

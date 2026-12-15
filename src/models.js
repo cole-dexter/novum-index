@@ -286,8 +286,8 @@ function renderParadigmStrip(filteredBreakthroughs) {
     <section class="models-paradigm-section" aria-labelledby="paradigm-compare-heading">
       <div class="models-section-head">
         <div>
-          <h2 id="paradigm-compare-heading" class="models-section-title">Paradigm Share: Neural Nets vs. Neuro-Symbolic vs. Symbolic AI</h2>
-          <p class="models-section-sub">Click any paradigm card to filter the rankings below. Compares volume, cumulative impact, mean rigor, formal verification, and autonomy.</p>
+          <h2 id="paradigm-compare-heading" class="models-section-title">Paradigm Share</h2>
+          <p class="models-section-sub">Click a paradigm to filter rankings.</p>
         </div>
         <div class="segmented-ctrl segmented-ctrl--sm" role="group" aria-label="Paradigm bar share metric">
           <button type="button" data-paradigm-bar="impact" aria-pressed="${useImpact ? 'true' : 'false'}">Impact Share</button>
@@ -506,26 +506,26 @@ function renderChartsCard(rows) {
     <section class="viz-card models-chart-card" aria-label="AI Systems visual analytics">
       <div class="viz-card__header">
         <div>
-          <h2 class="viz-card__title">${isQuad ? `Volume × Impact Landscape (${escapeHtml(groupLabel)})` : `Top 15 Ranked ${escapeHtml(groupLabel)}`}</h2>
+          <h2 class="viz-card__title">${isQuad ? `Volume × Impact (${escapeHtml(groupLabel)})` : `Top 15 ${escapeHtml(groupLabel)}`}</h2>
           <p class="viz-card__desc">
             ${
               isQuad
-                ? 'Separates high-volume frontier workhorses (right) from landmark single-breakthrough specialists like AlphaFold 2, RFdiffusion, and EQP (top-left).'
-                : 'Direct ranked comparison across the active metric, color-coded by scientific discipline mix or architecture class.'
+                ? 'High-volume workhorses (right) vs. landmark specialists (top-left).'
+                : 'Top 15 by active metric, colored by discipline.'
             }
           </p>
         </div>
         <div class="viz-subcontrols__group">
           <div class="segmented-ctrl segmented-ctrl--sm" role="group" aria-label="Chart view">
-            <button type="button" data-chart-view="quadrant" aria-pressed="${isQuad ? 'true' : 'false'}">Volume × Impact Map</button>
-            <button type="button" data-chart-view="bars" aria-pressed="${!isQuad ? 'true' : 'false'}">Top 15 Bars</button>
+            <button type="button" data-chart-view="quadrant" aria-pressed="${isQuad ? 'true' : 'false'}">Scatter</button>
+            <button type="button" data-chart-view="bars" aria-pressed="${!isQuad ? 'true' : 'false'}">Top 15</button>
           </div>
           ${
             isQuad
               ? `
                 <div class="segmented-ctrl segmented-ctrl--sm" role="group" aria-label="Quadrant Y-axis metric">
-                  <button type="button" data-quadrant-y="avgImpact" aria-pressed="${state.quadrantY === 'avgImpact' ? 'true' : 'false'}">Y: Avg Impact</button>
-                  <button type="button" data-quadrant-y="peakImpact" aria-pressed="${state.quadrantY === 'peakImpact' ? 'true' : 'false'}">Y: Peak Impact</button>
+                  <button type="button" data-quadrant-y="avgImpact" aria-pressed="${state.quadrantY === 'avgImpact' ? 'true' : 'false'}">Avg</button>
+                  <button type="button" data-quadrant-y="peakImpact" aria-pressed="${state.quadrantY === 'peakImpact' ? 'true' : 'false'}">Peak</button>
                 </div>
               `
               : ''
@@ -538,7 +538,7 @@ function renderChartsCard(rows) {
             title="Share this chart as a social graphic with link"
           >
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-            <span>Share Graphic</span>
+            <span>Share</span>
           </button>
         </div>
       </div>
@@ -561,8 +561,8 @@ function renderModelLeaderboard(rows) {
       <div class="leaderboard">
         <div class="empty-state">
           <h3>No matching AI systems</h3>
-          <p>Try clearing search or relaxing the paradigm, discipline, era, or 2+ hits filter.</p>
-          <button type="button" class="nav-btn" id="models-empty-reset" style="margin-top: 0.85rem;">Reset all filters</button>
+          <p>Try broadening your filters or search.</p>
+          <button type="button" class="nav-btn" id="models-empty-reset" style="margin-top: 0.85rem;">Reset filters</button>
         </div>
       </div>
     `;
@@ -587,10 +587,10 @@ function renderModelLeaderboard(rows) {
       <div class="models-section-head">
         <div>
           <h2 id="models-ledger-heading" class="models-section-title">
-            Ranked Ledger · ${rows.length} ${rows.length === 1 ? 'Entry' : 'Entries'} by ${escapeHtml(activeRankMeta.label)}
+            ${rows.length} ${rows.length === 1 ? 'Entry' : 'Entries'} · ${escapeHtml(activeRankMeta.label)}
           </h2>
           <p class="models-section-sub">
-            Click any column header to re-rank, or click any row to inspect attributed breakthroughs.
+            Click headers to sort · Click rows to expand.
           </p>
         </div>
         <div class="models-expand-actions">
@@ -909,12 +909,12 @@ function renderPage() {
 
     <section class="hero meth-hero">
       <div class="container">
-        <p class="hero__kicker">AI Systems &amp; Models · 1969–2026</p>
+        <p class="hero__kicker">AI Systems · 1969–2026</p>
         <h1 class="hero__title meth-hero__title">
-          Which AI systems drive the <em>largest</em> scientific impact?
+          AI systems ranked by <em>scientific</em> impact.
         </h1>
         <p class="hero__lead meth-hero__lead">
-          Compare model families, specific systems, labs, and classical provers by total impact, breakthrough count, verification rate, and autonomy—using fair fractional (<code>1/k</code>) credit on joint discoveries.
+          Compare model families, labs, and provers by impact, volume, rigor, and autonomy with fractional (<code>1/k</code>) co-credit.
         </p>
 
         <div id="models-pulse-wrap">
@@ -938,15 +938,14 @@ function renderPage() {
 
         <section class="methodology-callout" aria-labelledby="models-notes-heading">
           <div>
-            <p class="hero__kicker" style="margin-bottom: 0.25rem;">Attribution &amp; Accounting Notes</p>
-            <h2 id="models-notes-heading" class="methodology-callout__title">How multi-model papers, specialized neural nets, and symbolic provers are credited</h2>
+            <h2 id="models-notes-heading" class="methodology-callout__title">Credit &amp; Accounting</h2>
             <p class="methodology-callout__desc">
-              <strong>Cumulative Impact</strong> sums each breakthrough’s 4-axis impact score multiplied by its credit share, rewarding both sustained volume and scientific significance. Switch to <strong>Average Impact</strong> or <strong>Peak Breakthrough</strong> to spotlight landmark domain specialists (like AlphaFold 2, RFdiffusion, or EQP) alongside high-volume frontier model lineages. Under <strong>Fractional (1/k)</strong> mode, joint breakthroughs split credit evenly so totals never double-count.
+              <strong>Cumulative Impact</strong> sums fractional (<code>1/k</code>) scores across joint breakthroughs. Switch to <strong>Avg</strong> or <strong>Peak</strong> to spotlight domain specialists.
             </p>
           </div>
           <div class="models-callout-actions">
-            <a href="/" class="nav-btn nav-btn--primary">← Breakthrough Index</a>
-            <a href="/methodology" class="nav-btn">Full Scoring Rubric →</a>
+            <a href="/" class="nav-btn nav-btn--primary">← Index</a>
+            <a href="/methodology" class="nav-btn">Methodology →</a>
           </div>
         </section>
       </div>
@@ -955,13 +954,13 @@ function renderPage() {
     <footer class="site-footer">
       <div class="container site-footer__inner">
         <div>
-          <strong>Novum Index</strong> — AI Systems &amp; Model Attribution · Open-source MIT · Edition ${escapeHtml(dataset.meta.lastUpdated)}
+          <strong>Novum Index</strong> · MIT · Updated ${escapeHtml(dataset.meta.lastUpdated)}
         </div>
         <div class="site-footer__links">
-          <a href="/">Breakthrough Index</a>
-          <a href="/topics">Topic Guides</a>
+          <a href="/">Index</a>
+          <a href="/topics">Topics</a>
           <a href="/methodology">Methodology</a>
-          <a href="/ai">AI / Bot Index</a>
+          <a href="/ai">AI Index</a>
           <a href="/llms.txt">llms.txt</a>
           <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>

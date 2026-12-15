@@ -174,9 +174,9 @@ export function renderLineageGraph(filteredItems, allRankedItems, opts = {}) {
       <div class="lineage-header">
         <div class="lineage-header__top">
           <div>
-            <h2 class="viz-card__title">AI-for-Science Catalyst &amp; Influence Network</h2>
+            <h2 class="viz-card__title">Influence Network</h2>
             <p class="viz-card__desc">
-              Click any breakthrough to pin its causal lineage (<span class="lineage-key-up">teal = enabled by</span>, <span class="lineage-key-down">blue = enabled</span>). Double-click any card for its full dossier.
+              Click to trace lineage (<span class="lineage-key-up">teal = upstream</span>, <span class="lineage-key-down">blue = downstream</span>) · Double-click for dossier.
             </p>
           </div>
           <div class="lineage-header__actions">

@@ -19,9 +19,9 @@ export function renderRubricTuner(weights, isOpen) {
     <section class="rubric-panel" id="rubric-tuner-panel" aria-label="Impact ranking rubric tuner">
       <div class="rubric-panel__header">
         <div>
-          <h2 class="rubric-panel__title">Customize the Impact Rubric</h2>
+          <h2 class="rubric-panel__title">Impact Weights</h2>
           <p class="rubric-panel__subtitle">
-            Ranking scientific breakthroughs involves value judgments. Adjust the four dimension weights below to re-rank the index live and share your custom view.
+            Adjust dimension weights to re-rank live.
           </p>
         </div>
         <div class="rubric-presets" role="group" aria-label="Weighting presets">
@@ -67,10 +67,10 @@ export function renderRubricTuner(weights, isOpen) {
       </div>
 
       <div class="rubric-panel__footer">
-        <span>Weights automatically normalize to 100%. Every breakthrough's raw 0–100 sub-scores remain fixed and inspectable in its dossier.</span>
+        <span>Auto-normalizes to 100%; raw sub-scores stay fixed.</span>
         <button type="button" class="nav-btn" id="copy-rubric-link-btn">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-          <span>Copy Shareable View Link</span>
+          <span>Copy Link</span>
         </button>
       </div>
     </section>

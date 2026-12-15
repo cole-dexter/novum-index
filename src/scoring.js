@@ -13,25 +13,25 @@ export const DIMENSIONS = [
     key: 'foundational',
     label: 'Foundational Depth',
     shortLabel: 'Depth',
-    description: 'Resolves a landmark open problem, overturns core assumptions, or establishes a new paradigm.',
+    description: 'Settles a landmark problem or establishes a new paradigm.',
   },
   {
     key: 'ripple',
     label: 'Cross-Field Ripple',
     shortLabel: 'Ripple',
-    description: 'Unlocks downstream breakthroughs, cryptography, medicine, computation, or engineering.',
+    description: 'Catalyzes downstream work across science, medicine, or tooling.',
   },
   {
     key: 'verification',
     label: 'Verification & Rigor',
     shortLabel: 'Rigor',
-    description: 'Machine-checked Lean proof or peer-reviewed replication vs. unverified or contested preprint.',
+    description: 'Formal proof or peer-reviewed replication vs. early preprint.',
   },
   {
     key: 'velocity',
     label: 'Discovery Velocity',
     shortLabel: 'Velocity',
-    description: 'Magnitude of acceleration relative to historical pace (e.g., AI compressing decades into weeks).',
+    description: 'Acceleration over historical pace (e.g., decades compressed to days).',
   },
 ];
 
@@ -39,25 +39,25 @@ export const WEIGHT_PRESETS = [
   {
     id: 'balanced',
     label: 'Editorial Default',
-    description: 'Balanced emphasis on foundational depth with strong rigor and cross-field impact.',
+    description: 'Balanced depth, ripple, rigor, and velocity.',
     weights: { foundational: 35, ripple: 25, verification: 20, velocity: 20 },
   },
   {
     id: 'formalist',
     label: 'Strict Formalists',
-    description: 'Prioritizes machine-verified proofs and replicated consensus over early preprints.',
+    description: 'Prioritizes machine-verified proofs and replicated consensus.',
     weights: { foundational: 30, ripple: 15, verification: 45, velocity: 10 },
   },
   {
     id: 'applied',
     label: 'Real-World Ripple',
-    description: 'Rewards discoveries reshaping medicine, security, hardware, and everyday science.',
+    description: 'Emphasizes medicine, cryptography, materials, and tooling impact.',
     weights: { foundational: 20, ripple: 50, verification: 15, velocity: 15 },
   },
   {
     id: 'acceleration',
     label: 'AI Inflection',
-    description: 'Highlights breakthroughs demonstrating the sharpest compression in time-to-discovery.',
+    description: 'Spotlights the sharpest compression in time-to-discovery.',
     weights: { foundational: 25, ripple: 20, verification: 10, velocity: 45 },
   },
 ];

@@ -19,13 +19,13 @@ export function renderAuditSummaryBanner(audits = []) {
   return `
     <section class="audit-banner" aria-label="Companion Literature Audits summary">
       <div class="audit-banner__body">
-        <div class="audit-banner__eyebrow">Companion Ledger · ${audits.length} Tracked Campaigns</div>
+        <div class="audit-banner__eyebrow">Literature Audits · ${audits.length} Campaigns</div>
         <div class="audit-banner__headline">
-          AI Literature Audits &amp; Autoformalization: <strong class="mono">${formatCount(totalFormalized)}</strong> artifacts formalized · <strong class="mono audit-banner__confirmed">${formatCount(totalConfirmed)}</strong> human-confirmed source errors
+          <strong class="mono">${formatCount(totalFormalized)}</strong> formalized · <strong class="mono audit-banner__confirmed">${formatCount(totalConfirmed)}</strong> human-confirmed source errors
         </div>
       </div>
       <button type="button" class="nav-btn" data-view="audits">
-        <span>Explore Literature Audits</span>
+        <span>View Audits</span>
         <span aria-hidden="true">→</span>
       </button>
     </section>
@@ -48,10 +48,10 @@ export function renderAuditLedger(audits = [], activeDomain = 'all') {
     <section class="audit-ledger" id="audit-ledger" aria-labelledby="audit-ledger-heading">
       <div class="audit-ledger__head">
         <div class="audit-ledger__title-wrap">
-          <div class="audit-ledger__eyebrow">Companion Ledger · Verification &amp; Literature Audits</div>
-          <h2 class="audit-ledger__title" id="audit-ledger-heading">AI Literature Audits &amp; Autoformalization</h2>
+          <div class="audit-ledger__eyebrow">Companion Ledger</div>
+          <h2 class="audit-ledger__title" id="audit-ledger-heading">Literature Audits &amp; Autoformalization</h2>
           <p class="audit-ledger__subtitle">
-            Tracked separately so bulk formalization and automated error-hunting sweeps never dilute the breakthrough rubric—separating <strong>corpus volume</strong> and <strong>AI-flagged discrepancies</strong> from <strong>human-confirmed source errors</strong>.
+            Bulk formalization and error-hunting sweeps—tracked separately to distinguish <strong>scan volume</strong> from <strong>confirmed source errors</strong>.
           </p>
         </div>
 
@@ -174,7 +174,7 @@ export function renderAuditLedger(audits = [], activeDomain = 'all') {
                 <p class="audit-card__summary">${escapeHtml(a.summary)}</p>
 
                 <details class="audit-card__details">
-                  <summary class="audit-card__details-toggle">Audit &amp; methodology caveat</summary>
+                  <summary class="audit-card__details-toggle">Caveat</summary>
                   <p class="audit-card__caveat">${escapeHtml(a.caveat)}</p>
                 </details>
 
@@ -189,7 +189,7 @@ export function renderAuditLedger(audits = [], activeDomain = 'all') {
                   </a>
                   ${
                     a.linkedBreakthroughId
-                      ? `<button type="button" class="audit-dossier-btn" data-open-dossier="${escapeHtml(a.linkedBreakthroughId)}">Open Dossier →</button>`
+                      ? `<button type="button" class="audit-dossier-btn" data-open-dossier="${escapeHtml(a.linkedBreakthroughId)}">Dossier →</button>`
                       : ''
                   }
                 </div>

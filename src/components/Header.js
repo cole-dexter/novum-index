@@ -60,12 +60,12 @@ export function renderHeader(meta, allItems, theme, state = null, filteredItems 
       <div class="container">
         <div class="hero__grid">
           <div>
-            <p class="hero__kicker">Open Scientific Ledger · 1969–2026</p>
+            <p class="hero__kicker">AI Scientific Ledger · 1969–2026</p>
             <h1 class="hero__title">
-              Tracking the <em>exponential</em> rise of AI in scientific discovery.
+              The <em>exponential</em> rise of AI in science.
             </h1>
             <p class="hero__lead">
-              ${totalCount} verified AI-assisted and autonomous breakthroughs across math, CS, physics, biology, and chemistry—transparently scored with primary sources.
+              ${totalCount} AI-enabled breakthroughs across math, CS, physics, biology, and chemistry—scored with primary sources.
             </p>
           </div>
           <figure class="hero__artwork ${isPlateActive ? 'hero__artwork--active' : ''}">
@@ -79,8 +79,8 @@ export function renderHeader(meta, allItems, theme, state = null, filteredItems 
                   type="button"
                   class="hero__plate-cta ${isPlateActive ? 'hero__plate-cta--active' : ''}"
                   data-view="${isPlateActive ? 'leaderboard' : 'plate'}"
-                  title="${isPlateActive ? 'Return to Impact Index' : 'Open full-screen interactive Plate I cartography with zoom, equations & 1969–2026 replay'}"
-                >${isPlateActive ? 'Viewing Plate I ✓' : 'Interactive Plate ⤢'}</button>
+                  title="${isPlateActive ? 'Return to Index' : 'Open interactive Plate I with zoom, equations & 1969–2026 replay'}"
+                >${isPlateActive ? 'Plate I ✓' : 'Explore Plate ⤢'}</button>
                 <a class="hero__artwork-link" href="./plate-i.svg" target="_blank" rel="noopener noreferrer" title="Open standalone archival vector SVG">SVG ↗</a>
               </div>
             </figcaption>
@@ -95,8 +95,8 @@ export function renderHeader(meta, allItems, theme, state = null, filteredItems 
             title="Show all ${totalCount} breakthroughs (${waveCount} in 2024–26, ${earlyNeuralCount} in 2020–23, ${pioneerCount} pre-2020)"
           >
             <div class="pulse-stat__value">${totalCount}</div>
-            <div class="pulse-stat__label">AI Breakthroughs</div>
-            <div class="pulse-stat__note">${waveCount} since 2024 · ${pioneerCount + earlyNeuralCount} anchors</div>
+            <div class="pulse-stat__label">Breakthroughs</div>
+            <div class="pulse-stat__note">${waveCount} since ’24</div>
           </button>
 
           <button
@@ -108,7 +108,7 @@ export function renderHeader(meta, allItems, theme, state = null, filteredItems 
           >
             <div class="pulse-stat__value">${totalOpenYears.toLocaleString('en-US')}+ yrs</div>
             <div class="pulse-stat__label">Years Unsolved <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
-            <div class="pulse-stat__note">${openProblemCount} open problems cracked</div>
+            <div class="pulse-stat__note">${openProblemCount} open problems</div>
           </button>
 
           <button
@@ -132,7 +132,7 @@ export function renderHeader(meta, allItems, theme, state = null, filteredItems 
           >
             <div class="pulse-stat__value">${autonomousPct}%</div>
             <div class="pulse-stat__label">Autonomous AI <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
-            <div class="pulse-stat__note">${autonomousCount} autonomous · ${assistedCount} assisted</div>
+            <div class="pulse-stat__note">${autonomousCount} auto · ${assistedCount} assisted</div>
           </button>
 
           <button
@@ -143,8 +143,8 @@ export function renderHeader(meta, allItems, theme, state = null, filteredItems 
             title="Open the Acceleration Curve chart"
           >
             <div class="pulse-stat__value">${accelFactor}</div>
-            <div class="pulse-stat__label">2026 vs. 2024 Pace <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
-            <div class="pulse-stat__note">${count2026} in ’26 vs. ${count2024} in ’24</div>
+            <div class="pulse-stat__label">’26 vs. ’24 Pace <span class="pulse-stat__cue" aria-hidden="true">→</span></div>
+            <div class="pulse-stat__note">${count2026} vs. ${count2024}</div>
           </button>
         </div>
       </div>

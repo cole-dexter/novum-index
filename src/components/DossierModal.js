@@ -75,7 +75,7 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
       >
         <div class="dossier__topbar">
           <span class="dossier__rank-pill">
-            RANK #${String(merged.rank).padStart(2, '0')} · IMPACT ${merged.compositeScore.toFixed(1)}/100${anchorBadgeText ? ` · ${anchorBadgeText}` : ''}
+            #${String(merged.rank).padStart(2, '0')} · ${merged.compositeScore.toFixed(1)}/100${anchorBadgeText ? ` · ${anchorBadgeText}` : ''}
           </span>
           <div class="dossier__topbar-actions">
             <div class="dossier__step-group" role="group" aria-label="Step between breakthroughs">
@@ -164,7 +164,7 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
                     rel="noopener noreferrer"
                     class="nav-btn nav-btn--primary dossier__primary-cta"
                   >
-                    <span>Open Primary Source</span>
+                    <span>Primary Source</span>
                     <span aria-hidden="true">↗</span>
                   </a>`
                     : ''
@@ -181,7 +181,7 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
 
           <dl class="dossier__meta-grid">
             <div>
-              <dt class="dossier__meta-label">Date Announced / Published</dt>
+              <dt class="dossier__meta-label">Date</dt>
               <dd class="dossier__meta-value mono">${formatDate(merged.date)}</dd>
             </div>
             <div>
@@ -198,12 +198,12 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
               merged.yearsUnsolved || merged.aiTimeToSolve
                 ? `
             <div style="grid-column: 1 / -1;">
-              <dt class="dossier__meta-label">Human Wait vs. AI Turnaround</dt>
+              <dt class="dossier__meta-label">Time Compression</dt>
               <dd class="dossier__meta-value mono">${
                 merged.yearsUnsolved && merged.aiTimeToSolve
-                  ? `${merged.yearsUnsolved} human years unsolved → ${escapeHtml(merged.aiTimeToSolve)} with AI`
+                  ? `${merged.yearsUnsolved} yrs open → ${escapeHtml(merged.aiTimeToSolve)} with AI`
                   : merged.yearsUnsolved
-                    ? `${merged.yearsUnsolved} human years unsolved prior to this breakthrough`
+                    ? `${merged.yearsUnsolved} yrs open`
                     : `${escapeHtml(merged.aiTimeToSolve)} with AI`
               }</dd>
             </div>`
@@ -228,19 +228,19 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
           </section>
 
           <section class="dossier__prose-section">
-            <h3 class="dossier__section-title">Key Technical Milestones</h3>
+            <h3 class="dossier__section-title">Highlights</h3>
             <ul class="dossier__highlights">
               ${merged.technicalHighlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('')}
             </ul>
           </section>
 
           <section class="dossier__caveat ${caveatToneClass(merged.verificationStatus)}" aria-label="Verification notes and caveats">
-            <div class="dossier__caveat-title">Verification Notes &amp; Scope Caveats</div>
+            <div class="dossier__caveat-title">Verification &amp; Caveats</div>
             <p>${escapeHtml(merged.caveats)}</p>
           </section>
 
           <section>
-            <h3 class="dossier__section-title">Primary Sources &amp; Verification</h3>
+            <h3 class="dossier__section-title">Sources</h3>
             <div class="source-list">
               ${merged.sources
                 .map(
@@ -262,17 +262,17 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
               : `
           <section class="dossier__prose-section">
             <h3 class="dossier__section-title">Overview</h3>
-            <p class="dossier__summary" style="color: var(--ink-muted);">Loading full breakthrough dossier, verification notes, and primary sources…</p>
+            <p class="dossier__summary" style="color: var(--ink-muted);">Loading dossier…</p>
           </section>`
           }
 
           <section>
-            <h3 class="dossier__section-title">Transparent 4-Axis Impact Breakdown</h3>
+            <h3 class="dossier__section-title">Impact Breakdown</h3>
             <div class="score-breakdown">
               <div class="score-breakdown__total">
                 <div>
-                  <strong>Composite Impact Index</strong>
-                  <div style="font-size: 0.76rem; color: var(--ink-muted);">Calculated live from your active rubric weights</div>
+                  <strong>Composite Score</strong>
+                  <div style="font-size: 0.76rem; color: var(--ink-muted);">Live weighted score</div>
                 </div>
                 <span class="score-breakdown__total-val">${merged.compositeScore.toFixed(1)}</span>
               </div>
@@ -284,7 +284,7 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
                 return `
                   <div class="score-axis">
                     <div class="score-axis__head">
-                      <span>${d.label} <span class="mono" style="color: var(--ink-muted); font-weight: 400;">(${weightPct}% weight)</span></span>
+                      <span>${d.label} <span class="mono" style="color: var(--ink-muted); font-weight: 400;">(${weightPct}%)</span></span>
                       <span class="mono">${score}/100</span>
                     </div>
                     <div class="score-axis__bar">
@@ -301,12 +301,12 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
             enabledBy.length > 0 || enablesList.length > 0
               ? `
             <section>
-              <h3 class="dossier__section-title">Knowledge Lineage</h3>
+              <h3 class="dossier__section-title">Lineage</h3>
               ${
                 enabledBy.length > 0
                   ? `
                 <div style="margin-bottom: 0.75rem;">
-                  <div style="font-size: 0.78rem; color: var(--ink-muted); margin-bottom: 0.4rem;">Built upon / Catalyzed by:</div>
+                  <div style="font-size: 0.78rem; color: var(--ink-muted); margin-bottom: 0.4rem;">Enabled by:</div>
                   <div class="lineage-chips">
                     ${enabledBy
                       .map(
@@ -327,7 +327,7 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
                 enablesList.length > 0
                   ? `
                 <div>
-                  <div style="font-size: 0.78rem; color: var(--ink-muted); margin-bottom: 0.4rem;">Directly enabled / accelerated:</div>
+                  <div style="font-size: 0.78rem; color: var(--ink-muted); margin-bottom: 0.4rem;">Enabled:</div>
                   <div class="lineage-chips">
                     ${enablesList
                       .map(
@@ -351,16 +351,15 @@ export function renderDossierModal(item, allRanked, weights, navList = null, det
 
           <footer class="dossier__footer-note">
             <div style="margin-bottom:0.35rem;">
-              Archival permalink:
+              Permalink:
               <a href="/entries/${encodeURIComponent(merged.id)}">/entries/${escapeHtml(merged.id)}</a>
               · <a href="/entries/${encodeURIComponent(merged.id)}.md">Markdown</a>
             </div>
-            Disagree with this score or have a verification update?
             <a
               href="${REPO_URL}/issues/new?template=challenge-score.yml&title=${encodeURIComponent(`Score / Status Review: ${item.shortTitle}`)}"
               target="_blank"
               rel="noopener noreferrer"
-            >Open a community review on GitHub →</a>
+            >Suggest a correction on GitHub →</a>
           </footer>
         </div>
       </aside>

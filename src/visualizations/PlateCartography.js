@@ -1798,9 +1798,9 @@ export function renderInteractivePlateView(filtered, allRanked, audits, plateSta
     <section class="viz-card viz-card--plate ${plateState.fullscreen ? 'viz-card--plate-fullscreen' : ''}" id="plate-explorer-card" aria-labelledby="plate-explorer-heading">
       <div class="viz-card__header plate-explorer__header">
         <div>
-          <h2 class="viz-card__title" id="plate-explorer-heading">Plate I — Interactive Mathematical &amp; Scientific Cartography</h2>
+          <h2 class="viz-card__title" id="plate-explorer-heading">Plate I — Scientific Cartography</h2>
           <p class="viz-card__desc">
-            Every analytical curve, rosette, and celestial star encodes real discoveries across all 5 disciplines (${visibleByYearCount} of ${allRanked.length} breakthroughs illuminated through <strong class="mono">${plateState.maxYear}</strong>). Hover or click any curve, star, or vernier diamond to inspect.
+            ${visibleByYearCount} of ${allRanked.length} breakthroughs through <strong class="mono">${plateState.maxYear}</strong> · Click any curve or star to inspect.
           </p>
         </div>
 

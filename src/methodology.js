@@ -133,24 +133,24 @@ function renderMethodologyPage() {
 
     <section class="hero meth-hero">
       <div class="container">
-        <p class="hero__kicker">Open Methodology · Edition ${escapeHtml(dataset.meta.lastUpdated)}</p>
+        <p class="hero__kicker">Methodology · ${escapeHtml(dataset.meta.lastUpdated)}</p>
         <h1 class="hero__title meth-hero__title">
-          How Novum Index vets, verifies, and <em>transparently</em> ranks AI science.
+          How Novum Index <em>scores</em> AI science.
         </h1>
         <p class="hero__lead meth-hero__lead">
-          Named after <em>novum</em>—Latin for “the genuinely new thing,” echoing Francis Bacon’s 1620 <em>Novum Organum</em>—Novum Index scores every breakthrough with an explicit, auditable rubric you can re-weight live.
+          An auditable 4-axis rubric for vetting and ranking AI-enabled breakthroughs—re-weightable live.
         </p>
 
         <nav class="meth-toc meth-toc--mobile" aria-label="Methodology sections">
-          <a href="#scope">1. Scope &amp; Inclusion</a>
-          <a href="#rubric">2. 4-Axis Rubric</a>
-          <a href="#presets">3. Weight Presets</a>
-          <a href="#verification">4. Verification Tiers</a>
-          <a href="#paradigms">5. AI Paradigms</a>
-          <a href="#time-compression">6. Human vs. AI Time</a>
-          <a href="#anchors">7. Calibration Anchors</a>
-          <a href="#visualizations">8. Visualizations</a>
-          <a href="#governance">9. Open Governance</a>
+          <a href="#scope">1. Scope</a>
+          <a href="#rubric">2. Rubric</a>
+          <a href="#presets">3. Presets</a>
+          <a href="#verification">4. Verification</a>
+          <a href="#paradigms">5. Paradigms</a>
+          <a href="#time-compression">6. Time</a>
+          <a href="#anchors">7. Anchors</a>
+          <a href="#visualizations">8. Views</a>
+          <a href="#governance">9. Governance</a>
         </nav>
       </div>
     </section>
@@ -162,14 +162,14 @@ function renderMethodologyPage() {
             <div class="meth-rail__title">Contents</div>
             <nav class="meth-rail__nav" aria-label="Methodology table of contents">
               <a href="#scope"><span>01</span>Scope &amp; Inclusion</a>
-              <a href="#rubric"><span>02</span>4-Axis Scoring Rubric</a>
+              <a href="#rubric"><span>02</span>4-Axis Rubric</a>
               <a href="#presets"><span>03</span>Weight Presets</a>
               <a href="#verification"><span>04</span>Verification Tiers</a>
-              <a href="#paradigms"><span>05</span>AI Paradigm &amp; Role</a>
+              <a href="#paradigms"><span>05</span>Paradigms &amp; Role</a>
               <a href="#time-compression"><span>06</span>Human vs. AI Time</a>
               <a href="#anchors"><span>07</span>Calibration Anchors</a>
               <a href="#visualizations"><span>08</span>Visualizations</a>
-              <a href="#governance"><span>09</span>Open Governance</a>
+              <a href="#governance"><span>09</span>Governance</a>
             </nav>
           </div>
         </aside>
@@ -177,28 +177,27 @@ function renderMethodologyPage() {
         <div class="meth-layout">
         <!-- 1. Scope & Inclusion -->
         <section class="meth-section" id="scope" aria-labelledby="h-scope">
-          <div class="meth-section__eyebrow">Section 01</div>
-          <h2 class="meth-section__title" id="h-scope">Scope, Inclusion Criteria &amp; Open-Internet Tracking</h2>
+          <div class="meth-section__eyebrow">01</div>
+          <h2 class="meth-section__title" id="h-scope">Scope &amp; Inclusion Criteria</h2>
           <p class="meth-prose">
-            <strong>Novum Index exclusively tracks AI-assisted and AI-led scientific breakthroughs.</strong> Exclusively human discoveries—however monumental—are intentionally out of scope. This strict focus allows the index to isolate and measure the rate at which artificial intelligence contributes to human scientific knowledge and to visualize the paradigm shift from early symbolic provers to modern neural and neuro-symbolic systems.
+            <strong>Novum Index tracks only AI-assisted and AI-led scientific breakthroughs.</strong> Purely human discoveries are out of scope so the index isolates AI’s direct contribution to science.
           </p>
 
           <div class="meth-two-col">
             <div class="meth-card">
-              <h3>What Qualifies for Inclusion</h3>
+              <h3>What Qualifies</h3>
               <ul class="meth-list">
-                <li><strong>Substantive scientific advance:</strong> Resolution or refutation of a named conjecture, a new mathematical/algorithmic bound, a novel biological/chemical/physical discovery, or a verified scientific foundation model unlocking downstream discoveries.</li>
-                <li><strong>Documented AI contribution:</strong> Every entry must specify both an <code>aiRole</code> (<code>AI-Assisted</code> or <code>Autonomous AI</code>), an architectural <code>aiParadigm</code>, and a concrete <code>aiSystem</code> (e.g., AlphaFold 2, Chemprop, GPT-6.2 Astra + Lean 4).</li>
-                <li><strong>Primary verifiable source:</strong> Backed by at least one inspectable URL—a journal DOI, arXiv preprint, GitHub/Lean proof repository, lab technical report, or primary researcher announcement on X linking to the proof or code.</li>
+                <li><strong>Substantive advance:</strong> A resolved/refuted conjecture, new bound, novel scientific discovery, or verified scientific foundation model.</li>
+                <li><strong>Documented AI role:</strong> Explicit <code>aiRole</code> (<code>AI-Assisted</code> / <code>Autonomous AI</code>), <code>aiParadigm</code>, and <code>aiSystem</code>.</li>
+                <li><strong>Primary source:</strong> Inspectable DOI, arXiv preprint, GitHub/Lean repo, technical report, or researcher release linking to proof/code.</li>
               </ul>
             </div>
 
             <div class="meth-card">
-              <h3>Why We Track Pre-Publication Open-Internet Results</h3>
+              <h3>Pre-Publication &amp; Exclusions</h3>
               <ul class="meth-list">
-                <li><strong>Eliminating publication lag:</strong> Traditional journal refereeing often takes 6–24 months. During the 2025–2026 wave, major Lean-verified disproofs and AI-discovered results increasingly land directly on GitHub, arXiv, and X (for example, Cinna Davis’s Lean-verified disproof of the Caiolo–Ferroni–Hoster conjecture).</li>
-                <li><strong>Epistemic separation, not exclusion:</strong> Early releases are logged immediately with explicit <code>Preprint / Active Review</code> or <code>Formally Verified</code> tiers and candid caveats—never conflated with peer-reviewed consensus.</li>
-                <li><strong>What is excluded:</strong> Purely human work, generic LLM benchmark increments without a scientific result, game-playing AI (e.g., Go/Chess), and unverified social claims lacking inspectable proofs, code, or data.</li>
+                <li><strong>No publication lag:</strong> Frontier Lean proofs and arXiv/GitHub releases are logged immediately under <code>Preprint / Active Review</code> or <code>Formally Verified</code> with explicit caveats.</li>
+                <li><strong>Excluded:</strong> Purely human work, generic ML benchmark bumps without a scientific result, game-playing AI, and unverified claims lacking proofs or code.</li>
               </ul>
             </div>
           </div>
@@ -206,10 +205,10 @@ function renderMethodologyPage() {
 
         <!-- 2. 4-Axis Scoring Rubric -->
         <section class="meth-section" id="rubric" aria-labelledby="h-rubric">
-          <div class="meth-section__eyebrow">Section 02</div>
-          <h2 class="meth-section__title" id="h-rubric">The Four-Axis Impact Scoring Rubric</h2>
+          <div class="meth-section__eyebrow">02</div>
+          <h2 class="meth-section__title" id="h-rubric">Four-Axis Impact Rubric</h2>
           <p class="meth-prose">
-            Every breakthrough is scored from <code>0</code> to <code>100</code> on four orthogonal dimensions, each accompanied by an entry-specific written justification in its entry record under <code>data/entries/&lt;year&gt;/&lt;id&gt;.json</code>. Composite scores are computed dynamically client-side as a normalized weighted mean, rounded to one decimal place:
+            Each entry is scored <code>0–100</code> on four orthogonal axes with written rationale in <code>data/entries/&lt;year&gt;/&lt;id&gt;.json</code>. Composite scores are computed live as a normalized weighted mean:
           </p>
 
           <div class="meth-formula-box" role="region" aria-label="Composite Impact Index formula">
@@ -222,7 +221,7 @@ function renderMethodologyPage() {
               </span>
             </div>
             <p class="meth-formula__note">
-              Default weights: <strong>35%</strong> Foundational Depth · <strong>25%</strong> Cross-Field Ripple · <strong>20%</strong> Verification &amp; Rigor · <strong>20%</strong> Discovery Velocity. Ties break first by Foundational Depth (descending), then by announcement date (most recent first).
+              Defaults: <strong>35%</strong> Depth · <strong>25%</strong> Ripple · <strong>20%</strong> Rigor · <strong>20%</strong> Velocity. Ties break by Depth, then date.
             </p>
           </div>
 
@@ -255,10 +254,10 @@ function renderMethodologyPage() {
 
         <!-- 3. Weight Presets -->
         <section class="meth-section" id="presets" aria-labelledby="h-presets">
-          <div class="meth-section__eyebrow">Section 03</div>
-          <h2 class="meth-section__title" id="h-presets">Interactive Weight Presets &amp; Shareable Rubrics</h2>
+          <div class="meth-section__eyebrow">03</div>
+          <h2 class="meth-section__title" id="h-presets">Weight Presets</h2>
           <p class="meth-prose">
-            Because a pure mathematician, a biomedical researcher, and an AI capabilities analyst legitimately weight rigor, ripple, and speed differently, the index ships with four transparent presets—plus full slider control encoded directly into shareable URLs (<code>?w=D,R,V,A</code>). Click any preset below to launch the live leaderboard with those weights applied:
+            Four built-in presets plus custom sliders encoded in shareable URLs (<code>?w=D,R,V,A</code>):
           </p>
 
           <div class="meth-table-wrap">
@@ -296,10 +295,10 @@ function renderMethodologyPage() {
 
         <!-- 4. Verification Tiers -->
         <section class="meth-section" id="verification" aria-labelledby="h-verification">
-          <div class="meth-section__eyebrow">Section 04</div>
-          <h2 class="meth-section__title" id="h-verification">Epistemic Verification Tiers (Live Index Breakdown)</h2>
+          <div class="meth-section__eyebrow">04</div>
+          <h2 class="meth-section__title" id="h-verification">Verification Tiers</h2>
           <p class="meth-prose">
-            Every breakthrough carries one of four verification tiers reflecting current scientific consensus as of <code>${escapeHtml(dataset.meta.lastUpdated)}</code>. Entries are upgraded or downgraded via pull request as preprints complete peer review, proofs are independently checked in Lean, or flaws emerge during audit.
+            Every entry carries one of four epistemic tiers as of <code>${escapeHtml(dataset.meta.lastUpdated)}</code>, updated as preprints complete review or proofs are checked.
           </p>
 
           <div class="meth-tier-grid">
@@ -310,7 +309,7 @@ function renderMethodologyPage() {
                 <article class="meth-card">
                   <div class="meth-rubric-card__head">
                     ${renderStatusBadge(t.status)}
-                    <span class="mono meth-count-pill">${cnt} entries (${pct}%)</span>
+                    <span class="mono meth-count-pill">${cnt} (${pct}%)</span>
                   </div>
                   <p class="meth-prose-sm" style="margin-top: 0.7rem;">${escapeHtml(t.summary)}</p>
                   <p class="meth-prose-muted">${escapeHtml(t.nuance)}</p>
@@ -322,10 +321,10 @@ function renderMethodologyPage() {
 
         <!-- 5. AI Paradigm & Provenance Taxonomy -->
         <section class="meth-section" id="paradigms" aria-labelledby="h-paradigms">
-          <div class="meth-section__eyebrow">Section 05</div>
-          <h2 class="meth-section__title" id="h-paradigms">AI Paradigm &amp; Autonomy Taxonomy</h2>
+          <div class="meth-section__eyebrow">05</div>
+          <h2 class="meth-section__title" id="h-paradigms">AI Paradigm &amp; Autonomy</h2>
           <p class="meth-prose">
-            To avoid conflating pre-deep-learning symbolic theorem provers with modern neural networks—while still illuminating how rapidly neural and hybrid systems eclipsed the symbolist approach—every breakthrough is classified along two independent axes: <strong>AI Paradigm</strong> (<code>aiParadigm</code>) and <strong>AI Role</strong> (<code>aiRole</code>).
+            Entries are classified along two axes: <strong>Paradigm</strong> (<code>aiParadigm</code>) and <strong>Autonomy</strong> (<code>aiRole</code>).
           </p>
 
           <div class="meth-rubric-grid meth-rubric-grid--three">
@@ -341,9 +340,9 @@ function renderMethodologyPage() {
                     </h3>
                     <span class="mono meth-count-pill">${cnt} (${pct}%)</span>
                   </div>
-                  <div class="mono" style="font-size:0.72rem;color:var(--ink-muted);margin:0.2rem 0 0.55rem;">Era: ${p.era}</div>
+                  <div class="mono" style="font-size:0.72rem;color:var(--ink-muted);margin:0.2rem 0 0.55rem;">${p.era}</div>
                   <p class="meth-prose-sm">${escapeHtml(p.summary)}</p>
-                  <a class="meth-link" style="display:inline-block;margin-top:0.65rem;" href="./?paradigm=${encodeURIComponent(p.key)}">Filter index →</a>
+                  <a class="meth-link" style="display:inline-block;margin-top:0.65rem;" href="./?paradigm=${encodeURIComponent(p.key)}">Filter →</a>
                 </article>
               `;
             }).join('')}
@@ -353,19 +352,19 @@ function renderMethodologyPage() {
             <div class="meth-card">
               <div class="meth-rubric-card__head">
                 <h3>Autonomous AI</h3>
-                <span class="mono meth-count-pill">${countByRole['Autonomous AI'] || 0} entries (${Math.round(((countByRole['Autonomous AI'] || 0) / Math.max(1, totalCount)) * 100)}%)</span>
+                <span class="mono meth-count-pill">${countByRole['Autonomous AI'] || 0} (${Math.round(((countByRole['Autonomous AI'] || 0) / Math.max(1, totalCount)) * 100)}%)</span>
               </div>
               <p class="meth-prose-sm" style="margin-top:0.5rem;">
-                Discoveries produced primarily by autonomous AI search, evolutionary coding loops, or multi-agent reasoning systems with minimal step-by-step human mathematical or experimental steering (e.g., EQP, AlphaTensor, FunSearch, AlphaEvolve, GPT-6 Astra’s Köthe disproof, Claude’s black-hole physics and ART enzyme discoveries).
+                Produced primarily by autonomous search, evolutionary coding, or multi-agent reasoning with minimal step-by-step human steering (e.g., EQP, AlphaTensor, FunSearch, AlphaEvolve).
               </p>
             </div>
             <div class="meth-card">
               <div class="meth-rubric-card__head">
                 <h3>AI-Assisted</h3>
-                <span class="mono meth-count-pill">${countByRole['AI-Assisted'] || 0} entries (${Math.round(((countByRole['AI-Assisted'] || 0) / Math.max(1, totalCount)) * 100)}%)</span>
+                <span class="mono meth-count-pill">${countByRole['AI-Assisted'] || 0} (${Math.round(((countByRole['AI-Assisted'] || 0) / Math.max(1, totalCount)) * 100)}%)</span>
               </div>
               <p class="meth-prose-sm" style="margin-top:0.5rem;">
-                Human scientists and mathematicians actively formulating, steering, debugging, or experimentally validating discoveries powered by frontier AI models or specialized scientific neural architectures (e.g., Halicin, AlphaFold 2/3, Alpöge &amp; Claude on the Riemann Hypothesis, Cinna Davis on Caiolo–Ferroni–Hoster).
+                Human scientists actively formulating, steering, debugging, or experimentally validating discoveries powered by AI models (e.g., Halicin, AlphaFold 2/3, Alpöge &amp; Claude).
               </p>
             </div>
           </div>
@@ -373,14 +372,11 @@ function renderMethodologyPage() {
 
         <!-- 6. Human Years Unsolved vs. AI Time -->
         <section class="meth-section" id="time-compression" aria-labelledby="h-time">
-          <div class="meth-section__eyebrow">Section 06</div>
-          <h2 class="meth-section__title" id="h-time">Human Years Unsolved vs. AI Time-to-Solution</h2>
-          <p class="meth-prose">
-            To quantify discovery acceleration concretely, Novum Index tracks two strictly conservative temporal fields:
-          </p>
+          <div class="meth-section__eyebrow">06</div>
+          <h2 class="meth-section__title" id="h-time">Human Years Unsolved vs. AI Time</h2>
           <ul class="meth-list meth-list--wide">
-            <li><strong><code>yearsUnsolved</code> (${totalOpenYears.toLocaleString('en-US')}+ combined years across ${openProblems.length} open problems):</strong> Populated <em>only</em> when a breakthrough resolves or breaks a well-defined, named open scientific or mathematical problem, measured from the year it was formally posed until resolution. We intentionally set <code>yearsUnsolved: null</code> for formalizations of already-proven theorems (such as Fermat’s Last Theorem or Viazovska’s sphere packing) and general-purpose scientific platforms so the cumulative human-years total is never inflated.</li>
-            <li><strong><code>aiTimeToSolve</code>:</strong> Populated <em>only</em> when primary sources explicitly document the AI runtime or human–AI turnaround (e.g., <code>16 hours</code>, <code>1 weekend</code>, <code>6 weeks</code>). Where turnaround is undocumented or spans multi-year architecture R&amp;D, this field is left <code>null</code> rather than estimated.</li>
+            <li><strong><code>yearsUnsolved</code> (${totalOpenYears.toLocaleString('en-US')}+ yrs across ${openProblems.length} problems):</strong> Populated <em>only</em> for named open problems, measured from formal posing to resolution. Set to <code>null</code> for formalizations of already-proven theorems and general platforms.</li>
+            <li><strong><code>aiTimeToSolve</code>:</strong> Populated <em>only</em> when primary sources explicitly document AI runtime or turnaround (e.g., <code>16 hours</code>, <code>1 weekend</code>); never estimated.</li>
           </ul>
 
           <div class="meth-table-wrap">
@@ -414,9 +410,9 @@ function renderMethodologyPage() {
               pairedTimeItems.length > 12
                 ? `
               <div class="meth-table-footer">
-                <span class="mono meth-table-footer__info">Showing ${expandTimeTable ? pairedTimeItems.length : 12} of ${pairedTimeItems.length} documented time-compression breakthroughs</span>
+                <span class="mono meth-table-footer__info">${expandTimeTable ? pairedTimeItems.length : 12} of ${pairedTimeItems.length} entries</span>
                 <button type="button" class="nav-btn nav-btn--xs" data-toggle-meth-table="time">
-                  ${expandTimeTable ? 'Show top 12 ▴' : `Show all ${pairedTimeItems.length} entries ▾`}
+                  ${expandTimeTable ? 'Show top 12 ▴' : `Show all ${pairedTimeItems.length} ▾`}
                 </button>
               </div>`
                 : ''
@@ -426,13 +422,13 @@ function renderMethodologyPage() {
 
         <!-- 7. Historical Pioneers & Calibration Anchors -->
         <section class="meth-section" id="anchors" aria-labelledby="h-anchors">
-          <div class="meth-section__eyebrow">Section 07</div>
-          <h2 class="meth-section__title" id="h-anchors">Historical Pioneers &amp; Calibration Anchors (1969–2024)</h2>
+          <div class="meth-section__eyebrow">07</div>
+          <h2 class="meth-section__title" id="h-anchors">Calibration Anchors (1969–2024)</h2>
           <p class="meth-prose">
-            Fast-moving waves suffer from recency and selection bias. To keep composite scores calibrated on an absolute scale—and to ensure the pre-wave baseline cannot be accused of under-counting earlier eras—the index maintains an exhaustive <strong>${anchors.length} historical anchor milestones</strong> (<code>isAnchor: true</code>): <strong>${anchors.filter((a) => a.date < '2020-01-01').length} pre-2020 pioneers (1969–2019)</strong> spanning both <em>Symbolic / Classical AI &amp; Formal Proof Assistants</em> (SAM V, Meta-DENDRAL, MYCIN, AURA, PROSPECTOR, Graffiti, Golem, FINDER/MGTP, EQP, OTTER, Coq Four Color, CompCert &amp; Feit–Thompson, NASA ST5, Chinook, Adam, seL4, Eureqa, Erdős Discrepancy SAT, Flyspeck, Cepheus, Eve, SINDy, Boolean Pythagorean Triples, Schur Number Five) and <em>Early Neural / ML Science</em> (Qian–Sejnowski, PHD, Behler–Parrinello potentials, Baldi LHC, IBM KnIT, DeepBind, DeepSEA, Dark Reactions, TADF OLED screening, Gulshan, RaptorX-Contact, Esteva, Carleo–Troyer NQS, Hezaveh lensing, Kepler-90i, 3N-MCTS, Moorfields OCT, DeepVariant, AlphaFold 1, SpliceAI, D³M, GENTRL), plus <strong>${anchors.filter((a) => a.date >= '2020-01-01').length} 2020–2024 calibration landmarks</strong> (including Xenobots, Halicin, FermiNet, AlphaFold 2, Liquid Tensor Experiment, NNPDF4.0, LuxSit, IceCube Galactic Neutrinos, and Coq BB(5)).
+            To prevent recency bias, the index maintains <strong>${anchors.length} historical anchors</strong> (<code>isAnchor: true</code>): <strong>${anchors.filter((a) => a.date < '2020-01-01').length} pre-2020 pioneers</strong> across symbolic provers and early neural science, plus <strong>${anchors.filter((a) => a.date >= '2020-01-01').length} 2020–2024 landmarks</strong>—with AlphaFold 2 (<code>98.3</code>) setting the upper reference ceiling.
           </p>
           <p class="meth-prose" style="margin-top:0.75rem;">
-            <strong>Strict AI-Only Boundary:</strong> To preserve scientific integrity, we intentionally exclude milestones that relied on custom non-AI brute-force computation or numerical verification without AI reasoning, learning, or formal theorem-proving deduction (e.g., Appel &amp; Haken’s 1976 Fortran/assembly Four Color search, Lam et al.’s 1989 Cray-1A projective-plane search, and Tucker’s 1999/2002 interval-arithmetic Lorenz ODE solver), as well as symbolic AI systems that only rediscovered known textbook laws or theorems (e.g., Logic Theorist 1956, BACON 1981). Every 2024–2026 score is benchmarked against these ${anchors.length} anchors—with AlphaFold 2 (<code>98.3</code>) setting the upper reference ceiling for multi-disciplinary paradigm shifts.
+            <strong>Strict AI-Only Boundary:</strong> Custom non-AI brute-force computation without AI reasoning, learning, or formal-prover deduction (e.g., Appel &amp; Haken 1976, Lam 1989, Tucker 2002) and textbook rediscovery demos (e.g., Logic Theorist 1956, BACON 1981) are excluded.
           </p>
 
           <div class="meth-table-wrap">
@@ -440,7 +436,7 @@ function renderMethodologyPage() {
               <thead>
                 <tr>
                   <th>Date</th>
-                  <th>Anchor Milestone</th>
+                  <th>Anchor</th>
                   <th>Discipline</th>
                   <th>Paradigm</th>
                   <th style="text-align:right;">Impact</th>
@@ -476,11 +472,11 @@ function renderMethodologyPage() {
               <div class="meth-table-footer">
                 <span class="mono meth-table-footer__info">${
                   expandAnchorsTable
-                    ? `Showing all ${anchors.length} historical calibration anchors (1969–2024)`
-                    : `Showing 12 flagship anchors of ${anchors.length} total historical calibration anchors`
+                    ? `All ${anchors.length} anchors (1969–2024)`
+                    : `12 flagship of ${anchors.length} anchors`
                 }</span>
                 <button type="button" class="nav-btn nav-btn--xs" data-toggle-meth-table="anchors">
-                  ${expandAnchorsTable ? 'Collapse to 12 flagship anchors ▴' : `Show all ${anchors.length} calibration anchors ▾`}
+                  ${expandAnchorsTable ? 'Collapse ▴' : `Show all ${anchors.length} ▾`}
                 </button>
               </div>`
                 : ''
@@ -490,57 +486,57 @@ function renderMethodologyPage() {
 
         <!-- 8. Visualizations -->
         <section class="meth-section" id="visualizations" aria-labelledby="h-viz">
-          <div class="meth-section__eyebrow">Section 08</div>
-          <h2 class="meth-section__title" id="h-viz">How Each Visualization Encodes the Data</h2>
+          <div class="meth-section__eyebrow">08</div>
+          <h2 class="meth-section__title" id="h-viz">Visualizations</h2>
           <div class="meth-two-col">
             <div class="meth-card">
-              <h3>Impact Index (Leaderboard)</h3>
-              <p class="meth-prose-sm">Ranks all matching breakthroughs live from your active weights, with one-click switching between <code>Editorial</code> and <code>Compact</code> reading density or chronological sorting. Sparkline bars visualize each entry’s 4 sub-scores (<code>D · R · V · A</code>) inline.</p>
-              <a class="meth-link" href="./">Open Impact Index →</a>
+              <h3>Index</h3>
+              <p class="meth-prose-sm">Live-ranked leaderboard with <code>Editorial</code> / <code>Compact</code> density and inline <code>D · R · V · A</code> sparklines.</p>
+              <a class="meth-link" href="./">Open →</a>
             </div>
             <div class="meth-card">
-              <h3>Impact × Time Map</h3>
-              <p class="meth-prose-sm">Plots announcement date against composite Impact (or any individual sub-score) with interactive box-zoom, pan mode, time presets (including <code>Q4 2026</code>), <code>Split</code> vs. <code>Linear</code> time scaling, and <code>Auto</code> vs. <code>0–100</code> Y-scaling. Symbolic pioneers appear as diamonds (<code>◆</code>); neural &amp; neuro-symbolic milestones as circles (<code>●</code>); outer rings denote formal verification.</p>
-              <a class="meth-link" href="./?view=timeline">Open Impact × Time Map →</a>
+              <h3>Timeline</h3>
+              <p class="meth-prose-sm">Date vs. Impact (or any sub-score) with box-zoom, pan, and split/linear time scales. Diamonds (<code>◆</code>) = symbolic; circles (<code>●</code>) = neural/hybrid; outer rings = formally verified.</p>
+              <a class="meth-link" href="./?view=timeline">Open →</a>
             </div>
             <div class="meth-card">
-              <h3>Acceleration Curve</h3>
-              <p class="meth-prose-sm">Pairs stacked breakthrough bars (grouped <strong>By Paradigm</strong>, <strong>By AI Role</strong>, or <strong>By Discipline</strong>) with a cumulative curve supporting <code>Linear</code> or <code>Log</code> right-axis scaling, switchable cadence (<code>Era + Qtr</code>, <code>Annual</code>, <code>2024–26 Qtr</code>, <code>2026 Monthly</code>), and cumulative <code>Count</code>, <code>Human Yrs</code>, or <code>Impact Sum</code> overlays.</p>
-              <a class="meth-link" href="./?view=velocity">Open Acceleration Curve →</a>
+              <h3>Velocity</h3>
+              <p class="meth-prose-sm">Stacked era/quarter/monthly bars paired with linear or log cumulative curves for <code>Count</code>, <code>Human Yrs</code>, or <code>Impact Sum</code>.</p>
+              <a class="meth-link" href="./?view=velocity">Open →</a>
             </div>
             <div class="meth-card">
-              <h3>Influence Graph (Catalyst DAG)</h3>
-              <p class="meth-prose-sm">Maps documented causal dependencies (<code>enables</code> edges) across six chronological columns with smooth pan &amp; zoom and <code>Full Chain</code> vs. <code>1-Hop</code> highlighting, tracing how earlier architectures and provers unlocked downstream breakthroughs.</p>
-              <a class="meth-link" href="./?view=lineage">Open Influence Graph →</a>
+              <h3>Lineage</h3>
+              <p class="meth-prose-sm">Directed <code>enables</code> dependency graph across six eras with pan/zoom and <code>Full Chain</code> vs. <code>1-Hop</code> tracing.</p>
+              <a class="meth-link" href="./?view=lineage">Open →</a>
             </div>
             <div class="meth-card">
-              <h3>Plate I — Interactive Scientific Cartography</h3>
-              <p class="meth-prose-sm">Unites 14 analytical mathematical curves (Riemann &amp; Extended RH critical line, Poincaré geodesics, Mordell–Vojta Diophantine curves, Bernoulli lemniscate, Navier–Stokes vortices, AlphaFold double helix, Evo phage capsid, CellGemma manifold, and Bravais crystal lattice) with Vogel-packed stars for all ${totalCount} breakthroughs, ${(dataset.audits || []).length || 8} audit verniers, pan/zoom, and a <code>1969–2026</code> time-lapse replay.</p>
-              <a class="meth-link" href="./?view=plate">Open Interactive Plate I →</a>
+              <h3>Plate I</h3>
+              <p class="meth-prose-sm">Interactive cartography uniting 14 analytical curves, ${totalCount} Vogel-packed discovery stars, ${(dataset.audits || []).length || 8} audit verniers, and a <code>1969–2026</code> replay.</p>
+              <a class="meth-link" href="./?view=plate">Open →</a>
             </div>
             <div class="meth-card">
-              <h3>Companion Ledger: Literature Audits &amp; Autoformalization</h3>
-              <p class="meth-prose-sm">Tracked separately in <code>data/audits.json</code> so bulk formalization sweeps (e.g., DeepMind’s <code>formal-papers</code>) and automated error audits (ETH math audit, Refine economics audit, CPython Lean, FuzzTLA) do not dilute the breakthrough rubric. Each campaign visualizes a three-stage verification funnel separating <em>scanned/formalized volume</em> and <em>AI-flagged discrepancies</em> from <em>human-confirmed source errors</em>.</p>
-              <a class="meth-link" href="./?view=audits">Open Literature Audits →</a>
+              <h3>Literature Audits</h3>
+              <p class="meth-prose-sm">Tracked separately in <code>data/audits.json</code> so bulk formalization and error-hunting sweeps never dilute breakthroughs—separating scan volume from human-confirmed errors.</p>
+              <a class="meth-link" href="./?view=audits">Open →</a>
             </div>
           </div>
         </section>
 
         <!-- 9. Open Governance & Reproducibility -->
         <section class="meth-section" id="governance" aria-labelledby="h-gov">
-          <div class="meth-section__eyebrow">Section 09</div>
-          <h2 class="meth-section__title" id="h-gov">Schema Validation, Audits &amp; Open-Source Governance</h2>
+          <div class="meth-section__eyebrow">09</div>
+          <h2 class="meth-section__title" id="h-gov">Open Data &amp; Governance</h2>
           <p class="meth-prose">
-            Every breakthrough lives as its own human-readable JSON file under <code>data/entries/&lt;year&gt;/&lt;id&gt;.json</code> alongside <code>data/meta.json</code> and the companion audit ledger <code>data/audits.json</code> (MIT License), compiled at build time into a lightweight edge index plus lazy-loaded per-entry dossiers and a single-file open-data download (<code>/data/breakthroughs.json</code>). Every commit and pull request is automatically validated by GitHub Actions against <code>data/schema.json</code> via <code>scripts/validate-data.mjs</code>—enforcing valid ISO dates, strict AI-only provenance, required <code>aiParadigm</code> and <code>aiSystem</code> fields, bounded 0–100 sub-scores, primary source URLs, and referential integrity across every <code>enables</code> lineage edge and audit dossier link.
+            Every entry is a standalone MIT-licensed JSON file under <code>data/entries/&lt;year&gt;/&lt;id&gt;.json</code>, validated in CI against <code>data/schema.json</code> for strict AI-only provenance, bounded sub-scores, primary URLs, and lineage integrity.
           </p>
           <div class="meth-cta-row">
-            <a class="nav-btn nav-btn--primary" href="${REPO_URL}/issues/new?template=submit-breakthrough.yml" target="_blank" rel="noopener noreferrer">Submit a New AI-Enabled Breakthrough</a>
-            <a class="nav-btn" href="${REPO_URL}/issues/new?template=challenge-score.yml" target="_blank" rel="noopener noreferrer">Challenge / Update a Score or Audit Status</a>
-            <a class="nav-btn" href="/topics">10 Topic Guides</a>
-            <a class="nav-btn" href="/ai">AI / Bot Static HTML Index</a>
+            <a class="nav-btn nav-btn--primary" href="${REPO_URL}/issues/new?template=submit-breakthrough.yml" target="_blank" rel="noopener noreferrer">Submit Breakthrough</a>
+            <a class="nav-btn" href="${REPO_URL}/issues/new?template=challenge-score.yml" target="_blank" rel="noopener noreferrer">Challenge Score</a>
+            <a class="nav-btn" href="/topics">Topic Guides</a>
+            <a class="nav-btn" href="/ai">AI Index</a>
             <a class="nav-btn" href="/llms.txt" target="_blank" rel="noopener noreferrer">llms.txt</a>
-            <a class="nav-btn" href="/data/breakthroughs.json" target="_blank" rel="noopener noreferrer">Download Full JSON</a>
-            <a class="nav-btn" href="/">← Return to Live Index</a>
+            <a class="nav-btn" href="/data/breakthroughs.json" target="_blank" rel="noopener noreferrer">JSON Data</a>
+            <a class="nav-btn" href="/">← Index</a>
           </div>
         </section>
         </div>
@@ -550,13 +546,13 @@ function renderMethodologyPage() {
     <footer class="site-footer">
       <div class="container site-footer__inner">
         <div>
-          <strong>Novum Index</strong> · Open-source AI-for-science ledger (MIT License) · Updated ${escapeHtml(dataset.meta.lastUpdated)}
+          <strong>Novum Index</strong> · MIT · Updated ${escapeHtml(dataset.meta.lastUpdated)}
         </div>
         <div class="site-footer__links">
-          <a href="/">Live Index</a>
-          <a href="/topics">Topic Guides</a>
-          <a href="/models">AI Systems &amp; Models</a>
-          <a href="/ai">AI / Bot Index</a>
+          <a href="/">Index</a>
+          <a href="/topics">Topics</a>
+          <a href="/models">AI Systems</a>
+          <a href="/ai">AI Index</a>
           <a href="/llms.txt">llms.txt</a>
           <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>

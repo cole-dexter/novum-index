@@ -44,9 +44,9 @@ export function renderLeaderboard(
     return `
       <div class="leaderboard">
         <div class="empty-state">
-          <h3>No breakthroughs match your current filters</h3>
-          <p>Try broadening the discipline, verification tier, or search query.</p>
-          <button type="button" class="nav-btn" id="empty-reset-btn" style="margin-top: 0.9rem;">Reset all filters</button>
+          <h3>No matching breakthroughs</h3>
+          <p>Try broadening your filters or search.</p>
+          <button type="button" class="nav-btn" id="empty-reset-btn" style="margin-top: 0.9rem;">Reset filters</button>
         </div>
       </div>
     `;
@@ -54,12 +54,12 @@ export function renderLeaderboard(
 
   const sortLabel =
     sortBy === 'newest'
-      ? 'Newest first'
+      ? 'Newest'
       : sortBy === 'oldest'
         ? 'Chronological'
         : sortBy === 'unsolved'
-          ? 'Longest unsolved first'
-          : 'Ranked by Impact Score';
+          ? 'Longest unsolved'
+          : 'Top impact';
 
   const visibleItems = items.slice(0, visibleLimit);
   const remaining = Math.max(0, items.length - visibleItems.length);
@@ -69,11 +69,11 @@ export function renderLeaderboard(
   const countText =
     items.length === totalCount
       ? visibleItems.length < items.length
-        ? `Showing <strong class="mono">1–${visibleItems.length}</strong> of <strong class="mono">${totalCount}</strong> breakthroughs`
-        : `Showing all <strong class="mono">${totalCount}</strong> breakthroughs`
+        ? `<strong class="mono">1–${visibleItems.length}</strong> of <strong class="mono">${totalCount}</strong>`
+        : `<strong class="mono">${totalCount}</strong> breakthroughs`
       : visibleItems.length < items.length
-        ? `Showing <strong class="mono">1–${visibleItems.length}</strong> of <strong class="mono">${items.length}</strong> matching (<span class="mono">${totalCount}</span> total)`
-        : `Showing <strong class="mono">${items.length}</strong> matching breakthroughs (<span class="mono">${totalCount}</span> total)`;
+        ? `<strong class="mono">1–${visibleItems.length}</strong> of <strong class="mono">${items.length}</strong> matching (<span class="mono">${totalCount}</span> total)`
+        : `<strong class="mono">${items.length}</strong> matching (<span class="mono">${totalCount}</span> total)`;
 
   const dateSortNext = sortBy === 'newest' ? 'oldest' : 'newest';
   const dateSortIndicator = sortBy === 'newest' ? ' ↓' : sortBy === 'oldest' ? ' ↑' : '';
@@ -83,14 +83,13 @@ export function renderLeaderboard(
     <div class="results-meta">
       <span>${countText} · ${sortLabel}</span>
       <div class="results-meta__right">
-        <span class="results-meta__hint">Click any row for dossier &amp; sources</span>
         <div class="density-switch" role="group" aria-label="Row reading density">
           <button
             type="button"
             class="density-switch__btn"
             data-density="comfortable"
             aria-pressed="${!isCompact ? 'true' : 'false'}"
-            title="Comfortable view with editorial summaries"
+            title="Editorial view with summaries"
           >
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="15" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             <span>Editorial</span>
@@ -100,7 +99,7 @@ export function renderLeaderboard(
             class="density-switch__btn"
             data-density="compact"
             aria-pressed="${isCompact ? 'true' : 'false'}"
-            title="Compact high-density scan (titles & scores)"
+            title="Compact scan (titles & scores)"
           >
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="5" x2="21" y2="5"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="3" y1="20" x2="21" y2="20"/></svg>
             <span>Compact</span>
@@ -111,7 +110,7 @@ export function renderLeaderboard(
 
     <div class="leaderboard ${isCompact ? 'leaderboard--compact' : ''}" role="region" aria-label="Ranked AI-enabled breakthroughs leaderboard">
       <div class="leaderboard__head">
-        <span>Rank</span>
+        <span>#</span>
         <span class="leaderboard__head-split">
           <span>Breakthrough</span>
           <button
