@@ -1,0 +1,62 @@
+{
+  "id": "gemini4-open-source-scientific-simulators-2026",
+  "title": "Gemini 4 Accelerates 9 of the 10 Most-Cited Open-Source Scientific Simulation Engines via 63 Merged Upstream PRs",
+  "shortTitle": "Gemini 4 Speeds 9/10 Scientific Simulators",
+  "date": "2026-12-15",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Scientific Computing",
+    "Performance Engineering",
+    "Autonomous Code Optimization"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Google Gemini 4 (Google Antigravity)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "2 months",
+  "isAnchor": false,
+  "whyItMatters": "Gemini 4 landed 63 maintainer-merged optimization PRs across 8 foundational open-source simulators (CP2K, GROMACS, LAMMPS, xTB, APBS, AutoDock Vina, SWAT+, CESM)—cutting runtimes up to 54% avg (96% max).",
+  "summary": "Published by Google DeepMind on December 15, 2026, researchers partnered with open-source maintainers using Gemini 4 in Google Antigravity to optimize 9 of the 10 most-cited open-source scientific simulation engines—codebases cited in over 37,000 papers per year and consuming tens of billions of supercomputer CPU core-hours annually. Across two months, 63 compact pull requests passed full regression suites (including 5,400 tests in CP2K and >1,000 in LAMMPS) with bit-identical or tight numerical tolerance and were merged upstream across eight package families: CP2K (19 PRs), APBS/PDB2PQR (19+ PRs), SWAT+ (6 PRs), xTB/tblite, LAMMPS, AutoDock Vina, GROMACS (4 GitLab MRs), and CESM/MOM6, with 38 additional patches (including 19 for WRF) under review. Representative workflows sped up by up to 54% on average (44% average / 96% max in xTB; 54% average / 86% max in APBS; SWAT+ 5-year watershed runs cut from 23 hours to under 2 hours).",
+  "technicalHighlights": [
+    "63 independently verifiable, maintainer-reviewed pull requests merged into upstream production branches of CP2K, xTB/tblite, APBS/PDB2PQR, AutoDock Vina, LAMMPS, GROMACS, SWAT+, and CESM/MOM6.",
+    "Eliminated redundant algorithmic work (e.g., transforming only occupied molecular orbitals in xTB, single-factorization matrix reuse, vectorized grid routines in CP2K) while clearing full regression suites.",
+    "Delivered up to 54% average runtime reduction and up to 96% individual workflow speedups—projected to unlock billions of supercomputer CPU core-hours annually upon broad adoption."
+  ],
+  "caveats": "Released as a Google DeepMind technical report ahead of peer-reviewed publication; 38 additional PRs (including 19 for the WRF weather model) remain in upstream review, and projected national-supercomputer-equivalent savings depend on downstream HPC cluster adoption.",
+  "contributors": [
+    "Google DeepMind Science Team",
+    "Thomas D. Kühne (CP2K Maintainer)",
+    "Celray James Chawanda (SWAT+ Maintainer)"
+  ],
+  "institutions": [
+    "Google DeepMind",
+    "Texas A&M AgriLife Research",
+    "Open-Source Scientific Maintainer Communities"
+  ],
+  "scores": {
+    "foundational": 78,
+    "ripple": 92,
+    "verification": 84,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates autonomous algorithmic and systems-level performance engineering across decades-old, mathematically intricate C/C++/Fortran scientific codebases.",
+    "ripple": "Directly accelerates foundational simulators cited in >37,000 papers/year across quantum chemistry, molecular dynamics, drug docking, climate, and hydrology.",
+    "verification": "All 63 merged PRs are publicly inspectable on GitHub/GitLab, cleared full project regression suites with numerical tolerance checks, and were reviewed and merged by domain maintainers; docked slightly pending peer-reviewed publication and remaining open PRs.",
+    "velocity": "Delivered 63 merged upstream optimizations across 8 major scientific software ecosystems in roughly two months."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Google DeepMind — How Gemini 4 Is Helping Scientists Accelerate Their Research (Dec 15, 2026)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "type": "announcement"
+    },
+    {
+      "label": "Maccus — Independent Audit of Gemini 4's 63 Merged Simulator PRs on GitHub & GitLab (Dec 16, 2026)",
+      "url": "https://maccus.fr/en/gemini-4-simulation-engines/",
+      "type": "explainer"
+    }
+  ]
+}

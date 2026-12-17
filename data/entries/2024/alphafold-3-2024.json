@@ -51,7 +51,8 @@
     "alphaproteo-binders-2024",
     "evo-2-genome-design-2025",
     "isodde-drug-design-engine-2026",
-    "alphafold-kinome-cell-signaling-2026"
+    "alphafold-kinome-cell-signaling-2026",
+    "gemini4-alphafold3-casp17-swarm-2026"
   ],
   "sources": [
     {

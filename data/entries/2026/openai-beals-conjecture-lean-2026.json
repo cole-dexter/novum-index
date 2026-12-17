@@ -1,0 +1,65 @@
+{
+  "id": "openai-beals-conjecture-lean-2026",
+  "title": "OpenAI Proves Beal's Conjecture ($1M AMS Prize) and Fermat's Last Theorem in Lean 4 (Family 385, MIT Audited)",
+  "shortTitle": "Beal's Conjecture Proof (Lean 4)",
+  "date": "2026-12-14",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Diophantine Geometry",
+    "Number Theory",
+    "Formal Verification"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Internal Reasoning & Lean 4 Prover Model (openai/math Family 385)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 33,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "OpenAI's 176,218-line Lean 4 proof of the 1993 Beal conjecture ($1M AMS prize) and Fermat's Last Theorem passed MIT's sandboxed 925-module audit with standard axioms only.",
+  "summary": "Posted to OpenAI's public openai/math repository on December 14, 2026 (Family 385, commit d8a83e95f278), this four-manuscript Diophantine release—led by the 45-page preprint 'Beal's conjecture and primes of order three'—claims a proof of Beal's conjecture (posed by Andrew Beal in 1993 with a $1 million AMS prize: if A^x + B^y = C^z for positive integers with x, y, z > 2, then A, B, and C share a common prime factor), yielding Fermat's Last Theorem as an immediate corollary, alongside three companion manuscripts claiming the Erdős–Mollin–Walsh conjecture. Accompanying the release is a 925-module, 176,218-line Lean v4.34.1 formalization atop Mathlib d13f23b7. On December 15, 2026, MIT mathematician Andrew Sutherland independently rebuilt and checked all 925/925 modules on a network-isolated 192-core AWS machine (math.mit.edu/~drew/beal/), confirming that both Beal's conjecture and Fermat's Last Theorem compile with zero sorry placeholders, rely exclusively on Lean's three standard axioms, and match the target statement in Google DeepMind's Formal Conjectures repository.",
+  "technicalHighlights": [
+    "Independently rebuilt and verified by MIT's Andrew Sutherland across all 925 Lean 4 modules (176,218 lines atop Mathlib) using only standard Lean axioms (propext, Classical.choice, Quot.sound).",
+    "Proves Beal's conjecture (matching Google DeepMind's Formal Conjectures target statement) and derives Fermat's Last Theorem for all exponents n ≥ 3 as a corollary.",
+    "Builds on OpenAI's Arithmetic Tensor Geometry and absolute spectral height inequality machinery, with three companion manuscripts also targeting the Erdős–Mollin–Walsh conjecture on consecutive powerful numbers."
+  ],
+  "caveats": "OpenAI explicitly notes that the Lean 4 proof of Beal's conjecture differs from the argument in the 45-page written paper, and that the three companion papers (including Erdős–Mollin–Walsh) are not covered by the Lean formalization and could contain issues. Sutherland cautioned that kernel verification settles the formal Lean statement rather than the unrefereed paper prose; the $1M AMS prize requires peer-reviewed journal publication.",
+  "contributors": [
+    "OpenAI Frontiers Mathematics Team",
+    "Andrew Sutherland (Independent MIT Lean Audit)"
+  ],
+  "institutions": [
+    "OpenAI",
+    "MIT (Independent Audit)"
+  ],
+  "scores": {
+    "foundational": 95,
+    "ripple": 88,
+    "verification": 90,
+    "velocity": 97
+  },
+  "scoreRationale": {
+    "foundational": "Settles the 33-year-old $1M Beal conjecture generalizing Fermat's Last Theorem across all exponents x, y, z > 2.",
+    "ripple": "Establishes a new formally verified proof of Fermat's Last Theorem and advances Diophantine height-inequality methods in number theory.",
+    "verification": "All 925 Lean 4 modules (176,218 lines) passed independent sandboxed verification at MIT with standard axioms and matched Formal Conjectures definitions, docked because the written paper diverges from the Lean proof and companion manuscripts remain unformalized.",
+    "velocity": "Delivered a 176,218-line machine-checked proof of a $1M number-theory problem just two days after OpenAI's abc/ERH/Schanuel release."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "MIT Mathematics (Andrew Sutherland) — Beal's Conjecture & FLT Verification Status (Dec 15, 2026)",
+      "url": "https://math.mit.edu/~drew/beal/",
+      "type": "formal-verification"
+    },
+    {
+      "label": "OpenAI Math Repository — Beal's Conjecture and Primes of Order Three (PDF, Dec 14, 2026)",
+      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "type": "paper"
+    },
+    {
+      "label": "MLQ.ai — OpenAI Posts a Claimed Proof of Beal's Conjecture (Dec 15, 2026)",
+      "url": "https://mlq.ai/news/openai-posts-a-claimed-proof-of-beals-conjecture-a-1m-prize-problem/",
+      "type": "explainer"
+    }
+  ]
+}

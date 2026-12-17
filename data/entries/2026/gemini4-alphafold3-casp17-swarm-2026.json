@@ -1,0 +1,58 @@
+{
+  "id": "gemini4-alphafold3-casp17-swarm-2026",
+  "title": "Autonomous Gemini 4 Swarm Lifts AlphaFold 3 Accuracy on Hard CASP17 Protein Targets (TM-Score 0.66 → 0.84)",
+  "shortTitle": "Gemini 4 Swarm Lifts AlphaFold 3 (CASP17)",
+  "date": "2026-12-15",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Structural Biology",
+    "Protein Structure Prediction",
+    "Multi-Agent Scientific AI"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Google Gemini 4 Swarm (Google Antigravity) + AlphaFold 3",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "An autonomous Gemini 4 swarm mined distant genomic homologs and orchestrated AlphaFold 3 on 15 hard CASP17 targets—lifting mean TM-score from 0.66 to 0.84 and doubling near-experimental predictions.",
+  "summary": "Reported by Google DeepMind on December 15, 2026, an autonomous swarm of Gemini 4 agents in Google Antigravity was run on challenging CASP17 protein structure targets prior to the late-November release of experimental ground-truth structures. Rather than modifying AlphaFold 3 weights, the agents constructed bespoke evolutionary inputs for each hard target—mining unannotated genomic datasets for distant homologs, filtering unrelated sequences, and pairing co-evolving neighboring genes. Across 15 newly released CASP17 experimental structures, the workflow lifted AlphaFold 3's average 3D TM-score from 0.66 to 0.84 and doubled near-experimental accuracy (TM-score ≥ 0.90) from 5 to 10 targets. On a complex 17-subunit ring that baseline AlphaFold 3 left open and distorted, Gemini orchestrated AlphaFold 3 to fold a high-confidence 4-subunit subcomplex and geometrically assembled a clash-free closed ring.",
+  "technicalHighlights": [
+    "Evaluated blindly on 15 hard CASP17 targets prior to experimental structure release, raising mean AlphaFold 3 TM-score from 0.66 to 0.84.",
+    "Doubled near-experimental predictions (TM-score ≥ 0.90) from 5/15 to 10/15 via autonomous distant-homolog mining and genomic-context co-evolution pairing.",
+    "Solved a 17-subunit macromolecular ring where baseline AlphaFold 3 failed by decomposing folding into a high-confidence 4-subunit template and geometric ring assembly."
+  ],
+  "caveats": "Evaluated on a focused subset of 15 challenging CASP17 targets rather than the full CASP17 benchmark; released as a Google DeepMind technical report ahead of peer-reviewed journal publication and independent community reproduction.",
+  "contributors": [
+    "Google DeepMind Science Team"
+  ],
+  "institutions": [
+    "Google DeepMind"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 84,
+    "verification": 78,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Shows that autonomous reasoning swarms can overcome AlphaFold 3's core failure modes on orphan proteins and large multimeric assemblies without retraining.",
+    "ripple": "Immediately applicable to structural biology labs working on fast-evolving, sparse-MSA, and large multi-subunit protein complexes.",
+    "verification": "Evaluated against newly released blind CASP17 experimental ground-truth structures, though scoped to 15 targets and published as an unrefereed lab report.",
+    "velocity": "Automates expert-level metagenomic MSA curation and multi-stage structural assembly that previously required weeks of specialist bioinformatics work."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Google DeepMind — How Gemini 4 Is Helping Scientists Accelerate Their Research (Dec 15, 2026)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "type": "announcement"
+    },
+    {
+      "label": "MLQ.ai — Google's Gemini Agents Lift AlphaFold 3 Scores on CASP17 (Dec 15, 2026)",
+      "url": "https://mlq.ai/news/googles-gemini-agents-lift-alphafold-3-scores-and-speed-science-software/",
+      "type": "explainer"
+    }
+  ]
+}

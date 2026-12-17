@@ -1,0 +1,56 @@
+{
+  "id": "prx-lean-nonadditive-quantum-codes-2026",
+  "title": "Lean-Verified Discovery of 14,116 Exact Nonadditive Quantum Error-Correcting Codes via Multi-Agent AI (PRX Intelligence)",
+  "shortTitle": "Lean-Verified Nonadditive Quantum Codes",
+  "date": "2026-11-23",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Quantum Error Correction",
+    "Quantum Information",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "TeXRA Multi-Agent Protocol (OpenAI GPT-5) + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Peer-reviewed in APS PRX Intelligence, a GPT-5 + Lean 4 multi-agent loop certified 14,116 nonadditive quantum codes, infinite families, and settled all 12 ((7,2,3)) transversal-gate candidates with no-go proofs.",
+  "summary": "Published in APS PRX Intelligence 1, 023018 on November 23, 2026 (DOI: 10.1103/vn2w-p188) by S. Lu, X. He, and Bei Zeng (University of Texas at Dallas and Max-Planck-Institut für Quantenoptik), this peer-reviewed study introduces a session-isolated three-agent TeXRA discovery protocol powered by GPT-5 (Synthesis, Search, and independent Verification agents) coupled with Lean 4 to discover and certify nonadditive quantum error-correcting codes with prescribed transversal diagonal gates. In the distance-2 nondegenerate-residue regime up to six physical qubits, the pipeline produced a Lean-certified catalog of 14,116 exact codes (cyclic logical orders 2–18), extracted closed-form infinite families, and constructed a residue-degenerate ((6, 4, 2)) code implementing logical controlled-Z. At distance 3, it resolved all 12 surviving candidates for the ((7, 2, 3)) binary-dihedral transversal gate problem—proving 10 admit exact algebraic realizations and certifying 2 impossible via Lean 4 no-go proofs with zero sorry placeholders.",
+  "technicalHighlights": [
+    "Produced a Lean 4 kernel-checked catalog of 14,116 exact distance-2 nonadditive quantum codes (realizing cyclic logical orders 2–18) and promoted hits into closed-form infinite analytical families.",
+    "Resolved all 12 surviving candidates in the distance-3 ((7, 2, 3)) binary-dihedral transversal-gate problem: 10 exact algebraic constructions and 2 formal Lean 4 impossibility proofs.",
+    "Demonstrated session-isolated agent verification—the Lean Verification Agent never sees search transcripts—eliminating hallucinated proofs and passing APS peer review."
+  ],
+  "caveats": "Explores bounded physical-qubit regimes (up to n = 7) within the subset-sum linear-programming (SSLP) framework under human orchestration; does not yet extend to large fault-tolerant block lengths.",
+  "contributors": [
+    "S. Lu",
+    "X. He",
+    "Bei Zeng"
+  ],
+  "institutions": [
+    "University of Texas at Dallas",
+    "Max-Planck-Institut für Quantenoptik"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 82,
+    "verification": 97,
+    "velocity": 88
+  },
+  "scoreRationale": {
+    "foundational": "Settles the exact ((7, 2, 3)) binary-dihedral transversal-gate classification and establishes 14,116 exact nonadditive quantum codes plus infinite families.",
+    "ripple": "Provides a peer-reviewed blueprint for integrating LLM synthesis, LP/combinatorial search, and isolated Lean 4 certification in theoretical physics.",
+    "verification": "Dual gold standard: peer-reviewed in APS PRX Intelligence and 100% kernel-checked in Lean 4 with zero sorry placeholders across all constructions and no-go proofs.",
+    "velocity": "Compresses exact algebraic reconstruction and formal impossibility proving across coupled nonlinear Knill–Laflamme equations into a unified multi-agent loop."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "PRX Intelligence 1, 023018 — Lean-Verified Discovery of Exact Nonadditive Quantum Codes with AI Assistants (Nov 23, 2026)",
+      "url": "https://link.aps.org/doi/10.1103/vn2w-p188",
+      "type": "paper"
+    }
+  ]
+}

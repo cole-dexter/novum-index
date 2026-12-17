@@ -44,7 +44,9 @@
     "verification": "Upgraded to Formally Verified after all 9 complex Schanuel challenge suites (1,410,020 lines of Lean, 44-line standard Mathlib Schanuel statement) passed MIT’s 6-kernel + lake comparator audit with standard axioms only; docked slightly because companion Mumford–Tate and monodromy papers remain unformalized.",
     "velocity": "Expanded an AI-invented tensor spectrum theory into a 1.41-million-line multi-kernel-verified resolution of Schanuel’s conjecture in under three weeks."
   },
-  "enables": [],
+  "enables": [
+    "openai-beals-conjecture-lean-2026"
+  ],
   "sources": [
     {
       "label": "MIT Mathematics (Andrew Sutherland) — Schanuel’s conjecture: verification status (Family 382, 1,410,020 lines)",

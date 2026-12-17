@@ -14,7 +14,7 @@
   "aiSystem": "Google Gemini 4 Argon & Carbon (+ Partial Lean 4 Certificates)",
   "verificationStatus": "Preprint / Active Review",
   "yearsUnsolved": null,
-  "aiTimeToSolve": null,
+  "aiTimeToSolve": "6 weeks",
   "isAnchor": false,
   "whyItMatters": "Stanford physicist Patrick Hayden and Gemini 4 Argon—which performed most of the detailed proof construction—proved thermal self-correction below Tc > 0 and zero-temperature perturbative stability for a 3D passive quantum memory family.",
   "summary": "Posted to arXiv on November 16, 2026 (arXiv:2611.21749) by Patrick Hayden (Stanford University) with an explicit disclosure that Google’s Gemini 4 Argon performed 'most of the detailed mathematical reasoning and proof construction', this work tackles one of quantum physics’ most celebrated open challenges: whether a local 3D quantum system can passively protect a qubit against thermal noise and Hamiltonian imperfections like a classical ferromagnet protects a bit. Modifying a three-layer welded stabilizer hierarchy, Part I proves (1) unperturbed thermal self-correction with stretched-exponential memory lifetime below a positive critical temperature Tc > 0 under Markovian Davies baths, and (2) zero-temperature stability with a uniform bulk spectral gap and superpolynomially long dressed logical memory under weak superpolynomially decaying perturbations—accompanied by author-reported Lean 4 certificates of standalone existence theorems.",
@@ -49,6 +49,11 @@
       "label": "arXiv:2611.21749 — Robust Passive Quantum Memory in Three Dimensions, Part I (Nov 2026)",
       "url": "https://arxiv.org/abs/2611.21749",
       "type": "paper"
+    },
+    {
+      "label": "Google DeepMind — How Gemini 4 Is Helping Scientists Accelerate Their Research (Dec 15, 2026)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "type": "announcement"
     },
     {
       "label": "Quantum Research Center — Paper Summary & AI Disclosure (Nov 2026)",

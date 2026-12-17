@@ -1,0 +1,69 @@
+{
+  "id": "scdori-glioblastoma-plasticity-nature-2026",
+  "title": "scDORI Deep Learning Decodes Enhancer-Driven Regulatory Switches Governing Glioblastoma Plasticity (Nature)",
+  "shortTitle": "scDORI Glioblastoma Regulatory Switches",
+  "date": "2026-11-04",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Cancer Genomics",
+    "Single-Cell Multiomics",
+    "Gene Regulatory Networks"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "scDORI (Single-Cell Deep Multi-Omic Regulatory Inference)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature, EMBL and DKFZ's scDORI deep-learning framework analyzed >1M single-cell multiome profiles to crack glioblastoma plasticity rules and identify MYT1L as a therapeutic safeguard.",
+  "summary": "Published in Nature on November 4, 2026 (Vol. 660, Issue 8143, p. 255; DOI: 10.1038/s41586-026-11177-0) by Manu Saraswat, Oliver Stegle, Moritz Mall, Omer Ali Bayraktar, Frank Winkler, and colleagues across EMBL, DKFZ, and the Wellcome Sanger Institute, this study introduces scDORI (single-cell Deep multi-Omic Regulatory Inference)—a scalable, mechanistically constrained encoder–decoder neural model that infers enhancer-mediated gene regulatory networks from paired single-cell RNA and ATAC multiome data. Applied across over one million glioblastoma cells, scDORI demonstrated that malignant identity shifts are not chaotic but follow stereotyped, spatially organized trajectories, identifying the transcription factor MYT1L as a key molecular switch that locks aggressive glioblastoma cells into lower-plasticity, less malignant states.",
+  "technicalHighlights": [
+    "Combines deep encoder–decoder inference with mechanistic cis-enhancer and transcription-factor binding constraints to scale enhancer-driven GRN mapping across >1 million single cells.",
+    "Reveals that glioblastoma cellular plasticity follows predictable transition trajectories anchored in distinct spatial tumor niches rather than random state switching.",
+    "Identifies and experimentally validates MYT1L as a molecular safeguard capable of pushing aggressive brain-tumor cells into less malignant, lower-plasticity states; open-source code at github.com/bioFAM/scDORI."
+  ],
+  "caveats": "Therapeutic manipulation of MYT1L and regulatory switches is demonstrated in preclinical models; clinical translation for glioblastoma patients remains to be established in human trials.",
+  "contributors": [
+    "Manu Saraswat",
+    "Oliver Stegle",
+    "Moritz Mall",
+    "Omer Ali Bayraktar",
+    "Frank Winkler"
+  ],
+  "institutions": [
+    "European Molecular Biology Laboratory (EMBL)",
+    "German Cancer Research Center (DKFZ)",
+    "Wellcome Sanger Institute"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 84,
+    "verification": 92,
+    "velocity": 81
+  },
+  "scoreRationale": {
+    "foundational": "Uncovers stereotyped enhancer-driven regulatory rules underlying treatment-evading cellular plasticity in the deadliest adult brain cancer.",
+    "ripple": "Provides an open-source deep multi-omic GRN framework (scDORI) and a new differentiation-locking therapeutic strategy applicable across plastic solid tumors.",
+    "verification": "Peer-reviewed and published open-access in Nature with experimental validation and public code/data repositories (gbmspace.org, bioFAM/scDORI).",
+    "velocity": "Scales mechanistic enhancer–transcription-factor network inference across >1 million single-cell multiome profiles."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature 660, 255 (2026) — Decoding the Regulatory Programs Governing Glioblastoma Plasticity (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42983099/",
+      "type": "paper"
+    },
+    {
+      "label": "EMBL — Understanding the Rules of Brain Cancer (Nov 4, 2026)",
+      "url": "https://www.embl.org/news/science-technology/understanding-the-rules-of-brain-cancer/",
+      "type": "announcement"
+    },
+    {
+      "label": "GitHub — bioFAM/scDORI Open-Source Implementation",
+      "url": "https://github.com/bioFAM/scDORI",
+      "type": "code"
+    }
+  ]
+}

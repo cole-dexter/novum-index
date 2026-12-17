@@ -1,0 +1,53 @@
+{
+  "id": "gemini4-agentic-enzyme-design-rubisco-2026",
+  "title": "Gemini 4 Agentic Wet-Lab Enzyme Design: Fastest De Novo Esterase, DEHP Degradation & Faster Bacterial Rubisco",
+  "shortTitle": "Gemini 4 Wet-Lab Enzyme & Rubisco Design",
+  "date": "2026-12-15",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Protein Engineering",
+    "De Novo Enzyme Design",
+    "Synthetic Biology"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Google Gemini 4 (Google Antigravity) + Protein Language Models & Generative Design",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Google DeepMind used Gemini 4 agents to design and wet-lab validate >800 enzymes—producing the fastest known de novo serine esterase, 2.6× higher-yield DEHP degraders, and 1.37× faster bacterial Rubisco.",
+  "summary": "Announced by the Google DeepMind Science Team on December 15, 2026, researchers partnered with Gemini 4 agents in Google Antigravity—combining biochemical reasoning, protein language models (pLMs), and generative protein design—to design and experimentally validate over 800 enzymes across three increasingly complex catalytic targets. On a model serine esterase (25 kDa), all 30 localized-edit designs stayed active (up to 1.6× faster), broader leaps produced functional enzymes >90 mutations from any natural relative, and Gemini-learned filtering metrics produced the fastest known fully de novo serine esterase. On enzymes degrading the toxic plasticizer DEHP (34 kDa), Gemini kept 92% of multi-mutation variants active (up to 2.6× soluble protein yield) and diagnosed wet-lab protocol refinements that cut assay measurement noise six-fold. On bacterial Rubisco from Rhodospirillum rubrum (103 kDa), roughly one-third of ~300 engineered variants fixed CO₂ faster than the natural enzyme (up to 1.37×) while maintaining specificity.",
+  "technicalHighlights": [
+    "Wet-lab validated >800 AI-designed enzymes spanning localized edits, >90-mutation pLM leaps, and fully de novo scaffolds across three catalytic families (25 kDa, 34 kDa, and 103 kDa).",
+    "Learned improved design-filtering metrics from experimental feedback to produce the fastest known fully de novo serine esterase.",
+    "Improved CO₂ conversion rate in ~1/3 of ~300 engineered R. rubrum bacterial Rubisco variants (up to 1.37× faster) and cut DEHP wet-lab assay noise 6× via agentic protocol troubleshooting."
+  ],
+  "caveats": "Released as a Google DeepMind technical report ahead of peer-reviewed journal publication. Rubisco gains were demonstrated on simpler bacterial R. rubrum Rubisco rather than plant crop Rubisco, so agricultural yield translation remains long-term future work.",
+  "contributors": [
+    "Google DeepMind Science Team"
+  ],
+  "institutions": [
+    "Google DeepMind"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 86,
+    "verification": 79,
+    "velocity": 90
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates end-to-end agentic navigation of enzyme sequence–structure space across de novo catalysis, pollutant degradation, and CO₂ fixation.",
+    "ripple": "Directly impacts biocatalysis, plastic remediation, and carbon-fixation engineering with a reusable agentic wet-lab design loop.",
+    "verification": "Backed by wet-lab experimental validation of >800 enzymes, though released as an unrefereed lab technical report awaiting peer-reviewed publication and independent replication.",
+    "velocity": "Compresses iterative enzyme engineering and assay debugging across three distinct enzyme families into a single agentic workflow."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Google DeepMind — How Gemini 4 Is Helping Scientists Accelerate Their Research (Dec 15, 2026)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "type": "announcement"
+    }
+  ]
+}
