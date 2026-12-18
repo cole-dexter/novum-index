@@ -44,7 +44,9 @@
     "verification": "All 925 Lean 4 modules (176,218 lines) passed independent sandboxed verification at MIT with standard axioms and matched Formal Conjectures definitions, docked because the written paper diverges from the Lean proof and companion manuscripts remain unformalized.",
     "velocity": "Delivered a 176,218-line machine-checked proof of a $1M number-theory problem just two days after OpenAI's abc/ERH/Schanuel release."
   },
-  "enables": [],
+  "enables": [
+    "brocard-ramanujan-lean4-erdos398-2026"
+  ],
   "sources": [
     {
       "label": "MIT Mathematics (Andrew Sutherland) — Beal's Conjecture & FLT Verification Status (Dec 15, 2026)",

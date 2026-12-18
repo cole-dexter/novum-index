@@ -1,0 +1,58 @@
+{
+  "id": "brocard-ramanujan-lean4-erdos398-2026",
+  "title": "Unconditional Lean 4 Proof of the 150-Year-Old Brocard–Ramanujan Problem (Erdős #398)",
+  "shortTitle": "Brocard–Ramanujan Problem (Erdős #398)",
+  "date": "2026-12-16",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Diophantine Equations",
+    "Number Theory",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI GPT-6.3 Astra Agents + Lean 4 (+ OpenAI Spectral Library)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 150,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Florent Tariolle and GPT-6.3 Astra agents produced an unconditional Lean 4 proof of the 1876 Brocard–Ramanujan problem (n! + 1 = m² iff n ∈ {4, 5, 7}), using only standard axioms.",
+  "summary": "Submitted to arXiv on December 16, 2026 (arXiv:2612.26449) by Florent Tariolle, this 9-page paper and accompanying Lean 4 formalization unconditionally resolve the 150-year-old Brocard–Ramanujan problem (posed by Henri Brocard in 1876 and independently by Srinivasa Ramanujan in 1913; Erdős problem #398): for n ∈ ℕ, n! + 1 is a perfect square if and only if n ∈ {4, 5, 7}. After Tariolle noticed a structural similarity to OpenAI's December 14 Beal preprint and directed GPT-6.3 Astra agents to the formalized degree-six cyclic spectral height inequality in openai/math, the agents discovered how to apply the inequality twice in opposite orientations to the consecutive coprime factors (m − 1)/2 and (m + 1)/2 of n!/4. Summing both orientations eliminates dependence on prime-power splits without factoring m, forcing n < 10^6 via elementary primorial and central-binomial bounds; a modular certificate checked inside the Lean kernel (without native_decide) excludes all 8 ≤ n < 10^6. The complete theorem matches Google DeepMind's Formal Conjectures statement and relies solely on Lean's three standard axioms (an independent contemporaneous Lean 4 proof by Berish is also noted).",
+  "technicalHighlights": [
+    "Unconditionally resolves Brocard's 1876 / Ramanujan's 1913 problem (Erdős #398): n! + 1 = m² has only the three Brown-number solutions n ∈ {4, 5, 7}.",
+    "GPT-6.3 Astra agents discovered the two-orientation symmetrization of OpenAI's formalized degree-six cyclic spectral height inequality, forcing n < 10^6 without factoring m.",
+    "Kernel-checked modular certificate inside Lean 4 rules out every 8 ≤ n < 10^6 without native_decide, matching Formal Conjectures (Erdos398Statement.lean) with standard axioms only."
+  ],
+  "caveats": "While the Lean 4 proof compiles unconditionally from standard axioms (propext, Classical.choice, Quot.sound) and cleanly isolates the reduction in Conditional.lean, its analytic core imports OpenAI's December 14 formalized degree-six cyclic spectral height library, and the preprint has not yet completed traditional journal peer review.",
+  "contributors": [
+    "Florent Tariolle"
+  ],
+  "institutions": [
+    "Independent Research (arXiv)"
+  ],
+  "scores": {
+    "foundational": 93,
+    "ripple": 86,
+    "verification": 92,
+    "velocity": 98
+  },
+  "scoreRationale": {
+    "foundational": "Settles a famous 150-year-old Diophantine open problem (Brocard 1876, Ramanujan 1913, Erdős #398) unconditionally.",
+    "ripple": "Demonstrates rapid downstream reuse of AI-formalized spectral height machinery to knock down classical Diophantine problems within 48 hours of release.",
+    "verification": "Complete unconditional Lean 4 proof checked with standard axioms only and no native_decide, matching Formal Conjectures; docked slightly pending independent third-party multi-kernel audit and journal refereeing.",
+    "velocity": "Human researcher + GPT-6.3 Astra agents solved and formally verified a 150-year-old problem within two days of OpenAI's December 14 library drop."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.26449 — A Lean Proof of the Brocard–Ramanujan Conjecture (Dec 16, 2026)",
+      "url": "https://arxiv.org/abs/2612.26449",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv HTML — Full Paper & Lean 4 Declaration Correspondence Table",
+      "url": "https://arxiv.org/html/2612.26449",
+      "type": "formal-verification"
+    }
+  ]
+}

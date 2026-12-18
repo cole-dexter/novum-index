@@ -1,0 +1,61 @@
+{
+  "id": "alpoge-claude-41-diophantine-theorems-lean-2026",
+  "title": "MIT 8-Kernel Verification of Alpöge & Claude's 101 Number-Theory Theorems (14.58M Lines of Lean 4)",
+  "shortTitle": "Alpöge & Claude 101 Lean Theorems (MIT)",
+  "date": "2026-12-16",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Diophantine Geometry",
+    "Number Theory",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Anthropic Claude (Internal) + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "MIT's Andrew Sutherland verified all 41 announced Alpöge–Claude theorems plus 60 additional theorems across 14.58M lines of Lean 4 and 8 independent checkers (928/928 checks pass), while de-obfuscating the release.",
+  "summary": "Following Levent Alpöge's (Anthropic) December 7 announcement of 41 major number-theory statements proved with an anonymous colleague and Claude—and his private December 12 delivery of 14 tarballs spanning 15 Lean 4 projects (100,327 modules, 14,579,190 lines atop Mathlib d13f23b7)—MIT mathematician Andrew Sutherland published a complete independent verification and readable edition on December 16, 2026 (math.mit.edu/~drew/alpoge-anon-claude/). Every one of the 41 published statements (covering abc over Q and number fields, Vojta, Zilber–Pink, Extended RH, Artin Holomorphy, Dedekind Conjecture, Skolem Problem & Positivity, Erdős–Szemerédi, Effective Faltings/Mordell/Roth/Subspace, Bombieri–Lang, Szpiro, Fueter–Pólya, Serre Uniformity, and Torsion) passed all 448 checks across eight independent kernels and comparators (con-leche, con-ron, Lean default/paranoid, nanoda, lake comparator, plus 50 whole-closure lean4lean replays) using only Lean's three standard axioms. Sutherland also uncovered and independently verified 60 further theorems buried in the codebase (480/480 checks pass) and de-obfuscated 282,317 coded identifiers into a readable public repository.",
+  "technicalHighlights": [
+    "All 41 published statements (59 theorems across 56 proof files) and 60 additional standalone theorems passed 100% of checks (928/928) across 8 independent Lean kernels/comparators using only standard axioms.",
+    "Covers landmark problems across Diophantine geometry and analytic number theory—including Skolem's Problem, Erdős–Szemerédi, Artin Holomorphy, Dedekind, Fueter–Pólya, Serre Uniformity, Vojta, and Zilber–Pink.",
+    "MIT's Andrew Sutherland built a mechanical + individually named readable edition (2,193 named declarations, 282,317 coded identifiers mapped) with 30 GB of RFC 3161–timestamped lean4export proofs."
+  ],
+  "caveats": "As reported by Quanta Magazine (Dec 17, 2026), the original release was intentionally obfuscated with coded identifiers (e.g., lemma w230929.v036057) to prevent internal model leakage, drawing formal criticism from mathematicians (Johan Commelin, Daniel Litt, AGMAI). Unlike OpenAI's Mathlib-native statements, many of Alpöge's formal statements rely on substantial custom definitions whose alignment with classical mathematical statements still requires human auditing.",
+  "contributors": [
+    "Levent Alpöge",
+    "Anonymous Collaborator",
+    "Andrew Sutherland (Independent MIT Audit & Readable Edition)"
+  ],
+  "institutions": [
+    "Anthropic",
+    "MIT (Independent Audit)"
+  ],
+  "scores": {
+    "foundational": 97,
+    "ripple": 93,
+    "verification": 88,
+    "velocity": 98
+  },
+  "scoreRationale": {
+    "foundational": "Encompasses machine-checked formal proofs of dozens of central open conjectures in Diophantine geometry, analytic number theory, and algebraic geometry.",
+    "ripple": "Even overlapping OpenAI's Dec 12 release on abc/ERH/Vojta, this suite adds formal proofs of Skolem's Problem, Erdős–Szemerédi, Fueter–Pólya, Serre Uniformity, and 60 further theorems.",
+    "verification": "Passed 928/928 independent 8-kernel checks at MIT with standard axioms only, but docked because the original code was intentionally obfuscated and relies heavily on custom non-Mathlib definitions still undergoing human statement audit.",
+    "velocity": "Generated 14.58 million lines of formally verified Lean 4 proofs spanning 101 theorems in weeks."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "MIT Mathematics (Andrew Sutherland) — Verification of the Alpöge–Anonymous–Claude Lean Proofs (Dec 16, 2026)",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Quanta Magazine — Among a New Set of Huge AI-Generated Proofs, Evidence of Intentional Obfuscation (Dec 17, 2026)",
+      "url": "https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/",
+      "type": "explainer"
+    }
+  ]
+}

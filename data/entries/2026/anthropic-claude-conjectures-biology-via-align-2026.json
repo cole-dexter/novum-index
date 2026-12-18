@@ -1,0 +1,58 @@
+{
+  "id": "anthropic-claude-conjectures-biology-via-align-2026",
+  "title": "Anthropic's Claude Conjectures: Autonomous Genomics Discovery, 4 Wet-Lab Leads (FRIDGE) & VIA-align",
+  "shortTitle": "Claude Conjectures Biology & VIA-align",
+  "date": "2026-12-17",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Molecular Biology",
+    "Comparative Genomics",
+    "Protein Structural Alignment"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Anthropic Claude Agent Swarms + VIA-align + mgdb",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "2 months",
+  "isAnchor": false,
+  "whyItMatters": "Thousands of self-organizing Claude agents mined public genomes to produce 270 curated biological conjectures (with $100M in lab grants), 4 preliminary wet-lab leads (including FRIDGE enzymes), and open-source VIA-align.",
+  "summary": "Launched by Anthropic on December 17, 2026 alongside a technical paper, thousands of self-organizing Claude agents spent two months autonomously scanning public genomics and protein-structure databases—combining raw-DNA 'genome gazing' (up to 64 kb without specialist software), Anthropic's billion-protein database mgdb, and a newly co-developed open-source structural alignment algorithm, VIA-align (matching slow high-accuracy aligners at near-fast-tool speeds). From tens of thousands of leads critiqued and refined with human biologists, Anthropic published 270 open conjectures across the tree of life (spanning non-canonical 4/8/16-base genetic codes, ~60 natural gene-editor candidates, shark GPR139-like olfactory receptors, and hummingbird T-cell loss) backed by up to $100M in external wet-lab grants. In its own laboratory, Anthropic reported preliminary experimental evidence supporting four conjectures: a new family of RNA-guided DNA-cutting enzymes (FRIDGE), the likely function of a bacterial enzyme that puzzled scientists for 50 years, a coral DNA-cutting enzyme, and potential first 'self-splicing' proteins in animals.",
+  "technicalHighlights": [
+    "Preliminary wet-lab experimental support reported for four Claude-discovered biological leads, including FRIDGE (a novel RNA-guided DNA-cutting enzyme family) and a 50-year-puzzling bacterial enzyme.",
+    "Co-developed and open-sourced VIA-align, a fast high-accuracy protein structural-alignment algorithm, alongside a public mgdb connector for multi-billion-protein genomic context mining.",
+    "Demonstrated 'genome gazing' (identifying protein structure and function directly from up to 64 kb of raw DNA) and multi-agent peer-critique pipelines producing 270 curated conjectures across bacteria, viruses, and animals."
+  ],
+  "caveats": "The ~270 published catalog conjectures are explicitly unconfirmed computational hypotheses—some will prove false or already known—awaiting external experimental testing (external labs such as University of Chicago, Johns Hopkins, Indiana, and IBE CSIC-UPF are only beginning wet-lab checks). The four in-house wet-lab leads are preliminary results in an unrefereed technical paper.",
+  "contributors": [
+    "Anthropic Molecular Biology & Science Team"
+  ],
+  "institutions": [
+    "Anthropic"
+  ],
+  "scores": {
+    "foundational": 83,
+    "ripple": 88,
+    "verification": 74,
+    "velocity": 94
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates autonomous multi-agent hypothesis generation at tree-of-life scale with preliminary wet-lab support for four novel molecular mechanisms including FRIDGE RNA-guided nucleases.",
+    "ripple": "Open-sources VIA-align and mgdb plus 270 concrete experimental leads backed by up to $100M in validation grants across academic molecular biology labs.",
+    "verification": "Four leads have preliminary in-house wet-lab evidence in an unrefereed technical paper, while the broader 270-conjecture catalog remains experimentally unconfirmed.",
+    "velocity": "Compressed years of manual comparative-genomics mining into a two-month autonomous swarm campaign producing tens of thousands of candidate leads."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Anthropic — Introducing Claude Conjectures (Dec 17, 2026)",
+      "url": "https://www.anthropic.com/conjectures",
+      "type": "announcement"
+    },
+    {
+      "label": "Endpoints News — Anthropic Launches Claude Conjectures Open Catalog & $100M Grants (Dec 17, 2026)",
+      "url": "https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas/",
+      "type": "explainer"
+    }
+  ]
+}

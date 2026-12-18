@@ -66,6 +66,11 @@
       "label": "explainx.ai — OpenAI VP ≠ VNP Proof in Lean (Nov 23, 2026)",
       "url": "https://explainx.ai/blog/openai-vp-vnp-different-lean-proof-november-2026",
       "type": "explainer"
+    },
+    {
+      "label": "Harvard SEAS — A 47-Year-Old Math Problem Was Solved By AI (Leslie Valiant Interview, Dec 17, 2026)",
+      "url": "https://seas.harvard.edu/news/47-year-old-math-problem-was-solved-ai",
+      "type": "explainer"
     }
   ]
 }
