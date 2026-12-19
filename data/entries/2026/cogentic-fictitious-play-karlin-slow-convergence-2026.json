@@ -1,0 +1,53 @@
+{
+  "id": "cogentic-fictitious-play-karlin-slow-convergence-2026",
+  "title": "Google Cogentic (Gemini 4) Proves Exponentially Slow Convergence of Fictitious Play (T^{-Θ(1/√N)})",
+  "shortTitle": "Fictitious Play Slow Convergence (Gemini 4)",
+  "date": "2026-12-18",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Game Theory",
+    "Algorithmic Economics",
+    "Equilibrium Dynamics"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Google Cogentic (Gemini 4 Argon / Carbon / Neon)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 67,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Google Research's Cogentic (Gemini 4) settled the 67-year-old Karlin (1959) convergence-rate question for fictitious play, degrading the lower bound from T^{-1/3} to T^{-Θ(1/√N)} (exponentially slow in game size).",
+  "summary": "Published by Google Research on December 18, 2026 in its Cogentic / Gemini 4 proof-discovery release, this result resolves a classic convergence-rate problem in game theory open since Samuel Karlin's 1959 conjecture on Brown–Robinson (1951) fictitious play. While Julia Robinson proved in 1951 that fictitious play converges to Nash equilibrium in two-player zero-sum games, its dependence on game size N resisted resolution for decades. Cogentic proved that convergence degrades dramatically as games grow, sharpening the lower bound from T^{-1/3} to T^{-Θ(1/√N)}—showing fictitious play requires exponentially more rounds in N to reach equilibrium (announced with explicit credit to concurrent work by Abernethy, Lazarsfeld, and Wibisono).",
+  "technicalHighlights": [
+    "Sharpens the worst-case convergence lower bound for Brown–Robinson fictitious play from T^{-1/3} to T^{-Θ(1/√N)}, establishing exponential slowness as game size N grows.",
+    "Addresses Samuel Karlin's 1959 conjecture on the convergence rate of fictitious play (concurrent with independent work by Abernethy, Lazarsfeld, and Wibisono).",
+    "Discovered by Google Research's Cogentic multi-agent system powered by Gemini 4 and verified by domain experts / Lean 4."
+  ],
+  "caveats": "Concurrent with independent work by Abernethy, Lazarsfeld, and Wibisono (explicitly credited by Google Research); released ahead of formal peer-reviewed journal or conference publication.",
+  "contributors": [
+    "Google Research Cogentic Team (Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang)"
+  ],
+  "institutions": [
+    "Google Research"
+  ],
+  "scores": {
+    "foundational": 87,
+    "ripple": 83,
+    "verification": 81,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Settles the 67-year-old Karlin (1959) rate question by proving fictitious play converges exponentially slowly in game dimension N.",
+    "ripple": "Reshapes theoretical foundations of learning in games, online optimization, and multi-agent equilibrium dynamics.",
+    "verification": "Expert-verified / Lean-checked per Google Research's Dec 18 release and corroborated by concurrent independent human work, pending peer-reviewed print.",
+    "velocity": "Produced autonomously by Cogentic's Gemini 4 multi-agent proof-discovery pipeline."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Google Research — Mathematical Proof Discovery with Gemini (Dec 18, 2026)",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "type": "announcement"
+    }
+  ]
+}

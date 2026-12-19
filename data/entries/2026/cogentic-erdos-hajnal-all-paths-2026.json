@@ -1,0 +1,55 @@
+{
+  "id": "cogentic-erdos-hajnal-all-paths-2026",
+  "title": "Google Cogentic (Gemini 4) Independently Proves Erdős–Hajnal Conjecture for All Paths P_k, Spiders & Small Trees",
+  "shortTitle": "Erdős–Hajnal for All Paths (Gemini 4)",
+  "date": "2026-12-18",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Extremal Graph Theory",
+    "Ramsey Theory",
+    "Combinatorics"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Google Cogentic (Gemini 4 Argon / Carbon / Neon)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Google Research's Cogentic (Gemini 4) proved the 1977 Erdős–Hajnal conjecture for P_6 (verified by Jung & Lee) and independently proved all paths P_k plus spiders, birds, sawtooths, brooms, and small trees.",
+  "summary": "Announced by Google Research on December 18, 2026, the Cogentic multi-agent proof-discovery system built with Gemini 4 (Argon, Carbon, and Neon) achieved a major suite of breakthroughs on the 1977 Erdős–Hajnal conjecture in Ramsey theory—which posits that graphs forbidding any fixed induced subgraph H contain polynomial-sized (rather than merely logarithmic) cliques or independent sets. Even the 5-vertex path P_5 was only resolved in 2023. Cogentic first proved the conjecture for P_6 (verified by mathematicians Junehyuk Jung and Joonkyung Lee). While extending to all paths, the team learned that Tung H. Nguyen had concurrently proved all paths, and Cogentic independently completed a proof for all paths P_k as well as spiders, birds, sawtooths, brooms, and small trees.",
+  "technicalHighlights": [
+    "First proved the Erdős–Hajnal property for the 6-vertex path P_6 (independently verified by Junehyuk Jung and Joonkyung Lee).",
+    "Independently proved the Erdős–Hajnal conjecture for all paths P_k (explicitly crediting Tung H. Nguyen's concurrent human proof).",
+    "Extended the proof machinery to new induced-tree classes including spiders, birds, sawtooths, brooms, and small trees."
+  ],
+  "caveats": "Google Research explicitly credits Tung H. Nguyen for a concurrent human proof of the all-paths case (hence yearsUnsolved is left null to avoid over-claiming sole priority). Full manuscripts are unrefereed preprints undergoing community verification.",
+  "contributors": [
+    "Google Research Cogentic Team (Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang)",
+    "Junehyuk Jung (Verification)",
+    "Joonkyung Lee (Verification)"
+  ],
+  "institutions": [
+    "Google Research"
+  ],
+  "scores": {
+    "foundational": 88,
+    "ripple": 84,
+    "verification": 82,
+    "velocity": 93
+  },
+  "scoreRationale": {
+    "foundational": "Advances the central 1977 Erdős–Hajnal conjecture from P_5 (2023) to P_6, all paths P_k, and broad families of spiders, brooms, and small trees.",
+    "ripple": "Supplies reusable structural-Ramsey techniques for induced-subgraph regularity and extremal combinatorics.",
+    "verification": "P_6 verified by Junehyuk Jung and Joonkyung Lee and all Cogentic results checked by domain experts or Lean 4, though still unrefereed preprints.",
+    "velocity": "Autonomously progressed from P_6 to all paths and multiple tree families inside Cogentic's Gemini 4 orchestration loop."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Google Research — Mathematical Proof Discovery with Gemini (Dec 18, 2026)",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "type": "announcement"
+    }
+  ]
+}

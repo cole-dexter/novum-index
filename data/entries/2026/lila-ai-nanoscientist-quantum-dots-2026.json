@@ -1,0 +1,58 @@
+{
+  "id": "lila-ai-nanoscientist-quantum-dots-2026",
+  "title": "Lila Sciences AI NanoScientist Runs 29,000 Autonomous Quantum Dot Experiments & Discovers Ligand–Stability Tradeoffs",
+  "shortTitle": "Lila AI NanoScientist (29k QD Experiments)",
+  "date": "2026-12-18",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Autonomous Materials Discovery",
+    "Quantum Dots",
+    "Self-Driving Laboratories"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Lila AI NanoScientist (Reasoning Agent + Data-Driven Optimizer + Robotic Workcell)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "9 months (29k runs)",
+  "isAnchor": false,
+  "whyItMatters": "Lila Sciences' ARIA-backed AI NanoScientist ran 29,000 physical quantum-dot syntheses (~200/day at ~$2 each), autonomously pivoting ligand chemistry to reach 75–80% red PLQY and exposing UV/humidity aging pathways.",
+  "summary": "Published by Lila Sciences on December 18, 2026 under the UK ARIA AI Scientists program, the AI NanoScientist links a scientific reasoning agent and data-driven Bayesian/statistical optimizer to an autonomous robotic synthesis and optical-characterization workcell for metal-halide perovskite colloidal quantum dots (a >100-billion-combination design space). Over nine months, the platform completed 29,000 physical experiments (~200/day vs. ~10 manual, ~$2/experiment in reagents). When fixed-chemistry optimization plateaued at extreme red (610 nm) and blue (450 nm) wavelengths, the reasoning agent synthesized literature and experimental histories to hypothesize halide-dependent surface-ligand mismatch and pivot to a 10-member carboxylic acid library—reaching ~75–80% estimated PLQY with narrow emission at 610 nm using oleic acid and diagnosing packing/oxidation failure in linoleic acid. Accelerated UV/humidity aging of 96 samples further exposed red-to-green spectral drift invisible to initial brightness measurements, while digital-twin benchmarks (11,824 physical runs) showed tool-orchestrated reasoning reached peak direct-LLM performance using 42% fewer experiments.",
+  "technicalHighlights": [
+    "Executed 29,000 closed-loop physical quantum dot synthesis and optical characterization experiments (~200/day, ~$2/run) in an autonomous robotic workcell.",
+    "Scientific reasoning agent diagnosed surface-chemistry bottlenecks and proposed a 10-ligand carboxylic acid screen, achieving ~75–80% estimated PLQY at 610 nm (oleic acid) and identifying oxidation/packing failure modes.",
+    "On an 11,824-experiment digital twin, tool-using Lila-NanoScientist reached top direct-LLM performance in 58% of the experimental budget."
+  ],
+  "caveats": "Published as a company technical report rather than a peer-reviewed journal article; accelerated-aging tests used scientist-selected formulations (closed-loop stability optimization is future work), blue 450 nm PLQY remained capped near ~27%, and the 42% efficiency gain was measured on a digital twin awaiting prospective wet-lab validation.",
+  "contributors": [
+    "Ben Steimle",
+    "Milad Abolhasani",
+    "Rafa Gómez-Bombarelli",
+    "John Gregoire",
+    "Lila Sciences AI NanoScientist Team"
+  ],
+  "institutions": [
+    "Lila Sciences",
+    "Advanced Research + Invention Agency (ARIA)"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 86,
+    "verification": 78,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates an autonomous robotic lab whose reasoning agent not only optimizes recipes over 29,000 physical runs but diagnoses chemical limits and proposes new ligand spaces.",
+    "ripple": "Establishes a high-throughput, low-cost (~$2/run) blueprint for closed-loop physical materials discovery in optoelectronics and nanocrystal chemistry.",
+    "verification": "Grounded in 29,000 real physical syntheses and optical measurements, though released as an unrefereed technical report with digital-twin agent comparisons pending prospective wet-lab tests.",
+    "velocity": "20× throughput over manual synthesis (~200 vs. ~10 experiments/day), completing three months of manual benchwork per week."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Lila Sciences — An Autonomous Cycle of Scientific Discovery: Building the AI NanoScientist (Dec 18, 2026)",
+      "url": "https://www.lila.ai/news/building-the-ai-nanoscientist",
+      "type": "announcement"
+    }
+  ]
+}

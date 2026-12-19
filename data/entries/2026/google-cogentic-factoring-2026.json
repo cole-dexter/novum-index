@@ -23,7 +23,7 @@
     "Accompanying 5 autonomous papers claim progress on deterministic subexponential factoring, finite-field discrete logs, Nash equilibrium approximation, the Log-Rank conjecture, and the 1964 Edge Reconstruction Conjecture.",
     "Built by Cogentic’s orchestrator–prover–adversarial-verifier pipeline without human intervention after the initial prompt, though practical RSA security is unaffected by the 10^5 constant."
   ],
-  "caveats": "Freshly posted unrefereed GitHub manuscripts without Lean formalization or independent number-theorist sign-off; the explicit 10^5 constant means practical RSA cryptography is unaffected even if the asymptotic proof holds up under expert scrutiny.",
+  "caveats": "While Google Research’s Dec 18, 2026 announcement confirmed that all featured Cogentic Gemini 4 results were verified by human domain experts or formally checked in Lean 4, the six manuscripts remain unrefereed preprints awaiting formal journal peer review; the explicit 10^5 constant also means practical RSA cryptography is unaffected even if the asymptotic bound holds.",
   "contributors": [
     "Google Research Cogentic Team"
   ],
@@ -34,19 +34,27 @@
   "scores": {
     "foundational": 91,
     "ripple": 89,
-    "verification": 58,
+    "verification": 78,
     "velocity": 98
   },
   "scoreRationale": {
     "foundational": "If validated, removing unproven heuristics to prove an L[1/3] integer factoring bound breaks a 34-year cornerstone barrier in algorithmic number theory, alongside five other classical open problems.",
     "ripple": "Demonstrates Google’s autonomous multi-agent proof-discovery architecture (Cogentic) competing head-to-head with OpenAI and Anthropic on flagship TCS and number-theory problems.",
-    "verification": "Marked down heavily because the six GitHub manuscripts are day-old unrefereed claims lacking Lean formalizations or independent expert review.",
+    "verification": "Upgraded following Google Research’s Dec 18, 2026 official endorsement confirming human-expert and/or Lean 4 verification across the featured Cogentic papers, though formal journal peer review is still pending.",
     "velocity": "Produced six full-length theory manuscripts autonomously from single prompts in a coordinated multi-agent batch."
   },
   "enables": [
-    "cohen-lenstra-5-torsion-deepmind-2026"
+    "cohen-lenstra-5-torsion-deepmind-2026",
+    "cogentic-vc-sample-compression-polynomial-2026",
+    "cogentic-erdos-hajnal-all-paths-2026",
+    "cogentic-fictitious-play-karlin-slow-convergence-2026"
   ],
   "sources": [
+    {
+      "label": "Google Research Blog — Mathematical Proof Discovery with Gemini (Dec 18, 2026)",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "type": "announcement"
+    },
     {
       "label": "Google Research — Cogentic Research Papers (GitHub Activity, Nov 25, 2026)",
       "url": "https://github.com/google-research/google-research/activity",
