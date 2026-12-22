@@ -23,7 +23,7 @@
     "Identified structural repeat arrays reminiscent of CRISPR loci in bacteriophages, pointing to a potential new programmable nucleic-acid mechanism.",
     "Endorsed as genuinely intriguing by CRISPR pioneer Feng Zhang, accompanied by a technical preprint."
   ],
-  "caveats": "The exact biological function and gene-editing utility of ART enzymes remain experimentally uncharacterized; wet-lab mechanistic validation is still in early stages.",
+  "caveats": "The exact biological function and gene-editing utility of ART enzymes remain experimentally uncharacterized, and wet-lab mechanistic validation is still in early stages. Additionally, University of Copenhagen researcher Mario Rodríguez Mestre publicly questioned the originality of the discovery (The Scientist / NYT), noting he had studied the same protein family for four years and used Claude extensively during his unpublished research.",
   "contributors": [
     "Anthropic Biology Research Lab",
     "Claude Autonomous Bio-Agents"
@@ -51,6 +51,11 @@
       "label": "Anthropic Research — Claude discovers a novel enzyme system with CRISPR-like repeats",
       "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
       "type": "announcement"
+    },
+    {
+      "label": "The Scientist — Was Anthropic’s Biology Breakthrough Borrowed From Another Scientist’s Work?",
+      "url": "https://www.the-scientist.com/was-anthropic-s-biology-breakthrough-borrowed-from-another-scientist-s-work-75074",
+      "type": "explainer"
     }
   ]
 }

@@ -770,7 +770,7 @@ export function buildPlateSvg({
   matchedIds = null,
   maxYear = 2026,
 } = {}) {
-  const totalCount = breakthroughs.length || 535;
+  const totalCount = breakthroughs.length || 539;
   const auditCount = audits.length || 8;
 
   const styleBlock = standalone

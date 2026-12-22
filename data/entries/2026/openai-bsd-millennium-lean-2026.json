@@ -1,0 +1,65 @@
+{
+  "id": "openai-bsd-millennium-lean-2026",
+  "title": "OpenAI Proves Weak Birch and Swinnerton-Dyer Conjecture (Millennium Prize Formulation) & Sha Finiteness in Lean 4 (MIT Audited)",
+  "shortTitle": "BSD Conjecture & Sha Finiteness (Lean 4)",
+  "date": "2026-12-19",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Number Theory",
+    "Arithmetic Geometry",
+    "Formal Verification"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Internal Reasoning & Lean 4 Prover Model (openai/math Family 386)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 61,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "OpenAI’s 2.09M-line Lean 4 proof of the weak Birch and Swinnerton-Dyer conjecture (the Clay Millennium Prize formulation) and Tate–Shafarevich finiteness passed all 48 independent MIT 8-kernel checks.",
+  "summary": "On December 19, 2026, OpenAI published Family 386 in its public openai/math repository (commit 25d68c071b48): an 896-page manuscript and 19,775 Lean v4.34.1 modules (2,937,788 total lines; 2,088,968 lines for weak BSD alone) atop pristine Mathlib v4.34.1. Extending OpenAI’s AI-invented arithmetic tensor geometry—which imports complexity-theoretic information-flow bounds and Strassen tensor methods into arithmetic geometry—the release proves the rank (weak) Birch and Swinnerton-Dyer conjecture for every elliptic curve over Q, matching word-for-word the Clay Millennium Prize statement in Formal Conjectures (WeierstrassCurve.Affine.Rat.weakBSD). On December 20, 2026, MIT mathematician Andrew Sutherland (assisted by Claude Code) published air-gapped independent verification (math.mit.edu/~drew/openai-bsd/): all 48 checks passed (8 checks each across comparator, con-leche, con-ron, Lean paranoid, and nanoda, using only standard axioms propext, Classical.choice, Quot.sound) for six theorems—weak BSD over Q, finiteness of the Tate–Shafarevich group (Sha) for elliptic curves over Q and for abelian varieties over number fields, the full BSD formula over global function fields, the Tate conjecture for divisors on surfaces over finite fields, and the extracted elliptic curve Riemann hypothesis.",
+  "technicalHighlights": [
+    "Proves weak BSD over Q (meromorphic continuation and order of vanishing at s = 1 equal to Mordell–Weil rank) word-for-word against Formal Conjectures’ Mathlib-only statement across 14,694 modules (2,088,968 lines).",
+    "Independently passed 48/48 air-gapped checks at MIT (math.mit.edu/~drew/openai-bsd/) across five independent Lean kernels and comparator tools using only standard axioms—also certifying Sha finiteness, function-field full BSD, Tate for surfaces, and elliptic curve RH.",
+    "Built on AI-developed arithmetic tensor geometry, which Duke number theorist Samit Dasgupta called 'theory-building at the highest level' bridging complexity theory and arithmetic geometry."
+  ],
+  "caveats": "Proves the rank (weak) BSD conjecture—the Clay Millennium Prize formulation—while explicitly leaving the strong BSD leading-coefficient formula over Q open. The prose manuscript’s symmetric-power RH claim is not formalized, the Clay Mathematics Institute has not reviewed or awarded any prize, and human number theorists are still unpacking the 896-page argument.",
+  "contributors": [
+    "OpenAI Frontiers Mathematics Team",
+    "Andrew Sutherland (Independent MIT Multi-Kernel Audit)"
+  ],
+  "institutions": [
+    "OpenAI",
+    "MIT (Independent Audit)"
+  ],
+  "scores": {
+    "foundational": 99,
+    "ripple": 97,
+    "verification": 93,
+    "velocity": 98
+  },
+  "scoreRationale": {
+    "foundational": "Resolves the Clay Millennium Prize formulation of the 61-year-old Birch and Swinnerton-Dyer conjecture alongside Tate–Shafarevich finiteness and surface Tate conjecture via an AI-invented mathematical framework.",
+    "ripple": "Turns generations of conditional theorems in number theory and elliptic curves into unconditional results and demonstrates AI-led theory-building bridging complexity theory and arithmetic geometry.",
+    "verification": "All six challenge theorems—including word-for-word Mathlib-native weak BSD—passed 48/48 air-gapped 8-kernel checks at MIT with standard axioms only; docked slightly pending full human comprehension, peer review, and strong BSD leading-term resolution.",
+    "velocity": "Produced an 896-page manuscript and 2.94M lines of machine-checked Lean 4 proofs spanning six landmark conjectures within a week of the Schanuel/abc release."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "MIT Mathematics (Andrew Sutherland) — Lean exports of OpenAI’s proofs of weak BSD and related results (Dec 20, 2026)",
+      "url": "https://math.mit.edu/~drew/openai-bsd/",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Quanta Magazine — OpenAI claims another Millennium Prize Problem (Dec 21, 2026)",
+      "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+      "type": "explainer"
+    },
+    {
+      "label": "OpenAI Math Repository — history.md (December 19, 2026 Release: Family 386)",
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "type": "paper"
+    }
+  ]
+}

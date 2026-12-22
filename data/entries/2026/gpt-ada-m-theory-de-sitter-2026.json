@@ -1,0 +1,63 @@
+{
+  "id": "gpt-ada-m-theory-de-sitter-2026",
+  "title": "Explicit Metastable de Sitter Model of Cosmic Acceleration in M-Theory with GPT-Ada",
+  "shortTitle": "GPT-Ada M-Theory de Sitter Model",
+  "date": "2026-12-18",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Cosmology",
+    "String & M-Theory",
+    "Quantum Gravity"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI GPT-Ada (Voyager Program) + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 28,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Physicists De Luca, Silverstein, and Torroba worked with OpenAI’s GPT-Ada to construct the simplest explicit metastable de Sitter model of accelerating cosmic expansion in M-theory.",
+  "summary": "Since the 1998 discovery of accelerating cosmic expansion, constructing a simple, controlled metastable de Sitter vacuum in string/M-theory has remained one of theoretical cosmology’s hardest challenges. In a December 18, 2026 preprint (arXiv:2612.30255, highlighted by OpenAI on December 21 as a debut scientific result of GPT-Ada under its Voyager program), physicists G. Bruno De Luca, Eva Silverstein, and Gonzalo Torroba present an explicit two-tiered stabilization scheme in 11D M-theory. First balancing negative-tension OM5 planes against a negatively curved twisted torus and localized flux, then competing additional flux, negative quantum Casimir energy, and E8 Hořava–Witten wall magnetic energy, the model yields a metastable positive local minimum at large radius (Λ/M₄² ≈ 7 × 10⁻³⁵). GPT-Ada helped assemble the construction, bounded Kaluza–Klein Hessian stability forces up to 0.12/ℓ₁₁, and produced Python numerical checks and Lean formal verification of wall vector bundle properties.",
+  "technicalHighlights": [
+    "Synthesizes a two-tiered M-theory stabilization mechanism combining OM5 planes, negatively curved twisted-torus geometry, localized flux, quantum Casimir energy, and E8 wall magnetic energy.",
+    "Produces an explicit metastable de Sitter minimum at large radius with cosmological constant Λ/M₄² ≈ 7 × 10⁻³⁵ and gentle spacetime curvature enabling precision stability checks.",
+    "GPT-Ada bounded Kaluza–Klein stability forces through 0.12/ℓ₁₁ and generated accompanying Python numerics and Lean formal verification of wall vector-bundle properties."
+  ],
+  "caveats": "Unrefereed arXiv preprint resting on standard effective-field-theory power counting and local source-matching assumptions; metastable de Sitter constructions in string/M-theory are historically contested in the Swampland literature and await independent community peer review.",
+  "contributors": [
+    "G. Bruno De Luca",
+    "Eva Silverstein",
+    "Gonzalo Torroba"
+  ],
+  "institutions": [
+    "LAPTh Annecy",
+    "Stanford University",
+    "OpenAI",
+    "Centro Atómico Bariloche"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 81,
+    "verification": 68,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Advances the 28-year quest for controlled, explicit metastable de Sitter models of dark energy within M-theory quantum gravity.",
+    "ripple": "Provides a tractable, gently curved M-theory testbed for studying cosmic acceleration and demonstrates frontier AI collaborating directly on high-level theoretical physics derivations.",
+    "verification": "Includes analytical bounds, downloadable Python numerics, and Lean verification of wall vector bundles, but remains an unrefereed preprint in a notoriously scrutinized subfield.",
+    "velocity": "Compressed complex multi-sector moduli-stabilization searches and Kaluza–Klein Hessian bounds via iterative human–GPT-Ada collaboration."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.30255 — A Frontier de Sitter model in M theory (Dec 18, 2026)",
+      "url": "https://arxiv.org/abs/2612.30255",
+      "type": "paper"
+    },
+    {
+      "label": "OpenAI — GPT-Ada helps physicists make progress on decades-old problems (Dec 21, 2026)",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "type": "announcement"
+    }
+  ]
+}

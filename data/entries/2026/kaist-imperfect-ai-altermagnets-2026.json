@@ -1,0 +1,63 @@
+{
+  "id": "kaist-imperfect-ai-altermagnets-2026",
+  "title": "Collaborative Generative–Discriminative AI Discovers 8 Altermagnetic Quantum Materials (Advanced Materials)",
+  "shortTitle": "KAIST AI Discovers 8 Altermagnets",
+  "date": "2026-11-27",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Quantum Materials",
+    "Spintronics",
+    "Materials Discovery"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Crystal Diffusion Model + GNN Altermagnet Classifier + DFT+U",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "KAIST and Microsoft Research paired two imperfect AI models (a crystal diffusion generator and a GNN classifier) with DFT+U validation to discover 8 stable altermagnetic quantum material candidates.",
+  "summary": "Published in Advanced Materials (November 27, 2026; announced December 19–20, 2026) by Jiwon Choi, Yuhyun Cha, Yoon-Gu Kang, and Prof. Myung Joon Han at KAIST alongside collaborators from Renmin University of China and Microsoft Research Asia, this study demonstrates how combining complementary, imperfect AI models overcomes single-model blind spots in quantum materials discovery. Altermagnets combine zero net magnetization with strong spin splitting—ideal for high-density, low-power spintronics—yet candidates with large spin splitting remain scarce. The team used a generative crystal diffusion model (never trained on altermagnetism) to propose 51,200 magnetic crystal candidates, screened them with a discriminative graph neural network down to 426 high-probability structures (p ≥ 0.9), and applied symmetry analysis plus first-principles DFT+U validation (51,200 → 426 → 146 → 55 → 9 → 8). Eight candidates were confirmed thermodynamically stable in the altermagnetic ground state across all U values, with four ranking in the top 10% for spin splitting.",
+  "technicalHighlights": [
+    "Staged a 6-step generative–discriminative–physics funnel (51,200 → 426 → 146 → 55 → 9 → 8) pairing a diffusion crystal generator with a GNN altermagnet classifier and DFT+U verification.",
+    "Confirmed 8 novel altermagnetic ground-state candidates stable across all Hubbard U values, including 4 ranking in the top 10% of known reference materials for spin splitting.",
+    "Demonstrates a generalizable multi-model collaboration paradigm where two models incapable of solving a quantum-ordering task alone succeed when coupled with physics-based filtering."
+  ],
+  "caveats": "Validated computationally via symmetry analysis and first-principles DFT+U calculations rather than physical crystal synthesis or experimental spin-splitting measurement; experimental growth and characterization remain to be demonstrated.",
+  "contributors": [
+    "Jiwon Choi",
+    "Yuhyun Cha",
+    "Yoon-Gu Kang",
+    "Myung Joon Han"
+  ],
+  "institutions": [
+    "KAIST",
+    "Renmin University of China",
+    "Microsoft Research Asia"
+  ],
+  "scores": {
+    "foundational": 76,
+    "ripple": 80,
+    "verification": 84,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Identifies 8 thermodynamically stable altermagnetic quantum materials—including 4 top-decile spin-splitting candidates—through structured collaboration of imperfect AI models.",
+    "ripple": "Provides concrete material targets for next-generation spintronic memory and a blueprint for coupling specialized generative and discriminative AI models with first-principles physics.",
+    "verification": "Peer-reviewed in Advanced Materials with rigorous DFT+U stability validation across Hubbard U parameters, though experimental synthesis is still pending.",
+    "velocity": "Rapidly compressed a 51,200-structure generative search space into 8 verified altermagnetic ground-state candidates."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Advanced Materials (DOI: 10.1002/adma.75804) — AI-Based Generative Search for New Altermagnetic Candidates With Large Spin Splitting",
+      "url": "https://doi.org/10.1002/adma.75804",
+      "type": "paper"
+    },
+    {
+      "label": "KAIST / EurekAlert — Two is better than one – even for AIs: KAIST discovers next-generation quantum materials (Dec 19, 2026)",
+      "url": "https://www.eurekalert.org/news-releases/1156721",
+      "type": "announcement"
+    }
+  ]
+}

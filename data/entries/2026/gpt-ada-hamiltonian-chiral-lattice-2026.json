@@ -1,0 +1,59 @@
+{
+  "id": "gpt-ada-hamiltonian-chiral-lattice-2026",
+  "title": "Hamiltonian Chiral Lattice Gauge Theory for Real-Time Standard Model Simulation with GPT-Ada",
+  "shortTitle": "GPT-Ada Real-Time Chiral Lattice QFT",
+  "date": "2026-12-21",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Particle Physics",
+    "Lattice Gauge Theory",
+    "Chiral Fermions"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI GPT-Ada (Voyager Program)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 50,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Physicist Nathaniel Craig and OpenAI’s GPT-Ada constructed a continuous-time spatial-lattice formulation of chiral gauge theories with a proof that unwanted mirror fermions stay gapped at low energies.",
+  "summary": "Extending his October 2026 Euclidean 4D lattice Standard Model proposal (arXiv:2610.09093)—which yielded a static 'photograph' incapable of real-time dynamics—UC Santa Barbara and KITP physicist Nathaniel Craig released 'Hamiltonian Formulation of Chiral Lattice Gauge Theories' on December 21, 2026 alongside OpenAI’s GPT-Ada disclosure. Putting chiral gauge theories on a spatial lattice with continuous time has challenged particle physicists for over 50 years because discretization introduces unwanted mirror-handed fermion doublers that distort weak interactions. Working with GPT-Ada, Craig placed pairing-field orientations on a coarser lattice than the fermions and interpolated on the finer lattice for three generations of 10 ⊕ 5̄ fermions coupled to dynamical SU(5) gauge fields. GPT-Ada produced a rigorous proof of principle that the mirror sector remains uniformly gapped in volume at sufficiently weak nonzero gauge coupling, complemented by weak-coupling estimates on a 32³ lattice (g₀ = 0.01) targeting real-time simulation on classical and quantum computers.",
+  "technicalHighlights": [
+    "Advances lattice chiral gauge theory from 4D Euclidean snapshots to a Hamiltonian (spatial lattice, continuous time) formulation enabling real-time dynamics.",
+    "GPT-Ada produced a rigorous proof of principle that mirror fermions remain uniformly gapped in volume at sufficiently weak nonzero gauge coupling for three generations of 10 ⊕ 5̄ fermions coupled to SU(5).",
+    "Provides a second practical realization with weak-coupling estimates on a 32³ lattice (g₀ = 0.01) suggesting real-time chiral gauge interactions can be resolved below the mirror threshold."
+  ],
+  "caveats": "Unrefereed OpenAI-hosted preprint; explicitly presented as a low-energy proof of principle (requiring extreme parameter choices in the rigorous realization) rather than a completed real-time simulation of the full Standard Model, and awaits independent lattice-QFT peer review.",
+  "contributors": [
+    "Nathaniel Craig"
+  ],
+  "institutions": [
+    "UC Santa Barbara (KITP)",
+    "OpenAI"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 85,
+    "verification": 65,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Tackles the 50-year obstacle of nonperturbative real-time Hamiltonian lattice simulation of chiral gauge theories without mirror-fermion contamination.",
+    "ripple": "Opens a concrete theoretical path toward simulating real-time Standard Model dynamics on future quantum and classical computers.",
+    "verification": "Contains an explicit in-principle proof and lattice estimates, but is a brand-new unrefereed preprint lacking independent peer review or Lean formalization.",
+    "velocity": "Moved from a 4D Euclidean lattice proposal to a continuous-time Hamiltonian chiral construction in roughly two months with GPT-Ada."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Preprint PDF — Hamiltonian Formulation of Chiral Lattice Gauge Theories (Nathaniel Craig, Dec 21, 2026)",
+      "url": "https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf",
+      "type": "paper"
+    },
+    {
+      "label": "OpenAI — GPT-Ada helps physicists make progress on decades-old problems (Dec 21, 2026)",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "type": "announcement"
+    }
+  ]
+}

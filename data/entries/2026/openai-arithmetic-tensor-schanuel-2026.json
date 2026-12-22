@@ -45,7 +45,8 @@
     "velocity": "Expanded an AI-invented tensor spectrum theory into a 1.41-million-line multi-kernel-verified resolution of Schanuel’s conjecture in under three weeks."
   },
   "enables": [
-    "openai-beals-conjecture-lean-2026"
+    "openai-beals-conjecture-lean-2026",
+    "openai-bsd-millennium-lean-2026"
   ],
   "sources": [
     {
