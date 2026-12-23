@@ -1,0 +1,60 @@
+{
+  "id": "mistral-quasiparticle-nqs-quantum-spectroscopy-2026",
+  "title": "Quasiparticle Neural Quantum States Enable Large-Scale 2D Quantum Matter Spectroscopy",
+  "shortTitle": "Quasiparticle NQS Quantum Spectroscopy",
+  "date": "2026-12-05",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Condensed Matter Physics",
+    "Neural Quantum States",
+    "Quantum Spectroscopy"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Vision Transformer + String Bond State Quasiparticle NQS (Mistral Discovery / École Polytechnique)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "École Polytechnique and Mistral Discovery introduced a quasiparticle Neural Quantum State ansatz scaling 2D quantum spectroscopy to 48×48 square and 1,728-spin triangular lattices, revealing magnon decay above the continuum edge.",
+  "summary": "In arXiv:2612.08449 (December 5, 2026; v2 December 12; highlighted with Mistral Discovery’s December 22 launch), Niccolò Baldelli and Filippo Vicentini (École Polytechnique and Mistral Discovery) introduce a quasiparticle excitation ansatz for Neural Quantum States (NQS) that unlocks dynamical spectral functions for large 2D strongly correlated quantum materials. Representing the ground state with a Vision Transformer coupled to a String Bond State head (contractible in polynomial time), the authors project the Hamiltonian onto the variational tangent space of a single head tensor, reducing localized excitation energies and spectral weights to a tractable linear eigenvalue problem. Validated against quantum Monte Carlo on the square-lattice Heisenberg model up to 48 × 48 sites (2,304 spins)—accurately capturing roton-like minima at the X and Y points missed by linear spin wave theory—the method scales to N = 1,728 spins on the frustrated triangular-lattice Heisenberg model, yielding lower-energy roton dips than VMC/MPS and showing the magnon pole at Y₁ lies above the two-magnon continuum edge, indicating magnon decay.",
+  "technicalHighlights": [
+    "Combines a Vision Transformer ground state with a polynomially contractible String Bond State head and tangent-space projection to compute 2D Dynamical Structure Factors via a linear eigenvalue problem.",
+    "Scales accurately to 48 × 48 (2,304-spin) square-lattice Heisenberg systems, reproducing quantum Monte Carlo spectral renormalizations missed by semiclassical spin-wave theory.",
+    "Reaches N = 1,728 spins on the frustrated triangular-lattice Heisenberg model, achieving lower roton-dip energies than VMC and MPS and predicting magnon decay at the Y₁ point."
+  ],
+  "caveats": "Unrefereed arXiv preprint; because the current ansatz targets single localized excitations, magnon decay is inferred kinematically from the two-magnon continuum edge rather than explicitly simulating multi-quasiparticle scattering dynamics.",
+  "contributors": [
+    "Niccolò Baldelli",
+    "Filippo Vicentini"
+  ],
+  "institutions": [
+    "École Polytechnique",
+    "Mistral AI (Mistral Discovery)"
+  ],
+  "scores": {
+    "foundational": 79,
+    "ripple": 81,
+    "verification": 77,
+    "velocity": 85
+  },
+  "scoreRationale": {
+    "foundational": "Extends Neural Quantum States from ground-state estimation to large-scale 2D dynamical spectroscopy of frustrated quantum magnets up to 2,304 spins.",
+    "ripple": "Provides a scalable computational microscope for neutron-scattering benchmarks and strongly correlated materials (including fermionic and long-range quantum simulator models).",
+    "verification": "Validated against exact results and quantum Monte Carlo on square lattices up to 48×48, though still an unrefereed preprint with kinematic rather than multi-particle scattering decay inference.",
+    "velocity": "Replaces exponential-scaling exact diagonalization and costly tensor-network contractions with polynomial-time String Bond State tangent-space eigenvalue solves."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.08449 — Large scale spectroscopy of quantum matter with quasiparticle neural quantum states (Dec 5, 2026)",
+      "url": "https://arxiv.org/abs/2612.08449",
+      "type": "paper"
+    },
+    {
+      "label": "Mistral AI — Mistral Discovery: Frontier AI in the hands of scientists (Dec 22, 2026)",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "type": "announcement"
+    }
+  ]
+}

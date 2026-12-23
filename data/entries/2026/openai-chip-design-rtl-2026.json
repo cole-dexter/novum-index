@@ -53,5 +53,7 @@
       "type": "announcement"
     }
   ],
-  "enables": []
+  "enables": [
+    "agentic-eda-from-scratch-beats-commercial-2026"
+  ]
 }

@@ -1,0 +1,60 @@
+{
+  "id": "agentic-eda-from-scratch-beats-commercial-2026",
+  "title": "Autonomous LLM Agents Build Full-Chip Physical Design EDA Tools from Scratch Beating Commercial Suites",
+  "shortTitle": "LLM Agents Build From-Scratch EDA Tools",
+  "date": "2026-12-21",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Electronic Design Automation",
+    "Chip Physical Design",
+    "Autonomous Agents"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "GPT-6.3-Astra + Commercial EDA Verifier Loop (transferred to 5 open-weight models)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "8 hours (ISPD 2026 timing optimizer)",
+  "isAnchor": false,
+  "whyItMatters": "Nanjing University and Huawei Noah’s Ark Lab showed an autonomous LLM agent can write a complete C++ chip physical design EDA tool from scratch that beats both OpenROAD and a leading commercial suite on all 5 PPA metrics.",
+  "summary": "In arXiv:2612.35488 (December 21, 2026), researchers from Nanjing University and Huawei Noah’s Ark Lab demonstrate for the first time that an autonomous LLM agent (GPT-6.3-Astra) operating in a network-isolated Linux container with no existing placement/routing engines, OpenROAD, or reference implementations can engineer a complete C++ full-chip physical design (EDA) tool strictly from scratch. Guided solely by independent commercial-EDA power-performance-area (PPA) and violation feedback, the agent’s tools unify floorplanning, placement, clock tree synthesis, routing, and timing closure for tight cross-stage co-optimization. Across seven RISC-V designs at 45 nm and 7 nm, the agent-written tools outperform both OpenROAD and a leading commercial flow on all five PPA metrics with zero physical DRC and electrical DRV violations and double combinational equivalence checking (closing setup timing on 12/14 design–technology pairs vs. 10/14 for commercial). Through Recursive Self-Improvement (RSI) across five public chips, the agent builds a reusable C++ scaffold and playbook that beats the commercial flow on unseen chips with a 1.81× speedup and transfers to five open-weight models (DeepSeek-V4.1-Flash-1214, MiniMax-M4, Kimi-K3.1-Pro, MiMo-V2.6-Pro, Hy4), all achieving zero-DRC layouts where none succeeded from scratch. In eight hours, the agent also beat the ISPD 2026 human contest winner on all 12 benchmarks and produced valid face-to-face 3D IC layouts (~40% smaller per-die footprint).",
+  "technicalHighlights": [
+    "First autonomous from-scratch C++ full-chip physical design tool to beat both OpenROAD and a leading commercial EDA flow on all 5 PPA metrics across 7 RISC-V chips (45 nm & 7 nm) with zero DRC/DRV and double-CEC signoff.",
+    "Demonstrated Recursive Self-Improvement (RSI): a continually refined codebase + engineering playbook beat commercial EDA on unseen chips with a 1.81× speedup and enabled 5 open-weight models to reach zero-DRC layouts.",
+    "Built a post-placement timing optimizer in 8 hours that beat the ISPD 2026 human winner on all 12 benchmarks, and generated 8 verified face-to-face 3D IC layouts (~40% smaller per-die footprint; 5/8 Pareto-dominating commercial 2D)."
+  ],
+  "caveats": "Unrefereed arXiv preprint evaluated on 7 open-source RISC-V blocks (45 nm and 7 nm) rather than billion-transistor commercial SoCs; relies on external commercial EDA tools as the verification/PPA oracle during iterative refinement.",
+  "contributors": [
+    "Ming Chen",
+    "Chengrui Gao",
+    "Rong-Xi Tan",
+    "Siyuan Xu",
+    "Mingxuan Yuan",
+    "Ke Xue",
+    "Chao Qian"
+  ],
+  "institutions": [
+    "Nanjing University",
+    "Huawei Noah’s Ark Lab"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 91,
+    "verification": 80,
+    "velocity": 95
+  },
+  "scoreRationale": {
+    "foundational": "First demonstration of an autonomous LLM agent synthesizing an entire industrial-grade chip physical design engine from scratch that surpasses decades-old commercial EDA suites.",
+    "ripple": "Directly targets the semiconductor software bottleneck and shows that RSI-refined scaffolds transfer to in-house open-weight models, enabling proprietary chip design without cloud leakage.",
+    "verification": "All 14 full-chip 2D layouts and 8 3D layouts were verified by independent commercial EDA tools with zero DRC/DRV violations and double combinational equivalence checking, though journal/conference peer review is pending.",
+    "velocity": "Surpassed the ISPD 2026 human winner on all 12 benchmarks in 8 hours and achieved a 1.81× speedup on unseen designs via recursive self-improvement."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.35488 — LLM Agents Can Beat Commercial EDA Tool from Scratch (Dec 21, 2026)",
+      "url": "https://arxiv.org/abs/2612.35488",
+      "type": "paper"
+    }
+  ]
+}
