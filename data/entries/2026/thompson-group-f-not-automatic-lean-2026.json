@@ -1,0 +1,58 @@
+{
+  "id": "thompson-group-f-not-automatic-lean-2026",
+  "title": "AI-Assisted Lean 4 Proof That Thompson’s Group F Is Not Asynchronously Automatic (1994 Rips Problem)",
+  "shortTitle": "Thompson’s Group F Not Automatic (Lean)",
+  "date": "2026-12-23",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Geometric Group Theory",
+    "Automata Theory",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI ChatGPT 6.2 & 6.3 + Lean 4.36.0",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 32,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Belk, Bleak, Johnson, and Matucci worked with ChatGPT 6.2 and 6.3 to prove in Lean 4 that Thompson’s group F is not asynchronously automatic, settling Eliyahu Rips’s 32-year-old open problem.",
+  "summary": "In arXiv:2612.37669 (December 23, 2026), group theorists James Belk, Collin Bleak, MJ Johnson, and Francesco Matucci present an AI-assisted, Lean 4–verified proof that Richard Thompson’s group F is not asynchronously automatic and hence not automatic—resolving a famous problem posed by Eliyahu Rips in 1994 (Kourovka Notebook 21.143). Because F shares many hallmarks of automatic groups (type FP∞, quadratic Dehn function, and a regular language of normal forms), standard obstructions had failed for three decades. Following author-suggested approaches, ChatGPT 6.2 and 6.3 derived a proof by contradiction showing every regular normal-form language for F admits adjacent-endpoint paths at arbitrarily large Hausdorff distance: a finite automaton builds a compact F-invariant space of Cayley-graph path fields with uniformly bounded dyadic-rational excursions, an amenable subgroup H of F (an iterated wreath product with prescribed local dyadic slopes) supplies an H-invariant probability measure forcing almost-everywhere finite dyadic trajectories, and excursion bounds then contradict escape to infinity. All results are verified in Lean 4.36.0.",
+  "technicalHighlights": [
+    "Settles Eliyahu Rips’s 1994 open problem (Kourovka Notebook 21.143), proving Thompson’s group F is neither automatic nor asynchronously automatic.",
+    "Introduces a new ergodic/automaton obstruction combining excursion-bounded path fields in the Cayley graph with an invariant probability measure from a Brin–Bleak iterated-wreath amenable subgroup of F.",
+    "Proofs were obtained by ChatGPT 6.2 and 6.3 following author-suggested approaches and formally verified end-to-end in Lean 4.36.0."
+  ],
+  "caveats": "Newly posted unrefereed arXiv preprint; although all theorems are formally verified in Lean 4.36.0, formal journal peer review and broader group-theoretic community audit of the definitions are still pending.",
+  "contributors": [
+    "James Belk",
+    "Collin Bleak",
+    "MJ Johnson",
+    "Francesco Matucci"
+  ],
+  "institutions": [
+    "University of Glasgow",
+    "University of St Andrews",
+    "Università degli Studi di Milano-Bicocca"
+  ],
+  "scores": {
+    "foundational": 87,
+    "ripple": 82,
+    "verification": 88,
+    "velocity": 93
+  },
+  "scoreRationale": {
+    "foundational": "Resolves a classic 32-year open problem in geometric group theory (Rips 1994) for Thompson’s group F, where all prior automaticity obstructions failed.",
+    "ripple": "Introduces a new dynamical/invariant-measure method for disproving asynchronous automaticity that may generalize to other groups resisting classical geometric obstructions.",
+    "verification": "End-to-end formally verified in Lean 4.36.0 with explicit AI-use disclosure by recognized Thompson-group specialists, pending journal peer review.",
+    "velocity": "Rapidly turned human strategic suggestions into a complete 12-page proof and Lean 4.36.0 formalization via ChatGPT 6.2 and 6.3."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.37669 — Thompson’s group F is not automatic (Dec 23, 2026)",
+      "url": "https://arxiv.org/abs/2612.37669",
+      "type": "paper"
+    }
+  ]
+}

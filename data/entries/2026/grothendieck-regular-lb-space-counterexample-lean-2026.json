@@ -1,0 +1,61 @@
+{
+  "id": "grothendieck-regular-lb-space-counterexample-lean-2026",
+  "title": "Negative Solution to Grothendieck’s 71-Year Regular (LB)-Space Completeness Problem in Lean 4",
+  "shortTitle": "Grothendieck (LB)-Space Counterexample",
+  "date": "2026-12-22",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Functional Analysis",
+    "Locally Convex Spaces",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI ChatGPT 6.3 Astra Medium + Lean 4 (re-verified with Claude)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 71,
+  "aiTimeToSolve": "5 days (Dec 13–18 discussion)",
+  "isAnchor": false,
+  "whyItMatters": "Albanese, Bonet, Frerick, Peris, Wegner, and Wengenroth used ChatGPT 6.3 Astra Medium to construct a Lean 4–verified regular (LB)-space that is not sequentially complete, settling a 71-year Grothendieck-era problem.",
+  "summary": "In arXiv:2612.35460 (December 22, 2026), functional analysts Angela A. Albanese, José Bonet, Leonhard Frerick, Alfred Peris, Sven-Ake Wegner, and Jochen Wengenroth resolve in the negative a longstanding completeness problem in locally convex space theory tracing back over 70 years to Grothendieck (1955) and explicitly formulated for (LB)-spaces by Bierstedt (1988). During a December 13–18, 2026 collaboration with OpenAI’s ChatGPT 6.3 Astra Medium—incorporating George Lowther’s compact-disk selection construction—ChatGPT proposed using the ordinal compactum K = [0, ω^ω] to construct a Hausdorff regular (LB)-space E for which C(K, E) is not bornological, whose bornologification F is a Hausdorff regular (LB)-space that fails even to be sequentially complete. Two further ChatGPT-generated constructions yield a non-complete regular (LB)-space whose Banach steps are all isomorphic to ℓ¹ (with algebraic codimension one in its completion) and a complete regular (LB)-space G for which c₀(G) and C(K, G) fail to be bornological for every infinite compact Hausdorff K. Both constructions were formalized in Lean 4 with Mathlib over ℝ and ℂ by ChatGPT, kernel-checked, and independently re-verified with Claude. The authors also note that Lenny Neyt independently obtained a negative solution on December 22, 2026, likewise with ChatGPT.",
+  "technicalHighlights": [
+    "Settles the 71-year Grothendieck / Bierstedt regular (LB)-space completeness question in the negative by constructing a Hausdorff regular (LB)-space with a nonconvergent Cauchy sequence.",
+    "ChatGPT 6.3 Astra Medium proposed the K = [0, ω^ω] ordinal-block construction, recursive surjections, block norms, and column-cancellation argument, plus two additional ℓ¹-step constructions.",
+    "Both the ordinal construction and the ℓ¹-step constructions were formalized in Lean 4 with Mathlib over ℝ and ℂ, kernel-checked, and independently re-verified with Anthropic’s Claude."
+  ],
+  "caveats": "Unrefereed arXiv preprint; while the core counterexamples over ℝ and ℂ are kernel-verified in Lean 4, auxiliary comparison remarks and ambient-space illustrations in Appendix B lie outside the formal check. Lenny Neyt also independently obtained a ChatGPT-assisted negative solution on Dec 22, 2026.",
+  "contributors": [
+    "Angela A. Albanese",
+    "José Bonet",
+    "Leonhard Frerick",
+    "Alfred Peris",
+    "Sven-Ake Wegner",
+    "Jochen Wengenroth"
+  ],
+  "institutions": [
+    "Università del Salento",
+    "Universitat Politècnica de València",
+    "Universität Trier",
+    "Universität Hamburg"
+  ],
+  "scores": {
+    "foundational": 89,
+    "ripple": 83,
+    "verification": 90,
+    "velocity": 95
+  },
+  "scoreRationale": {
+    "foundational": "Resolves a foundational 71-year open question in functional analysis originating with Grothendieck (1955) and Bierstedt (1988) on completeness of regular (LB)-spaces.",
+    "ripple": "Settles multiple linked conjectures on bornologicity of vector-valued function spaces C(K, E) and c₀(G) and demonstrates rapid human–LLM co-discovery of delicate infinite-dimensional counterexamples.",
+    "verification": "Core constructions over both ℝ and ℂ are formally verified in Lean 4 with Mathlib and independently re-verified across two AI systems, though journal peer review is pending.",
+    "velocity": "Moved from initial survey notes on Dec 13 to a kernel-verified Lean 4 counterexample by Dec 18 and two additional constructions by Dec 21."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.35460 — A regular (LB)-space which is not complete (Dec 22, 2026)",
+      "url": "https://arxiv.org/abs/2612.35460",
+      "type": "paper"
+    }
+  ]
+}

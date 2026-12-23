@@ -1,0 +1,60 @@
+{
+  "id": "confined-elastic-sheets-log-bound-lean-2026",
+  "title": "Logarithmic Energy Lower Bounds for Confined Thin Elastic Sheets & Brandman–Kohn–Nguyen Conjecture in Lean 4",
+  "shortTitle": "Confined Elastic Sheets Log Bound (Lean)",
+  "date": "2026-12-22",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Calculus of Variations",
+    "Nonlinear Elasticity",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Anthropic Claude Opus 5.5 / Opus 5.6 / Fable 5.2 (Claude Code) + Lean 4.36.0",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 18,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Conti and Dondl worked with Claude Opus 5.5, Opus 5.6, and Fable 5.2 to prove and Lean 4–verify optimal h² log(1/h) energy lower bounds for confined thin elastic disks, settling the 2013 Brandman–Kohn–Nguyen conjecture.",
+  "summary": "In arXiv:2612.37296 (December 22, 2026), mathematicians Sergio Conti (University of Bonn) and Patrick Dondl (University of Freiburg), working with Anthropic’s Claude Opus 5.5, Opus 5.6, and Fable 5.2 via Claude Code, prove that mapping the boundary of a thin elastic disk of thickness h into a smaller ball forces geometrically nonlinear plate energy of at least c h² log(1/h). This resolves the lower scaling bound for the 2008 Conti–Maggi confinement problem—fully determining optimal scaling for r ∈ (1/2, 1)—and proves the 2013 Brandman–Kohn–Nguyen conjecture for disks with non-planar conical Dirichlet boundary data. The key new ingredient is a topological lobe functional applied to ∇[½(|u|² − |x|²)], whose winding number forces curvature across O(log(1/M)) mollification scales without prescribing boundary normals. All main theorems (smooth C², Sobolev W²,², and 3D elasticity W¹,²) were formalized entirely by Claude in Lean 4.36.0 with Mathlib (zero sorry, standard axioms only). The authors note that Francesco Maggi independently obtained the same confinement lower bound concurrently.",
+  "technicalHighlights": [
+    "Proves the optimal c h² log(1/h) energy lower bound for confined thin elastic disks (Conti–Maggi 2008) for r ∈ (1/2, 1) and settles the 2013 Brandman–Kohn–Nguyen conical-boundary conjecture.",
+    "Introduces a topological lobe functional on ∇[½(|u|² − |x|²)] that detects confinement-induced winding across mollification scales without relying on Gauss-map boundary data.",
+    "Complete Lean 4.36.0 formalization (StatementSmooth.lean, StatementSobolev.lean, StatementThreeD.lean) authored by Claude Opus 5.5 / 5.6 / Fable 5.2 with zero sorry and standard axioms only."
+  ],
+  "caveats": "Unrefereed arXiv announcement sketching the proof while deferring full prose details to the Lean 4 repository (which formulates boundary conditions pointwise without a formal trace operator); does not obtain the optimal prefactor, and Francesco Maggi independently obtained the same confinement lower bound concurrently.",
+  "contributors": [
+    "Sergio Conti",
+    "Patrick Dondl"
+  ],
+  "institutions": [
+    "University of Bonn",
+    "University of Freiburg"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 78,
+    "verification": 89,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Determines optimal logarithmic energy scaling for moderately confined crumpled elastic sheets (Conti–Maggi 2008) and resolves the 2013 Brandman–Kohn–Nguyen conjecture.",
+    "ripple": "Extends formalization of nonlinear PDE / calculus of variations in Lean 4 (including 3D elasticity rigidity) and introduces a versatile scalar-gradient lobe technique.",
+    "verification": "All main C², W²,², and 3D W¹,² scaling theorems are machine-checked in Lean 4.36.0 with zero sorry and standard axioms only, with human authors auditing statements and arguments.",
+    "velocity": "Built directly atop the authors’ Dec 2026 clamped-cone formalization with Claude models writing the entire Lean 4 proof library."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.37296 — Logarithmic lower bounds for confined thin elastic sheets (Dec 22, 2026)",
+      "url": "https://arxiv.org/abs/2612.37296",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub (sergioconti/logconfinement) — Lean 4.36.0 formalization written by Claude",
+      "url": "https://github.com/sergioconti/logconfinement",
+      "type": "formal-verification"
+    }
+  ]
+}
