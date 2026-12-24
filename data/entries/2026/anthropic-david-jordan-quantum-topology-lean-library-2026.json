@@ -1,0 +1,56 @@
+{
+  "id": "anthropic-david-jordan-quantum-topology-lean-library-2026",
+  "title": "Anthropic & David Jordan: 77M-Line Quantum Topology Lean 4 'Golden Library' & Adversarial Formalization Toolkit",
+  "shortTitle": "Quantum Topology Lean Golden Library",
+  "date": "2026-12-23",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Quantum Topology",
+    "Formal Mathematics & Lean",
+    "Higher Category Theory"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Claude Opus 5.5, Claude Opus 5.6 & Claude Fable 5.2 + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "David Jordan and Anthropic formalized 421 quantum topology landmark theorems and conjectures—including the cobordism hypothesis and geometric Langlands—across 356,248 Lean 4 files (~77M lines) with an adversarial auditing toolkit.",
+  "summary": "On December 23, 2026, quantum topologist David Jordan (University of Edinburgh / Resolution) and Anthropic published an open-source Lean 4 'golden library' formalizing the current state of quantum topology alongside a reusable four-stage AI formalization and auditing toolkit built with Claude Opus 5.5, Claude Opus 5.6, and Claude Fable 5.2. The library spans 356,248 Lean files (~77 million lines) containing 421 'pinnacles' (385 landmark theorems and 36 high-profile conjectures, including a 10-line formal statement of the cobordism hypothesis resting on 15,661 lines across 83 modules, as well as geometric Langlands), 1,819 supporting proven theorems, 58 related conjectures, and 24,957 literature-pinned definitions. To combat silent formalization flaws—which their adversarial audits uncovered at ~1% critical/major error rates (0.2%–1.6%) across 6 spot-checked external AI math libraries and 3,916 problematic theorems (2,037 critical, 1,879 major) across 11 external libraries—the team introduced a definitions-first pipeline pairing a Cataloger, Author, Referee (which intentionally plants subtle errors to calibrate detection), and Auditor targeting Lean junk values and misaligned definitions.",
+  "technicalHighlights": [
+    "Formalizes 421 pinnacles (385 landmark theorems + 36 major conjectures, including the cobordism hypothesis and geometric Langlands), 1,819 supporting theorems, 58 related conjectures, and 24,957 literature-pinned definitions across 356,248 Lean 4 files (~77M lines).",
+    "Ships a four-stage definitions-first formalization pipeline (Cataloger, Author, Referee, Auditor) designed to catch Lean junk values, vacuous hypotheses, and misstated definitions before proof search.",
+    "Systematic adversarial audits of 11 external AI-generated Lean libraries flagged 3,916 problematic theorems (2,037 critical, 1,879 major), whereas iterative auditing of Jordan’s release reported zero confirmed critical or major errors."
+  ],
+  "caveats": "While the library type-checks in Lean 4 and passed Anthropic’s internal adversarial Referee/Auditor pipeline with zero confirmed critical or major errors, independent human refereeing of its 24,957 definitions and 421 pinnacle statements against the underlying quantum topology literature is still pending.",
+  "contributors": [
+    "David Jordan",
+    "Anthropic Formal Mathematics Team"
+  ],
+  "institutions": [
+    "Anthropic",
+    "University of Edinburgh",
+    "Resolution"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 89,
+    "verification": 80,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Establishes a definitions-first blueprint for formalizing cutting-edge research mathematics (cobordism hypothesis, geometric Langlands) rather than isolated competition problems.",
+    "ripple": "Both the 77M-line quantum topology corpus and the open-source Cataloger/Author/Referee/Auditor auditing methodology directly address the specification-error crisis across AI formalization.",
+    "verification": "Machine-checked in Lean 4 and cleared internal adversarial audits, though scored below fully peer-refereed benchmarks until independent domain experts verify definition fidelity.",
+    "velocity": "Compressed what would represent decades of manual Mathlib-scale formalization of higher-categorical quantum topology into a coordinated multi-model Claude workflow."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Anthropic — Tools for building a golden library for all of mathematics (David Jordan, Dec 23, 2026)",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "type": "announcement"
+    }
+  ]
+}

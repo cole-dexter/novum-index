@@ -1,0 +1,59 @@
+{
+  "id": "du-sautoy-lee-nonuniform-nilpotent-zeta-2026",
+  "title": "du Sautoy & Lee: Disproof of 1988 Uniformity Conjecture for Free Nilpotent Subgroup Zeta Functions",
+  "shortTitle": "Non-Uniform Nilpotent Subgroup Zeta",
+  "date": "2026-12-21",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Group Theory",
+    "Algebraic Number Theory",
+    "Zeta Functions of Groups"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "ChatGPT 6.2 Astra",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 38,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Disproves the 38-year-old Grunewald–Segal–Smith uniformity conjecture for free nilpotent groups by proving normal subgroup counts of F_{8,2} at index p¹⁴ fail finite uniformity via a genus-two curve Frobenius obstruction.",
+  "summary": "Across two linked late-2026 preprints culminating on December 21, 2026 (arXiv:2611.37339 and arXiv:2612.34698), Marcus du Sautoy (University of Oxford) and Seungjai Lee disproved the 38-year-old Grunewald–Segal–Smith (1988) uniformity conjecture for free nilpotent groups. Studying the normal subgroup (ideal) zeta function of the two-generator free nilpotent group F_{8,2} of nilpotency class 8, they first proved that the local normal subgroup count at index p¹³ is not PORC (polynomial on residue classes) and then proved in the December 21 paper that at index p¹⁴ it fails even finite uniformity: no finite collection of rational functions in p can describe the number of normal subgroups of index p¹⁴ for all sufficiently large primes, owing to an obstruction arising from the Frobenius traces of a genus-two algebraic curve. The authors explicitly declare that ChatGPT 6.2 Astra assisted in developing the mathematical arguments, explicit calculations, proofs, and verification programs.",
+  "technicalHighlights": [
+    "Refutes the 38-year-old Grunewald–Segal–Smith (1988) conjecture predicting finite uniformity of local subgroup zeta functions for free nilpotent groups.",
+    "Shows that normal ideal counts in the two-generator class-8 free nilpotent Lie ring F_{8,2} are non-PORC at index p¹³ and fail finite uniformity at index p¹⁴ due to Frobenius traces of a genus-two curve.",
+    "Developed with explicit AI assistance from ChatGPT 6.2 Astra across mathematical argumentation, symbolic calculations, proof construction, and computational verification scripts."
+  ],
+  "caveats": "Both papers are recent arXiv preprints undergoing community scrutiny and have not yet completed journal peer review or formal verification in Lean.",
+  "contributors": [
+    "Marcus du Sautoy",
+    "Seungjai Lee"
+  ],
+  "institutions": [
+    "University of Oxford"
+  ],
+  "scores": {
+    "foundational": 83,
+    "ripple": 76,
+    "verification": 74,
+    "velocity": 82
+  },
+  "scoreRationale": {
+    "foundational": "Overturns a central 1988 structural conjecture in asymptotic group theory, demonstrating that even free nilpotent groups harbor wild algebro-geometric zeta behavior.",
+    "ripple": "Connects ideal counting in free nilpotent Lie rings directly to higher-genus Frobenius trace distributions, reshaping expectations for subgroup growth and p-adic integration.",
+    "verification": "Includes explicit calculations and computer verification programs alongside full proofs by domain specialists, pending formal peer review.",
+    "velocity": "AI-assisted symbolic exploration and proof drafting accelerated the transition from non-PORC (Nov 27) to full non-uniformity (Dec 21) on a 38-year-old conjecture."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.34698 — Non-uniform ideal counting in two-generator free nilpotent Lie rings (du Sautoy & Lee, Dec 21, 2026)",
+      "url": "https://arxiv.org/abs/2612.34698",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv:2611.37339 — Non-PORC ideal counting in two-generator free nilpotent Lie rings (du Sautoy & Lee, Nov 27, 2026)",
+      "url": "https://arxiv.org/abs/2611.37339",
+      "type": "paper"
+    }
+  ]
+}
