@@ -50,7 +50,9 @@
     "verification": "Core constructions over both ℝ and ℂ are formally verified in Lean 4 with Mathlib and independently re-verified across two AI systems, though journal peer review is pending.",
     "velocity": "Moved from initial survey notes on Dec 13 to a kernel-verified Lean 4 counterexample by Dec 18 and two additional constructions by Dec 21."
   },
-  "enables": [],
+  "enables": [
+    "grothendieck-question9-quasicomplete-lf-space-lean-2026"
+  ],
   "sources": [
     {
       "label": "arXiv:2612.35460 — A regular (LB)-space which is not complete (Dec 22, 2026)",

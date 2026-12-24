@@ -1,0 +1,55 @@
+{
+  "id": "aws-doppio-verified-x86-lean-checker-2026",
+  "title": "AWS Doppio: AI Agents Synthesize Formally Verified x86-64 Assembly Lean Proof Checker (4.8×–73× Faster)",
+  "shortTitle": "AWS Doppio Verified x86-64 Lean Checker",
+  "date": "2026-12-24",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Formal Verification",
+    "Systems & Compilers",
+    "Autonomous Agents"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "AWS Autonomous Verification-Guided Agents + Lean 4 / con-leche",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "40 hours (43.9% iterative instruction reduction)",
+  "isAnchor": false,
+  "whyItMatters": "AWS autonomous agents wrote a complete Lean 4 proof checker directly in x86-64 assembly with a machine-checked Lean soundness proof—checking Mathlib in 99.1B instructions (4.8× fewer than any prior verified checker).",
+  "summary": "On December 24, 2026, AWS researchers Daejun Park, Soonho Kong, and Marc Brooker unveiled Doppio (leanprover.github.io/doppio/), a landmark demonstration of verification-guided iterative self-improvement by AI agents. Rather than emitting unverified fast code, autonomous agents wrote an entire Lean proof checker directly in x86-64 machine assembly—co-tuning proof-term memory layouts with traversal instructions—and proved in Lean (using only the three standard axioms propext, Classical.choice, Quot.sound) that whenever the exact SHA-256-identified binary accepts a Lean export, the verified reference checker con-leche also accepts its declarations (ruling out any proof of False). Over 40 hours of profile-guided self-improvement (including discovering and proving sound a zero-word skip optimization in large-integer multiplication), the agents cut Mathlib checking cost by 43.9% from 176.5B to 99.1B user-space instructions (55.76 seconds on 1 vCPU, 10.65 GiB peak RAM)—4.79× fewer instructions than the fastest prior verified checker (leap-kernel, 474.4B), 62.6× fewer than con-leche (6,205.2B), and 73.1× fewer than Lean’s official C++ kernel (7,245.0B).",
+  "technicalHighlights": [
+    "Autonomous agents wrote a full Lean proof checker directly in x86-64 assembly alongside a machine-checked Lean soundness proof tying the exact binary’s acceptance to con-leche’s reference semantics.",
+    "Checks all of Mathlib in 99.1B user-space instructions (55.76 s on 1 vCPU)—4.79× faster than leap-kernel (474.4B), 62.6× faster than con-leche, and 73.1× faster than Lean’s official C++ kernel.",
+    "Demonstrated 40 hours of autonomous verification-guided self-improvement cutting instruction count by 43.9% (176.5B → 99.1B) without ever breaking formal soundness."
+  ],
+  "caveats": "Released as an experimental AWS research preview; soundness applies to acceptance (Doppio may decline unsupported features) and relies on the trusted computing base of Lean’s official kernel, con-leche’s set-theoretic semantics, Kraken’s x86-64 instruction model, and six Linux system-call contracts.",
+  "contributors": [
+    "Daejun Park",
+    "Soonho Kong",
+    "Marc Brooker"
+  ],
+  "institutions": [
+    "Amazon Web Services (AWS)"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 90,
+    "verification": 92,
+    "velocity": 95
+  },
+  "scoreRationale": {
+    "foundational": "Establishes verification-guided iterative self-improvement directly at the x86-64 assembly level, closing the historic 5×–60× speed gap between formally verified and unverified proof checkers.",
+    "ripple": "Directly accelerates the formal-verification infrastructure bottleneck as multi-million-line AI-generated Lean proofs proliferate, and offers a blueprint for sound autonomous systems optimization.",
+    "verification": "The x86-64 binary’s acceptance soundness is formally machine-checked in Lean using only standard axioms against con-leche, with full Dec 24 EC2 benchmarks published.",
+    "velocity": "Autonomous agents achieved a 43.9% instruction-count reduction over 40 hours of continuous profile-and-prove self-improvement."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "AWS / Lean Prover — Verified optimization for Doppio, a Lean proof checker (Dec 24, 2026)",
+      "url": "https://leanprover.github.io/doppio/",
+      "type": "paper"
+    }
+  ]
+}

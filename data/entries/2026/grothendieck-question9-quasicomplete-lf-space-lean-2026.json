@@ -1,0 +1,66 @@
+{
+  "id": "grothendieck-question9-quasicomplete-lf-space-lean-2026",
+  "title": "Negative Answer to Grothendieck’s 1955 Question 9: A Quasi-Complete (LF)-Space That Is Not Complete (Lean 4)",
+  "shortTitle": "Grothendieck Q9 (LF)-Space Counterexample",
+  "date": "2026-12-23",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Functional Analysis",
+    "Locally Convex Spaces",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI ChatGPT + Lean 4.19.0",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 71,
+  "aiTimeToSolve": "4 days (following Dec 19 (LB)-space note)",
+  "isAnchor": false,
+  "whyItMatters": "Albanese, Bonet, Frerick, Peris, Wegner, and Wengenroth used ChatGPT to settle Grothendieck’s exact 1955 Question 9 in the negative—constructing a Lean 4–verified quasi-complete (LF)-space that is not complete.",
+  "summary": "In arXiv:2612.38577 (December 23, 2026), functional analysts Angela A. Albanese, José Bonet, Leonhard Frerick, Alfred Peris, Sven-Ake Wegner, and Jochen Wengenroth answer in the negative Alexander Grothendieck’s original 1955 Question 9 (Mem. AMS 16, Chap. II, p. 137): whether every quasi-complete (LF)-space is complete. Whereas their December 22 regular (LB)-space counterexample (arXiv:2612.35460) failed sequential completeness (and thus was not quasi-complete), they first prove that Banach steps cannot suffice for Question 9, then—after Peris prompted ChatGPT to attack Grothendieck’s original question—ChatGPT developed a Hausdorff inductive limit E of separable Fréchet spaces in which every bounded Cauchy net converges (quasi-complete), yet an explicit Cauchy net with no bounded tail converges in the completion Ê to a point outside E with dim(Ê/E) = 1. ChatGPT also generated the Lean 4.19.0 + Mathlib formalization (LF9.manuscript_real, LF9.manuscript_complex, LF9.no_bounded_tail, archived on Zenodo), verified by the Lean kernel over both ℝ and ℂ.",
+  "technicalHighlights": [
+    "Resolves Grothendieck’s exact 1955 Question 9 in the negative over both ℝ and ℂ by constructing a Hausdorff inductive limit E of separable Fréchet spaces that is quasi-complete yet incomplete (dim(Ê/E) = 1).",
+    "Proves why Banach steps ((LB)-spaces) cannot yield a quasi-complete incomplete space, requiring a genuine Fréchet-step (LF)-space with an explicit Cauchy net having no bounded tail.",
+    "ChatGPT developed the counterexample, proof, and Lean 4.19.0 + Mathlib formalization (Zenodo: 10.5281/zenodo.25555503), verified by the Lean kernel."
+  ],
+  "caveats": "Unrefereed arXiv preprint; while the main theorems over ℝ and ℂ (inductive-limit presentation, separability, quasi-completeness, incompleteness, codimension-one quotient, and bornologicity) are kernel-verified in Lean 4.19.0, the introductory argument about arbitrary (LB)-spaces lies outside the formalization.",
+  "contributors": [
+    "Angela A. Albanese",
+    "José Bonet",
+    "Leonhard Frerick",
+    "Alfred Peris",
+    "Sven-Ake Wegner",
+    "Jochen Wengenroth"
+  ],
+  "institutions": [
+    "Università del Salento",
+    "Universitat Politècnica de València",
+    "Universität Trier",
+    "Universität Hamburg"
+  ],
+  "scores": {
+    "foundational": 91,
+    "ripple": 85,
+    "verification": 90,
+    "velocity": 96
+  },
+  "scoreRationale": {
+    "foundational": "Directly settles Alexander Grothendieck’s exact 71-year-old Question 9 (1955) in the theory of topological vector spaces, strictly harder than the regular (LB)-space variant.",
+    "ripple": "Clarifies the boundary between quasi-completeness, sequential completeness, and completeness for (LF)-spaces and their bornologified completions.",
+    "verification": "Core theorems over both ℝ and ℂ are formally verified by the Lean 4.19.0 kernel with reproducible Zenodo artifacts, pending formal journal peer review.",
+    "velocity": "Advanced from the Dec 19 (LB)-space construction to a Lean-verified counterexample for Grothendieck’s original Fréchet-step Question 9 in four days."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.38577 — A quasi-complete (LF)-space that is not complete (Dec 23, 2026)",
+      "url": "https://arxiv.org/abs/2612.38577",
+      "type": "paper"
+    },
+    {
+      "label": "Zenodo (10.5281/zenodo.25555503) — Lean 4.19.0 formalization & verification log",
+      "url": "https://doi.org/10.5281/zenodo.25555503",
+      "type": "formal-verification"
+    }
+  ]
+}

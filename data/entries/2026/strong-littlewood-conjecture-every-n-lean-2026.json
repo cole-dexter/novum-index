@@ -1,0 +1,58 @@
+{
+  "id": "strong-littlewood-conjecture-every-n-lean-2026",
+  "title": "Strong Littlewood Conjecture for Every N & Simpler Inverse Theorem in Lean 4 (GPT-6.3 Astra & Claude Opus 5.6)",
+  "shortTitle": "Strong Littlewood Conjecture ∀N (Lean 4)",
+  "date": "2026-12-24",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Harmonic Analysis",
+    "Additive Combinatorics",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI GPT-6.3 Astra + Anthropic Claude Opus 5.6 + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "GPT-6.3 Astra produced a Lean 4–formalized proof of the strong Littlewood conjecture for every integer N (removing the large-N restriction) and a shorter, stronger inverse Littlewood theorem.",
+  "summary": "In arXiv:2612.39753 (December 24, 2026), Abdulaziz E. Alsalem reports a complete, Lean 4–formalized proof of the strong Littlewood conjecture for every integer N—eliminating the asymptotic large-N threshold of his earlier December 2026 preprint (arXiv:2612.03970)—alongside a dramatically shorter, stronger proof of the inverse Littlewood theorem. Specifically, Theorem 3.1 establishes that for every non-progression A ⊂ ℤ of size N, the L¹ norm of its exponential sum strictly exceeds that of the arithmetic progression [N] by an explicit absolute gap: ‖1_A^‖₁ ≥ ‖1_[N]^‖₁ + 1/32000. Theorem 2.1 generalizes the inverse Littlewood theorem from set indicators to all finitely supported integer-valued functions via a streamlined Balog–Szemerédi–Gowers and Freiman argument. The author explicitly discloses that the proofs are due to OpenAI’s GPT-6.3 Astra, with Anthropic’s Claude Opus 5.6 assisting in writing and simplifying Astra’s output, and the entire paper—including the computer-assisted finite-N verification—is formally verified in Lean 4 (Zenodo: 10.5281/zenodo.25565337).",
+  "technicalHighlights": [
+    "Proves the exact strong Littlewood conjecture for every N: any non-progression A ⊂ ℤ of size N satisfies ‖1_A^‖₁ ≥ ‖1_[N]^‖₁ + 1/32000.",
+    "Replaces a long, tedious inverse-theorem proof with a concise 8-page argument valid for all finitely supported integer functions a : ℤ → ℤ.",
+    "Proofs produced by GPT-6.3 Astra (simplified with Claude Opus 5.6) and fully formalized in Lean 4 (Zenodo: 10.5281/zenodo.25565337)."
+  ],
+  "caveats": "Brand-new unrefereed arXiv preprint; while the entire proof (including the finite-N computer-assisted case check) is formalized in Lean 4, independent multi-kernel auditing and journal peer review by harmonic analysts are still pending.",
+  "contributors": [
+    "Abdulaziz E. Alsalem"
+  ],
+  "institutions": [
+    "Independent Researcher"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 81,
+    "verification": 88,
+    "velocity": 94
+  },
+  "scoreRationale": {
+    "foundational": "Settles the exact strong Littlewood L¹ exponential-sum conjecture for all N with an explicit quantitative gap (1/32000) and strengthens the inverse theorem to all integer-valued functions.",
+    "ripple": "Demonstrates frontier LLMs both closing finite-N gaps in classical harmonic analysis and dramatically compressing prior proofs into clean, Lean-verified 8-page expositions.",
+    "verification": "Entire paper and computer-assisted proof are formally verified in Lean 4 with an archived Zenodo artifact, pending independent kernel audit and peer review.",
+    "velocity": "Closed the remaining finite-N gap and simplified the inverse theorem within weeks of the initial Dec 2026 large-N proof."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.39753 — The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem (Dec 24, 2026)",
+      "url": "https://arxiv.org/abs/2612.39753",
+      "type": "paper"
+    },
+    {
+      "label": "Zenodo (10.5281/zenodo.25565337) — Lean 4 formalization of the Strong Littlewood Conjecture for every N",
+      "url": "https://doi.org/10.5281/zenodo.25565337",
+      "type": "formal-verification"
+    }
+  ]
+}
