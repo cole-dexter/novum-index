@@ -1,0 +1,53 @@
+{
+  "id": "rokicki-gilbert-howie-groups-finite-lean-2026",
+  "title": "Tomas Rokicki & Claude Fable 5.2: Finiteness of the Last Two Unresolved Gilbert–Howie Groups H(9,4) and H(9,7) (Lean 4 Verified)",
+  "shortTitle": "Gilbert–Howie Groups H(9,4), H(9,7) Finite",
+  "date": "2026-12-15",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Group Theory",
+    "Combinatorial Group Theory",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Claude Fable 5.2 + Lean 4 & Knuth–Bendix Completion",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 17,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Tomas Rokicki and Claude Fable 5.2 proved the last two unresolved Gilbert–Howie groups H(9,4) and H(9,7) are finite, completing the hyperbolicity and Tits-alternative classification with Lean 4 soundness proofs.",
+  "summary": "In a December 15, 2026 arXiv preprint (arXiv:2612.24883), Tomas Rokicki—working with Anthropic’s Claude Fable 5.2—proved that the two remaining unresolved length-11 group presentations G₇ and G₄ are finite of orders 333 and 86,184, establishing that the two Gilbert–Howie cyclically presented groups left open since O’Brien (2009), Howie–Williams, and Chinyere–Williams are finite: H(9,7) ≅ ℤ₃₇ and H(9,4) ≅ ℤ₁₉ × PSL(2,8). This resolves the final two open cases for hyperbolicity and the Tits alternative among all groups of Fibonacci type, and shows that O’Brien’s perfect kernel K in H(9,4) is trivial. While G₄ resisted direct coset enumeration beyond 2³¹ cosets and Knuth–Bendix completion past 6.1 × 10⁹ rules, Claude Fable 5.2 discovered a four-step elementary proof (constructing an element t with t³ = 1 having at most 28 commuting conjugates, bounding G₄/⟨⟨t⟩⟩ via a 1.8 × 10⁸-rule Knuth–Bendix completion, and proving t = 1 over 𝔽₃²⁸), wrote the verification software, and drafted the paper. Both the relator derivation and the group order are checked by a verifier whose soundness is formally proved in Lean 4.",
+  "technicalHighlights": [
+    "Proves H(9,7) ≅ ℤ₃₇ and H(9,4) ≅ ℤ₁₉ × PSL(2,8) (shift extensions G₇ and G₄ of orders 333 and 86,184), closing the final two unresolved cases for hyperbolicity and the Tits alternative in groups of Fibonacci type.",
+    "Claude Fable 5.2 discovered the four-step algebraic decomposition for G₄ that bypassed intractable brute-force coset enumeration (>2³¹ cosets), wrote the computational software, and drafted the manuscript.",
+    "Both the decisive relator derivation from the two defining relators and the order of G₄ are checked by a certificate verifier whose soundness is formally proved in Lean 4."
+  ],
+  "caveats": "The finiteness of H(9,7) via G₇ was independently observed in August 2026 by Ustiuzhanina, while the much harder H(9,4) / G₄ proof is the centerpiece AI-assisted result; the paper is an arXiv preprint awaiting journal peer review.",
+  "contributors": [
+    "Tomas Rokicki"
+  ],
+  "institutions": [
+    "Independent Researcher"
+  ],
+  "scores": {
+    "foundational": 78,
+    "ripple": 72,
+    "verification": 92,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Completes the classification of hyperbolicity and the Tits alternative for all Gilbert–Howie groups of Fibonacci type by settling the last two stubborn cases left open since 2009.",
+    "ripple": "Demonstrates a clean hybrid paradigm where an LLM discovers subtle conjugacy/quotient decompositions that unlock otherwise intractable Knuth–Bendix and coset-enumeration computations.",
+    "verification": "Both the decisive relator derivation and the group order of G₄ are checked by a standalone certificate checker whose soundness is formally proved in Lean 4, with full data and certificates released.",
+    "velocity": "Solved a notorious small-presentation group-theory problem that had defeated 2³¹-coset and 6.1×10⁹-rule automated searches via an AI-discovered four-step proof."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.24883 — The Gilbert-Howie groups H(9,4) and H(9,7) are finite (Tomas Rokicki, Dec 15, 2026)",
+      "url": "https://arxiv.org/abs/2612.24883",
+      "type": "paper"
+    }
+  ]
+}

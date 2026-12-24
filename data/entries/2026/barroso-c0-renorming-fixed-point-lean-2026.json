@@ -1,0 +1,53 @@
+{
+  "id": "barroso-c0-renorming-fixed-point-lean-2026",
+  "title": "Cleon S. Barroso: Equivalent Renorming of c₀ with the Fixed Point Property (AI-Assisted & Lean 4 Verified)",
+  "shortTitle": "Renorming of c₀ with Fixed Point Property",
+  "date": "2026-12-15",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Functional Analysis",
+    "Banach Space Geometry",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Generative AI + Lean 4 / Mathlib",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 18,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Cleon S. Barroso with generative AI constructed an equivalent norm on real c₀ arbitrarily close to ‖·‖∞ with the full fixed point property for nonexpansive maps, settling a classic Banach-space problem in Lean 4.",
+  "summary": "In a December 15, 2026 arXiv preprint (arXiv:2612.25339), functional analyst Cleon S. Barroso (Universidade Federal do Ceará) resolved a long-standing open problem in metric fixed-point theory raised after P.-K. Lin’s landmark 2008 renorming of ℓ₁: for every η > 0, he constructs an equivalent norm N on real c₀ satisfying ‖x‖∞ ≤ N(x) ≤ (1 + η)‖x‖∞ under which every nonexpansive self-map of every nonempty bounded closed convex set has a fixed point (the full fixed point property, FPP). Extending nonexpansive maps to the coordinatewise closure in ℓ∞ via averaged truncations, the proof uses normal structure to obtain a fixed point of the extension and then applies two tail-comparison estimates and a subdivision argument to show that any fixed point outside c₀ forces the original map to be the identity—also establishing that every convex subset of the fixed-point set of any non-identity nonexpansive map is relatively weakly compact. The author explicitly states that generative AI contributed substantially to both the construction and the proof, and that the main theorem has been formally verified in Lean 4 using Mathlib.",
+  "technicalHighlights": [
+    "Constructs, for every η > 0, an equivalent norm N on real c₀ with ‖x‖∞ ≤ N(x) ≤ (1+η)‖x‖∞ possessing the full fixed point property (FPP) for nonexpansive self-maps of bounded closed convex sets.",
+    "Proves a rigidity theorem: any nonexpansive self-map with a fixed point of its ℓ∞ coordinatewise extension outside c₀ must be the identity, implying relative weak compactness of convex fixed-point subsets for all non-identity maps.",
+    "Explicitly credits generative AI with substantial contributions to the norm construction and proof, with the main theorem formally verified in Lean 4 using Mathlib."
+  ],
+  "caveats": "Submitted as an arXiv preprint awaiting journal peer review; the author notes that the main theorem is formally verified in Lean 4 using Mathlib and that the complete Lean formalization repository is being released separately.",
+  "contributors": [
+    "Cleon S. Barroso"
+  ],
+  "institutions": [
+    "Universidade Federal do Ceará"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 76,
+    "verification": 86,
+    "velocity": 83
+  },
+  "scoreRationale": {
+    "foundational": "Settles the c₀ counterpart to P.-K. Lin’s famous 2008 ℓ₁ renorming theorem, proving that nonreflexive c₀ admits arbitrarily small equivalent renormings with the full fixed point property.",
+    "ripple": "Advances Banach space renorming theory and metric fixed-point rigidity via a new coordinatewise-closure tail-comparison method.",
+    "verification": "Authored by a specialist in Banach space fixed-point theory and formally verified in Lean 4 using Mathlib, docked modestly pending public release of the Lean artifact and journal refereeing.",
+    "velocity": "Generative AI contributed substantially to discovering the norm construction and proof for an 18-year-old functional analysis problem."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.25339 — A renorming of c_0 with the fixed point property (Cleon S. Barroso, Dec 15, 2026)",
+      "url": "https://arxiv.org/abs/2612.25339",
+      "type": "paper"
+    }
+  ]
+}

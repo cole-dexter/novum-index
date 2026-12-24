@@ -1,0 +1,69 @@
+{
+  "id": "cornell-gptc-ptpb3bi-superconductor-nature-materials-2026",
+  "title": "Cornell AI-MI & Princeton: GP-Tc Predicts Superconductor PtPb₃Bi Within 0.05 K and Uncovers Electron-Affinity Organizing Principle",
+  "shortTitle": "GP-Tc Predicts Superconductor PtPb₃Bi",
+  "date": "2026-12-16",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Superconductivity",
+    "Condensed Matter Physics",
+    "Quantum Materials"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "GP-Tc (Graphlet-Histogram Gaussian Process) + AI Literature Search",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Peer-reviewed in Nature Materials, Cornell’s GP-Tc model uncovered electron-affinity difference distributions as a superconductivity principle—predicting PtPb₃Bi at 2.93 K, confirmed experimentally at 2.98 K (0.05 K error).",
+  "summary": "Published in Nature Materials on December 16, 2026 (DOI: 10.1038/s41563-026-02819-9), researchers from the NSF AI Materials Institute (AI-MI) at Cornell University, Princeton University, the University of Pennsylvania, and MIT introduced GP-Tc, an interpretable Gaussian process model trained on a century of experimental superconductivity data using crystal graphlet histograms. Feature analysis revealed that just four local-bonding descriptors—centered on the distribution of electron-affinity differences between neighboring atoms and interatomic bond distances—capture Tc trends across both conventional and unconventional (cuprate, iron-based, nickelate) superconductor families. Scanning ~185,000 inorganic crystal structures paired with an AI-driven literature search, GP-Tc predicted that the overlooked compound PtPb₃Bi would superconduct at Tc = 2.93 K; chemists in Leslie Schoop’s lab at Princeton synthesized single crystals and experimentally measured bulk superconductivity at Tc = 2.98 K—the first quantitative agreement (within 0.05 K) between an AI-predicted and experimentally measured Tc for a newly discovered superconductor. Follow-up synthesis of the same structure type yielded three additional superconductors (MPb₄₋ₓBiₓ for M = Au, Pd, Rh at 4.9 K, 4.2 K, and 3.4 K), alongside >1,000 previously unreported candidates predicted above 10 K.",
+  "technicalHighlights": [
+    "Achieved the first quantitative AI-to-experiment Tc match on a newly discovered superconductor: GP-Tc predicted PtPb₃Bi at 2.93 K and Princeton experimentalists measured bulk superconductivity at 2.98 K (0.05 K difference).",
+    "Interpretable graphlet-histogram analysis identified neighboring-atom electron-affinity difference distributions (rather than electronegativity) as a compact physical organizing principle spanning conventional and unconventional superconductors.",
+    "Guided the experimental discovery of a wider superconducting family (MPb₄₋ₓBiₓ with M = Au, Pd, Rh at 4.9 K, 4.2 K, and 3.4 K) and surfaced >1,000 unstudied candidate materials with predicted Tc > 10 K from 185,000 crystal structures."
+  ],
+  "caveats": "PtPb₃Bi is a low-temperature conventional superconductor (2.98 K) rather than a high-Tc breakthrough, and the 0.05 K agreement applies to this specific experimental test; most of the >1,000 higher-Tc candidates remain unsynthesized and unverified in the lab.",
+  "contributors": [
+    "Omri Lesser",
+    "Aaditya Panigrahi",
+    "Yanjun Liu",
+    "Natalie Maus",
+    "Krishnanand Mallayya",
+    "Leslie M. Schoop",
+    "Jacob R. Gardner",
+    "Kilian Q. Weinberger",
+    "Eun-Ah Kim"
+  ],
+  "institutions": [
+    "Cornell University (NSF AI-MI)",
+    "Princeton University",
+    "University of Pennsylvania",
+    "MIT"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 86,
+    "verification": 94,
+    "velocity": 83
+  },
+  "scoreRationale": {
+    "foundational": "Uncovers a compact, experimentally measurable physical organizing principle (electron-affinity difference distributions) unifying Tc prediction across conventional and unconventional superconductors.",
+    "ripple": "Demonstrates quantitative closed-loop AI-to-synthesis superconductor discovery, opens a new intermetallic superconductor family, and releases an open web platform plus >1,000 unstudied candidates.",
+    "verification": "Peer-reviewed in Nature Materials with direct single-crystal synthesis, electrical resistivity, magnetization, and specific-heat confirmation within 0.05 K of the blind prediction.",
+    "velocity": "Screened 185,000 inorganic crystal structures and cross-checked tens of thousands of papers to pinpoint an overlooked 50-year-old compound and launch an entire new superconducting family."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Materials — Electron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb3Bi (Dec 16, 2026)",
+      "url": "https://doi.org/10.1038/s41563-026-02819-9",
+      "type": "paper"
+    },
+    {
+      "label": "Cornell Chronicle — Chemical clue leads custom AI model to new family of superconductors (Dec 16, 2026)",
+      "url": "https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors",
+      "type": "announcement"
+    }
+  ]
+}

@@ -60,6 +60,11 @@
       "label": "OpenAI Math Repository — history.md (December 19, 2026 Release: Family 386)",
       "url": "https://github.com/openai/math/blob/main/history.md",
       "type": "paper"
+    },
+    {
+      "label": "Clay Mathematics Institute — Millennium Prize Problems Update (Dec 23, 2026)",
+      "url": "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+      "type": "announcement"
     }
   ]
 }
