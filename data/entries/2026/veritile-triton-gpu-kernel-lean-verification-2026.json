@@ -1,0 +1,59 @@
+{
+  "id": "veritile-triton-gpu-kernel-lean-verification-2026",
+  "title": "VeriTile: Machine-Checked Lean 4 Verification of Triton GPU Kernels (Including FlashAttention) with LLM Agents",
+  "shortTitle": "VeriTile: Lean 4 Verification of GPU Kernels",
+  "date": "2026-12-15",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Formal Verification",
+    "GPU Systems & Compilers",
+    "Autonomous Agents"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "VeriTile / TileProver LLM Agents + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "VeriTile embeds Triton GPU kernels in Lean 4 with TileProver LLM agents—verifying FlashAttention’s forward pass, proving 176/177 real-arithmetic goals, and settling 391/417 floating-point equivalences and bugs.",
+  "summary": "Posted to arXiv on December 15, 2026 (arXiv:2612.23724) by Zenan Li, Ziran Yang, Mike He, Zhaoyu Li, Aarti Gupta, and Kaiyu Yang (Princeton University and Meta FAIR), VeriTile is a Lean 4 formal-verification framework for GPU kernels written in Triton—the Python-based language powering PyTorch’s TorchInductor compiler and modern AI training workloads. Embedding Triton’s execution semantics directly into Lean 4 (so kernels can be transcribed nearly line-by-line) alongside bit-level IEEE-754 FP32/FP16/BF16/FP8 semantics, VeriTile handles floating-point transformations via equivalence modulo rewrite rules (each either proved bit-exact in Lean or empirically validated for zero bias/peak-error amplification on GPUs and tracked as an explicit assumption). Paired with TileProver—which equips LLM agents with reusable lemmas and specialized tactics—VeriTile verifies complex kernels including the forward pass of FlashAttention. Across VeriTileBench (518 tasks drawn from TritonBench-G, PyTorch/Triton issues, and pretraining workloads), VeriTile formalizes 417 tasks (81%), proves 176 of 177 real-arithmetic correctness goals, and settles 391 of 417 floating-point equivalence goals (proving 364 equivalences and refuting all 27 formalized buggy pairs with concrete counterexamples).",
+  "technicalHighlights": [
+    "Embeds Triton GPU semantics (including FP32, FP16, BF16, FP8, reductions, matrix products, and pointer masks) in Lean 4 and proves complex production kernels including the FlashAttention forward pass.",
+    "On VeriTileBench (518 real-world Triton/PyTorch tasks), formalizes 417 tasks, proves 176/177 real-arithmetic correctness goals, and settles 391/417 (94%) floating-point equivalence goals (364 proved, 27/27 buggy pairs refuted).",
+    "Demonstrates that TileProver’s Lean lemma library and tactics improve proof success across every evaluated LLM and agent harness."
+  ],
+  "caveats": "Posted as an arXiv preprint awaiting conference/journal peer review; approximate floating-point rewrites (such as reassociation) rely on statistical GPU validation as explicit assumptions rather than bit-exact proofs, and 101 of 518 benchmark tasks remain outside the current formalized subset.",
+  "contributors": [
+    "Zenan Li",
+    "Ziran Yang",
+    "Mike He",
+    "Zhaoyu Li",
+    "Aarti Gupta",
+    "Kaiyu Yang"
+  ],
+  "institutions": [
+    "Princeton University",
+    "Meta FAIR"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 88,
+    "verification": 87,
+    "velocity": 85
+  },
+  "scoreRationale": {
+    "foundational": "Establishes a practical formal semantics for Triton GPU kernels and floating-point equivalence modulo rewrite rules in Lean 4, overcoming silent numerical-bug barriers in ML compilers.",
+    "ripple": "Directly enables machine-checked guarantees for LLM-written and compiler-generated GPU kernels (including FlashAttention) across modern AI training infrastructure.",
+    "verification": "All verified kernel equivalences and counterexamples are machine-checked by Lean 4 with explicit tracking of any statistically validated approximate FP rewrite assumptions.",
+    "velocity": "TileProver LLM agents automatically settled 94% of 417 formalized floating-point GPU kernel verification goals, a task previously requiring specialized manual proof engineering."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.23724 — VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents (Dec 15, 2026)",
+      "url": "https://arxiv.org/abs/2612.23724",
+      "type": "paper"
+    }
+  ]
+}

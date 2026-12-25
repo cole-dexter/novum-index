@@ -1,0 +1,59 @@
+{
+  "id": "defant-axiomprover-schubert-positivity-tasep-2026",
+  "title": "Colin Defant & AxiomProver: Schubert Positivity for the Inhomogeneous Multispecies TASEP on a Ring (Lean 4 Formalized)",
+  "shortTitle": "Schubert Positivity for Ring TASEP (Lean)",
+  "date": "2026-12-21",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Algebraic Combinatorics",
+    "Algebraic Geometry",
+    "Interacting Particle Systems"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Human–AI Collaboration + AxiomProver (Lean 4)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Colin Defant in human–AI collaboration proved the Lam–Williams and Cantini Schubert-positivity conjectures for the inhomogeneous multispecies TASEP on a ring, with main theorems formalized in Lean 4 by AxiomProver.",
+  "summary": "Posted to arXiv on December 21, 2026 (arXiv:2612.35056), Harvard combinatorialist Colin Defant proved the Schubert positivity conjectures of Lam–Williams and Cantini for the inhomogeneous multispecies totally asymmetric simple exclusion process (TASEP) on a ring. For n particles on an n-site ring swapping clockwise at rates x_i + u_{n+1-j}, the paper proves that each suitably normalized steady-state probability—even after dividing out the largest product of jump rates—is a nonnegative integer linear combination of products of Schubert polynomials S_σ(x)S_τ(u). Combining Cantini’s exchange equations with an explicit tower of projective bundles to realize coefficient extraction as a geometric pushforward, the work also yields a geometric interpretation of the Schubert coefficients and a Schubert positivity theorem for multiline queues with marked vacancies. Defant reports the proofs as a human–AI collaboration and notes that the main results were formalized in Lean 4 by AxiomProver.",
+  "technicalHighlights": [
+    "Proves the Lam–Williams and Cantini conjectures that normalized steady-state probabilities of the inhomogeneous multispecies TASEP on a ring are Schubert-positive in (x, u), even after factoring out the maximal jump-rate product.",
+    "Constructs a tower of projective bundles interpreting Cantini exchange-equation coefficient extraction as a geometric pushforward, extending Schubert positivity to multiline queues with marked vacancies.",
+    "Main results were formalized in Lean 4 by AxiomProver alongside human–AI proof development."
+  ],
+  "caveats": "Recent arXiv preprint awaiting journal peer review; as noted by State of Proof (Dec 24, 2026), the Lean repository takes five literature facts as hypotheses and independent comparator replay has not yet been completed.",
+  "contributors": [
+    "Colin Defant"
+  ],
+  "institutions": [
+    "Harvard University",
+    "Axiom Math"
+  ],
+  "scores": {
+    "foundational": 81,
+    "ripple": 78,
+    "verification": 79,
+    "velocity": 84
+  },
+  "scoreRationale": {
+    "foundational": "Settles the Lam–Williams and Cantini Schubert-positivity conjectures bridging integrable probability (multispecies TASEP) with Schubert calculus and projective-bundle geometry.",
+    "ripple": "Provides a geometric pushforward interpretation of steady-state TASEP coefficients and extends Schubert positivity to multiline queues with marked vacancies.",
+    "verification": "Authored by a leading algebraic combinatorialist with AxiomProver Lean 4 formalization of the main results, tempered until the five literature hypotheses and independent comparator checks are audited.",
+    "velocity": "Demonstrates rapid end-to-end human–AI proof discovery paired with automated Lean 4 formalization in algebraic combinatorics."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.35056 — Schubert Positivity for the Inhomogeneous TASEP on a Ring (Colin Defant, Dec 21, 2026)",
+      "url": "https://arxiv.org/abs/2612.35056",
+      "type": "paper"
+    },
+    {
+      "label": "State of Proof — Paper Watch Record for arXiv:2612.35056 (Dec 24, 2026)",
+      "url": "https://stateofproof.org/paper-watch/arxiv-2612-35056",
+      "type": "explainer"
+    }
+  ]
+}

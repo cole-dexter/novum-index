@@ -1,0 +1,65 @@
+{
+  "id": "openai-tasaki-haldane-gap-spin1-heisenberg-2026",
+  "title": "OpenAI & Hal Tasaki: Space-Time Proof of the 43-Year-Old Haldane Gap Conjecture and Unique Infinite Spin-1 Heisenberg Ground State",
+  "shortTitle": "Haldane Gap & Spin-1 Heisenberg Ground State",
+  "date": "2026-10-27",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Mathematical Physics",
+    "Condensed Matter Physics",
+    "Quantum Spin Chains"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "OpenAI Internal Reasoning Model + ChatGPT Astra",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 43,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "OpenAI’s internal model proved the 43-year-old Haldane gap conjecture for the spin-1 Heisenberg chain via a space-time criterion; Hal Tasaki vetted the proof and, with ChatGPT Astra, proved bulk ground-state uniqueness.",
+  "summary": "In its October 6, 2026 mathematical release, OpenAI published two manuscripts produced by an internal model proving the 43-year-old Haldane gap conjecture (formulated by Duncan Haldane in 1981–1983 and central to his 2016 Nobel Prize in Physics) for the spin-1 antiferromagnetic Heisenberg chain—establishing a unique ground state and uniform positive spectral gap for even periodic chains (L ≥ 60) and open chains with boundary fields via an unexpectedly simple space-time finite-size criterion linking thermal traces to spatial transfer operators. Leading mathematical physicist Hal Tasaki (Gakushuin University, co-creator of the AKLT model) independently scrutinized the analytic proof with pencil, paper, and ChatGPT Astra, published two expository notes verifying the analytic framework (Oct 18, 2026), and then collaborated directly with ChatGPT Astra to extend the machinery in arXiv:2610.34330 (Oct 27, 2026): proving operator-algebraic uniqueness of the translation-invariant ground state for the infinite S = 1 Heisenberg chain and the J–D model for small single-ion anisotropy |D| (without assuming a gap or spin-rotation symmetry for competing states), chronicled in his December 24, 2026 retrospective.",
+  "technicalHighlights": [
+    "Proves the 1983 Haldane gap conjecture for even periodic spin-1 antiferromagnetic Heisenberg chains (γ_L > (4/105) log(80/79) for even L ≥ 60; γ_L > log(20)/784 for even L ≥ 2304) and boundary-field open chains via a novel space-time transfer-operator criterion.",
+    "Hal Tasaki (co-author of the AKLT model) independently verified the analytic structure and published two expository reconstructions (Oct 18, 2026).",
+    "Collaborating with ChatGPT Astra, Tasaki extended the method (arXiv:2610.34330) to prove uniqueness, purity, and stretched-exponential local convergence of the translation-invariant ground state of the infinite S = 1 Heisenberg and small-|D| J–D chains."
+  ],
+  "caveats": "OpenAI’s original Haldane-gap manuscripts and Tasaki’s arXiv:2610.34330 extension remain preprints awaiting formal journal peer review and Lean formalization; while Tasaki vetted the analytic argument, full independent replication of all finite-size numerical certificate inputs is still ongoing, and non-translation-invariant infinite-chain ground states remain open.",
+  "contributors": [
+    "Hal Tasaki",
+    "OpenAI Research Team"
+  ],
+  "institutions": [
+    "OpenAI",
+    "Gakushuin University"
+  ],
+  "scores": {
+    "foundational": 94,
+    "ripple": 88,
+    "verification": 81,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Resolves one of the most iconic 43-year-old open mathematical problems in quantum many-body physics (the spin-1 Haldane gap) and establishes rigorous bulk ground-state uniqueness for the infinite chain.",
+    "ripple": "Introduces a tractable space-time transfer-operator finite-size criterion already spawning follow-up tensor-network and gap-stability theorems across quantum spin systems.",
+    "verification": "Analytic framework independently vetted and extended by Hal Tasaki—one of the field’s foremost authorities—but awaits formal peer review, full numerical-certificate replay, and proof-assistant formalization.",
+    "velocity": "OpenAI’s model discovered the space-time criterion autonomously, and Tasaki with ChatGPT Astra compressed what he estimated as several years of follow-up research into days."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2610.34330 — On the uniqueness of translation-invariant ground states of the S=1 Heisenberg and J–D antiferromagnetic chains (Hal Tasaki, Oct 27, 2026)",
+      "url": "https://arxiv.org/abs/2610.34330",
+      "type": "paper"
+    },
+    {
+      "label": "Hal Tasaki — OpenAI’s proof of the Haldane gap in the S=1 antiferromagnetic Heisenberg chain (Expository Notes, Oct 18, 2026)",
+      "url": "https://haltasaki.github.io/writings/AI/OpenAI_Haldane.html",
+      "type": "explainer"
+    },
+    {
+      "label": "Hal Tasaki — 2026: A Space-Time Criterion or: Can We Learn to Stop Worrying and Love AI? (Dec 24, 2026)",
+      "url": "https://haltasaki.github.io/writings/AI/2026_A_Space-Time_Criterion.html",
+      "type": "announcement"
+    }
+  ]
+}

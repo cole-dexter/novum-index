@@ -1,0 +1,58 @@
+{
+  "id": "refuto-lean-misformalization-auditor-2026",
+  "title": "Refuto: Interpretation-Based Lean 4 Auditor with LLM Agents Certifies 21 Real Defects in Public Formal Math Libraries",
+  "shortTitle": "Refuto: Interpretation-Based Lean 4 Auditor",
+  "date": "2026-12-17",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Formal Verification",
+    "Programming Languages",
+    "AI Safety & Auditing"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Refuto (Padoa Separation + Isolated LLM Agents + Lean 4 Kernel)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "UC Davis’s Refuto pairs Padoa separation with isolated LLM agents to audit Lean 4 formalizations—catching 37/51 silent bugs with zero false alarms and producing kernel-checked counterexamples for 21 real public defects.",
+  "summary": "Posted to arXiv on December 17, 2026 (arXiv:2612.29792) by Yifeng He, Xiaoyun Gong, Yinzhe Zhao, Jicheng Wang, Wenbo Chen, and Hao Chen (University of California, Davis), Refuto addresses the central trust gap in AI-generated formal mathematics: a Lean 4 kernel certifies logical deduction from definitions, not whether those definitions faithfully match the mathematical claim (its 'reading'). Formalizing testing-by-interpretation inside Lean 4—using Padoa separations to exhibit admissible re-interpretations violating a reference claim and protection proofs to certify definition fidelity—Refuto fixes proof obligations deterministically by host rule, delegates search to isolated LLM agents, and replays every witness in a fresh Lean 4 kernel over only the three standard axioms. Without manuscript references, Refuto detects 74 of 144 real misformalizations in Corrigenda and refutes all 60 false ProofNet statements; with body-blind references, it catches 37 of 51 instance-falsifying edits in Errata with zero false alarms. Auditing five public Lean repositories, Refuto produced kernel-checked Lean counterexamples for 21 real defects—turning 11 prose-reported discrepancies (including a Lean 0/0 = 0 continuity defect in OpenAI’s NavierStokesAndEuler) into formal counterexamples and reporting 10 new upstream defects (6 confirmed, 1 acknowledged).",
+  "technicalHighlights": [
+    "Formalizes Padoa-separation and protection-proof auditing in Lean 4, proving that even 812 passing theorems can leave a misdefined predicate unconstrained without interpretation testing.",
+    "Catches 74/144 real misformalizations reference-free, refutes 60/60 false ProofNet statements, and catches 37/51 instance-falsifying edits with zero false alarms (whereas self-directed agents produce false alarms on faithful code).",
+    "Produced kernel-checked Lean 4 counterexamples for 21 defects across five public formal-math repositories, including certifying a 0/0 = 0 continuity gap in OpenAI’s NavierStokesAndEuler and uncovering 10 new upstream defects (6 confirmed)."
+  ],
+  "caveats": "Posted as an arXiv preprint awaiting peer review; as the authors note, interpretation testing can refute a reading or expose under-constrained definitions, but cannot by itself confirm informal-to-formal fidelity without human review of reference readings.",
+  "contributors": [
+    "Yifeng He",
+    "Xiaoyun Gong",
+    "Yinzhe Zhao",
+    "Jicheng Wang",
+    "Wenbo Chen",
+    "Hao Chen"
+  ],
+  "institutions": [
+    "University of California, Davis"
+  ],
+  "scores": {
+    "foundational": 81,
+    "ripple": 87,
+    "verification": 89,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Provides a principled logical foundation (Padoa separation and protection certificates) for auditing specification fidelity in mechanized mathematics.",
+    "ripple": "Directly addresses the single biggest vulnerability in the 2026 explosion of multi-million-line AI-generated Lean libraries by supplying a zero-false-alarm kernel-checked auditor.",
+    "verification": "Every refutation and separation witness is replayed in a fresh Lean 4 kernel over only standard axioms, backed by 21 concrete defects in public repositories (6 newly confirmed upstream).",
+    "velocity": "Automates detection of subtle misformalizations and Lean junk-value bugs across large repositories that previously required painstaking manual inspection by domain experts."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.29792 — Refuto: Testing Formalized Mathematics by Interpretation (Dec 17, 2026)",
+      "url": "https://arxiv.org/abs/2612.29792",
+      "type": "paper"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "ramulus-delaunay-stretch-factor-2026",
+  "title": "Ramulus: Persistent Multi-Agent Research System Proves Exact Stretch Factor (1.5934986…) of Planar Delaunay Triangulations",
+  "shortTitle": "Ramulus: Exact Delaunay Stretch Factor",
+  "date": "2026-12-24",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Computational Geometry",
+    "Autonomous Agents",
+    "Discrete Geometry"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Ramulus Multi-Agent Research-Tree System + Interval Arithmetic",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 39,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "USTC’s persistent multi-agent research system Ramulus resolved the nearly 40-year-old planar Delaunay triangulation stretch-factor problem with two independent interval-arithmetic-verified proofs that C_D = 1.5934986….",
+  "summary": "Posted to arXiv on December 24, 2026 (arXiv:2612.41435) by Guanlin Mo, Kangke Cheng, and Hu Ding (University of Science and Technology of China), Ramulus is a multi-agent system designed for sustained, multi-session research by maintaining an external claim-and-route research tree enforced by a deterministic engine. Closing a nearly four-decade-old open problem in computational geometry—determining the exact worst-case stretch factor C_D of planar Delaunay triangulations, previously bracketed between 1.5932 and 1.5949—Ramulus produced two independent proofs that C_D = 1.5934986…: first across two campaigns via chains of circumdisks (discovering the exact candidate, matching lower-bound constructions, and proving the tight bound), and second via a direct triangulation proof bypassing the chains-of-disks framework used since 2011. Both proofs were checked by the authors with all numerical steps certified by interval arithmetic. Demonstrating end-to-end research initiation as well, Ramulus also posed ten new questions on Delaunay analysis of LLM representations from a one-paragraph prompt and completed a full study certifying query-by-query what a dense retrieval index cannot retrieve.",
+  "technicalHighlights": [
+    "Resolves the nearly 40-year-old planar Delaunay triangulation worst-case stretch factor problem (previously bounded in [1.5932, 1.5949]), proving C_D = 1.5934986… via two independent proofs.",
+    "Second proof works directly on Delaunay triangulations without the chains-of-disks machinery that had dominated upper-bound proofs since 2011, with all numerical inequalities certified via interval arithmetic.",
+    "Stores long-horizon mathematical progress in an engine-enforced external research tree so fresh agents can sustain multi-campaign research from initial problem formulation to closure."
+  ],
+  "caveats": "Posted as a fresh December 24, 2026 arXiv preprint; while the authors checked both proofs and certified numerical bounds with interval arithmetic, the proofs are not formalized in Lean 4 and await independent peer review by computational geometers.",
+  "contributors": [
+    "Guanlin Mo",
+    "Kangke Cheng",
+    "Hu Ding"
+  ],
+  "institutions": [
+    "University of Science and Technology of China (USTC)"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 84,
+    "verification": 78,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Determines the exact worst-case stretch factor of planar Delaunay triangulations—one of computational geometry’s most famous long-open quantitative constants—via two distinct proofs.",
+    "ripple": "Demonstrates that decoupling persistent research state (claim trees) from stateless agent sessions enables autonomous systems to sustain multi-campaign mathematical and CS discovery.",
+    "verification": "Both proofs were vetted by the authors and all numerical inequalities verified with interval arithmetic, pending independent refereeing and formalization.",
+    "velocity": "Closed a nearly four-decade open problem with two independent proofs and initiated a separate complete retrieval-certification study within a unified agentic framework."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.41435 — Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure (Dec 24, 2026)",
+      "url": "https://arxiv.org/abs/2612.41435",
+      "type": "paper"
+    }
+  ]
+}
