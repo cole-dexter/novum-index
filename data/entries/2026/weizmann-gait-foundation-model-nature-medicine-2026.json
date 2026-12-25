@@ -1,0 +1,65 @@
+{
+  "id": "weizmann-gait-foundation-model-nature-medicine-2026",
+  "title": "Weizmann Institute: 3D Skeletal-Motion Gait Foundation Model Predicts 1,887 Health Phenotypes Across 18 Body Systems",
+  "shortTitle": "Weizmann 3D Gait Foundation Model",
+  "date": "2026-11-06",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Digital Biomarkers",
+    "Foundation Models",
+    "Clinical Medicine"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "3D Skeletal-Motion Gait Foundation Model (Weizmann Institute)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature Medicine, Weizmann’s 3D skeletal-motion foundation model predicts 1,887 of 3,210 clinical phenotypes across 18 body systems from a single depth camera, establishing gait as a multisystem biomarker.",
+  "summary": "Published in Nature Medicine on November 6, 2026 (Nature Medicine 32(11): 4256–4267; DOI: 10.1038/s41591-026-04724-9), Adam Gabet, Sarah Kohn, Guy Lutsker, Eran Segal, and colleagues at the Weizmann Institute of Science trained a foundation model on three-dimensional skeletal motion recorded via a single depth camera during five brief motor tasks from 3,328 deeply phenotyped adults in the Human Phenotype Project. Replacing hand-engineered gait parameters (stride length, cadence) with full-body spatiotemporal embeddings, the model outperformed classical features for predicting chronological age (r = 0.69), BMI (r = 0.91), and visceral adipose tissue area (r = 0.83), and significantly predicted 1,887 of 3,210 tested clinical phenotypes. Even after controlling for age, BMI, visceral fat, and height, gait embeddings delivered independent predictive gains across all 18 body systems in males and 17 of 18 in females—improving prediction of clinical diagnoses and medication use—while anatomical ablations discovered a physiological division of information: leg dynamics dominate metabolic and frailty signatures whereas torso dynamics encode sleep and lifestyle phenotypes.",
+  "technicalHighlights": [
+    "Learned 3D skeletal-motion embeddings from a single depth camera significantly predicted 1,887 of 3,210 deeply phenotyped clinical traits across 3,328 adults (BMI r = 0.91, visceral fat r = 0.83, age r = 0.69).",
+    "Added independent predictive signal beyond age, BMI, visceral fat, and height across all 18 body systems in males and 17 of 18 in females, improving clinical diagnosis and medication-use prediction.",
+    "Anatomical ablation uncovered a distinct biomechanical encoding: lower-limb dynamics carry metabolic and frailty signals while torso dynamics encode sleep and lifestyle phenotypes."
+  ],
+  "caveats": "Trained and evaluated on the single-cohort Israeli Human Phenotype Project using a clinical depth camera; multi-ethnic external validation, longitudinal outcome trials, and translation to ordinary consumer RGB smartphones remain future steps.",
+  "contributors": [
+    "Adam Gabet",
+    "Sarah Kohn",
+    "Guy Lutsker",
+    "Shira Gelman",
+    "Anastasia Godneva",
+    "Assaf Rotem",
+    "Adina Weinberger",
+    "Eran Segal"
+  ],
+  "institutions": [
+    "Weizmann Institute of Science"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 86,
+    "verification": 92,
+    "velocity": 82
+  },
+  "scoreRationale": {
+    "foundational": "Transforms gait from a narrow orthopedic/neurological symptom into an experimentally quantified, independent multisystem physiological biosignal spanning 18 organ systems.",
+    "ripple": "Paves the way for passive, contactless, camera-based systemic health screening and frailty/metabolic monitoring in routine clinical care.",
+    "verification": "Peer-reviewed in Nature Medicine on 3,328 deeply phenotyped adults with Benjamini–Hochberg FDR control, covariate-adjusted baselines, and anatomical ablation analyses.",
+    "velocity": "Extracts thousands of multisystem health signals from minutes of noninvasive single-camera movement without blood draws or wearable sensors."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Medicine 32, 4256–4267 — A gait foundation model for prediction of multisystem health phenotypes from 3D skeletal motion (Nov 6, 2026)",
+      "url": "https://doi.org/10.1038/s41591-026-04724-9",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv:2603.25283 — Preprint version (Weizmann Institute of Science)",
+      "url": "https://arxiv.org/abs/2603.25283",
+      "type": "paper"
+    }
+  ]
+}

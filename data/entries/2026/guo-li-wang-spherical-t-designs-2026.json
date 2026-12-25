@@ -1,0 +1,54 @@
+{
+  "id": "guo-li-wang-spherical-t-designs-2026",
+  "title": "Guo, Li & Wang with GPT-6.3 Astra: Proof of the 2006 Chen–Womersley Spherical t-Design Conjecture on S² for All t",
+  "shortTitle": "Spherical t-Designs with (t+1)² Points",
+  "date": "2026-12-22",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Metric Geometry",
+    "Approximation Theory",
+    "Combinatorics"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "ChatGPT (GPT-6.3 Astra, Ultra Reasoning Level)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 20,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Using GPT-6.3 Astra (Ultra), Guo, Li, and Wang settled the 20-year-old Chen–Womersley conjecture for all t > 100, proving the unit sphere S² admits a spherical t-design with exactly (t+1)² points for every positive integer t.",
+  "summary": "Posted to arXiv on December 22, 2026 (arXiv:2612.37120), Jian Guo, Chao Li, and Lei Wang presented a 60-page proof resolving the 20-year-old Chen–Womersley conjecture (2006) in metric geometry and numerical integration on the sphere: for every positive integer t, the two-dimensional unit sphere S² admits a spherical t-design consisting of exactly (t + 1)² distinct points. Previously, Chen, Frommer, and Lang (2011) had proved the conjecture only for 1 ≤ t ≤ 100 via interval-verified numerical computations, leaving all t > 100 open. The authors explicitly report that for the remaining infinite range t > 100 they turned to ChatGPT (GPT-6.3 Astra, Ultra reasoning level), which produced the complete existence proof and generated the accompanying computational verification code.",
+  "technicalHighlights": [
+    "Settles the 2006 Chen–Womersley conjecture for all t > 100 (completing Chen–Frommer–Lang’s 2011 result for 1 ≤ t ≤ 100): S² admits a spherical t-design with exactly (t + 1)² distinct points for every t ≥ 1.",
+    "ChatGPT (GPT-6.3 Astra, Ultra reasoning level) produced the complete 60-page existence proof for all t > 100 along with accompanying verification code."
+  ],
+  "caveats": "Submitted as a 60-page arXiv preprint with AI-generated proof and verification code; has not yet undergone journal peer review or formal verification in Lean 4.",
+  "contributors": [
+    "Jian Guo",
+    "Chao Li",
+    "Lei Wang"
+  ],
+  "institutions": [
+    "Independent / Academic Collaboration"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 75,
+    "verification": 73,
+    "velocity": 87
+  },
+  "scoreRationale": {
+    "foundational": "Resolves a 20-year-old open existence conjecture in spherical approximation theory and metric geometry across all positive integers t.",
+    "ripple": "Establishes exact quadratic-cardinality quadrature rules on S² relevant to spherical harmonic integration, geodesy, and numerical analysis.",
+    "verification": "Includes accompanying computational verification code alongside the 60-page manuscript, but awaits independent human refereeing and proof-assistant formalization.",
+    "velocity": "GPT-6.3 Astra (Ultra) generated both the complete proof for the infinite regime t > 100 and its verification code."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.37120 — Spherical t-designs on S² with exactly (t+1)² points (Guo, Li & Wang, Dec 22, 2026)",
+      "url": "https://arxiv.org/abs/2612.37120",
+      "type": "paper"
+    }
+  ]
+}

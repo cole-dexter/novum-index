@@ -1,0 +1,61 @@
+{
+  "id": "mit-lattice-qcd-generating-functional-prl-2026",
+  "title": "MIT & Edinburgh: Machine-Learned Generating Functionals Achieve 2,000× Variance Reduction in Lattice QCD",
+  "shortTitle": "ML Generating Functionals in Lattice QCD",
+  "date": "2026-12-02",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Lattice QCD",
+    "High-Energy Physics",
+    "Normalizing Flows"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Machine-Learned Deterministic Normalizing Flows (Generating Functional Method)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Physical Review Letters, MIT and Edinburgh’s normalizing-flow generating functionals achieve up to 2,000× volume-independent variance reduction in lattice QCD and Yang–Mills calculations with a zero-noise limit.",
+  "summary": "Published in Physical Review Letters on December 2, 2026 (Phys. Rev. Lett. 137, 231904; DOI: 10.1103/kbxl-ppgc), physicists Ryan Abbott, Yang Fu, Daniel C. Hackett, Gurtej Kanwar, Fernando Romero-López, and Phiala E. Shanahan introduced a machine-learning framework that directly encodes the quantum field theory generating functional using deterministic normalizing flows. By differentiating the learned generating functional with respect to source operators—yielding unbiased, zero-mean control variates without the noise floor of prior stochastic flow approaches—the method is the first lattice field theory variance-reduction technique with a theoretical guarantee of systematic convergence to a zero-variance limit. Applied to glueball correlation functions and Wilson loops in four-dimensional Yang–Mills theory and Quantum Chromodynamics (QCD), the learned flows achieved up to 2,000× (over three orders of magnitude) variance reduction, extending clean glueball correlator signals by roughly four timeslices with approximately volume-independent gains.",
+  "technicalHighlights": [
+    "Encodes the QFT generating functional via deterministic machine-learned normalizing flows, yielding the first lattice gauge theory variance-reduction family with a theoretical zero-variance limit.",
+    "Demonstrates up to 2,000× (>3 orders of magnitude) variance reduction on glueball correlation functions and Wilson loops in 4D Yang–Mills theory and QCD, extending correlator signals by ~4 timeslices.",
+    "Factorized flow-field structure preserves exact unbiasedness and exhibits approximately volume-independent variance reduction while exploiting lattice symmetries to avoid retraining."
+  ],
+  "caveats": "Demonstrated on bosonic operators (glueballs and Wilson loops) at heavier-than-physical pion masses on 8³ × 32 lattices; scaling to physical pion masses, larger correlation lengths, and nonlocal fermionic observables will require more expressive nonlocal flow architectures.",
+  "contributors": [
+    "Ryan Abbott",
+    "Yang Fu",
+    "Daniel C. Hackett",
+    "Gurtej Kanwar",
+    "Fernando Romero-López",
+    "Phiala E. Shanahan"
+  ],
+  "institutions": [
+    "MIT",
+    "Fermilab",
+    "University of Edinburgh",
+    "University of Bern"
+  ],
+  "scores": {
+    "foundational": 85,
+    "ripple": 88,
+    "verification": 94,
+    "velocity": 84
+  },
+  "scoreRationale": {
+    "foundational": "Directly attacks the exponential signal-to-noise problem in nonperturbative lattice QCD by providing the first ML estimator family theoretically guaranteed to approach zero variance.",
+    "ripple": "Applies broadly across hadron spectroscopy, gluon structure, finite-temperature QCD, and electromagnetic corrections to Standard Model precision observables.",
+    "verification": "Peer-reviewed in Physical Review Letters with exact unbiasedness guaranteed mathematically and empirically validated on 4D Yang–Mills and QCD ensembles.",
+    "velocity": "Achieves up to 2,000× variance reduction—equivalent to orders-of-magnitude savings in supercomputer Monte Carlo sampling cost."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Physical Review Letters 137, 231904 — Learning the Generating Functional for Variance Reduction in Lattice QCD (Dec 2, 2026)",
+      "url": "https://doi.org/10.1103/kbxl-ppgc",
+      "type": "paper"
+    }
+  ]
+}

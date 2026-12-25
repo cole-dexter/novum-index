@@ -1,0 +1,53 @@
+{
+  "id": "winkler-flexible-atom-conjecture-lean-2026",
+  "title": "Paul Winkler & ChatGPT 6.3 Astra: Lean 4 Proof of Maddux’s 1994 Flexible Atom Conjecture",
+  "shortTitle": "Maddux Flexible Atom Conjecture (Lean 4)",
+  "date": "2026-12-16",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Algebraic Logic",
+    "Relation Algebras",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "ChatGPT 6.3 Astra & GPT-6.2 Sol + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 32,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Paul Winkler and ChatGPT 6.3 Astra proved Maddux’s 1994 Flexible Atom Conjecture—explicitly constructing O(n¹⁴) finite representations for every finite integral relation algebra with a flexible atom—with a Lean 4 proof.",
+  "summary": "In a concise 3-page arXiv preprint posted December 16, 2026 (arXiv:2612.27020), algebraist Paul Winkler (TU Dresden) settled Roger Maddux’s 32-year-old Flexible Atom Conjecture (1994): every finite integral relation algebra possessing a flexible atom has a representation on a finite set. For an algebra with n diversity atoms, the paper explicitly constructs a square representation on a finite set of size O(n¹⁴) via an elementary, self-contained argument adapting a construction of finite k-existentially complete triangle-free graphs discovered earlier by GPT-6.2 Sol (and simplified by Carter, arXiv:2611.38718). Winkler explicitly documents that ChatGPT 6.3 Astra found the initial proof, which he then revised, and that ChatGPT formalized the complete revised proof—including the explicit O(n¹⁴) size bound—in Lean 4 (published as ancillary file FlexibleAtomConjecture.lean on arXiv).",
+  "technicalHighlights": [
+    "Resolves Roger Maddux’s 1994 Flexible Atom Conjecture in algebraic logic, proving every finite integral relation algebra with a flexible atom is finitely representable.",
+    "Provides a constructive, elementary 3-page proof yielding an explicit O(n¹⁴) square-representation size bound for algebras with n diversity atoms, building on a GPT-6.2 Sol graph construction.",
+    "ChatGPT 6.3 Astra discovered the initial proof and formalized the full revised proof (including the size bound) in Lean 4, released directly as an arXiv ancillary file."
+  ],
+  "caveats": "Posted as an arXiv preprint with bundled Lean 4 ancillary files awaiting formal journal peer review and independent external comparator replay.",
+  "contributors": [
+    "Paul Winkler"
+  ],
+  "institutions": [
+    "TU Dresden"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 77,
+    "verification": 90,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Settles Maddux’s famous 32-year-old Flexible Atom Conjecture—one of the central open problems in the representation theory of relation algebras.",
+    "ripple": "Illustrates AI-to-AI mathematical compounding: a GPT-6.2 Sol triangle-free graph construction directly unlocked ChatGPT 6.3 Astra’s proof of an algebraic logic conjecture, with implications for network satisfaction problems.",
+    "verification": "Short, elementary, human-revised 3-page proof accompanied by a complete Lean 4 formalization including the explicit O(n¹⁴) bound as an arXiv ancillary file.",
+    "velocity": "Produced both a human-readable 3-page proof and its complete Lean 4 formalization on a 32-year-old open problem."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.27020 — A Proof of the Flexible Atom Conjecture (Paul Winkler, Dec 16, 2026)",
+      "url": "https://arxiv.org/abs/2612.27020",
+      "type": "paper"
+    }
+  ]
+}

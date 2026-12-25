@@ -1,0 +1,57 @@
+{
+  "id": "hsiao-huang-li-shao-cheng-yau-conjecture-2026",
+  "title": "Hsiao, Huang, Li & Shao with ChatGPT 6: Resolution of the Cheng–Yau Conjecture for Smoothly Bounded Pseudoconvex Domains",
+  "shortTitle": "Cheng–Yau Conjecture (ChatGPT 6)",
+  "date": "2026-12-16",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Several Complex Variables",
+    "Complex Geometry",
+    "Kähler–Einstein Metrics"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "ChatGPT 6",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 46,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "With essential assistance from ChatGPT 6, Hsiao, Huang, Li, and Shao resolved the 46-year-old Cheng–Yau conjecture: a smoothly bounded pseudoconvex domain has a Kähler–Einstein Bergman metric iff it is biholomorphic to the ball.",
+  "summary": "Posted to arXiv on December 16, 2026 (arXiv:2612.27641), complex geometers Chin-Yu Hsiao (Academia Sinica), Xiaojun Huang (Rutgers University), Xiaoshan Li, and Guokuan Shao resolved the 46-year-old Cheng–Yau conjecture (1980) for smoothly bounded pseudoconvex domains in ℂⁿ⁺¹: a smoothly bounded pseudoconvex domain admits a Kähler–Einstein Bergman metric if and only if it is biholomorphic to the unit ball 𝔹ⁿ⁺¹. Explicitly declaring that the reduction was achieved 'with essential assistance of ChatGPT 6', the authors proved that if every strongly pseudoconvex boundary point is locally spherical and the Bergman invariant function uniformly exceeds that of Δ × 𝔹ⁿ, then any nonempty weakly pseudoconvex locus contains a point of Levi corank one and finite regular type—which is h-extendible in the sense of Yu—reducing the general smooth case via developing-map (Mir–Zaitsev) arguments and single-point Bergman kernel comparisons to the h-extendible case previously established by Hsiao–Huang–Li and Huang–Xiao.",
+  "technicalHighlights": [
+    "Resolves the 1980 Cheng–Yau conjecture for smoothly bounded pseudoconvex domains in ℂⁿ⁺¹: Kähler–Einstein Bergman metric holds if and only if the domain is biholomorphic to the unit ball 𝔹ⁿ⁺¹.",
+    "Proves that any nonempty weakly pseudoconvex boundary locus under the Bergman-invariant and local-sphericity hypotheses contains a Levi-corank-one, finite-regular-type (hence h-extendible) point.",
+    "Explicitly credits ChatGPT 6 with essential assistance in the developing-map and Bergman-kernel comparison reduction completing the four-decade problem."
+  ],
+  "caveats": "Submitted as an arXiv preprint by leading specialists in several complex variables; awaits formal journal peer review and has not been formalized in a proof assistant such as Lean 4.",
+  "contributors": [
+    "Chin-Yu Hsiao",
+    "Xiaojun Huang",
+    "Xiaoshan Li",
+    "Guokuan Shao"
+  ],
+  "institutions": [
+    "Academia Sinica",
+    "Rutgers University"
+  ],
+  "scores": {
+    "foundational": 89,
+    "ripple": 81,
+    "verification": 77,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Settles the celebrated 46-year-old Cheng–Yau conjecture characterizing the unit ball via Kähler–Einstein Bergman metrics across all smoothly bounded pseudoconvex domains.",
+    "ripple": "Closes a flagship program in several complex variables and CR geometry uniting Bergman kernel asymptotics, developing maps, and h-extendible boundary geometry.",
+    "verification": "Authored by the specialists who proved the preceding real-analytic and h-extendible milestones, though still an unrefereed arXiv preprint without formal verification.",
+    "velocity": "ChatGPT 6 provided essential assistance in bridging the final gap from the h-extendible case to general smoothly bounded pseudoconvex domains."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.27641 — H-Extendible Points and the Cheng–Yau Conjecture (Hsiao, Huang, Li & Shao, Dec 16, 2026)",
+      "url": "https://arxiv.org/abs/2612.27641",
+      "type": "paper"
+    }
+  ]
+}
