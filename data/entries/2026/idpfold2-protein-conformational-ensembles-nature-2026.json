@@ -1,0 +1,63 @@
+{
+  "id": "idpfold2-protein-conformational-ensembles-nature-2026",
+  "title": "IDPFold2: Mixture-of-Experts Flow Matching for Conformational Ensembles of Multidomain Proteins & Complexes",
+  "shortTitle": "IDPFold2: Protein Ensemble Flow Matching",
+  "date": "2026-12-16",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Structural Biology",
+    "Intrinsically Disordered Proteins",
+    "Generative Protein Modeling"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "IDPFold2 (Mixture-of-Experts Flow Matching over AlphaFold 3 Architecture)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Unifies folded domains and intrinsically disordered regions in one MoE flow-matching model—outperforming prior deep learning across 439 SAXS and 659 NMR datasets and predicting dynamic multidomain complexes.",
+  "summary": "Published in Nature (December 16, 2026; DOI: 10.1038/s41586-026-11440-4), Junjie Zhu, Sören von Bülow, Hongyi Liu, Kresten Lindorff-Larsen, and Hai-Feng Chen (Shanghai Jiao Tong University and University of Copenhagen) introduced IDPFold2, a unified generative framework for predicting equilibrium conformational ensembles across the entire protein order–disorder continuum. Previous deep learning models treated folded domains and intrinsically disordered regions (IDRs) separately, imposing artificial rigidity on multidomain proteins and assemblies. By integrating a Mixture-of-Experts (MoE) routing mechanism into the AlphaFold 3 diffusion architecture and training via flow matching, IDPFold2 routes structured and disordered residues to specialized expert networks directly from sequence. Validated on 1,258 single-chain proteins plus experimental benchmarks of 439 small-angle X-ray scattering (SAXS) proteins and 659 NMR chemical-shift datasets, IDPFold2 outperformed state-of-the-art ensemble predictors at both local and global scales and extended to macromolecular assemblies—deciphering coupled folding-and-binding modes of IDRs inside large complexes.",
+  "technicalHighlights": [
+    "Integrates Mixture-of-Experts residue routing into an AlphaFold 3-based flow-matching architecture to jointly model heterogeneous thermodynamics of folded domains and intrinsically disordered regions.",
+    "Outperforms state-of-the-art deep learning ensemble generators across 439 experimental SAXS datasets, 659 NMR chemical-shift datasets, and 1,258 single-chain proteins spanning globular to expanded-coil states.",
+    "Extends directly to multidomain proteins and macromolecular protein complexes, resolving dynamic IDR binding modes without requiring molecular dynamics trajectories or user-imposed rigidity constraints."
+  ],
+  "caveats": "Generates equilibrium conformational ensembles from sequence without explicitly conditioning on small-molecule ligands, post-translational modifications, or non-protein cofactors that can shift conformational populations in vivo.",
+  "contributors": [
+    "Junjie Zhu",
+    "Sören von Bülow",
+    "Hongyi Liu",
+    "Kresten Lindorff-Larsen",
+    "Hai-Feng Chen"
+  ],
+  "institutions": [
+    "Shanghai Jiao Tong University",
+    "University of Copenhagen"
+  ],
+  "scores": {
+    "foundational": 87,
+    "ripple": 90,
+    "verification": 95,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Bridges the longstanding divide between static folded-domain structure predictors and disordered-protein ensemble generators within one unified thermodynamic model.",
+    "ripple": "Provides an open-source, generalizable tool for dynamic proteome and IDR-complex modeling—central to drug discovery targeting undruggable disordered proteins.",
+    "verification": "Peer-reviewed in Nature and rigorously benchmarked against 439 SAXS and 659 NMR experimental datasets plus multidomain assembly tests.",
+    "velocity": "Replaces weeks-to-months of coarse-grained or all-atom molecular dynamics sampling with rapid sequence-to-ensemble flow matching."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature (Dec 16, 2026) — DOI: 10.1038/s41586-026-11440-4",
+      "url": "https://doi.org/10.1038/s41586-026-11440-4",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — Junjie-Zhu/IDPFold2 (Open-Source Code & Weights)",
+      "url": "https://github.com/Junjie-Zhu/IDPFold2",
+      "type": "code"
+    }
+  ]
+}

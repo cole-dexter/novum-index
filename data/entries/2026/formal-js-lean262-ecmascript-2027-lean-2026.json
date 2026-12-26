@@ -1,0 +1,53 @@
+{
+  "id": "formal-js-lean262-ecmascript-2027-lean-2026",
+  "title": "lean262: AI-Written Proof-Carrying Lean 4 Formalization of the ECMAScript 2027 JavaScript Specification",
+  "shortTitle": "lean262: ECMAScript 2027 in Lean 4",
+  "date": "2026-12-20",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Programming Language Semantics",
+    "Formal Verification",
+    "Automated Code Formalization"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "AI-Written Lean 4 Formalization (formal-js / lean262)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "An AI-written executable Lean 4 formalization of the ECMAScript 2027 JavaScript specification passes 98.1% of Test262 files and 99.9% of conclusive runs, with every execution carrying a standard-axiom proof.",
+  "summary": "In December 2026, the formal-js project published lean262, an AI-written executable Lean 4 formalization of the ECMAScript 2027 draft JavaScript language specification. Unlike earlier hand-crafted partial formalizations of JavaScript (such as JSCert for ES5), lean262 both executes real JavaScript programs and attaches a machine-checked Lean 4 proof—relying solely on Lean's three standard axioms—certifying that each returned result follows from the formal operational semantics. Evaluated against the official Test262 conformance suite for the ECMAScript 2027 draft, lean262 passes 98.1% of test files and 99.9% of conclusive runs, with remaining failures reportedly occurring where Test262 tests and the draft specification text themselves disagree.",
+  "technicalHighlights": [
+    "AI-written executable Lean 4 formalization of the massive ECMAScript 2027 draft JavaScript specification using only Lean's three standard axioms.",
+    "Provides proof-carrying execution: every JavaScript evaluation produces a machine-checked Lean proof that the result matches the formal semantics.",
+    "Passes 98.1% of Test262 files and 99.9% of conclusive conformance runs, flagging discrepancies where Test262 and the draft ECMAScript specification text disagree."
+  ],
+  "caveats": "Reported as AI-written and only partially human-reviewed; high Test262 conformance does not by itself guarantee line-by-line fidelity of every subtle prose clause in the ECMAScript 2027 draft without full human specification audit.",
+  "contributors": [
+    "formal-js Contributors"
+  ],
+  "institutions": [
+    "Independent"
+  ],
+  "scores": {
+    "foundational": 81,
+    "ripple": 86,
+    "verification": 83,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates near-complete, proof-carrying formalization of a living industrial programming-language standard (ECMAScript 2027), a decades-old grand challenge in PL semantics.",
+    "ripple": "Opens a practical path toward AI-maintained formal semantics for web engines, compilers, and language-spec bug finding at industrial scale.",
+    "verification": "Proof-carrying Lean 4 kernel checks under standard axioms plus 98.1% Test262 file pass rate (99.9% conclusive), moderated by partial human code review.",
+    "velocity": "Achieved near-complete ES2027 coverage where prior manual academic formalizations required multi-year teams for far smaller ES5 subsets."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Lean Weekly — formal-js Publishes lean262, AI-Written Lean 4 Formalization of ECMAScript 2027",
+      "url": "https://leanweekly.news/",
+      "type": "explainer"
+    }
+  ]
+}

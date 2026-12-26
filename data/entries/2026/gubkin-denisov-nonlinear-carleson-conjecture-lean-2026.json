@@ -1,0 +1,59 @@
+{
+  "id": "gubkin-denisov-nonlinear-carleson-conjecture-lean-2026",
+  "title": "Strong & Weak Nonlinear Carleson Conjectures (Muscalu–Tao–Thiele): AI-Developed & Claude-Formalized Lean 4 Proof",
+  "shortTitle": "Nonlinear Carleson Conjecture in Lean 4",
+  "date": "2026-12-22",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Harmonic Analysis",
+    "Nonlinear Fourier Transform",
+    "Formal Mathematics & Lean"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Anthropic Claude Code Agents + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 24,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "AI developed and Claude Code agents formalized in Lean 4 the strong and weak maximal estimates for the SU(1,1) nonlinear Fourier transform—settling Conjectures 1.2 and 1.3 of Muscalu, Tao, and Thiele (2002).",
+  "summary": "On December 22, 2026, Pavel Gubkin and Sergey Denisov registered two Lean 4 formalizations on the Palomar Registry (PALOMAR-2026-12-22-000044 and PALOMAR-2026-12-23-000051) proving both the weak and strong maximal estimates for the SU(1,1) nonlinear Fourier transform on the integer lattice and the real line. Uniformly over all bounded truncation intervals [s, t), the real-line estimates contain Conjecture 1.2 (strong nonlinear Carleson) and Conjecture 1.3 (weak nonlinear Carleson) posed by Camil Muscalu, Terence Tao, and Christoph Thiele in 2002 (arXiv:math/0205139), implying almost-everywhere convergence of the moduli of scattering coefficients and of Szegő-class orthonormal polynomials on the unit circle. As documented in Lean Weekly, Claude Code agents formalized an AI-written manuscript end-to-end; both formalizations passed Palomar's Comparator checks and were independently replayed by Lean's kernel plus the con-ron and nanoda kernels.",
+  "technicalHighlights": [
+    "Formally proves the strong and weak maximal estimates for the SU(1,1) nonlinear Fourier transform on both the real line and integer lattice, settling Conjectures 1.2 and 1.3 of Muscalu, Tao, and Thiele (2002).",
+    "Establishes almost-everywhere convergence of scattering-coefficient moduli and Szegő-class orthogonal polynomials on the unit circle as formally verified corollaries.",
+    "Registered on Palomar (PALOMAR-2026-12-22-000044 & PALOMAR-2026-12-23-000051), checked by Comparator, and independently verified across three kernels: Lean 4, con-ron, and nanoda."
+  ],
+  "caveats": "While the Lean 4 formalizations are mechanically verified across three independent kernels, Lean Weekly notes that Claude Code agents formalized an AI-written manuscript whose informal arguments and exact definition alignment have not yet been audited or peer-reviewed by human harmonic analysts.",
+  "contributors": [
+    "Pavel Gubkin",
+    "Sergey Denisov"
+  ],
+  "institutions": [
+    "University of Wisconsin–Madison"
+  ],
+  "scores": {
+    "foundational": 93,
+    "ripple": 88,
+    "verification": 89,
+    "velocity": 95
+  },
+  "scoreRationale": {
+    "foundational": "Settles the 24-year Muscalu–Tao–Thiele nonlinear Carleson conjectures (Conjectures 1.2 and 1.3), central open problems in nonlinear harmonic analysis and scattering theory.",
+    "ripple": "Demonstrates end-to-end AI mathematical proof development and autonomous Claude Code Lean 4 formalization on deep analytic estimates.",
+    "verification": "Comparator-checked and independently verified across Lean 4, con-ron, and nanoda kernels, with score moderated pending human audit of statement fidelity.",
+    "velocity": "Produced full multi-kernel Lean 4 certificates for both weak and strong nonlinear Carleson estimates in rapid succession."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Palomar Registry — PALOMAR-2026-12-23-000051 (Strong Nonlinear Carleson Conjecture, Lean 4)",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000051&version=1",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Palomar Registry — PALOMAR-2026-12-22-000044 (Weak Nonlinear Carleson Conjecture, Lean 4)",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000044&version=2",
+      "type": "formal-verification"
+    }
+  ]
+}
