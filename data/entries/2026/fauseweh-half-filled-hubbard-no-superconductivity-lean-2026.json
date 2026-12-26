@@ -1,0 +1,60 @@
+{
+  "id": "fauseweh-half-filled-hubbard-no-superconductivity-lean-2026",
+  "title": "Fauseweh & ChatGPT 6.3 Astra: Lean 4 Proof of the Absence of Superconductivity in the Half-Filled Repulsive Hubbard Model",
+  "shortTitle": "No Superconductivity in Half-Filled Hubbard",
+  "date": "2026-12-21",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Condensed Matter Physics",
+    "Mathematical Physics",
+    "Strongly Correlated Electrons",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "ChatGPT 6.3 Astra + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 39,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Proves and machine-verifies in Lean 4 that the repulsive Hubbard model at half filling never exhibits superconducting off-diagonal long-range order on any bounded-degree bipartite graph for any U > 0.",
+  "summary": "In arXiv:2612.34872 (Dec 21, 2026), condensed-matter physicist Benedikt Fauseweh (TU Dortmund University and German Aerospace Center DLR), collaborating iteratively with OpenAI’s ChatGPT 6.3 Astra, rigorously proves that ground states of the repulsive Hubbard model at half filling do not exhibit superconducting off-diagonal long-range order (ODLRO). For every repulsive interaction strength U > 0 and every connected bipartite graph of bounded degree Δ (including hypercubic, honeycomb, and quasiperiodic lattices), the largest eigenvalue of the two-particle reduced density matrix satisfies λ_max(ρ_2(ψ)) = o(V) in the number of sites V. Crucially, the theorem applies to pairing of arbitrary symmetry (including d-wave and triplet), spin structure, and range, without assuming a charge gap, magnetic order, translation invariance, or equal sublattice sizes. In the paper’s AI Disclosure, Fauseweh credits iterative exchanges with ChatGPT 6.3 Astra for identifying the central technical steps (Lemmas 2 and 3, linking pair expectations to staggered-spin fluctuations via spin-reflection positivity) and for generating the complete Lean 4 + Mathlib proofs from model definition to Theorem 1, which Fauseweh checked step by step and verified through the Lean kernel.",
+  "technicalHighlights": [
+    "Establishes λ_max(ρ_2(ψ)) = o(V) for every repulsive interaction U > 0 on every connected bipartite graph of bounded degree, ruling out superconducting ODLRO of arbitrary symmetry, spin structure, or range at half filling.",
+    "Requires no unproved assumptions on a Mott charge gap, antiferromagnetic Néel order, or translation invariance, resolving a decades-old mathematical-physics open question dating back to Hubbard (1963), Anderson (1987), and Lieb (1989).",
+    "Complete end-to-end formalization in Lean 4 with Mathlib, where ChatGPT 6.3 Astra co-identified Lemmas 2–3 and generated the kernel-checked formal proofs under human direction and line-by-line audit."
+  ],
+  "caveats": "Applies strictly to zero-temperature ground states of the bipartite repulsive Hubbard model at exact half filling (N = V); away from half filling (doped Hubbard models relevant to cuprate superconductors) and at positive temperatures in three dimensions, the existence or absence of superconductivity remains open.",
+  "contributors": [
+    "Benedikt Fauseweh"
+  ],
+  "institutions": [
+    "TU Dortmund University",
+    "German Aerospace Center (DLR)"
+  ],
+  "scores": {
+    "foundational": 87,
+    "ripple": 81,
+    "verification": 95,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Settles a foundational unconditional no-go theorem for superconducting ODLRO in the half-filled repulsive Hubbard model across all bounded-degree bipartite graphs without gap or order assumptions.",
+    "ripple": "Provides a spin-reflection-positivity and local-resolvent proof template adaptable to other strongly correlated lattice models and demonstrates kernel-checked AI-assisted mathematical physics.",
+    "verification": "End-to-end formalization from the Hubbard Hamiltonian definition to Theorem 1 is machine-checked by the Lean 4 kernel with Mathlib and openly released alongside the preprint.",
+    "velocity": "Iterative human–ChatGPT 6.3 Astra collaboration both discovered the key lemmas and produced the complete Lean 4 formalization in days."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.34872 — Absence of superconductivity in the half-filled Hubbard model (Benedikt Fauseweh, Dec 21, 2026)",
+      "url": "https://arxiv.org/abs/2612.34872",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv HTML Full Text (with AI Disclosure & Appendix J Formal Verification)",
+      "url": "https://arxiv.org/html/2612.34872v1",
+      "type": "formal-verification"
+    }
+  ]
+}

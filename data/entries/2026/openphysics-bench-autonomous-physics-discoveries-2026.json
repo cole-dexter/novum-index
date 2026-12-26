@@ -1,0 +1,67 @@
+{
+  "id": "openphysics-bench-autonomous-physics-discoveries-2026",
+  "title": "OpenPhysics-Bench: Autonomous AI Agents Yield 35 Verified New Physics Results Across 30 Open Problems",
+  "shortTitle": "OpenPhysics-Bench: 35 New Physics Results",
+  "date": "2026-12-11",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Quantum Information & Error Correction",
+    "Celestial Mechanics",
+    "Mathematical Physics",
+    "Autonomous Scientific Discovery"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "GPT-6.2 Astra / Claude Fable 5.2 / Gemini 4 Neon (OpenPhysics-Bench)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "6 hours per task budget",
+  "isAnchor": false,
+  "whyItMatters": "Across 1,200 six-hour autonomous runs on 41 open physics problems, frontier AI agents beat literature references on 30 problems and yielded 35 independently verified new scientific results.",
+  "summary": "In arXiv:2612.18501 (Dec 11, 2026), a 73-author consortium led by Yixiong Chen, Alan Yuille (Johns Hopkins University), Robert S. MacKay, and Bartłomiej Czech introduced OpenPhysics-Bench—50 programmatically verifiable research tasks across seven physics subdomains, including 41 open research problems anchored to literature references—and evaluated 20 frontier model-harness pairings across 1,200 autonomous runs with a six-hour budget per task (topped by GPT-6.2 Astra on Codex CLI at 50.9, GPT-6.2 Sol at 46.8, Claude Fable 5.2 on Claude Code at 45.9, Opus 5.5 at 42.0, and Gemini 4 Neon on Antigravity CLI at 41.4). Beyond benchmarking, the autonomous runs advanced beyond established literature references on 30 of the 41 open problems and yielded 35 new scientific results confirmed by independent programmatic verification, domain-expert review, and literature comparison—including establishing optimal distances for seven quantum error-correcting code-table entries, rigorously proving the existence of periodic three-body orbits, and constructing a five-equal-positive-charge electrostatic configuration with more equilibrium points than conjectured by Maxwell.",
+  "technicalHighlights": [
+    "Autonomous AI agents improved upon frozen literature references on 30 of 41 open physics problems across 7 subdomains within a strict 6-hour autonomous budget per task.",
+    "Yielded 35 independently verified new scientific results, including optimal distances for 7 quantum error-correcting code-table entries, rigorous proofs of periodic three-body orbits, and a 5-charge counter-configuration exceeding Maxwell's equilibrium-point conjecture.",
+    "Validated via programmatic verifiers, adversarial verifier testing, trajectory audits, and domain-expert review, showing agents excel especially at certified computations and rigorous proofs."
+  ],
+  "caveats": "Remains a preprint awaiting peer review; while each of the 35 new results passed programmatic verification and domain-expert literature checks, agents remained weaker on open-ended novel physical constructions than on proof certification and computational bounds.",
+  "contributors": [
+    "Yixiong Chen",
+    "Yue Ma",
+    "Shujia Liang",
+    "Bartłomiej Czech",
+    "Robert S. MacKay",
+    "Radha Poovendran",
+    "Alan Yuille"
+  ],
+  "institutions": [
+    "Johns Hopkins University",
+    "University of Warwick",
+    "University of Washington"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 86,
+    "verification": 85,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Produces 35 verified new scientific results spanning quantum error correction, celestial mechanics, and electrostatics—including tightening 7 QEC code-table distances and exceeding Maxwell's five-charge equilibrium conjecture.",
+    "ripple": "Establishes the first large-scale programmatically verified open-problem physics frontier benchmark while demonstrating autonomous agent capability across seven physics subdomains.",
+    "verification": "Every new result is backed by programmatic verifiers, adversarial verifier testing, trajectory audits, and physicist literature verification, though formal journal peer review is pending.",
+    "velocity": "Frontier coding-and-reasoning agents autonomously produced 35 new publishable physics results under a 6-hour per-task compute budget."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.18501 — OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics (Dec 11, 2026)",
+      "url": "https://arxiv.org/abs/2612.18501",
+      "type": "paper"
+    },
+    {
+      "label": "Hugging Face — OpenPhysics-Bench Dataset & Leaderboard",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench",
+      "type": "code"
+    }
+  ]
+}

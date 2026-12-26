@@ -1,0 +1,61 @@
+{
+  "id": "brainomni2-electrophysiology-foundation-model-2026",
+  "title": "BrainOmni2: Unified Human Electrophysiology Foundation Model Across 35,500+ Hours of EEG, MEG, and iEEG",
+  "shortTitle": "BrainOmni2: Unified EEG/MEG/iEEG Model",
+  "date": "2026-12-21",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Computational Neuroscience",
+    "Human Electrophysiology",
+    "Brain–Computer Interfaces"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "BrainOmni2 (Self-Supervised QSA Electrophysiology Foundation Model)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Pretrained on 35,532 hours of EEG, MEG, and iEEG from 33,611 participants, BrainOmni2 learns a shared cortical representation without MRI anatomy or forward models, enabling cross-modality neural decoding.",
+  "summary": "In arXiv:2612.34320 (Dec 21, 2026), Qinfan Xiao, Zheqi Yuan, Jimin Zhuang, Xing Xie, Bowen Zhou, Yuanning Li, Andrew Thwaites, Chao Zhang and collaborators (Tsinghua University, MRC Cognition and Brain Sciences Unit at the University of Cambridge, and partners) introduced BrainOmni2, a self-supervised human electrophysiology foundation model pretrained on 35,531.9 hours of EEG, MEG, and intracranial EEG (iEEG) recordings from 33,611 participants. Using query-based spatial attention (QSA) over 32 latent queries conditioned solely on raw sensor waveforms and 3D sensor geometry, BrainOmni2 spontaneously learns a shared latent representation consistent with known cortical and hemispheric organization—eliminating the need for costly individual MRI anatomy or biophysical forward source models. Across 23 unimodal and 5 multimodal decoding benchmarks spanning clinical, auditory/speech, and brain–computer interface typing tasks (lowering character error rate on SpanishBCBL vs. Brain2Qwerty v2's Encoder Async, P = 6.80×10⁻⁴), BrainOmni2 transfers task knowledge across subjects, devices, and modalities and matches or outperforms specialist and prior foundation models even with limited training data or channels.",
+  "technicalHighlights": [
+    "Pretrained on 35,531.9 hours of standardized EEG, MEG, and iEEG recordings spanning 33,611 human participants—the largest unified multi-modality electrophysiology corpus to date.",
+    "Emergent cortically organized shared latent space arises purely from sensor signals and sensor geometry without individual MRI anatomy or biophysical source-localization forward models.",
+    "Enables cross-modality transfer and dual-modality fusion (improving balanced accuracy in all 10 paired comparisons across 5 multimodal tasks) and outperforms Brain2Qwerty v2's CTC encoder on typing decoding."
+  ],
+  "caveats": "Preprint awaiting peer review; frozen-backbone linear probing still trails full finetuning on downstream tasks, and scaling gains with larger joint corpora were modest due to cross-device heterogeneity.",
+  "contributors": [
+    "Qinfan Xiao",
+    "Zheqi Yuan",
+    "Jimin Zhuang",
+    "Xing Xie",
+    "Bowen Zhou",
+    "Yuanning Li",
+    "Andrew Thwaites",
+    "Chao Zhang"
+  ],
+  "institutions": [
+    "Tsinghua University",
+    "University of Cambridge (MRC Cognition and Brain Sciences Unit)"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 85,
+    "verification": 81,
+    "velocity": 79
+  },
+  "scoreRationale": {
+    "foundational": "Shows that self-supervised pretraining across 35,500+ hours of EEG, MEG, and iEEG spontaneously recovers cortical organization and unifies invasive and non-invasive human electrophysiology without MRI forward models.",
+    "ripple": "Unlocks cross-modality and cross-device transfer learning for clinical neurology, cognitive neuroscience, and non-invasive/invasive BCI decoding.",
+    "verification": "Evaluated rigorously across 23 unimodal, 5 multimodal, auditory, and BCI typing benchmarks with open code planned, though formal peer review is pending.",
+    "velocity": "Replaces bespoke per-subject MRI forward-modeling pipelines with a single pretrained backbone adaptable to low-data and low-channel clinical recordings."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.34320 — A generalisable foundation model of human electrophysiology with a shared cortical representation (Dec 21, 2026)",
+      "url": "https://arxiv.org/abs/2612.34320",
+      "type": "paper"
+    }
+  ]
+}

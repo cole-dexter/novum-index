@@ -1,0 +1,57 @@
+{
+  "id": "ut-austin-aide-agentic-stretchable-electronics-2026",
+  "title": "UT Austin AIDE: Autonomous Multi-Agent Inverse Design of Stretchable Bioelectronics Validated in Fabricated E-Tattoos",
+  "shortTitle": "AIDE Agentic Stretchable Bioelectronics",
+  "date": "2026-12-15",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Materials Science & Mechanics",
+    "Stretchable Bioelectronics",
+    "Inverse Structural Design"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "AIDE (LLM/VLM Multi-Agent + Finite-Element Analysis + Active Learning)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "35× faster than domain expert",
+  "isAnchor": false,
+  "whyItMatters": "Autonomous LLM/VLM multi-agent loop coupling finite-element analysis with active learning designed a fabricated chest e-tattoo reaching 121.6% stretchability (8× baseline) within 1% of simulation.",
+  "summary": "In arXiv:2612.25217 (announced Dec 2026, submitted Oct 17, 2026), Xinyi Lin, Zheliang Wang, Lezhi Gu, Jia Liu, Nanshu Lu (University of Texas at Austin) and collaborators introduced AIDE, an autonomous multi-agent framework in which large language models and vision-language models orchestrate an end-to-end reasoning, finite-element analysis (FEA), and active-learning optimization loop for inverse structural design of stretchable electronics under competing mechanical and electrical constraints. Physical fabrication and mechanical testing of an AIDE-designed serpentine interconnect for chest-mounted epidermal e-tattoos achieved a measured stretchability of 121.6%—eightfold higher than the initial user-provided design and within 1% of the simulation prediction. On motif-based interconnect optimization, AIDE discovered more than three times as many mechanical–electrical Pareto-optimal geometries as random sampling within a 50-simulation budget, and in a controlled human benchmark on buckling-dominated filamentary serpentine networks, it completed inverse design 93-fold faster than novices and 35-fold faster than a domain expert while earning the highest score in blinded expert evaluation.",
+  "technicalHighlights": [
+    "Physically fabricated chest-mounted e-tattoo serpentine interconnect reached 121.6% measured stretchability—8× the initial baseline design and within 1% of finite-element prediction.",
+    "Identified >3× as many mechanical–electrical Pareto-optimal interconnect geometries as random sampling under an identical 50-simulation FEA budget.",
+    "Completed buckling-dominated inverse structural design 35× faster than a domain expert and 93× faster than novices, achieving the top score in blinded expert review."
+  ],
+  "caveats": "Remains a preprint awaiting journal peer review; physical validation focused on serpentine bioelectronic interconnects, and generalization to multi-layer active semiconductor or 3D metamaterial systems remains to be demonstrated.",
+  "contributors": [
+    "Xinyi Lin",
+    "Zheliang Wang",
+    "Lezhi Gu",
+    "Jia Liu",
+    "Nanshu Lu"
+  ],
+  "institutions": [
+    "University of Texas at Austin"
+  ],
+  "scores": {
+    "foundational": 75,
+    "ripple": 82,
+    "verification": 87,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates end-to-end autonomous multimodal agentic inverse design under coupled nonlinear mechanics and electrical constraints, validated on real fabricated hardware.",
+    "ripple": "Simulation-grounded LLM/VLM + FEA + active-learning loop transfers directly to metamaterials, soft robotics, flexible circuits, and structural engineering.",
+    "verification": "Physically fabricated and experimentally tested (121.6% measured stretchability, within 1% of FEA) alongside blinded human-expert benchmarking, pending peer review.",
+    "velocity": "Achieved a 35× speedup over domain experts and 93× speedup over novices on complex buckling-dominated inverse design."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.25217 — AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics (Xinyi Lin, Nanshu Lu et al., 2026)",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "type": "paper"
+    }
+  ]
+}

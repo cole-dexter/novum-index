@@ -1,0 +1,61 @@
+{
+  "id": "slac-lbnl-osprey-agentic-accelerator-tuning-2026",
+  "title": "SLAC & LBNL Osprey: Agentic AI Autonomously Tunes Live Particle Accelerators Across Three DOE User Facilities",
+  "shortTitle": "Osprey Agentic Accelerator Tuning (3 Labs)",
+  "date": "2026-12-08",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Accelerator Physics",
+    "Experimental Control Systems",
+    "Agentic AI"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Osprey (LLM Tool-Calling Agent + Online Physics Optimizers)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "First multi-facility live experimental demonstration of an LLM agent autonomously orchestrating particle accelerator tuning across SLAC LCLS, FACET-II, and LBNL ALS at or above human-operator performance.",
+  "summary": "In arXiv:2612.12438 (Dec 8, 2026, submitted to PRX Intelligence), a multi-laboratory team led by Gianluca Martino, Ryan Roussel, Thorsten Hellert, Daniel Ratner, and Auralee L. Edelen across SLAC National Accelerator Laboratory, Lawrence Berkeley National Laboratory (LBNL), and Thomas Jefferson National Accelerator Facility closed the 'orchestration gap' in particle accelerator control rooms using Osprey—an LLM-driven tool-calling agent framework that assesses machine state, selects optimization tasks, variables, constraints, and hyperparameters, and executes online optimizers after operator plan approval. Deploying the exact same software stack live across three distinct DOE national user facilities, the agent stepped through quadrupole tuning along the SLAC LCLS linac to increase free-electron laser (FEL) pulse intensity, sequenced and adaptively repeated injector start-up tasks at SLAC FACET-II faster than human operators typically achieve, and diagnosed and refined RF phases at LBNL’s Advanced Light Source (ALS) to boost transfer-line charge—matching or surpassing human-operator beam quality and speed in every demonstration.",
+  "technicalHighlights": [
+    "Single reusable Osprey LLM-agent software stack deployed live on three real particle accelerators: SLAC LCLS, SLAC FACET-II, and LBNL ALS.",
+    "Increased FEL pulse intensity at LCLS, completed injector start-up faster than typical human operators at FACET-II, and raised transfer-line charge via RF-phase refinement at ALS.",
+    "Bridges high-level reasoning and low-level Bayesian/numerical beamline optimizers with human-in-the-loop plan approval for safe control of billion-dollar experimental physics infrastructure."
+  ],
+  "caveats": "Submitted to PRX Intelligence and currently in preprint review; each execution plan required human-operator sign-off before beamline actuation, and long-term unattended operation under rare fault conditions remains to be demonstrated.",
+  "contributors": [
+    "Gianluca Martino",
+    "Zhe Zhang",
+    "Zihan Zhu",
+    "Ryan Roussel",
+    "Thorsten Hellert",
+    "Daniel Ratner",
+    "Auralee L. Edelen"
+  ],
+  "institutions": [
+    "SLAC National Accelerator Laboratory",
+    "Lawrence Berkeley National Laboratory",
+    "Thomas Jefferson National Accelerator Facility"
+  ],
+  "scores": {
+    "foundational": 76,
+    "ripple": 84,
+    "verification": 86,
+    "velocity": 83
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates generalizable agentic LLM control of complex real-world scientific instrumentation across three distinct national-lab particle accelerators.",
+    "ripple": "Provides a portable blueprint for closing the orchestration gap at synchrotrons, XFELs, colliders, tokamaks, and other large-scale experimental facilities.",
+    "verification": "Experimentally validated live on physical beamlines at SLAC LCLS, FACET-II, and LBNL ALS, though formal PRX Intelligence peer review is pending.",
+    "velocity": "Completed injector start-up and multi-stage beamline optimization faster than or comparable to expert human accelerator operators."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.12438 — Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration Across Three Facilities (Dec 8, 2026)",
+      "url": "https://arxiv.org/abs/2612.12438",
+      "type": "paper"
+    }
+  ]
+}
