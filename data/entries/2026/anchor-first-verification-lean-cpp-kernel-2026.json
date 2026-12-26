@@ -1,0 +1,61 @@
+{
+  "id": "anchor-first-verification-lean-cpp-kernel-2026",
+  "title": "Anchor: First Formal Verification of Lean 4’s C++ Kernel via LLM Specification-Feasibility Synthesis",
+  "shortTitle": "Anchor: First Lean 4 C++ Kernel Proof",
+  "date": "2026-12-21",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Formal Verification",
+    "Systems Software",
+    "Automated Theorem Proving"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Anchor (LLM Top-Down Specification, Proof & Feasibility Synthesizer)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "0.8–3.4 hours per system",
+  "isAnchor": true,
+  "whyItMatters": "Delivers the first formal verification of Lean 4’s C++ kernel after finding 7 confirmed bugs and 2 spec issues, while exposing 56 infeasible external specs invalidating 6 verified OS and DHCP systems.",
+  "summary": "In arXiv:2612.35716 (December 21, 2026), Haoran Ding, Zhaoguo Wang, and Martin Rinard (MIT CSAIL and Shanghai Jiao Tong University) introduced Anchor, an autonomous LLM-driven top-down specification and proof synthesis system featuring ghost-state-aware feasibility checking for trusted external API specifications. Evaluating Anchor on five previously verified operating systems published at top systems venues plus a verified DHCP server, Anchor uncovered 56 infeasible external function specifications (55 across the five OS benchmarks, 1 in the DHCP server)—specifications no real function can implement—invalidating every prior verification and exposing hidden resource leaks, crashes, and memory-safety bugs. Applied to the previously unverified 6,215-line C++ kernel of the Lean 4 theorem prover (908 functions across 21 entry points), Anchor identified 7 implementation bugs and 2 top-level specification issues confirmed by Lean developers; once fixed, Anchor's generated specifications and proof annotations delivered the first formal verification of Lean's C++ kernel.",
+  "technicalHighlights": [
+    "Delivered the first formal verification of Lean 4's 6,215-line C++ kernel (908 functions across 21 entry points) after uncovering 7 implementation bugs and 2 top-level specification issues confirmed by Lean developers.",
+    "Defined ghost-state-aware specification feasibility (proved sound and complete in Lean) and uncovered 56 infeasible trusted external specs that invalidated 6 previously verified OS and DHCP systems, hiding crashes and memory-safety bugs.",
+    "Top-down caller-to-callee specification synthesis with non-LLM contract combination verified the 5 OS systems in 0.77–3.38 hours (1.2×–10.0× faster than CryptoProver) and extended beyond Rust/Verus to C++."
+  ],
+  "caveats": "Preprint (arXiv:2612.35716) awaiting peer review; as the authors note, the Lean C++ kernel verification still rests on the trusted computing base of the compiler, OS, top-level system specs (excluding two adversarial inputs), external code, and axioms.",
+  "contributors": [
+    "Haoran Ding",
+    "Zhaoguo Wang",
+    "Martin Rinard"
+  ],
+  "institutions": [
+    "MIT CSAIL",
+    "Shanghai Jiao Tong University"
+  ],
+  "scores": {
+    "foundational": 89,
+    "ripple": 94,
+    "verification": 85,
+    "velocity": 93
+  },
+  "scoreRationale": {
+    "foundational": "Introduces ghost-state-aware specification feasibility and closes a foundational trust gap by producing the first formal verification of Lean 4's C++ proof-checking kernel.",
+    "ripple": "Directly audits the trusted computing base of both verified OS infrastructure (invalidating 6 published verified systems) and the entire Lean 4 mathematical formalization ecosystem.",
+    "verification": "Machine-checked proofs of feasibility soundness/completeness, 7 Lean-developer-confirmed kernel bugs, and reproducible crash/memory-safety inputs across audited systems.",
+    "velocity": "Autonomously verified complex OS systems in 0.8–3.4 hours (up to 10× faster than CryptoProver) and verified a 6,215-line C++ theorem-prover kernel."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.35716 — Anchor: Automated Generation of Specification and Proof for System Verification (Dec 21, 2026)",
+      "url": "https://arxiv.org/abs/2612.35716",
+      "type": "paper"
+    },
+    {
+      "label": "Lean Weekly — LLM-Based System Anchor Produces First Verification of Lean's C++ Kernel",
+      "url": "https://leanweekly.news/",
+      "type": "explainer"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "tanaka-common2-waitfree-fifo-queue-lean-2026",
+  "title": "Wait-Free Linearizable Exact FIFO Queues in Common2: Lean 4 Proof Refuting Li’s 2004 Conjecture",
+  "shortTitle": "Wait-Free Common2 FIFO Queue (Lean 4)",
+  "date": "2026-12-19",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Distributed Computing",
+    "Concurrent Algorithms",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "LLM-Assisted Formal Synthesis + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 22,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Proves in Lean 4—verified across three independent kernels—that wait-free linearizable multi-enqueuer multi-dequeuer FIFO queues exist in Common2, refuting Li’s 2004 conjecture highlighted at OPODIS 2015.",
+  "summary": "On December 19, 2026, Toru Tanaka registered a Lean 4 formal proof on the Palomar Registry (PALOMAR-2026-12-20-000050) proving that for every finite process count n ≥ 2, there exists a wait-free, Herlihy–Wing linearizable, exact multi-enqueuer multi-dequeuer FIFO queue implemented solely from atomic read/write registers and test-and-set bits (the Common2 synchronization family). This resolves a 22-year open problem in shared-memory distributed computing—highlighted as an open problem at OPODIS 2015 (TCS-3416)—and refutes Li's 2004 conjecture (from Matei David's 2004 MSc thesis) that no such Common2 queue exists. The formalization was checked with Comparator and independently replayed across Lean's kernel plus the con-ron and nanoda kernels.",
+  "technicalHighlights": [
+    "Constructs and formally proves in Lean 4 a wait-free, Herlihy–Wing linearizable, exact multi-enqueuer multi-dequeuer FIFO queue using only Common2 primitives (atomic registers and test-and-set bits) for every finite n ≥ 2.",
+    "Refutes Li's 2004 conjecture and resolves the open problem in shared-memory consensus hierarchy theory highlighted at OPODIS 2015 (TCS-3416).",
+    "Independently verified on the Palomar Registry (PALOMAR-2026-12-20-000050) via Comparator and three independent kernels: Lean 4, con-ron, and nanoda."
+  ],
+  "caveats": "No independent human mathematical peer review of the model definitions has been completed yet; the construction uses arbitrary finite bitstring register words and establishes ordinary Herlihy–Wing linearizability rather than strong linearizability.",
+  "contributors": [
+    "Toru Tanaka"
+  ],
+  "institutions": [
+    "Independent"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 78,
+    "verification": 91,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Refutes Li's 2004 conjecture on the computational power of Common2 primitives in Herlihy's wait-free consensus hierarchy.",
+    "ripple": "Clarifies the exact boundary between consensus-number-2 synchronization primitives and wait-free concurrent data structures, with a machine-checked template for distributed-computing proofs.",
+    "verification": "Comparator-checked and independently kernel-replayed across Lean 4, con-ron, and nanoda on the Palomar Registry, pending human review of the concurrency model.",
+    "velocity": "Resolved a 22-year open distributed-computing problem with a full multi-kernel formal certificate."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Palomar Registry — PALOMAR-2026-12-20-000050 (Wait-Free Common2 FIFO Queue in Lean 4)",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000050&version=1",
+      "type": "formal-verification"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "srinivasan-yates-problem-turing-degrees-lean-2026",
+  "title": "Negative Resolution of Yates’s Problem (1970) in Lean 4: Minimal Turing Degrees Without Strong Minimal Covers",
+  "shortTitle": "Yates’s Problem Refuted in Lean 4",
+  "date": "2026-12-18",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Computability Theory",
+    "Mathematical Logic",
+    "Formal Mathematics & Lean"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI GPT-6.3 Astra + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 56,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Answers Yates’s 1970 problem—one of the oldest open questions in computability theory—in the negative with an end-to-end Lean 4 formalization using Mathlib’s Turing degrees and no extra axioms.",
+  "summary": "In arXiv:2612.30458 (December 18, 2026), Keshav Srinivasan resolved Yates's Problem (dating to 1970)—one of the oldest open problems in computability theory—in the negative, using GPT-6.3 Astra in developing both the proof and an end-to-end Lean 4 formalization. Yates's Problem asks whether every minimal Turing degree has a strong minimal cover (equivalently, whether every two-element initial segment of the Turing degrees extends to a three-element chain initial segment). Srinivasan constructs a hyperimmune-free minimal Turing degree a with the cupping property—which immediately precludes any strong minimal cover—by building a set A of degree a and an A-computable perfect tree on which paths comparable with A have exact degree a and any two distinct paths together compute A. The construction also achieves full control over the second jump (a'' = a ∨ 0'' = d for any prescribed d ≥ 0'') and is formalized end-to-end in Lean 4 directly against Mathlib's Turing degree definitions with no extra axioms.",
+  "technicalHighlights": [
+    "Settles Yates's Problem (1970) negatively by constructing a hyperimmune-free minimal Turing degree a with the cupping property, proving not every minimal Turing degree has a strong minimal cover.",
+    "Provides full second-jump control (a'' = a ∨ 0'' = d for any prescribed d ≥ 0'') and shows the constructed minimal degree also computes a diagonally nonrecursive function.",
+    "Ships an end-to-end Lean 4 formalization directly over Mathlib's Turing degree definitions with zero additional axioms, developed with GPT-6.3 Astra."
+  ],
+  "caveats": "While the proof is formally verified end-to-end in Lean 4 against Mathlib's Turing degree definitions with no extra axioms, the author notes that no external human peer review of the exposition or definition alignment has been completed yet.",
+  "contributors": [
+    "Keshav Srinivasan"
+  ],
+  "institutions": [
+    "Independent"
+  ],
+  "scores": {
+    "foundational": 91,
+    "ripple": 83,
+    "verification": 90,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Resolves Yates's 1970 problem on initial segments of Turing degrees, one of the oldest and best-known open problems in classical computability theory.",
+    "ripple": "Demonstrates AI-assisted discovery and full Mathlib-grounded Lean 4 formalization of a subtle infinite-tree forcing/diagonalization argument in recursion theory.",
+    "verification": "End-to-end Lean 4 formalization directly over Mathlib's Turing degree definitions with no extra axioms, pending independent human peer review.",
+    "velocity": "Closed a 56-year open computability-theory problem with a complete formal certificate using GPT-6.3 Astra."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.30458 — Resolution of Yates's Problem: minimal degrees without strong minimal covers (Dec 18, 2026)",
+      "url": "https://arxiv.org/abs/2612.30458",
+      "type": "paper"
+    },
+    {
+      "label": "Lean Weekly — Keshav Srinivasan Answers Yates's Problem Negatively in Lean 4",
+      "url": "https://leanweekly.news/",
+      "type": "explainer"
+    }
+  ]
+}

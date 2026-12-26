@@ -22,7 +22,7 @@
       "verdictTone": "caution",
       "summary": "Spot-checked 13,605 theorems and definitions across 6 external AI-generated Lean 4 math libraries (~1% critical/major rate, range 0.2%–1.6%), then ran targeted statement-fidelity searches across 11 collections (including OpenAI, DeepMind, AxiomMath, Meta, Math Inc., and Anthropic-linked corpora), flagging 3,916 suspected serious mismatches (2,037 critical, 1,879 major) where coded Lean definitions diverge from the intended mathematics.",
       "caveat": "No human mathematician has yet confirmed the 3,916 AI-flagged definition mismatches; lead auditor David Jordan discloses paid consulting for Anthropic while auditing both rival and Anthropic-linked Lean libraries.",
-      "linkedBreakthroughId": null,
+      "linkedBreakthroughId": "anthropic-david-jordan-quantum-topology-lean-library-2026",
       "sourceLabel": "anthropic.com — Tools for a Golden Library (Dec 23, 2026)",
       "sourceUrl": "https://www.anthropic.com/research/tools-for-a-golden-library"
     },
@@ -120,7 +120,7 @@
       "verdictTone": "verified",
       "summary": "Audited 5 published verified OS systems, 1 verified DHCP server, and Lean 4’s previously unverified C++ kernel via ghost-state-aware external-specification feasibility checks: uncovered 56 infeasible trusted external specs that invalidated all 6 prior system verifications (hiding crashes, resource leaks, and memory-safety bugs) plus 7 Lean kernel bugs and 2 top-level spec issues confirmed by Lean developers—enabling the first verification of Lean’s C++ kernel once fixed.",
       "caveat": "Preprint (arXiv:2612.35716) awaiting peer review; 5 of the 7 confirmed Lean kernel bugs were already patched by Lean developers and 2 by the authors during verification.",
-      "linkedBreakthroughId": null,
+      "linkedBreakthroughId": "anchor-first-verification-lean-cpp-kernel-2026",
       "sourceLabel": "arXiv:2612.35716 — Anchor (Dec 21, 2026)",
       "sourceUrl": "https://arxiv.org/abs/2612.35716"
     },

@@ -1,0 +1,60 @@
+{
+  "id": "erdos-509-polynomial-lemniscates-lean-2026",
+  "title": "Erdős Problem #509: Dual Lean 4 Proofs That Polynomial Lemniscates Admit Disk Covers of Total Radius ≤ 2",
+  "shortTitle": "Erdős #509: Lemniscate Disk Cover",
+  "date": "2026-12-15",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Complex Analysis",
+    "Polynomial Geometry",
+    "Formal Mathematics & Lean"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Codex & GPT-6.3 Astra + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 68,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Two independent AI-assisted Lean 4 proofs resolve Erdős’s 1958 conjecture (#509), proving every monic complex polynomial lemniscate {z : |f(z)| ≤ 1}—even when disconnected—is covered by disks of total radius ≤ 2.",
+  "summary": "On December 15–16, 2026, two independent Lean 4 proofs resolved Erdős Problem #509 (posed by Erdős, Herzog, and Piranian in 1958), proving that for every nonconstant monic complex polynomial f, the closed lemniscate {z ∈ ℂ : |f(z)| ≤ 1}—even when disconnected—admits a finite covering by closed disks whose radii sum to at most 2, improving Pommerenke's 1961 bound of 2.59. Sepehr Karimi (@ksepehr) directed OpenAI Codex to produce a 5,855-line Lean 4 proof on December 15 (PALOMAR-2026-12-20-000028), followed a day later by Leo Gao using OpenAI GPT-6.3 Astra agents (PALOMAR-2026-12-19-000181), which additionally proved a bound of at most n disks for degree-n polynomials and sharpness of the constant 2. Both proofs were independently kernel-replayed on official Mathlib using only standard axioms (propext, Classical.choice, Quot.sound), and Google DeepMind's Formal Conjectures repository marked #509 solved on December 23, 2026 (PR #11143).",
+  "technicalHighlights": [
+    "Resolves the 68-year-old Erdős–Herzog–Piranian (1958) lemniscate covering conjecture, sharpening Pommerenke's 1961 upper bound of 2.59 down to the optimal constant 2.",
+    "Two independent AI-directed Lean 4 proofs submitted within 24 hours: Sepehr Karimi via OpenAI Codex (5,855 lines, PALOMAR-2026-12-20-000028) and Leo Gao via GPT-6.3 Astra (PALOMAR-2026-12-19-000181, also proving ≤ n disks and sharpness).",
+    "Both proofs were independently replayed by two kernels on official Mathlib with standard axioms only and accepted as solving Erdős #509 in DeepMind's Formal Conjectures (PR #11143)."
+  ],
+  "caveats": "While both Lean 4 formalizations are independently kernel-verified against official Mathlib with no extra axioms, a peer-reviewed journal exposition comparing the two proof strategies has not yet been published.",
+  "contributors": [
+    "Sepehr Karimi",
+    "Leo Gao"
+  ],
+  "institutions": [
+    "Independent",
+    "OpenAI"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 80,
+    "verification": 94,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Settles a 68-year classical complex analysis conjecture of Erdős, Herzog, and Piranian (1958) on covering disconnected polynomial lemniscates.",
+    "ripple": "Illustrates rapid multi-agent convergence in formal mathematics, with two independent AI-assisted Lean proofs landing within 24 hours and matching DeepMind's Formal Conjectures spec.",
+    "verification": "Dual independent Lean 4 proofs kernel-replayed on official Mathlib with standard axioms only and merged as solved in Formal Conjectures.",
+    "velocity": "Closed a 1958 problem (last improved by Pommerenke in 1961) via two independent Codex and GPT-6.3 Astra workflows."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Palomar Registry — PALOMAR-2026-12-20-000028 (Sepehr Karimi / Codex Lean 4 Proof)",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000028&version=1",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Erdős Problem a Day — Problem #509 (Dual Solutions & DeepMind PR #11143)",
+      "url": "https://erdosproblemaday.com/problem/509",
+      "type": "explainer"
+    }
+  ]
+}

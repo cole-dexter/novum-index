@@ -1,0 +1,61 @@
+{
+  "id": "li-ma-zhu-polynomial-bernstein-lewis-gpt63-2026",
+  "title": "The Polynomial Bernstein Problem & Lewis’s Conjecture: GPT-6.3 Astra Proof of Minimal-Graph Rigidity",
+  "shortTitle": "Polynomial Bernstein & Lewis Conjecture",
+  "date": "2026-12-17",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Partial Differential Equations",
+    "Minimal Surfaces",
+    "Geometric Analysis"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI GPT-6.3 Astra (Codex) + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 46,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "While authors sought counterexamples, GPT-6.3 Astra discovered a unified proof that every polynomial minimal graph on ℝⁿ is affine and confirmed Lewis’s 1980 conjecture on real-analytic p-harmonic critical points.",
+  "summary": "In arXiv:2612.27914 (December 17, 2026), Yangyang Li, Xiao Ma, and Minhui Zhu proved two long-standing rigidity results in geometric analysis and nonlinear PDE: (1) every polynomial solution of the minimal surface equation on ℝⁿ is affine in all dimensions n (resolving the polynomial Bernstein problem, in contrast to Bombieri–De Giorgi–Giusti's non-affine smooth entire minimal graphs for n ≥ 8), and (2) J. L. Lewis's 1980 conjecture that no nonconstant real-analytic p-harmonic function (1 < p < ∞, p ≠ 2) has a critical point. Both theorems follow from a unified classification of real homogeneous polynomials P for which |∇P|² divides ⟨∇P, ∇|∇P|²⟩, proved by complexifying P and G = ∇P·∇P and applying a Levi-form maximum principle on {G = 0}. In their AI disclosure, the authors report that after settling dimensions 8–11 manually and with HPC, they began searching for a higher-dimensional counterexample—at which point GPT-6.3 Astra (in Codex with local project files) discovered the general proof; accompanying Lean code was also released on Li's webpage.",
+  "technicalHighlights": [
+    "Proves every polynomial solution to the minimal surface equation on ℝⁿ is affine for all n, settling the polynomial Bernstein problem across all dimensions.",
+    "Confirms J. L. Lewis's 1980 conjecture that every nonconstant real-analytic p-harmonic function (1 < p < ∞, p ≠ 2) has no critical points, via a unified classification of homogeneous polynomials where |∇P|² divides ⟨∇P, ∇|∇P|²⟩.",
+    "Authors transparently disclose that GPT-6.3 Astra in Codex discovered the complexified Levi-form proof while the team was searching for counterexamples above dimension 11."
+  ],
+  "caveats": "Posted as an arXiv preprint (arXiv:2612.27914v1) with accompanying Lean code on the first author's website; independent mathematical peer review and third-party formal audit of the classification argument are still ongoing.",
+  "contributors": [
+    "Yangyang Li",
+    "Xiao Ma",
+    "Minhui Zhu"
+  ],
+  "institutions": [
+    "University of Notre Dame",
+    "Argonne Leadership Computing Facility"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 81,
+    "verification": 74,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Simultaneously settles the all-dimension polynomial Bernstein problem for minimal graphs and Lewis's 1980 conjecture on real-analytic p-harmonic functions through a single algebraic-analytic classification.",
+    "ripple": "Notable example of an AI model overturning researchers' counterexample hypothesis by discovering an unexpected complex-analytic proof unifying two PDE problems.",
+    "verification": "Clear, short arXiv preprint with accompanying Lean code release, scored at preprint level pending independent referee verification.",
+    "velocity": "Jumped from HPC dimension-by-dimension checks (d = 8–11) straight to an all-dimensions proof once GPT-6.3 Astra proposed the complexified maximum-principle argument."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.27914 — The Polynomial Bernstein Problem and Lewis's Conjecture (Li, Ma & Zhu, Dec 17, 2026)",
+      "url": "https://arxiv.org/abs/2612.27914",
+      "type": "paper"
+    },
+    {
+      "label": "State of Proof — Paper Watch Record (arXiv:2612.27914)",
+      "url": "https://stateofproof.org/paper-watch",
+      "type": "explainer"
+    }
+  ]
+}
