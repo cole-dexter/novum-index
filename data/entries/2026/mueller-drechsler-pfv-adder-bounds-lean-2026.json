@@ -1,0 +1,55 @@
+{
+  "id": "mueller-drechsler-pfv-adder-bounds-lean-2026",
+  "title": "University of Bremen & DFKI: Machine-Checked Polynomial Formal Verification Tightens Adder Complexity Bounds with AI-Written Lean Proofs",
+  "shortTitle": "AI-Written Lean Proofs Tighten Adder Bounds",
+  "date": "2026-12-18",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Formal Hardware Verification",
+    "Circuit Complexity & BDDs",
+    "Automated Theorem Proving"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "LLM Proving Agent + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "First machine-checked Lean 4 BDD size and polynomial verification-cost bounds for entire adder circuit families across all bitwidths, tightening Kogge–Stone and Ladner–Fischer bounds from O(n⁴) to O(n³).",
+  "summary": "In arXiv:2612.30879 (Dec 18, 2026), Luca Müller and Rolf Drechsler (University of Bremen and German Research Center for Artificial Intelligence, DFKI) achieved the first machine-checked Binary Decision Diagram (BDD) size and Polynomial Formal Verification (PFV) cost bounds for entire hardware circuit classes across all input bitwidths n. Working under human guidance, an LLM agent wrote the complete Lean 4 + Mathlib proofs—every theorem checked by the Lean kernel—proving exact BDD sizes, functional correctness, and polynomial If-Then-Else (ITE) verification cost for Ripple Carry Adders (RCA), Conditional Sum Adders (CoSA), and Carry Lookahead Adders (CLA) over arbitrary prefix networks. The formalization did not merely certify prior pen-and-paper proofs: it tightened published asymptotic upper bounds from O(n⁴) to O(n³) for Kogge–Stone and Ladner–Fischer prefix networks, reduced the leading constant for CoSA by ~8.5×, and uncovered and closed implicit steps in published literature (including an XOR operand order that directly affects the polynomial degree), with empirical CUDD measurements up to 1,024 bits confirming every proved bound.",
+  "technicalHighlights": [
+    "First kernel-checked Lean 4 + Mathlib proofs of exact BDD sizes, functional correctness, and polynomial verification cost for RCA, CoSA, and CLA over any prefix network for all bitwidths n.",
+    "Tightens published asymptotic complexity upper bounds from O(n⁴) to O(n³) for Kogge–Stone and Ladner–Fischer prefix adders and cuts the CoSA leading constant by ~8.5×.",
+    "Uncovered and closed hidden gaps in published pen-and-paper PFV proofs (such as XOR operand ordering), with all bounds validated empirically on CUDD up to 1,024-bit adders."
+  ],
+  "caveats": "Verification cost bounds are proved over a semantic BDD/ITE cost model rather than a formally verified C/Lean BDD library implementation, and the preprint is awaiting peer review.",
+  "contributors": [
+    "Luca Müller",
+    "Rolf Drechsler"
+  ],
+  "institutions": [
+    "University of Bremen",
+    "German Research Center for Artificial Intelligence (DFKI)"
+  ],
+  "scores": {
+    "foundational": 77,
+    "ripple": 81,
+    "verification": 94,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Delivers the first machine-checked all-width polynomial verification bounds for fundamental arithmetic circuit classes while tightening asymptotic complexity from O(n⁴) to O(n³).",
+    "ripple": "Establishes a reusable semantic-BDD formalization workflow in Lean 4 extensible to multipliers, ALUs, and broader hardware verification complexity proofs.",
+    "verification": "All exact size, correctness, and complexity theorems are publicly released and checked by the Lean 4 kernel, with empirical CUDD confirmation up to 1,024 bits.",
+    "velocity": "An LLM proving agent authored the complete Lean 4 formalization across 14 adder configurations, exposing literature gaps and tightening bounds during formalization."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.30879 — Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs (Dec 18, 2026)",
+      "url": "https://arxiv.org/abs/2612.30879",
+      "type": "paper"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "stanford-copenhagen-peptide-predictor-brp3-cell-2026",
+  "title": "Stanford & Copenhagen (Cell): AI Peptide Predictor Discovers Natural GLP-1-Independent Weight-Loss Peptide BRP3",
+  "shortTitle": "Peptide Predictor Discovers BRP3 in Cell",
+  "date": "2026-12-01",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Endocrinology & Metabolism",
+    "Computational Proteomics",
+    "Neuroscience & Drug Discovery"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Peptide Predictor",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Scanning all 20,000 human protein-coding genes with Peptide Predictor, Stanford and Copenhagen researchers discovered BRP3—a natural peptide driving ~10% weight loss in obese mice via non-GLP-1 circuits without nausea.",
+  "summary": "Published in Cell (Dec 1, 2026, DOI: 10.1016/j.cell.2026.11.004), Laetitia Coassolo, Niels Banhos Danneskiold-Samsøe, Katrin J. Svensson and collaborators (Stanford University School of Medicine and University of Copenhagen) experimentally characterized BRP3—a naturally occurring 26-amino-acid peptide cleaved from the BMI-associated gene BRINP3—identified through their AI algorithm Peptide Predictor (which scanned all 20,000 human protein-coding genes for prohormone convertase 1/3 cleavage sites, narrowing the search to 373 secreted prohormones and 2,683 candidate peptides, following their 2025 Nature discovery of BRP). In vivo administration of BRP3 produced rapid, dose-dependent suppression of food intake and ~10% body-weight loss over 14 days in diet-induced obese and leptin-deficient mice without taste aversion, nausea-related responses, or locomotor suppression. Brain activity mapping and FosTRAP-guided chemogenetic inhibition proved that BRP3 acts on paraventricular hypothalamic neurons completely independent of GLP-1/semaglutide signaling, and co-administration with semaglutide yielded additive weight loss.",
+  "technicalHighlights": [
+    "AI Peptide Predictor screened all 20,000 human protein-coding genes for prohormone convertase 1/3 cleavage motifs, narrowing candidates to 373 secreted prohormones and uncovering BRP3.",
+    "BRP3 is detected endogenously in mouse and human blood/tissues; 14-day administration drove ~10% weight loss in obese mice without taste aversion or locomotor suppression.",
+    "FosTRAP chemogenetic inhibition abolished BRP3-induced appetite suppression while preserving semaglutide's effect, proving a distinct non-GLP-1 hypothalamic circuit with additive efficacy alongside Ozempic."
+  ],
+  "caveats": "Preclinical animal validation (mice) and human circulating-peptide detection only; human clinical safety, pharmacokinetics (peptide half-life), and weight-loss efficacy have not yet been tested in clinical trials.",
+  "contributors": [
+    "Laetitia Coassolo",
+    "Niels Banhos Danneskiold-Samsøe",
+    "Katrin J. Svensson"
+  ],
+  "institutions": [
+    "Stanford University School of Medicine",
+    "University of Copenhagen"
+  ],
+  "scores": {
+    "foundational": 81,
+    "ripple": 86,
+    "verification": 92,
+    "velocity": 82
+  },
+  "scoreRationale": {
+    "foundational": "Uncovers a previously unknown endogenous mammalian appetite-regulating neuropeptide pathway in the hypothalamus completely distinct from GLP-1 signaling.",
+    "ripple": "Opens a new non-GLP-1 therapeutic class for obesity that avoids nausea/taste-aversion side effects and combines additively with semaglutide.",
+    "verification": "Peer-reviewed in Cell with comprehensive in vivo pharmacology, knockout genetics (Brinp3 deficiency), electrophysiology, and FosTRAP chemogenetic causal validation.",
+    "velocity": "AI cleavage-site screening across the entire human proteome replaced slow blind tissue-fractionation and mass-spectrometry searches."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Cell (Dec 1, 2026) — A BRINP3-derived peptide suppresses food ingestion without taste aversion (DOI: 10.1016/j.cell.2026.11.004)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118931/",
+      "type": "paper"
+    },
+    {
+      "label": "University of Copenhagen / EurekAlert Press Release (Dec 2, 2026)",
+      "url": "https://www.ku.dk/news/all-news/new-study-points-to-a-different-route-to-weight-loss-that-may-avoid-some-limitations-of-current-treatments",
+      "type": "announcement"
+    }
+  ]
+}
