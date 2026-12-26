@@ -1,0 +1,58 @@
+{
+  "id": "galitski-claude-charged-glass-strange-metallicity-2026",
+  "title": "Victor Galitski & Claude Code: Charged-Glass Two-Level-System Mechanism for 40-Year Strange-Metal Mystery in Cuprates",
+  "shortTitle": "Charged Glass Theory of Strange Metals",
+  "date": "2026-12-09",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Condensed Matter Physics",
+    "High-Temperature Superconductivity",
+    "Quantum Many-Body Theory"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Claude / Claude Code + DMRG & Monte Carlo",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 40,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Using Claude Code for DMRG and Monte Carlo simulations, Victor Galitski proposes a charged-glass mechanism explaining cuprate linear-in-T resistivity, marginal Fermi liquid heat capacity, and universal Planckian scattering.",
+  "summary": "In arXiv:2612.15694 (Dec 9, 2026; open simulation code on GitHub at Galitski-group/high-tc-charged-glass), condensed-matter theorist Victor Galitski (Joint Quantum Institute, University of Maryland), collaborating with Anthropic’s Claude and Claude Code to write and execute the exact-diagonalization, DMRG, and Monte Carlo numerical pipelines, proposes a unified microscopic mechanism for the 40-year-old mystery of strange metallicity in cuprate high-temperature superconductors. Rather than modeling cuprates as clean crystals, Galitski shows via t–J / t–J_z DMRG on 12×6 clusters that charged antiferromagnetic domain walls become energetically favorable near 1/3 hole filling and are pinned by random charged dopants into a 'charged glass' (both stripe and loop geometries across bare and screened Coulomb potentials). Monte Carlo annealing and requantization reveal a remarkably flat density of states of low-energy quantum two-level systems (TLSs) down to system-size cutoffs; inelastic scattering of pseudogapped holes off these TLSs yields linear-in-T resistivity down to millikelvin scales, marginal-Fermi-liquid logarithmic specific heat, and—via hole-mediated TLS interactions—a universal order-one Planckian coefficient, with direct falsifiable experimental tests.",
+  "technicalHighlights": [
+    "Exact diagonalization and DMRG on 12×6 t–J / t–J_z clusters show charged antiferromagnetic domain walls become favorable near ν_c ≈ 1/3 hole filling.",
+    "Monte Carlo annealing of dopant-pinned stripe and loop domain walls yields a flat density of states of requantized quantum two-level systems (TLSs) across bare and Thomas–Fermi screened Coulomb models.",
+    "Derives linear-in-T strange-metal resistivity, marginal-Fermi-liquid logarithmic specific heat, and universal order-one Planckian dissipation, with all Claude Code simulation scripts and data openly released on GitHub."
+  ],
+  "caveats": "Theoretical and numerical preprint awaiting peer review and experimental tests (such as atomic-layer dopant positioning or 2D superconductor–glass proximity experiments); addresses the strange-metal normal state rather than the pairing mechanism of high-T_c superconductivity itself.",
+  "contributors": [
+    "Victor Galitski"
+  ],
+  "institutions": [
+    "University of Maryland (Joint Quantum Institute)"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 82,
+    "verification": 77,
+    "velocity": 85
+  },
+  "scoreRationale": {
+    "foundational": "Proposes a unified, disorder-driven microscopic explanation for one of condensed-matter physics' defining 40-year puzzles: strange metallicity and universal Planckian dissipation in cuprates.",
+    "ripple": "Predicts concrete, falsifiable laboratory tests (layer-by-layer dopant control and 2D superconductor–glass heterostructures) and showcases solo-author numerical many-body physics powered by Claude Code.",
+    "verification": "Backed by reproducible open-source exact diagonalization, DMRG, and Monte Carlo code and data on GitHub, though peer review and experimental verification are pending.",
+    "velocity": "Claude Code enabled a single theoretical physicist to rapidly build, run, and verify multi-method numerical simulations (ED, DMRG, classical/quantum Monte Carlo) end to end."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.15694 — Charged Glass Mechanism of Strange Metallicity in High-Temperature Superconductors (Victor Galitski, Dec 9, 2026)",
+      "url": "https://arxiv.org/html/2612.15694v1",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — Galitski-group/high-tc-charged-glass (Programs, Data & Figures)",
+      "url": "https://github.com/Galitski-group/high-tc-charged-glass",
+      "type": "code"
+    }
+  ]
+}

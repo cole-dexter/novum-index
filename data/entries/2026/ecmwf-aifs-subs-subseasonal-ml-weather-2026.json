@@ -1,0 +1,58 @@
+{
+  "id": "ecmwf-aifs-subs-subseasonal-ml-weather-2026",
+  "title": "ECMWF AIFS-SUBS: First Real-Time Machine-Learning Forecasting Model for Sub-Seasonal (4-Week) Weather Regimes",
+  "shortTitle": "ECMWF AIFS-SUBS Sub-Seasonal ML Weather",
+  "date": "2026-12-04",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Atmospheric Physics",
+    "Sub-Seasonal Climate Prediction",
+    "Earth System Modeling"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "AIFS-SUBS v0.1 (Artificial Intelligence Forecasting System)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "ECMWF launched real-time trials of AIFS-SUBS, its first ML model extending data-driven weather prediction past the 2-week chaotic limit into the 4-week sub-seasonal regime governed by MJO and stratospheric dynamics.",
+  "summary": "On December 4, 2026, the European Centre for Medium-Range Weather Forecasts (ECMWF) launched experimental real-time trials of AIFS-SUBS v0.1—its first machine-learning forecasting system designed for sub-seasonal (extended-range, 3–4+ week) weather anomalies. Beyond the ~14-day deterministic atmospheric predictability horizon, forecast skill depends on capturing slow coupled modes of variability such as the Madden–Julian Oscillation (MJO), sudden stratospheric warmings (SSWs), and ocean–land surface feedbacks. Calibrated against its own 20-year reforecast climatology, AIFS-SUBS produces real-time probabilistic weekly temperature and precipitation anomaly forecasts four weeks ahead, marking the first operational-agency extension of pure ML forecasting from medium-range weather into the sub-seasonal-to-seasonal (S2S) gap critical for energy grids, agriculture, and water management.",
+  "technicalHighlights": [
+    "First operational-agency ML forecasting system at ECMWF targeting the sub-seasonal (3–4+ week) predictability gap beyond the ~2-week deterministic chaos barrier.",
+    "Calibrated against a 20-year reforecast climatology to capture large-scale modes including the Madden–Julian Oscillation (MJO) and sudden stratospheric warmings (SSWs).",
+    "Deployed in live real-time experimental trials (AIFS-SUBS v0.1) alongside ECMWF's operational IFS/AIFS suite."
+  ],
+  "caveats": "Launched in experimental real-time trial status (v0.1) rather than full operational status or a peer-reviewed journal benchmark yet; Week 4 forecasts indicate probabilistic regime shifts rather than exact storm timing or location.",
+  "contributors": [
+    "ECMWF AIFS Team"
+  ],
+  "institutions": [
+    "European Centre for Medium-Range Weather Forecasts (ECMWF)"
+  ],
+  "scores": {
+    "foundational": 75,
+    "ripple": 83,
+    "verification": 80,
+    "velocity": 84
+  },
+  "scoreRationale": {
+    "foundational": "Extends data-driven AI atmospheric modeling past the 14-day medium-range horizon into the notoriously difficult sub-seasonal-to-seasonal regime.",
+    "ripple": "Directly impacts global energy supply planning, agricultural risk management, and water-resource forecasting via fast ML ensembles.",
+    "verification": "Deployed in live real-time public trials by ECMWF calibrated against a 20-year reforecast climatology, though formal multi-season peer-reviewed skill evaluation is ongoing.",
+    "velocity": "Generates large sub-seasonal ensemble forecasts at orders-of-magnitude lower compute cost than coupled physics-based NWP models."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "ECMWF News (Dec 4, 2026) — AIFS-SUBS: ECMWF's first machine-learning model for sub-seasonal forecasts",
+      "url": "https://www.ecmwf.int/en/about/media-centre/news/2026/aifs-subs-ecmwfs-first-machine-learning-model-sub-seasonal-forecasts",
+      "type": "announcement"
+    },
+    {
+      "label": "ECMWF Forum — Experimental AIFS SUBS v0.1 Release Notes (Dec 1, 2026)",
+      "url": "https://forum.ecmwf.int/t/experimental-aifs-subs-v0-1-ecmwfs-first-machine-learning-model-for-sub-seasonal-forecasts/15734",
+      "type": "explainer"
+    }
+  ]
+}

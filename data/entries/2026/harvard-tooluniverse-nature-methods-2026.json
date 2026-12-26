@@ -1,0 +1,67 @@
+{
+  "id": "harvard-tooluniverse-nature-methods-2026",
+  "title": "Harvard Medical School ToolUniverse (Nature Methods): Open Standard Unifying 2,700+ Scientific Tools for LLM AI Scientists",
+  "shortTitle": "ToolUniverse: Open AI-Scientist Tool Standard",
+  "date": "2026-12-07",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "AI for Science Infrastructure",
+    "Agentic Tool Orchestration",
+    "Computational Biology & Biomedicine"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "ToolUniverse (Model-Agnostic Scientific Tool Protocol & MCP)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature Methods, Harvard's Apache-2.0 ToolUniverse standardizes discovery, typed schemas, and execution across 2,700+ scientific tools via Python, HTTP, and MCP for any LLM-based AI scientist.",
+  "summary": "Published in Nature Methods (Dec 7, 2026; preprint arXiv:2509.23426), Shanghua Gao, Richard Zhu, Pengwei Sui, Marinka Zitnik and collaborators (Harvard Medical School and Broad Institute) introduced ToolUniverse, an open-source (Apache 2.0) standard and execution platform for building model-agnostic AI scientists across open- and closed-weight LLMs. ToolUniverse implements six modular components—Tool Manager, Tool Finder, Tool Caller, Tool Composer, Tool Discoverer, and Tool Optimizer—providing unified typed input/output schemas and single-format invocation across more than 2,700 scientific tools (454 upstream APIs/services and 167 distinct software packages spanning genomics, structural biology, microscopy, molecular networks, and drug discovery) accessible via Python API, HTTP, and Model Context Protocol (MCP). Adopted in biomedical agent systems such as TxAgent and featured in Anthropic's life-sciences agent benchmarks, ToolUniverse establishes reproducible deterministic tool-calling infrastructure for scientific agents.",
+  "technicalHighlights": [
+    "Unifies 2,700+ scientific tools (454 upstream APIs/services, 167 software packages, 130+ scientific skills) under typed schemas and a single Python/HTTP/MCP interface.",
+    "Six-module architecture (Manager, Finder, Caller, Composer, Discoverer, Optimizer) enables any LLM to discover, compose, and execute multi-modal scientific workflows.",
+    "Released under Apache 2.0 on PyPI and Zenodo, already integrated into biomedical AI-scientist workflows across academia and industry."
+  ],
+  "caveats": "ToolUniverse is enabling infrastructure rather than a single standalone scientific discovery; downstream agent reliability still depends on recording exact tool versions, parameters, and upstream database provenance.",
+  "contributors": [
+    "Shanghua Gao",
+    "Richard Zhu",
+    "Pengwei Sui",
+    "Marinka Zitnik"
+  ],
+  "institutions": [
+    "Harvard Medical School",
+    "Broad Institute"
+  ],
+  "scores": {
+    "foundational": 74,
+    "ripple": 88,
+    "verification": 90,
+    "velocity": 85
+  },
+  "scoreRationale": {
+    "foundational": "Defines a peer-reviewed, model-agnostic standard connecting LLM reasoning agents to deterministic scientific databases, simulators, and software packages.",
+    "ripple": "Broadly adopted across biomedical and computational-science agents via MCP/Python, directly accelerating reproducible AI-scientist construction.",
+    "verification": "Peer-reviewed in Nature Methods, openly licensed (Apache 2.0) on GitHub/PyPI/Zenodo, and stress-tested in external bioinformatics agent benchmarks.",
+    "velocity": "Eliminates bespoke per-tool wrapper engineering, letting agents compose multi-step cross-modality scientific pipelines on demand."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "ToolUniverse — Nature Methods (Dec 7, 2026) Official Platform & Documentation (Zitnik Lab, Harvard Medical School)",
+      "url": "https://zitniklab.hms.harvard.edu/ToolUniverse/",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv:2509.23426 — ToolUniverse: An open platform for democratizing AI scientists",
+      "url": "https://arxiv.org/abs/2509.23426",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — mims-harvard/tooluniverse (Apache 2.0)",
+      "url": "https://github.com/mims-harvard/tooluniverse",
+      "type": "code"
+    }
+  ]
+}

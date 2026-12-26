@@ -1,0 +1,60 @@
+{
+  "id": "guillabert-camelo-erdos-881-claude-lean-2026",
+  "title": "Guillabert & Camelo with Claude: Lean 4 Disproof of 28-Year-Old Erdős Problem #881 at Order 17",
+  "shortTitle": "Lean 4 Disproof of Erdős Problem #881",
+  "date": "2026-12-04",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Additive Combinatorics",
+    "Number Theory",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Claude + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 28,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Disproves 1998 Erdős Problem #881 in Lean 4 with zero sorrys by constructing a minimal asymptotic additive basis A of order 17 such that removing any infinite subset never leaves a basis of order 18.",
+  "summary": "In arXiv:2612.07791 (Dec 4, 2026), Max Guillabert (CRX) and C. Camelo (University of Warwick), working with Anthropic’s Claude and the Lean 4 proof assistant, resolved Erdős Problem #881 (posed by Paul Erdős in 1998 and formalized as erdos_881 in Google DeepMind’s Formal Conjectures repository) in the negative. The problem asked whether every minimal asymptotic additive basis A ⊆ ℕ of order k contains an infinite subset B ⊆ A such that A \\ B remains an asymptotic basis of order k + 1. Using a staged 'residue trap' and B_5-set construction with private excluded targets n_a ∉ 18(A \\ {a}), the authors construct an explicit minimal asymptotic basis A of order k = 17 (with 0 ∈ A) for which no infinite deletion leaves a basis of order 18. The exact-sum theorem is completely machine-checked in Lean 4 with no sorrys, and a short padding lemma extends the disproof immediately to the at-most convention.",
+  "technicalHighlights": [
+    "Constructs a minimal asymptotic additive basis A ⊆ ℕ of order k = 17 (with 0 ∈ A) where every nonzero element a has a distinct private target n_a ∉ 18(A \\ {a}), refuting Erdős Problem #881.",
+    "Combines a modular residue-trap construction with B_5-set avoidance and planting patches to guarantee 17-fold coverage while blocking 18-fold representations.",
+    "Exact-sum version is formally verified in Lean 4 with zero sorrys, directly resolving erdos_881 from the Formal Conjectures suite."
+  ],
+  "caveats": "Proves the negative answer at order k = 17 (with extension to all k ≥ 13 noted as work in progress); smaller orders 3 ≤ k ≤ 12 remain open, and the paper is a preprint awaiting journal peer review.",
+  "contributors": [
+    "Max Guillabert",
+    "C. Camelo"
+  ],
+  "institutions": [
+    "University of Warwick",
+    "CRX"
+  ],
+  "scores": {
+    "foundational": 77,
+    "ripple": 73,
+    "verification": 95,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Settles a 28-year-old open additive-combinatorics problem of Paul Erdős (1998) in the negative via a sharp explicit counterexample construction.",
+    "ripple": "Introduces a modular residue-trap and B_5-set construction template applicable to minimal asymptotic bases of higher orders.",
+    "verification": "Machine-checked in Lean 4 with zero sorrys for the exact-sum statement matching Formal Conjectures' erdos_881, with an elementary padding-lemma bridge to the at-most convention.",
+    "velocity": "Human–Claude–Lean 4 workflow rapidly constructed, tuned explicit constants, and kernel-certified a subtle infinite additive-combinatorics counterexample."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.07791 — Erdős Problem #881 has a negative answer at order 17 (Max Guillabert & C. Camelo, Dec 4, 2026)",
+      "url": "https://arxiv.org/abs/2612.07791",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv HTML Full Text (with Lean 4 Verification Details)",
+      "url": "https://arxiv.org/html/2612.07791v1",
+      "type": "formal-verification"
+    }
+  ]
+}
