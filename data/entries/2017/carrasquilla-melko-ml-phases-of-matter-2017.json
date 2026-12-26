@@ -1,0 +1,60 @@
+{
+  "id": "carrasquilla-melko-ml-phases-of-matter-2017",
+  "title": "Carrasquilla & Melko: Machine Learning Phases of Matter and Critical Transitions",
+  "shortTitle": "ML Phases of Matter (Carrasquilla–Melko)",
+  "date": "2017-02-13",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Condensed Matter Physics",
+    "Statistical Mechanics",
+    "Quantum Many-Body Physics"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Feed-Forward & Convolutional Neural Networks",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Demonstrated that neural networks can classify conventional and topological phases of matter and pinpoint critical phase-transition temperatures directly from raw spin configurations without predefined order parameters.",
+  "summary": "Published in Nature Physics (Vol. 13, pp. 431–434, online Feb 13, 2017; DOI: 10.1038/nphys4035), Juan Carrasquilla and Roger G. Melko (Perimeter Institute for Theoretical Physics and University of Waterloo) demonstrated that standard feed-forward and convolutional neural networks trained on raw Monte Carlo spin configurations can identify phases of matter and accurately locate phase transitions—including the 2D Ising ferromagnetic–paramagnetic transition, triangular-lattice antiferromagnets, and exotic topological phases lacking any local order parameter (such as the Ising lattice gauge theory). Along with Carleo & Troyer (2017), this landmark paper established machine learning for condensed-matter and quantum many-body physics as a major research discipline, inspiring thousands of follow-up studies on AI phase discovery and experimental quantum-simulator analysis.",
+  "technicalHighlights": [
+    "Trained feed-forward neural networks on raw 2D square- and triangular-lattice Ising Monte Carlo snapshots to classify ordered and disordered phases and extract critical temperatures T_c and critical exponents.",
+    "Extended phase classification with convolutional neural networks to topological phases of matter (Z_2 Ising lattice gauge theory) that possess no local Landau order parameter.",
+    "Showed networks trained on one lattice geometry generalize zero-shot to locate phase transitions in different lattice topologies."
+  ],
+  "caveats": "Initial demonstration relied on supervised labels from known high- and low-temperature limits of model Hamiltonians, prompting subsequent unsupervised and generative phase-discovery methods for unknown experimental phase diagrams.",
+  "contributors": [
+    "Juan Carrasquilla",
+    "Roger G. Melko"
+  ],
+  "institutions": [
+    "Perimeter Institute for Theoretical Physics",
+    "University of Waterloo"
+  ],
+  "scores": {
+    "foundational": 89,
+    "ripple": 94,
+    "verification": 95,
+    "velocity": 82
+  },
+  "scoreRationale": {
+    "foundational": "Established that deep neural networks can represent both local symmetry-breaking and nonlocal topological order parameters directly from raw many-body configurations.",
+    "ripple": "One of the two founding papers (with Carleo & Troyer 2017) of AI for quantum and statistical condensed-matter physics, cited thousands of times across theoretical and experimental physics.",
+    "verification": "Peer-reviewed in Nature Physics and independently replicated across hundreds of classical, quantum, and ultracold-atom experimental systems.",
+    "velocity": "Replaced bespoke analytical order-parameter construction with automated neural phase classification across diverse lattice Hamiltonians."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Physics (2017) — Machine learning phases of matter (DOI: 10.1038/nphys4035)",
+      "url": "https://doi.org/10.1038/nphys4035",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv:1605.01735 — Machine learning phases of matter (Carrasquilla & Melko)",
+      "url": "https://arxiv.org/abs/1605.01735",
+      "type": "paper"
+    }
+  ]
+}

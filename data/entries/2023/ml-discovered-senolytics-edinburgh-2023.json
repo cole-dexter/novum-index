@@ -1,0 +1,64 @@
+{
+  "id": "ml-discovered-senolytics-edinburgh-2023",
+  "title": "University of Edinburgh: Machine Learning Discovers Three Potent Senolytic Anti-Aging Compounds",
+  "shortTitle": "ML-Discovered Senolytic Drugs (Edinburgh)",
+  "date": "2023-06-10",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Aging & Longevity",
+    "Drug Discovery",
+    "Cheminformatics"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Literature-Trained ML Classifier Ensemble (RDKit + XGBoost/RF)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Trained solely on published chemical literature, Edinburgh's ML pipeline screened 4,340 molecules and experimentally validated three potent senolytic drugs—ginkgetin, periplocin, and oleandrin—at >200× lower screening cost.",
+  "summary": "Published in Nature Communications (Vol. 14, Article 3445, June 10, 2023; DOI: 10.1038/s41467-023-39120-1), Vanessa Smer-Barreto, Andrea Quintanilla, Richard J. R. Elliott, John C. Dawson, Juan Carlos Acosta, Diego A. Oyarzún, and colleagues at the University of Edinburgh demonstrated that low-cost machine learning trained exclusively on small, heterogeneous published datasets can discover potent senolytic compounds—drugs that selectively eliminate senescent ('zombie') cells implicated in aging, cancer, diabetes, and fibrosis. Training classifiers on 2,523 published compounds (only 58 known senolytics), the model computationally screened 4,340 candidates from LOPAC and Prestwick libraries and prioritized just 21 molecules for wet-lab testing. Three hits—ginkgetin, periplocin, and oleandrin—were experimentally validated across multiple human cell-senescence modalities, with oleandrin outperforming best-in-class cardiac-glycoside senolytic comparators while slashing screening costs by several hundred-fold.",
+  "technicalHighlights": [
+    "Trained ML classifiers purely on 2,523 published compounds (58 positive senolytics) with 200 physicochemical descriptors, requiring no bespoke high-throughput wet-lab training screen.",
+    "Narrowed 4,340 chemical library compounds to just 21 prioritized candidates for experimental validation, reducing screening cost by >200×.",
+    "Experimentally validated ginkgetin, periplocin, and oleandrin in human cell lines across oncogene- and therapy-induced senescence, with oleandrin surpassing best-in-class Na+/K+-ATPase senolytic potency."
+  ],
+  "caveats": "Validated in human cellular models rather than in vivo animal longevity trials or clinical studies; cardiac glycosides such as oleandrin and periplocin carry narrow therapeutic windows requiring medicinal-chemistry optimization.",
+  "contributors": [
+    "Vanessa Smer-Barreto",
+    "Andrea Quintanilla",
+    "Richard J. R. Elliott",
+    "John C. Dawson",
+    "Neil O. Carragher",
+    "Juan Carlos Acosta",
+    "Diego A. Oyarzún"
+  ],
+  "institutions": [
+    "University of Edinburgh"
+  ],
+  "scores": {
+    "foundational": 76,
+    "ripple": 81,
+    "verification": 91,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrated that AI trained on tiny, noisy published academic datasets can discover biologically active senolytic drugs without expensive proprietary screening libraries.",
+    "ripple": "Provided an open-source, low-budget blueprint for academic AI drug discovery in aging and age-related diseases.",
+    "verification": "Peer-reviewed in Nature Communications with multi-modality human cell-line wet-lab validation and open Zenodo code/data archive.",
+    "velocity": "Achieved a >200× reduction in experimental screening cost by testing only 21 ML-prioritized candidates out of 4,340 compounds."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Communications (2023) — Discovery of senolytics using machine learning (DOI: 10.1038/s41467-023-39120-1)",
+      "url": "https://doi.org/10.1038/s41467-023-39120-1",
+      "type": "paper"
+    },
+    {
+      "label": "PMC10257182 — Full open-access article (NIH PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10257182/",
+      "type": "paper"
+    }
+  ]
+}

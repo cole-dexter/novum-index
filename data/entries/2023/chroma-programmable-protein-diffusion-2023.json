@@ -1,0 +1,63 @@
+{
+  "id": "chroma-programmable-protein-diffusion-2023",
+  "title": "Chroma: Programmable Sub-Quadratic Diffusion Model for All-Atom De Novo Protein and Complex Generation",
+  "shortTitle": "Chroma Programmable Protein Diffusion",
+  "date": "2023-11-15",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "De Novo Protein Design",
+    "Generative Diffusion Models",
+    "Structural Biology"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Chroma (Correlated Diffusion + Equivariant GNN)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Generate:Biomedicines' Chroma introduced sub-quadratic structured diffusion for all-atom protein generation conditioned on composable symmetry, shape, substructure, and text constraints, validated by X-ray crystallography.",
+  "summary": "Published in Nature (Vol. 623, pp. 1070–1078, Nov 15, 2023; DOI: 10.1038/s41586-023-06728-8), John B. Ingraham, Max Baranov, Zak Costello, Karl W. Barber, Gevorg Grigoryan, and colleagues at Generate:Biomedicines introduced Chroma, a scalable generative diffusion model for programmable all-atom de novo design of single proteins and large multi-chain complexes. Replacing isotropic Gaussian noise with a correlated polymer-physics diffusion process and coupling it to a sub-quadratic equivariant graph neural network, Chroma generates thousand-residue protein complexes in minutes on a single commodity GPU while supporting composable 'conditioners' for arbitrary point-group symmetries, substructures, 3D shapes, protein classes, and natural-language prompts without retraining. Experimental characterization of 310 generated proteins showed high expression and folding, with two solved X-ray crystal structures confirming atomic-level fidelity to the Chroma-generated designs.",
+  "technicalHighlights": [
+    "Replaced standard isotropic diffusion with a biophysical correlated polymer-chain diffusion process and sub-quadratic equivariant GNN, scaling to multi-thousand-residue protein complexes on a single GPU.",
+    "Enabled zero-retraining programmable protein design via composable conditioners for symmetry, substructure motif scaffolding, 3D geometry, fold classes, and natural-language captions.",
+    "Experimentally expressed 310 de novo Chroma proteins with high soluble folding rates and confirmed atomic accuracy via two newly solved X-ray crystal structures."
+  ],
+  "caveats": "Unconditional and text-conditioned generations demonstrated structural novelty and foldability rather than high-affinity therapeutic binding or catalytic turnover directly, requiring downstream functional conditioning.",
+  "contributors": [
+    "John B. Ingraham",
+    "Max Baranov",
+    "Zak Costello",
+    "Karl W. Barber",
+    "Frank J. Poelwijk",
+    "Gevorg Grigoryan"
+  ],
+  "institutions": [
+    "Generate:Biomedicines"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 88,
+    "verification": 94,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Introduced composable, physics-informed correlated diffusion and sub-quadratic equivariant GNNs for joint all-atom generation of large protein complexes.",
+    "ripple": "Alongside RFdiffusion, established generative diffusion as a core paradigm of programmable protein engineering, with open-source weights and conditioner API on GitHub.",
+    "verification": "Peer-reviewed in Nature with biophysical characterization of 310 expressed proteins and atomic-resolution X-ray crystal structures.",
+    "velocity": "Generated large multi-chain all-atom protein complexes in minutes on a single commodity GPU with zero-retraining composable constraints."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature (2023) — Illuminating protein space with a programmable generative model (DOI: 10.1038/s41586-023-06728-8)",
+      "url": "https://doi.org/10.1038/s41586-023-06728-8",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — generatebio/chroma (Open-Source Model & Conditioner API)",
+      "url": "https://github.com/generatebio/chroma",
+      "type": "code"
+    }
+  ]
+}

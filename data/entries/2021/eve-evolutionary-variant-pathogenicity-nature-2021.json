@@ -1,0 +1,62 @@
+{
+  "id": "eve-evolutionary-variant-pathogenicity-nature-2021",
+  "title": "EVE: Unsupervised Deep Generative Model Predicts Pathogenicity of 36 Million Human Disease Variants",
+  "shortTitle": "EVE Evolutionary Variant Predictor",
+  "date": "2021-10-27",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Clinical Genomics",
+    "Protein Evolution",
+    "Deep Generative Modeling"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "EVE (Bayesian Variational Autoencoder)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Trained solely on evolutionary sequences without clinical labels, EVE accurately classified millions of human missense variants across 3,219 disease genes—proving unsupervised AI can resolve variants of uncertain significance.",
+  "summary": "Published in Nature (Vol. 599, pp. 91–95, Oct 27, 2021; DOI: 10.1038/s41586-021-04043-8), Jonathan Frazer, Pascal Notin, Mafalda Dias, Aidan Gomez, Joseph K. Min, Kelly Brock, Yarin Gal, and Debora S. Marks (Harvard Medical School and University of Oxford) introduced EVE (Evolutionary model of Variant Effect), an unsupervised Bayesian variational autoencoder trained purely on multiple sequence alignments across more than 140,000 species. Because EVE never sees clinical pathogenicity labels during training, it avoids the circularity and ascertainment bias of supervised clinical predictors while matching or exceeding their accuracy across ClinVar benchmarks and high-throughput deep mutational scanning assays. Applied across 3,219 human disease-associated genes, EVE scored 36 million missense variants and provided high-confidence benign or pathogenic classifications for over 256,000 previously unresolved variants of uncertain significance (VUS), directly establishing the unsupervised evolutionary-modeling paradigm behind AlphaMissense (2023) and EVEscape (2023).",
+  "technicalHighlights": [
+    "Trained unsupervised Bayesian variational autoencoders on evolutionary sequence distributions across >140,000 species without any clinical benign/pathogenic labels.",
+    "Scored 36 million missense variants across 3,219 human disease genes, achieving ~0.91 average AUC on ClinVar clinical pathogenicity benchmarks and matching gold-standard experimental assays.",
+    "Provided calibrated uncertainty estimates enabling high-confidence clinical classification of >256,000 variants of uncertain significance (VUS)."
+  ],
+  "caveats": "Accuracy depends on evolutionary sequence depth in multiple sequence alignments (MSAs), limiting coverage for rapidly evolving, disordered, or human-specific protein regions lacking deep homologous families.",
+  "contributors": [
+    "Jonathan Frazer",
+    "Pascal Notin",
+    "Mafalda Dias",
+    "Aidan Gomez",
+    "Yarin Gal",
+    "Debora S. Marks"
+  ],
+  "institutions": [
+    "Harvard Medical School",
+    "University of Oxford"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 90,
+    "verification": 94,
+    "velocity": 85
+  },
+  "scoreRationale": {
+    "foundational": "Proved that purely unsupervised deep generative models of natural sequence evolution can infer clinical human variant pathogenicity without biased clinical training labels.",
+    "ripple": "Directly inspired proteome-wide variant effect predictors including AlphaMissense (2023) and viral escape predictors like EVEscape (2023), and entered clinical genetics interpretation workflows.",
+    "verification": "Peer-reviewed in Nature and validated against ClinVar clinical annotations and independent high-throughput experimental deep mutational scanning datasets.",
+    "velocity": "Classified tens of millions of human missense variants across 3,219 disease genes that would take decades to assay experimentally."
+  },
+  "enables": [
+    "alphamissense-variants-2023",
+    "evescape-viral-immune-escape-2023"
+  ],
+  "sources": [
+    {
+      "label": "Nature (2021) — Disease variant prediction with deep generative models of evolutionary data (DOI: 10.1038/s41586-021-04043-8)",
+      "url": "https://doi.org/10.1038/s41586-021-04043-8",
+      "type": "paper"
+    }
+  ]
+}

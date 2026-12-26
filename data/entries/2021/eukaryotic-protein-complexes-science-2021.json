@@ -1,0 +1,67 @@
+{
+  "id": "eukaryotic-protein-complexes-science-2021",
+  "title": "RoseTTAFold + AlphaFold2: First Proteome-Wide 3D Structural Interactome of Eukaryotic Protein Complexes",
+  "shortTitle": "Yeast 3D Protein Complex Interactome",
+  "date": "2021-12-10",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Structural Biology",
+    "Proteomics",
+    "Protein–Protein Interactions"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "RoseTTAFold + AlphaFold2",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Combining RoseTTAFold and AlphaFold2 across the entire yeast proteome revealed 3D structures for 1,505 eukaryotic protein complexes—including >100 never seen before—extending AI folding from monomers to cellular machinery.",
+  "summary": "Published in Science (Vol. 374, Issue 6573, eabm4805, Dec 10, 2021; DOI: 10.1126/science.abm4805), Ian R. Humphreys, Jimin Pei, Minkyung Baek, Aditya Krishnakumar, Qian Cong, David Baker, and colleagues (University of Washington and UT Southwestern Medical Center) extended deep-learning protein structure prediction from single chains to proteome-scale multi-protein assemblies. Screening 8.3 million pairs of Saccharomyces cerevisiae proteins using paired multiple sequence alignments, RoseTTAFold rapid filtering, and AlphaFold2 high-accuracy complex modeling, the team identified 1,505 likely interacting pairs and built high-confidence 3D atomic models for 1,106 yeast protein complexes—including 106 previously unrecognized assemblies and multi-subunit complexes of up to five chains spanning DNA repair, transcription, translation, and membrane transport.",
+  "technicalHighlights": [
+    "Screened 8.3 million yeast protein pairs by coupling paired evolutionary alignments with a fast two-track RoseTTAFold filter followed by AlphaFold2 3D complex modeling.",
+    "Generated atomic-accuracy 3D models for 1,106 yeast protein complexes (1,505 high-confidence interactions), including 106 previously unknown eukaryotic complexes.",
+    "Revealed structural mechanisms for multi-subunit cellular machines (up to 5 chains) in DNA repair, RNA processing, and mitochondrial transport, benchmarked against experimental cryo-EM and X-ray structures."
+  ],
+  "caveats": "Paired-MSA coevolution filtering can miss transient signaling interactions, paralog-specific interfaces, or complexes involving intrinsically disordered regions.",
+  "contributors": [
+    "Ian R. Humphreys",
+    "Jimin Pei",
+    "Minkyung Baek",
+    "Aditya Krishnakumar",
+    "Qian Cong",
+    "David Baker"
+  ],
+  "institutions": [
+    "University of Washington (Institute for Protein Design)",
+    "UT Southwestern Medical Center"
+  ],
+  "scores": {
+    "foundational": 87,
+    "ripple": 90,
+    "verification": 94,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrated the first proteome-scale 3D structural interactome of a eukaryotic organism, moving AI structural biology from single proteins to multi-subunit cellular complexes.",
+    "ripple": "Catalyzed whole-proteome interaction mapping across human and microbial biology and directly motivated AlphaFold-Multimer and AlphaFold 3.",
+    "verification": "Peer-reviewed in Science and validated against known experimental complexes, cryo-EM maps, and genetic interaction screens.",
+    "velocity": "Screened 8.3 million protein pairs and modeled over 1,100 complexes computationally, compressing decades of structural biology into weeks."
+  },
+  "enables": [
+    "alphafold-nuclear-pore-complex-2022",
+    "alphafold-fertilization-complex-2024"
+  ],
+  "sources": [
+    {
+      "label": "Science (2021) — Computed structures of core eukaryotic protein complexes (DOI: 10.1126/science.abm4805)",
+      "url": "https://doi.org/10.1126/science.abm4805",
+      "type": "paper"
+    },
+    {
+      "label": "PMC7612107 — Open-access author manuscript (NIH PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612107/",
+      "type": "paper"
+    }
+  ]
+}

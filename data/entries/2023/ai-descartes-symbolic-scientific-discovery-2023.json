@@ -1,0 +1,67 @@
+{
+  "id": "ai-descartes-symbolic-scientific-discovery-2023",
+  "title": "AI-Descartes: Neuro-Symbolic Discovery of Derivable Physical Laws from Noisy Data and Background Axioms",
+  "shortTitle": "AI-Descartes Derivable Law Discovery",
+  "date": "2023-04-12",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Symbolic Regression",
+    "Automated Theorem Proving",
+    "Scientific Discovery"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "AI-Descartes (MINLP Symbolic Regression + KeYmaera X Theorem Prover)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Unified data-driven symbolic regression with automated logical theorem proving, enabling AI to discover physical laws from noisy experimental data while formally proving consistency with background scientific axioms.",
+  "summary": "Published in Nature Communications (Vol. 14, Article 1777, Apr 12, 2023; DOI: 10.1038/s41467-023-37236-y), Cristina Cornelio, Sanjeeb Dash, Vernon Austel, Tyler R. Josephson, Joao Goncalves, Kenneth L. Clarkson, Nimrod Megiddo, Bachir El Khadir, and Lior Horesh (IBM Research, Samsung AI, and UMBC) introduced AI-Descartes, a neuro-symbolic scientific discovery system that couples mixed-integer nonlinear programming (MINLP) symbolic regression with an automated logical reasoning engine (KeYmaera X). Unlike pure curve-fitting symbolic regressors that can overfit noisy measurements with physically meaningless formulas, AI-Descartes tests candidate equations for formal logical derivability from domain axioms and computes a generalized reasoning distance when axioms are incomplete—successfully rediscovering and formally deriving Kepler's third law of planetary motion, Einstein's relativistic time-dilation law, and Langmuir's gas-adsorption isotherm from noisy data even when competing data-fitting equations achieved lower empirical error.",
+  "technicalHighlights": [
+    "Coupled MINLP-based symbolic regression with automated first-order real-arithmetic theorem proving (KeYmaera X) to verify whether data-discovered equations follow from background physical axioms.",
+    "Introduced a quantitative reasoning-error metric measuring distance between empirical formulas and axiom-derivable laws when measurements are noisy or axioms are incomplete.",
+    "Rediscovered and formally verified Kepler's third law, Einstein's relativistic time dilation, and Langmuir adsorption isotherms from noisy datasets where pure regression favored overfitted alternatives."
+  ],
+  "caveats": "Demonstrated on known historical physical laws rather than previously unknown equations, and requires domain experts to formalize background theory axioms into first-order logic; later extended in AI-Hilbert (2024).",
+  "contributors": [
+    "Cristina Cornelio",
+    "Sanjeeb Dash",
+    "Vernon Austel",
+    "Tyler R. Josephson",
+    "Kenneth L. Clarkson",
+    "Nimrod Megiddo",
+    "Bachir El Khadir",
+    "Lior Horesh"
+  ],
+  "institutions": [
+    "IBM Research",
+    "Samsung AI",
+    "University of Maryland, Baltimore County"
+  ],
+  "scores": {
+    "foundational": 81,
+    "ripple": 83,
+    "verification": 92,
+    "velocity": 80
+  },
+  "scoreRationale": {
+    "foundational": "Pioneered the formal integration of empirical symbolic regression with automated logical theorem proving to guarantee physical consistency in AI scientific discovery.",
+    "ripple": "Directly led to AI-Hilbert (2024) and shaped the modern neuro-symbolic paradigm combining data-driven hypothesis generation with formal verification.",
+    "verification": "Peer-reviewed in Nature Communications with formal logical proofs of derivability or inconsistency checked inside KeYmaera X.",
+    "velocity": "Automated the joint loop of empirical law extraction and deductive consistency checking against domain theory."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Communications (2023) — Combining data and theory for derivable scientific discovery with AI-Descartes (DOI: 10.1038/s41467-023-37236-y)",
+      "url": "https://doi.org/10.1038/s41467-023-37236-y",
+      "type": "paper"
+    },
+    {
+      "label": "PMC10097814 — Full open-access article (NIH PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10097814/",
+      "type": "paper"
+    }
+  ]
+}

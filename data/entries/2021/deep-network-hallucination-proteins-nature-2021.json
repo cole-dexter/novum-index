@@ -1,0 +1,66 @@
+{
+  "id": "deep-network-hallucination-proteins-nature-2021",
+  "title": "Baker Lab: De Novo Protein Design by Deep Network Hallucination",
+  "shortTitle": "De Novo Proteins via Deep Hallucination",
+  "date": "2021-12-01",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "De Novo Protein Design",
+    "Structural Biology",
+    "Generative AI"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "trRosetta Deep Network Hallucination + MCMC",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Inverted a protein-folding neural network to 'hallucinate' completely novel proteins from random sequences, proving via X-ray crystallography and NMR that deep learning can invent stable folds absent from nature.",
+  "summary": "Published in Nature (Vol. 600, pp. 547–552, Dec 1, 2021; DOI: 10.1038/s41586-021-04184-w), Ivan Anishchenko, Samuel J. Pellock, Tamuka M. Chidyausiku, Theresa A. Ramelot, Sergey Ovchinnikov, David Baker, and colleagues at the University of Washington Institute for Protein Design demonstrated that deep neural networks trained to predict protein structures can be inverted to invent entirely new proteins from scratch. Starting from random amino-acid sequences, the team applied Markov chain Monte Carlo optimization to maximize the contrast between trRosetta's predicted inter-residue distance maps and a background distribution—a process dubbed 'deep network hallucination' analogous to Google DeepDream. Of 129 hallucinated proteins expressed in E. coli, 27 yielded monodisperse, folded, thermostable proteins with diverse alpha/beta topologies sharing no sequence homology to natural proteins; three solved by X-ray crystallography and NMR matched the hallucinated models closely, launching the modern era of generative AI protein design.",
+  "technicalHighlights": [
+    "Inverted the trRosetta structure-prediction network via MCMC sequence optimization to generate 2,000+ diverse, non-natural protein folds from random starting sequences.",
+    "Experimentally synthesized 129 hallucinated designs in E. coli, obtaining 27 monodisperse, hyperstable folded proteins with circular dichroism spectra matching designed secondary structures.",
+    "Solved three high-resolution experimental structures (X-ray crystallography and NMR) confirming atomic-level agreement with the AI-hallucinated backbones."
+  ],
+  "caveats": "Unconditional hallucination generated stable structural scaffolds rather than targeted catalytic or binding functions directly, motivating constrained hallucination, ProteinMPNN (2022), and RFdiffusion (2023).",
+  "contributors": [
+    "Ivan Anishchenko",
+    "Samuel J. Pellock",
+    "Tamuka M. Chidyausiku",
+    "Sergey Ovchinnikov",
+    "David Baker"
+  ],
+  "institutions": [
+    "University of Washington (Institute for Protein Design)"
+  ],
+  "scores": {
+    "foundational": 90,
+    "ripple": 93,
+    "verification": 96,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "First experimental proof that inverting a deep structure-prediction network can invent stable, crystallographically verified proteins never produced by evolution.",
+    "ripple": "Directly launched generative deep-learning protein design—leading to ProteinMPNN, de novo luciferases (LuxSit), RFdiffusion, and David Baker's 2024 Nobel Prize in Chemistry.",
+    "verification": "Peer-reviewed in Nature with biochemical characterization of 129 designs and atomic-resolution X-ray crystal and NMR structure confirmation.",
+    "velocity": "Replaced painstaking manual energy-function backbone drafting with automated deep-network sequence-and-structure invention."
+  },
+  "enables": [
+    "proteinmpnn-sequence-design-2022",
+    "rfdiffusion-protein-design-2023",
+    "yeh-baker-denovo-luciferase-nature-2023"
+  ],
+  "sources": [
+    {
+      "label": "Nature (2021) — De novo protein design by deep network hallucination (DOI: 10.1038/s41586-021-04184-w)",
+      "url": "https://doi.org/10.1038/s41586-021-04184-w",
+      "type": "paper"
+    },
+    {
+      "label": "PMC9293396 — Open-access author manuscript (NIH PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9293396/",
+      "type": "paper"
+    }
+  ]
+}

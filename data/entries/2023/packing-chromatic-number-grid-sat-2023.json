@@ -1,0 +1,61 @@
+{
+  "id": "packing-chromatic-number-grid-sat-2023",
+  "title": "Subercaseaux & Heule: SAT Solving Proves the Packing Chromatic Number of the Infinite Square Grid Is 15",
+  "shortTitle": "Packing Chromatic Number of Z² = 15 (SAT)",
+  "date": "2023-01-23",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Graph Theory",
+    "Automated Reasoning",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Symbolic / Classical",
+  "aiSystem": "Cube-and-Conquer SAT (CaDiCaL) + DRAT Proof Checker",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 15,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Settled the 15-year-old packing chromatic number problem for the infinite square grid (χ_ρ(Z²) = 15) using Cube-and-Conquer SAT solving and a 122-terabyte formally checked unsatisfiability proof.",
+  "summary": "Posted on January 23, 2023 (arXiv:2301.09757) and published at TACAS 2023 (LNCS 13993, pp. 389–406; DOI: 10.1007/978-3-031-30823-9_20, Best Paper Award nominee), Bernardo Subercaseaux and Marijn J. H. Heule (Carnegie Mellon University) resolved the 15-year-old open problem posed by Goddard, Hedetniemi, Hedetniemi, Harris, and Rall (2008): determining the exact packing chromatic number χ_ρ(Z²) of the infinite square grid, where vertices assigned color k must lie at Manhattan distance greater than k from one another. Previously narrowed only to the range {13, 14, 15}, the authors designed symmetry-broken, centered propositional encodings and deployed massively parallel Cube-and-Conquer SAT solving (CaDiCaL) on the Pittsburgh Supercomputing Center's Bridges-2 cluster, proving no valid 14-packing coloring exists for a 15×15-radius subgrid—thereby establishing χ_ρ(Z²) = 15 with a 122-terabyte DRAT proof independently checked by a verified proof checker.",
+  "technicalHighlights": [
+    "Proved χ_ρ(Z²) = 15 by ruling out any 14-packing coloring of a finite centered diamond subgrid of Z², closing a 15-year gap between lower bound 13 and upper bound 15.",
+    "Combined domain-specific symmetry breaking, plus-encoding constraints, and Cube-and-Conquer SAT partitioning across Bridges-2 supercomputer nodes.",
+    "Generated and mechanically verified a 122-terabyte DRAT unsatisfiability proof, later compressed and refined in journal follow-ups."
+  ],
+  "caveats": "Proof relies on a 122-terabyte machine-checked SAT certificate rather than a human-surveyable combinatorial argument; the exact encoding bridge from the finite subgrid to propositional CNF was verified by careful code audit rather than a full interactive proof assistant.",
+  "contributors": [
+    "Bernardo Subercaseaux",
+    "Marijn J. H. Heule"
+  ],
+  "institutions": [
+    "Carnegie Mellon University"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 80,
+    "verification": 96,
+    "velocity": 84
+  },
+  "scoreRationale": {
+    "foundational": "Definitively settled a well-known 15-year open problem in graph coloring and frequency-assignment theory with an exact value χ_ρ(Z²) = 15.",
+    "ripple": "Demonstrated scalable Cube-and-Conquer symmetry-breaking encodings that directly informed subsequent formal SAT proofs such as the Empty Hexagon theorem (2024).",
+    "verification": "Peer-reviewed at TACAS 2023 with a complete 122-terabyte DRAT proof mechanically verified by an independent proof checker.",
+    "velocity": "Exhausted a combinatorial search space far beyond manual case analysis via parallel SAT partitioning."
+  },
+  "enables": [
+    "empty-hexagon-h6-sat-2024"
+  ],
+  "sources": [
+    {
+      "label": "TACAS 2023 — The Packing Chromatic Number of the Infinite Square Grid is 15 (DOI: 10.1007/978-3-031-30823-9_20)",
+      "url": "https://doi.org/10.1007/978-3-031-30823-9_20",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv:2301.09757 — The Packing Chromatic Number of the Infinite Square Grid is 15",
+      "url": "https://arxiv.org/abs/2301.09757",
+      "type": "paper"
+    }
+  ]
+}
