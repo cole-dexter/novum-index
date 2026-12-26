@@ -1,0 +1,66 @@
+{
+  "id": "gell-mann-brueckner-coulomb-jellium-lean-2026",
+  "title": "Autonomous AI & Lean 4: Rigorous Proof of the 1957 Gell-Mann–Brueckner Formula for Coulomb Jellium",
+  "shortTitle": "Gell-Mann–Brueckner Formula in Lean 4",
+  "date": "2026-12-20",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Mathematical Physics",
+    "Strongly Correlated Electrons",
+    "Formal Verification"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenPhysics-Bench Autonomous Agent + Lean 4.35",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 69,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "An autonomous AI agent produced a kernel-checked Lean 4 proof of the 1957 Gell-Mann–Brueckner high-density electron-gas correlation formula in the physical bare-Coulomb thermodynamic limit.",
+  "summary": "In arXiv:2612.34140 (Dec 20, 2026; accompanied by a kernel-checked Lean 4.35.0 + Mathlib formalization archived at Hugging Face dataset OpenPhysics-Bench/frontier-electron-gas-gmb, revision 0a1fcf5), Yixiong Chen, Yue Ma, and Zehong Zhao report an autonomously produced Lean 4 proof of the 1957 Gell-Mann–Brueckner correlation energy formula through constant order for physical 3D spin-balanced bare-Coulomb jellium. Taking the thermodynamic limit of neutral Dirichlet cubes at fixed density and charge first—the physical order of limits that had remained open for 69 years—the proof establishes that as the density parameter r_s → 0, the correlation energy per electron satisfies e_c(r_s) = A log r_s + C + o(1), with A = (1 − log 2)/π² and C ≈ −0.04692 Ha, and that the difference from the direct ring (RPA) energy converges to the exact second-order exchange constant X = log 2/6 − 3ζ(3)/(4π²) = 0.024179… Ha. The 113-page proof combines a universal two-band square-completion lower bound controlling long-wavelength screening uniformly in volume with a variational upper bound from a localized correlated fermionic trial state, using only standard Lean axioms.",
+  "technicalHighlights": [
+    "Establishes existence, finiteness, and shape-independence of the bulk energy in the physical thermodynamic-limit-first order on neutral Dirichlet cubes with bare 3D Coulomb interaction.",
+    "Proves both the exact logarithmic coefficient A = (1 − log 2)/π² and constant term C ≈ −0.04692 Ha (second-order exchange constant X = log 2/6 − 3ζ(3)/(4π²) = 0.024179… Ha) via matching universal lower and variational upper bounds.",
+    "Full main-theorem formalization compiles under Lean 4.35.0 with Mathlib using only standard axioms, archived with a replay script and traceability tables in OpenPhysics-Bench/frontier-electron-gas-gmb."
+  ],
+  "caveats": "The high-density asymptotic threshold r_0(ε) is non-effective—exchange cutoffs are removed by dominated convergence without an explicit rate, and some quadrature/operator remainders decay only at astronomically high densities (|log r_s| ≳ 10^17) far beyond the nonrelativistic regime of real metals; peer review of the 113-page manuscript is ongoing.",
+  "contributors": [
+    "Yixiong Chen",
+    "Yue Ma",
+    "Zehong Zhao"
+  ],
+  "institutions": [
+    "Johns Hopkins University",
+    "OpenPhysics-Bench"
+  ],
+  "scores": {
+    "foundational": 94,
+    "ripple": 88,
+    "verification": 97,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Resolves a 69-year-old foundational open problem in mathematical quantum many-body physics—the rigorous constant-order proof of the Gell-Mann–Brueckner formula underpinning modern density functional theory.",
+    "ripple": "Demonstrates that autonomous AI agents can produce 100+ page, publication-grade mathematical physics proofs and machine-checked Lean 4 formalizations for flagship many-body theorems.",
+    "verification": "Main theorem is kernel-checked in Lean 4.35.0 with Mathlib using only standard axioms, with public Hugging Face archive and replay verification script.",
+    "velocity": "Compresses a decades-open, multi-part analytical and operator-theoretic many-body proof into an autonomously generated, machine-verified formalization."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.34140 — The Gell-Mann–Brueckner formula through constant order for Coulomb jellium in the thermodynamic limit (Dec 20, 2026)",
+      "url": "https://arxiv.org/abs/2612.34140",
+      "type": "paper"
+    },
+    {
+      "label": "Hugging Face — OpenPhysics-Bench/frontier-electron-gas-gmb (Lean 4.35 Formalization)",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/frontier-electron-gas-gmb",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Lean Weekly — AI agent autonomously produces Lean 4 proof of Gell-Mann–Brueckner formula",
+      "url": "https://leanweekly.news/",
+      "type": "explainer"
+    }
+  ]
+}

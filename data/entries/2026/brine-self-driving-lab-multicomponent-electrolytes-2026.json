@@ -1,0 +1,61 @@
+{
+  "id": "brine-self-driving-lab-multicomponent-electrolytes-2026",
+  "title": "BRINE: Open-Source Electrochemical Self-Driving Lab Optimizes 230+ Multicomponent Aqueous Electrolytes",
+  "shortTitle": "BRINE Self-Driving Electrolyte Lab",
+  "date": "2026-01-01",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Electrochemistry",
+    "Self-Driving Laboratories",
+    "Battery Electrolytes"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "BRINE (Opentrons OT-2 + SMAC3 Bayesian Optimization)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "<20 hours (230+ formulations)",
+  "isAnchor": false,
+  "whyItMatters": "University of Arizona’s open-source BRINE self-driving lab autonomously mixed and EIS-tested 230+ multicomponent electrolytes in under 20 hours, reaching 32.12 S/m and 28.09 S/m Zn-ion optima.",
+  "summary": "Published in Digital Discovery (Vol. 5, Issue 1, pp. 397–, 2026; published online Dec 9, 2025; DOI: 10.1039/d5dd00353a), Mohamadreza Ramezani, Poulomi Nandi, Pablo Antonio De La Fuente-Moreno, and Majid Beidaghi (University of Arizona) introduce BRINE (Bayesian Robotic Investigator of Novel Electrolytes), a cost-effective, open-source electrochemical self-driving laboratory coupling an Opentrons OT-2 liquid handler, custom 3D-printed Pt||Pt electrochemical impedance spectroscopy (EIS) probes, and staged SMAC3 Random Forest / Gaussian Process Bayesian optimization. Across two fully autonomous closed-loop campaigns lasting under 20 hours total, BRINE formulated and characterized over 230 unique multicomponent aqueous electrolytes with 0.6% EIS repeatability (0.17 S/m SD), reaching 32.12 S/m in an unconstrained four-salt (NaCl/KCl/MgCl₂/CaCl₂) space and 28.09 S/m in a Zn-ion battery electrolyte space constrained to ≥0.5 M ZnCl₂ (with KCl, NH₄Cl, NaCl, and EMIMCl)—outperforming D-optimal Design of Experiments and revealing strong non-ideal ion-association deviations from dilute-limit conductivity theory.",
+  "technicalHighlights": [
+    "Integrates an open-source Opentrons OT-2 liquid-handling robot, custom Pt||Pt EIS probes, automated electrode washing/drying, and staged SMAC3 Bayesian optimization with all Python control code and CAD files archived on Zenodo.",
+    "Autonomously synthesized and EIS-tested >230 unique multicomponent aqueous electrolyte formulations in <20 hours total with 0.6% measurement repeatability (0.17 S/m SD).",
+    "Discovered high-conductivity optima of 32.12 S/m (unconstrained four-salt chloride space) and 28.09 S/m (≥0.5 M ZnCl₂ battery electrolyte space), locating ≥80–85% of the peak within 13–17 iterations."
+  ],
+  "caveats": "Proof-of-concept campaigns optimize bulk ionic conductivity in aqueous chloride systems rather than full-cell electrochemical stability windows, dendrite suppression, or long-term Zn-ion battery cycling performance.",
+  "contributors": [
+    "Mohamadreza Ramezani",
+    "Poulomi Nandi",
+    "Pablo Antonio De La Fuente-Moreno",
+    "Majid Beidaghi"
+  ],
+  "institutions": [
+    "University of Arizona"
+  ],
+  "scores": {
+    "foundational": 75,
+    "ripple": 83,
+    "verification": 91,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates a complete, open-source, low-cost closed-loop electrochemical self-driving laboratory capable of navigating nonlinear, non-additive concentrated multicomponent electrolyte spaces.",
+    "ripple": "Open Python orchestration, Bayesian workflows, and 3D-printed electrode CAD files lower the barrier for academic labs to deploy autonomous electrolyte discovery across battery chemistries.",
+    "verification": "Peer-reviewed in Royal Society of Chemistry's Digital Discovery with full experimental datasets, 0.6% EIS repeatability validation, D-optimal baseline comparisons, and Zenodo code/CAD archive.",
+    "velocity": "Autonomously prepared and characterized over 230 multicomponent electrolyte formulations in under 20 hours, reaching 80–85% of optimal conductivity within 13–17 iterations."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Digital Discovery (2026) — BRINE: a cost-effective electrochemical self-driving laboratory for accelerated discovery of high-performance electrolytes (DOI: 10.1039/d5dd00353a)",
+      "url": "https://doi.org/10.1039/d5dd00353a",
+      "type": "paper"
+    },
+    {
+      "label": "Zenodo — BRINE Python Control Code, Bayesian Workflows & Electrode CAD Files (DOI: 10.5281/zenodo.17715201)",
+      "url": "https://doi.org/10.5281/zenodo.17715201",
+      "type": "code"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "mosaic-agentic-swarms-fci-gaps-quantum-geometry-2026",
+  "title": "MOSAIC Agentic Swarms: >10× Enhancement of Fractional Chern Insulator Gaps Beyond Ideal Quantum Geometry",
+  "shortTitle": "MOSAIC Swarms: FCI Gaps Beyond Ideal Geometry",
+  "date": "2026-10-20",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Condensed Matter Physics",
+    "Topological Quantum Matter",
+    "Quantum Geometry"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "MOSAIC (Claude Opus 5.5 Swarm + GPT-6 Astra)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "A decentralized Claude Opus 5.5 swarm exploring a GPT-6 Astra framework overturned the assumption that ideal quantum geometry maximizes fractional Chern insulator gaps, finding >10× larger gaps.",
+  "summary": "In arXiv:2610.35934 (Oct 20, 2026), Yitong Zhang, Changwen Xu, Andrew Boshi Li, Siddhartha Sarkar, Kai Sun, and Venkatasubramanian Viswanathan (University of Michigan) deploy MOSAIC—a decentralized swarm of Claude Opus 5.5 agents exploring a theoretical framework proposed by GPT-6 Astra—to investigate what governs the many-body energy gap of fractional Chern insulators (FCIs). Overturning the prevailing assumption that 'ideal' momentum-space quantum geometry (Landau-level-like trace condition) maximizes FCI stability, the autonomous agent swarm discovered non-ideal band-geometry regimes with FCI many-body gaps more than 10× larger than the ideal case, constructed analytical models demonstrating unbounded single-band gap enhancement, and identified the real-space quantum metric—rather than the momentum-space quantum metric—as the governing single-particle index controlling FCI gap size. The result is already cited in follow-up December 2026 condensed-matter literature.",
+  "technicalHighlights": [
+    "Decentralized Claude Opus 5.5 agent swarm operating within a GPT-6 Astra-proposed theoretical framework autonomously designed and executed exact-diagonalization and analytical studies of FCI bands.",
+    "Overturned the ideal-quantum-geometry paradigm by discovering non-ideal Chern-band regimes whose many-body FCI gaps exceed ideal-geometry benchmarks by more than 10×.",
+    "Derived analytical models exhibiting unbounded single-band gap enhancement and identified the real-space quantum metric as the true governing single-particle indicator."
+  ],
+  "caveats": "Preprint currently under peer review; the unbounded enhancement applies to idealized single-band projected models where band mixing and realistic material screening will ultimately bound physical FCI gaps in moiré and topological crystals.",
+  "contributors": [
+    "Yitong Zhang",
+    "Changwen Xu",
+    "Andrew Boshi Li",
+    "Siddhartha Sarkar",
+    "Kai Sun",
+    "Venkatasubramanian Viswanathan"
+  ],
+  "institutions": [
+    "University of Michigan"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 86,
+    "verification": 78,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Challenges a central guiding principle of topological condensed-matter physics—ideal momentum-space quantum geometry—and identifies the real-space quantum metric as the key design principle for robust FCIs.",
+    "ripple": "Opens new material-design pathways toward higher-temperature fractional quantum anomalous Hall states and demonstrates collaborative multi-agent scientific discovery across frontier models.",
+    "verification": "Supported by exact diagonalization and explicit analytical models and already cited by independent Dec 2026 preprints, though formal peer review and experimental realization are pending.",
+    "velocity": "A decentralized swarm of autonomous agents rapidly explored band-geometry landscapes, falsified a widely held heuristic, and derived analytical explanations end to end."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2610.35934 — Agentic Swarms Discover Enhancement of Fractional Chern Insulator Gaps Beyond Ideal Quantum Geometry (Oct 20, 2026)",
+      "url": "https://arxiv.org/abs/2610.35934",
+      "type": "paper"
+    }
+  ]
+}

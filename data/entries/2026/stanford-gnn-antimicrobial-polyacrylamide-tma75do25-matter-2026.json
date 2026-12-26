@@ -1,0 +1,66 @@
+{
+  "id": "stanford-gnn-antimicrobial-polyacrylamide-tma75do25-matter-2026",
+  "title": "Cross-Molecular GNN Active Learning Discovers Biofilm-Eradicating Antimicrobial Polyacrylamide Tma₇₅Do₂₅",
+  "shortTitle": "Cross-Molecular GNN Antimicrobial Tma₇₅Do₂₅",
+  "date": "2026-12-02",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Polymer Chemistry",
+    "Antimicrobial Materials",
+    "Active Learning"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Cross-Molecular MPNN + 6-Round Active Learning",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Trained solely on 11,003 peptides, a Stanford MPNN transferred zero-shot to 1.7M synthetic polyacrylamides, discovering copolymer Tma₇₅Do₂₅ that potentiates TMP-SMX against E. coli biofilms 2,048×.",
+  "summary": "Published in Matter (Vol. 9, Issue 12, 103026, Dec 2, 2026; DOI: 10.1016/j.matt.2026.103026), S. C. Williams, A. Makar-Limanov, Eric A. Appel, and colleagues at Stanford University overcome the acute data scarcity in synthetic antimicrobial polymer discovery via cross-molecular graph neural network active learning. A message-passing neural network (MPNN) trained exclusively on 11,003 natural antimicrobial peptides transferred zero-shot (0.91 ROC-AUC, 0.92 PR-AUC) onto a combinatorial space of over 1.7 million statistical polyacrylamide copolymers built from 12 monomers. Across six iterative active-learning rounds, the team synthesized and assayed 39 candidate polymers, yielding 14 potent E. coli hits (MIC 32–64 µg/mL) and 26 candidates with low human red-blood-cell hemolysis (HC50 > 4,000 µg/mL). Lead copolymer Tma₇₅Do₂₅ acts via bacterial membrane permeabilization, exhibits broad-spectrum activity (including S. aureus and K. pneumoniae), potentiates trimethoprim-sulfamethoxazole (TMP-SMX) against E. coli biofilms by 2,048-fold (FICI = 0.1255, lowering MBEC from 256 to 0.125 µg/mL), and proved well-tolerated in 5-day mouse intraperitoneal and intranasal safety studies.",
+  "technicalHighlights": [
+    "Cross-molecular MPNN trained exclusively on 11,003 antimicrobial peptides achieved 0.91 ROC-AUC and 0.92 PR-AUC zero-shot transfer to synthetic carbon-backbone polyacrylamides.",
+    "Six active-learning rounds over a 1.7M-composition copolymer space guided synthesis of just 39 polymers, yielding 14 E. coli hits (32–64 µg/mL) and 26 non-hemolytic candidates (HC50 > 4,000 µg/mL).",
+    "Lead copolymer Tma₇₅Do₂₅ potentiated TMP-SMX against E. coli biofilms 2,048× (MBEC 256 → 0.125 µg/mL, FICI = 0.1255) and passed 5-day murine i.p. and i.n. tolerability studies."
+  ],
+  "caveats": "In vivo evaluation so far covers 5-day mouse tolerability rather than full animal infection-efficacy or long-term pharmacokinetics; membrane-active synthetic copolymers still require clinical translation studies for systemic use.",
+  "contributors": [
+    "S. C. Williams",
+    "A. Makar-Limanov",
+    "G. Greenstein",
+    "X. Liu",
+    "A. Fragasso",
+    "C. Jacobs-Wagner",
+    "L. Cegelski",
+    "H. Hernandez",
+    "Eric A. Appel"
+  ],
+  "institutions": [
+    "Stanford University"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 84,
+    "verification": 92,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates zero-shot cross-molecular transfer from biological peptide data to a structurally distinct synthetic carbon-backbone copolymer design space.",
+    "ripple": "Unlocks scalable, protease-stable antimicrobial polymers and antibiotic-potentiating antibiofilm adjuvants to combat antimicrobial resistance where polymer training datasets are sparse.",
+    "verification": "Peer-reviewed in Matter with full chemical synthesis, broad-spectrum MIC/MBEC assays, human RBC hemolysis testing, mechanistic imaging, and 5-day murine tolerability validation.",
+    "velocity": "Screened 1.7 million copolymer compositions to discover potent, non-hemolytic antibiofilm hits after synthesizing only 39 polymers across 6 active-learning rounds."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Matter (2026) — Cross-molecular active learning for the discovery of antimicrobial polyacrylamides (DOI: 10.1016/j.matt.2026.103026)",
+      "url": "https://doi.org/10.1016/j.matt.2026.103026",
+      "type": "paper"
+    },
+    {
+      "label": "eScholarship Open Access PDF — Williams et al., Matter 9, 103026 (2026)",
+      "url": "https://escholarship.org/content/qt49m4f2zn/qt49m4f2zn.pdf",
+      "type": "paper"
+    }
+  ]
+}
