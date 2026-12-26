@@ -1,0 +1,54 @@
+{
+  "id": "liao-zhang-lct-euler-homogeneity-counterexample-2026",
+  "title": "ChatGPT Astra Disproves the 1999 LCT–Strong Euler Homogeneity Conjecture for Free Divisors in Dimensions n ≥ 5",
+  "shortTitle": "LCT ≠ Strong Euler Homogeneity (n ≥ 5)",
+  "date": "2026-12-14",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Algebraic Geometry",
+    "Singularity Theory",
+    "D-Modules & Logarithmic Forms"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "ChatGPT Astra",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 27,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "ChatGPT Astra generated explicit free-divisor counterexamples in every dimension n ≥ 5 satisfying the logarithmic comparison theorem without Euler homogeneity—disproving a 27-year-old singularity-theory conjecture.",
+  "summary": "Posted to arXiv on December 14, 2026 (arXiv:2612.22233) by Jiayang Liao and Xiping Zhang, this algebraic geometry paper disproves the 27-year-old Calderón Moreno–Mond–Narváez Macarro–Castro Jiménez conjecture (1999), which asserted that every free divisor satisfying the Logarithmic Comparison Theorem (LCT) must be strongly Euler homogeneous at every point. Previously proved for ambient dimensions 2, 3, and 4 as well as for Koszul-free and weakly Koszul-free divisors, the conjecture is now refuted in every dimension n ≥ 5 (including analytically irreducible free divisor germs) via explicit non-holonomic free divisor constructions whose LCT property is proved using local cohomology and an S¹-action weight grading. In an unusually candid disclosure, the authors state: 'The counterexamples in this article are completely given by ChatGPT Astra. The authors studied the outputs and reformulate them into the current form. The authors claim no credit for the construction of these examples.'",
+  "technicalHighlights": [
+    "Disproves the 1999 Calderón Moreno–Mond–Narváez Macarro–Castro Jiménez conjecture in every ambient dimension n ≥ 5—sharp against del Valle Rodríguez’s proof in dimension 4.",
+    "Exhibits explicit reduced, non-holonomic free divisor germs (including analytically irreducible families) that satisfy the Logarithmic Comparison Theorem while failing to be Euler homogeneous along a 1-dimensional locus.",
+    "Authors explicitly credit ChatGPT Astra with autonomously constructing all counterexamples, which the authors then verified and reformulated into a complete proof."
+  ],
+  "caveats": "Submitted as an arXiv preprint awaiting journal peer review and not yet formalized in a proof assistant such as Lean 4.",
+  "contributors": [
+    "Jiayang Liao",
+    "Xiping Zhang"
+  ],
+  "institutions": [
+    "Academic Collaboration"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 76,
+    "verification": 75,
+    "velocity": 88
+  },
+  "scoreRationale": {
+    "foundational": "Refutes a central 27-year-old conjecture in singularity theory and logarithmic differential forms at the exact sharp dimension threshold n = 5.",
+    "ripple": "Clarifies the sharp boundary between Saito-holonomicity, strong Euler homogeneity, and Grothendieck’s logarithmic comparison theorem for free divisors.",
+    "verification": "Explicit algebraic counterexamples with complete local-cohomology and S¹-grading proofs checked by the human authors, pending formal peer review.",
+    "velocity": "ChatGPT Astra autonomously synthesized explicit high-degree polynomial free-divisor counterexamples across all dimensions n ≥ 5."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.22233 — Logarithmic comparison without strong Euler homogeneity for free divisors in dimensions n ≥ 5 (Liao & Zhang, Dec 14, 2026)",
+      "url": "https://arxiv.org/abs/2612.22233",
+      "type": "paper"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "mak-finite-groups-automorphism-towers-lean-2026",
+  "title": "Hazel Mak & AI Agents: Lean 4 Proof That Finite Groups Have No Nontrivial Periodic Automorphism Towers",
+  "shortTitle": "No Periodic Finite Automorphism Towers",
+  "date": "2026-12-24",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Group Theory",
+    "Finite p-Groups",
+    "Formal Verification"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Multi-Agent AI Theorem-Proving System + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "AI agents found and formally proved in Lean 4 that the automorphism tower Autⁿ(G) of a finite group cannot be periodic unless constant—answering Simon Thomas’s open group-theory question via two new p-group inequalities.",
+  "summary": "Posted to arXiv on December 24, 2026 (arXiv:2612.41408) by Hazel Mak, this 16-page paper answers a longstanding open question of Simon Thomas in the negative: up to isomorphism, the iterated automorphism tower Autⁿ(G) of a finite group G cannot be periodic unless it is already constant (if Autⁿ(G) ≅ G for some n ≥ 1, then Aut(G) ≅ G). The proof rests on a pair of standalone inequalities for finite p-groups: (1) the elementary abelian rank never drops under taking automorphisms, a(P) ≤ a(Aut P) for every finite nonabelian p-group P; and (2) whenever Aut P is a p-group and the rank does not grow, a natural distance to having a normal elementary abelian subgroup of largest order strictly decreases unless it is already zero. The author explicitly discloses that both the mathematical proof and a complete formal proof in Lean 4 (linked in the appendix) were produced by a system of AI agents.",
+  "technicalHighlights": [
+    "Answers Simon Thomas’s open question in group theory in the negative: if Autⁿ(G) ≅ G for a finite group G and n ≥ 1, then Aut(G) ≅ G.",
+    "Establishes two new structural inequalities for finite p-groups: non-decreasing elementary abelian rank a(P) ≤ a(Aut P) and strict monotonicity toward a normal elementary abelian subgroup of maximal order when rank stays constant.",
+    "Both the mathematical argument and a complete machine-checked Lean 4 formalization were discovered and produced by an autonomous system of AI agents."
+  ],
+  "caveats": "Submitted as a December 24, 2026 arXiv preprint with the Lean 4 formalization linked in the appendix; awaits formal journal peer review and independent external comparator replay.",
+  "contributors": [
+    "Hazel Mak"
+  ],
+  "institutions": [
+    "Independent Researcher"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 77,
+    "verification": 90,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Settles Simon Thomas’s open question on periodic automorphism towers of finite groups via two clean, reusable structural inequalities for finite p-groups.",
+    "ripple": "Demonstrates end-to-end autonomous AI discovery of both conceptual group-theoretic invariants and a complete Lean 4 proof.",
+    "verification": "Accompanied by a complete formal proof in Lean 4 and a readable 16-page exposition, pending independent replay and journal refereeing.",
+    "velocity": "AI agents autonomously discovered the key p-group monotonicity invariants and produced the finished Lean 4 formalization."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.41408 — Finite Groups have no Nontrivial Periodic Automorphism Towers (Hazel Mak, Dec 24, 2026)",
+      "url": "https://arxiv.org/abs/2612.41408",
+      "type": "paper"
+    }
+  ]
+}
