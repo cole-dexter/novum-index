@@ -1,0 +1,53 @@
+{
+  "id": "cuhf-electrocatalyst-ai-reasoning-nature-comm-2026",
+  "title": "Nature Communications: GNN Screening & Rule-Constrained LLM Reasoning Discover and Synthesize CuHf CO₂-to-Ethylene Electrocatalyst",
+  "shortTitle": "AI-Guided CuHf CO₂-to-Ethylene Catalyst",
+  "date": "2026-12-07",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Electrocatalysis",
+    "CO₂ Reduction",
+    "Computational Materials Synthesis"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "FAIR-Chem GNN + Rule-Constrained GPT-4.1",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Pairing FAIR-Chem GNN screening of 3,927 bimetallic surfaces with a 952-rule chemical-reasoning LLM bridged the synthesis realization gap, yielding a lab-validated CuHf catalyst with 63% CO₂-to-ethylene Faradaic efficiency.",
+  "summary": "Published in Nature Communications (Dec 7, 2026, DOI: 10.1038/s41467-026-79906-7), Xingyu Wang and collaborators addressed the 'realization gap' between computationally predicted catalysts and laboratory synthesis. First, FAIR-Chem graph neural networks screened 3,927 bimetallic alloy surfaces down to 34 promising candidates, ranking copper–hafnium (CuHf) first. Next, the team mined 952 interpretable chemical rules across 17 rule families from the electrocatalysis and synthesis literature and constrained a GPT-4.1 reasoning model with those rules to design an experimentally viable synthesis route avoiding failed one-pot co-reduction. Laboratory synthesis and electrochemical testing at 300 mA/cm² in acidic electrolyte confirmed that the CuHf electrode achieved 63 ± 2% Faradaic efficiency for CO₂-to-ethylene conversion (nearly double the 36 ± 2% pure copper control) and 21 ± 1% ethylene energy efficiency across three independent measurements.",
+  "technicalHighlights": [
+    "FAIR-Chem graph neural networks ranked 3,927 bimetallic surfaces down to 34 candidates, prioritizing CuHf for acidic CO₂-to-ethylene electroreduction.",
+    "Mined 952 interpretable chemical rules across 17 families to constrain an LLM reasoning model that proposed an actionable multi-step CuHf synthesis pathway.",
+    "Experimentally validated CuHf electrodes reached 63 ± 2% ethylene Faradaic efficiency (vs. 36 ± 2% for Cu control) and 21 ± 1% energy efficiency at 300 mA/cm² in acidic electrolyte."
+  ],
+  "caveats": "Laboratory synthesis validated a single top-ranked bimetallic system (CuHf) in one laboratory without independent external replication yet, and broader feasibility scoring on 20 synthesis queries relied on an LLM judge rather than wet-lab trials.",
+  "contributors": [
+    "Xingyu Wang"
+  ],
+  "institutions": [
+    "University of Auckland"
+  ],
+  "scores": {
+    "foundational": 76,
+    "ripple": 82,
+    "verification": 90,
+    "velocity": 81
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates a neuro-symbolic synthesis-planning loop combining GNN catalyst screening with 952 mined chemical rules to turn a computational prediction into a working electrode.",
+    "ripple": "Directly targets the primary bottleneck in AI materials discovery—translating top-ranked virtual candidates into realizable lab synthesis protocols.",
+    "verification": "Peer-reviewed in Nature Communications with triplicate laboratory electrochemical validation (63 ± 2% FE vs. 36 ± 2% control) and archived Zenodo data.",
+    "velocity": "Compressed screening of 3,927 bimetallic surfaces and literature synthesis planning into an automated GNN + rule-constrained LLM workflow."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Communications (Dec 7, 2026) — AI-enabled reasoning bridges the realization gap for computationally designed electrocatalysts (DOI: 10.1038/s41467-026-79906-7)",
+      "url": "https://doi.org/10.1038/s41467-026-79906-7",
+      "type": "paper"
+    }
+  ]
+}

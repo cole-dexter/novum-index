@@ -1,0 +1,63 @@
+{
+  "id": "houlberg-translative-tetrahedron-packing-lean-2026",
+  "title": "Anders Houlberg & AI Agents: Palomar-Verified Lean 4 Proof Tightens 3D Translative Tetrahedron Packing Bound to 0.367565",
+  "shortTitle": "Translative Tetrahedron Packing Bound (Lean 4)",
+  "date": "2026-12-24",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Discrete Geometry",
+    "Packing Theory",
+    "Formal Verification"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Claude / GPT / Gemini + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Palomar-verified Lean 4 proof—merged unstarred into Terence Tao's optimizationproblems repository—proves δ_T(T) ≤ 0.367565074 for arbitrary 3D translative packings of regular tetrahedra, closing 96.98% of the gap to 18/49.",
+  "summary": "Registered in the Palomar Registry (PALOMAR-2026-12-22-000166 v1, trust: high, zero warnings) and merged unstarred into Terence Tao’s teorth/optimizationproblems repository as Constant 102f (PR #1420, Dec 24, 2026; Zenodo DOI: 10.5281/zenodo.25543641), Anders Houlberg working with AI contributors across Claude, GPT, and Gemini produced a standalone, unconditional Lean 4.36.0 + Mathlib proof establishing that any arbitrary (possibly non-periodic, non-measurable) fixed-orientation translative packing of regular tetrahedra in ℝ³ has density δ_T(T) ≤ 367,565,074/1,000,000,000 = 0.367565074. This machine-checked bound strictly improves both Pütz (2016, 0.368333384) and Dostert et al. (2017, 0.374568355), closing 96.98% of the gap from Dostert et al. to Groemer’s optimal lattice packing density 18/49 ≈ 0.367346939 while relying exclusively on Lean’s three standard axioms (propext, Classical.choice, Quot.sound).",
+  "technicalHighlights": [
+    "Proves δ_T(T) ≤ 367,565,074/10⁹ = 0.367565074 for arbitrary (non-periodic, non-measurable) translative packings of regular tetrahedra in 3D.",
+    "Improves both Pütz (2016, 0.368333384) and Dostert et al. (2017, 0.374568355), closing 96.98% of the gap to the optimal lattice density 18/49 ≈ 0.367346939.",
+    "Independently verified in Lean 4.36.0 + Mathlib by the Palomar Registry (0 warnings, 0 sorry, standard axioms only) and accepted unstarred into teorth/optimizationproblems (PR #1420)."
+  ],
+  "caveats": "Not externally journal peer-reviewed; improves the upper bound close to 18/49 ≈ 0.367346939 rather than proving the sharp equality δ_T(T) = 18/49 for all non-lattice translative packings.",
+  "contributors": [
+    "Anders Houlberg"
+  ],
+  "institutions": [
+    "Ainders Math Lab"
+  ],
+  "scores": {
+    "foundational": 75,
+    "ripple": 74,
+    "verification": 96,
+    "velocity": 87
+  },
+  "scoreRationale": {
+    "foundational": "Strictly improves a decade-old discrete-geometry packing bound (Pütz 2016 / Dostert et al. 2017) across arbitrary non-periodic translative tetrahedron packings, closing 96.98% of the remaining gap to 18/49.",
+    "ripple": "Demonstrates end-to-end AI-assisted formalization of certified optimization/packing bounds accepted directly into Terence Tao's public optimization-constants benchmark.",
+    "verification": "Kernel-checked in Lean 4.36.0 + Mathlib with zero sorrys/warnings, standard axioms only, Palomar Registry high-trust verification, and unstarred merge in teorth/optimizationproblems.",
+    "velocity": "AI-assisted formalization rapidly tightened and kernel-certified a nontrivial 3D packing constant within days of upstream formalization."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Zenodo (DOI: 10.5281/zenodo.25543641) — Palomar-verified Lean 4.36.0 proof of δ_T(T) ≤ 0.367565074 (Dec 24, 2026)",
+      "url": "https://doi.org/10.5281/zenodo.25543641",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — ainders-tetrahedron-translative-palomar v1.0.1 (Lean 4 formalization)",
+      "url": "https://github.com/joangorting/ainders-tetrahedron-translative-palomar",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Ainders Math Lab — Translative tetrahedron 102f in Lean 4 (Palomar & Tao PR #1420)",
+      "url": "https://www.ainders.dk/en/experiments/math-lab/tetrahedron-translative-palomar",
+      "type": "explainer"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "list-chemnavigator-organic-photocatalysts-npg-2026",
+  "title": "LIST ChemNavigator (NPG Asia Materials): Agentic AI Autonomously Discovers Six Validated Design Rules for Organic Photocatalysts",
+  "shortTitle": "ChemNavigator: Organic Photocatalyst Rules",
+  "date": "2026-12-22",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Photocatalysis",
+    "Organic Electronic Structure",
+    "Agentic Scientific Discovery"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "ChemNavigator (Multi-Agent LLM + Quantum-Chemical Evaluation)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in NPG Asia Materials, ChemNavigator autonomously extracted six statistically validated chemical design rules governing organic photocatalyst orbital energies where prior ML found only one.",
+  "summary": "Published in NPG Asia Materials (Dec 22, 2026, DOI: 10.1038/s41427-026-00684-1; preprint arXiv:2601.17084), Iman Peivaste, Ahmed Makradi, and Salim Belouettar (Luxembourg Institute of Science and Technology, LIST) demonstrated ChemNavigator, an autonomous multi-agent discovery protocol that couples LLM scientific reasoning with computational quantum-chemical evaluation and rigorous statistical hypothesis testing. Across iterative autonomous discovery cycles covering 200 organic photocatalyst molecules, ChemNavigator independently derived six statistically significant design rules governing frontier orbital energies—identifying the quantitative roles of ether linkages, carbonyl groups, extended conjugation, cyano groups, halogen substituents, and amine groups—on a molecular library where conventional ML baselines detected only carbonyl effects. Feature-interaction analysis further uncovered non-additive diminishing returns when combining functionalization strategies, challenging standard additive design heuristics.",
+  "technicalHighlights": [
+    "Autonomously discovered six statistically validated structure–property design rules (ether, carbonyl, conjugation, cyano, halogen, and amine effects) from 200 organic photocatalysts without explicit chemical programming.",
+    "Outperformed conventional ML feature-importance pipelines that detected only carbonyl effects on the same molecular library.",
+    "Quantified effect-size rankings and revealed diminishing returns across combined substituent interactions, overturning naive additive molecular-design assumptions."
+  ],
+  "caveats": "Design rules were validated computationally via quantum-chemical calculations and statistical testing rather than new wet-lab photocatalyst synthesis; transfer to complex multi-chromophore reaction kinetics remains future work.",
+  "contributors": [
+    "Iman Peivaste",
+    "Ahmed Makradi",
+    "Salim Belouettar"
+  ],
+  "institutions": [
+    "Luxembourg Institute of Science and Technology (LIST)"
+  ],
+  "scores": {
+    "foundational": 74,
+    "ripple": 79,
+    "verification": 87,
+    "velocity": 84
+  },
+  "scoreRationale": {
+    "foundational": "Shows autonomous multi-agent AI extracting interpretable, physically grounded electronic-structure design principles and non-additive interaction laws beyond black-box ML.",
+    "ripple": "Modular seven-phase agentic discovery architecture generalizes to structure–property rule extraction across catalysis, organic electronics, and materials chemistry.",
+    "verification": "Peer-reviewed in NPG Asia Materials with rigorous statistical validation and independent physical correspondence to organic electronic structure theory, though experimental synthesis is pending.",
+    "velocity": "Autonomously completed iterative hypothesis generation, simulation, and statistical rule validation across 200 photocatalysts."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "NPG Asia Materials (Dec 22, 2026) — ChemNavigator: agentic AI discovery of design rules for organic photocatalysts (DOI: 10.1038/s41427-026-00684-1)",
+      "url": "https://doi.org/10.1038/s41427-026-00684-1",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv:2601.17084 — Preprint version",
+      "url": "https://arxiv.org/abs/2601.17084",
+      "type": "paper"
+    }
+  ]
+}
