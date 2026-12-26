@@ -1,0 +1,70 @@
+{
+  "id": "ani1ccx-coupled-cluster-nn-potential-2019",
+  "title": "ANI-1ccx: Transfer-Learned Neural Network Potential Reaching Coupled-Cluster CCSD(T) Accuracy Across Organic Chemistry",
+  "shortTitle": "ANI-1ccx Coupled-Cluster NN Potential",
+  "date": "2019-07-01",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Quantum Chemistry",
+    "Machine Learning Interatomic Potentials",
+    "Transfer Learning"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "ANI-1ccx (Active-Learning + Transfer-Learned Behler–Parrinello NN)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "First general-purpose neural network interatomic potential to achieve gold-standard CCSD(T)/CBS coupled-cluster accuracy across organic molecules by transfer-learning from 5M DFT conformations onto 500k CCSD(T) calculations.",
+  "summary": "Published in Nature Communications (Vol. 10, Article 2903, July 1, 2019; DOI: 10.1038/s41467-019-10827-4), Justin S. Smith, Benjamin T. Nebgen, Roman Zubatyuk, Nicholas Lubbers, Christian Devereux, Kipton Barros, Sergei Tretiak, Olexandr Isayev, and Adrian E. Roitberg (Los Alamos National Laboratory, University of North Carolina / CMU, and University of Florida) introduced ANI-1ccx, a general-purpose neural network potential that approaches gold-standard CCSD(T)/CBS coupled-cluster quantum chemistry accuracy at force-field speed. Using query-by-committee active learning to assemble 5 million diverse DFT molecular conformations (ANI-1x) and transfer-learning the neural ensemble onto an intelligently selected 10% subset (~500,000 points) recomputed at CCSD(T)*/CBS accuracy, ANI-1ccx outperformed standard DFT on thermochemistry, isomerization, and torsion benchmarks by billions-fold faster evaluation—pioneering transfer-learned universal interatomic potentials.",
+  "technicalHighlights": [
+    "Combined active-learning dataset diversification (5M DFT conformations in ANI-1x) with transfer learning onto 500k gold-standard CCSD(T)*/CBS coupled-cluster calculations.",
+    "Achieved near-chemical accuracy (~1–2 kcal/mol) on out-of-sample organic reaction thermochemistry, conformer energies, and torsion barriers—outperforming standard DFT while running orders of magnitude faster.",
+    "Openly released the ANI-1x and ANI-1ccx datasets and TorchANI models, catalyzing universal neural force fields across computational chemistry."
+  ],
+  "caveats": "Original ANI-1ccx covers neutral closed-shell organic molecules containing C, H, N, and O without explicit long-range electrostatics or spin states, later extended by ANI-2x and equivariant universal potentials.",
+  "contributors": [
+    "Justin S. Smith",
+    "Benjamin T. Nebgen",
+    "Roman Zubatyuk",
+    "Nicholas Lubbers",
+    "Kipton Barros",
+    "Sergei Tretiak",
+    "Olexandr Isayev",
+    "Adrian E. Roitberg"
+  ],
+  "institutions": [
+    "Los Alamos National Laboratory",
+    "University of Florida",
+    "Carnegie Mellon University"
+  ],
+  "scores": {
+    "foundational": 85,
+    "ripple": 89,
+    "verification": 94,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrated that transfer learning from large DFT datasets to sparse coupled-cluster calculations can deliver CCSD(T)-grade accuracy in a general-purpose neural potential.",
+    "ripple": "Established the active-learning + transfer-learning paradigm used across modern universal machine-learning interatomic potentials and drug-discovery force fields.",
+    "verification": "Peer-reviewed in Nature Communications with extensive thermochemical and conformational benchmarks and open public release of datasets and models.",
+    "velocity": "Delivered coupled-cluster-level energies billions of times faster than direct ab initio CCSD(T) calculations."
+  },
+  "enables": [
+    "m3gnet-universal-periodic-table-iap-2022",
+    "mace-mp0-materials-foundation-2023"
+  ],
+  "sources": [
+    {
+      "label": "Nature Communications (2019) — Approaching coupled cluster accuracy with a general-purpose neural network potential through transfer learning (DOI: 10.1038/s41467-019-10827-4)",
+      "url": "https://doi.org/10.1038/s41467-019-10827-4",
+      "type": "paper"
+    },
+    {
+      "label": "PMC7195467 — The ANI-1ccx and ANI-1x data sets (Scientific Data / NIH PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7195467/",
+      "type": "paper"
+    }
+  ]
+}

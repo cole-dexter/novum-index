@@ -1,0 +1,69 @@
+{
+  "id": "bpnet-cis-regulatory-syntax-2021",
+  "title": "BPNet: Base-Resolution Deep Learning Decodes Soft Cis-Regulatory Motif Syntax of Pluripotency Transcription Factors",
+  "shortTitle": "BPNet Base-Resolution Regulatory Syntax",
+  "date": "2021-02-18",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Regulatory Genomics",
+    "Interpretability in AI",
+    "Gene Regulation"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "BPNet (Dilated Residual CNN + DeepLIFT / TF-MoDISco)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Decoded previously hidden base-pair-resolution transcription-factor motif syntax—discovering Nanog's ~10.5-bp DNA-helix periodicity and directional TF cooperativity, experimentally validated via CRISPR point mutations.",
+  "summary": "Published in Nature Genetics (Vol. 53, pp. 354–366, Feb 18, 2021; DOI: 10.1038/s41588-021-00782-6), Žiga Avsec, Melanie Weilert, Avanti Shrikumar, Sabrina Krueger, Amr Alexandari, Julien Gagneur, Anshul Kundaje, and Julia Zeitlinger (Stanford University, Stowers Institute for Medical Research, and Technical University of Munich) introduced BPNet, a dilated convolutional neural network trained directly on DNA sequence to predict single-base-pair-resolution ChIP-nexus binding profiles of the pluripotency transcription factors Oct4, Sox2, Nanog, and Klf4 in mouse embryonic stem cells. Pairing BPNet with DeepLIFT attribution and TF-MoDISco motif-discovery interpretation tools—plus in silico mutagenesis—uncovered soft cis-regulatory syntax rules that eluded classical motif scanning, notably that Nanog preferentially binds with ~10.5-bp helical DNA periodicity and that pluripotency factors cooperate directionally across enhancers, predictions directly validated by CRISPR-Cas9 point-mutation experiments.",
+  "technicalHighlights": [
+    "Predicted single-nucleotide-resolution ChIP-nexus binding profiles directly from 1-kb DNA sequences using dilated residual convolutions and composite profile-plus-count loss.",
+    "Used DeepLIFT and TF-MoDISco interpretability to discover soft regulatory grammar, including Nanog's ~10.5-bp helical spacing periodicity and asymmetric directional TF cooperativity.",
+    "Experimentally validated BPNet's in silico motif-spacing and directional-cooperativity predictions via targeted CRISPR-Cas9 point mutations in mouse embryonic stem cells."
+  ],
+  "caveats": "Original model focused on four pluripotency factors in mouse embryonic stem cells within 1-kb local windows, later extended to ChromBPNet, Enformer, and megabase-scale regulatory models like AlphaGenome.",
+  "contributors": [
+    "Žiga Avsec",
+    "Melanie Weilert",
+    "Avanti Shrikumar",
+    "Julien Gagneur",
+    "Anshul Kundaje",
+    "Julia Zeitlinger"
+  ],
+  "institutions": [
+    "Stanford University",
+    "Stowers Institute for Medical Research",
+    "Technical University of Munich"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 90,
+    "verification": 95,
+    "velocity": 85
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrated that interpretable base-resolution deep learning can extract genuinely new, experimentally verifiable biological grammar directly from raw genomic sequence.",
+    "ripple": "Pioneered the explainable regulatory-genomics paradigm leading directly to Enformer (2021), AI-designed DNA enhancers (2024), and AlphaGenome (2025).",
+    "verification": "Peer-reviewed in Nature Genetics with direct wet-lab CRISPR-Cas9 point-mutation validation of AI-discovered syntax rules.",
+    "velocity": "Replaced years of combinatorial enhancer mutagenesis with rapid in silico perturbation and attribution discovery."
+  },
+  "enables": [
+    "enformer-gene-expression-2021",
+    "ai-designed-dna-enhancers-2024",
+    "alphagenome-regulatory-dna-2025"
+  ],
+  "sources": [
+    {
+      "label": "Nature Genetics (2021) — Base-resolution models of transcription factor binding reveal soft motif syntax (DOI: 10.1038/s41588-021-00782-6)",
+      "url": "https://doi.org/10.1038/s41588-021-00782-6",
+      "type": "paper"
+    },
+    {
+      "label": "PMC8812996 — Open-access author manuscript (NIH PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8812996/",
+      "type": "paper"
+    }
+  ]
+}

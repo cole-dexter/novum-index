@@ -1,0 +1,60 @@
+{
+  "id": "rinehart-denmark-substrate-adaptive-cn-science-2023",
+  "title": "Denmark & Roche: Machine Learning Predicts Substrate-Adaptive Conditions for Pd-Catalyzed C–N Cross-Couplings",
+  "shortTitle": "Substrate-Adaptive ML for C–N Coupling",
+  "date": "2023-09-01",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Organic Synthesis",
+    "Catalysis",
+    "Medicinal Chemistry"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Reactivity-Guided Neural Network + DFT Conformational Descriptors",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Solved the out-of-domain substrate-generalization bottleneck in catalysis ML—predicting high-yielding reaction conditions for completely unseen, complex pharmaceutical C–N cross-coupling substrates.",
+  "summary": "Published in Science (Vol. 381, Issue 6661, pp. 965–972, Sep 1, 2023; DOI: 10.1126/science.adg2114), N. Ian Rinehart, Rakesh K. Saunthwal, Joël Wellauer, Andrew F. Zahrt, Lukas Schlemper, Alexander S. Shved, Raphael Bigler, Serena Fantasia, and Scott E. Denmark (University of Illinois Urbana-Champaign and F. Hoffmann-La Roche) overcame a core limitation of earlier reaction-prediction models: failing to generalize to structurally novel substrates outside the training grid. Designing a chemically diverse, maximally informative training set spanning Pd-catalyzed Buchwald–Hartwig C–N couplings across nucleophiles, electrophiles, catalysts, and bases—paired with conformer-averaged DFT descriptors—their neural network predicted substrate-adaptive reaction conditions for complex, previously unseen drug-like molecules, achieving high experimental yields across prospective blind validation at Roche.",
+  "technicalHighlights": [
+    "Constructed a chemically diverse, space-filling C–N coupling dataset covering broad pharmaceutical nucleophile/electrophile classes rather than a single narrow combinatorial grid.",
+    "Trained neural models on conformer-aware quantum-chemical DFT descriptors to recommend substrate-adaptive catalyst/base/solvent combinations for unseen reactant pairs.",
+    "Prospective blind wet-lab validation on complex pharmaceutical building blocks at Roche confirmed high predictive accuracy and synthetic utility on out-of-sample substrates."
+  ],
+  "caveats": "Requires conformer-averaged DFT descriptor computation for new reactants and targets Pd-catalyzed C–N couplings rather than arbitrary catalytic reaction families.",
+  "contributors": [
+    "N. Ian Rinehart",
+    "Rakesh K. Saunthwal",
+    "Joël Wellauer",
+    "Andrew F. Zahrt",
+    "Raphael Bigler",
+    "Serena Fantasia",
+    "Scott E. Denmark"
+  ],
+  "institutions": [
+    "University of Illinois Urbana-Champaign",
+    "F. Hoffmann-La Roche"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 85,
+    "verification": 95,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrated true out-of-sample substrate-adaptive condition prediction in catalytic organic synthesis via diverse experimental design and conformer-aware DFT descriptors.",
+    "ripple": "Directly influenced pharmaceutical process-chemistry AI and sparse-data catalysis transfer models.",
+    "verification": "Peer-reviewed in Science with prospective blind wet-lab validation on complex drug-like substrates at Roche.",
+    "velocity": "Replaced lengthy manual ligand/base screening for novel medicinal-chemistry C–N couplings with immediate ML condition recommendations."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Science (2023) — A machine-learning tool to predict substrate-adaptive conditions for Pd-catalyzed C–N couplings (DOI: 10.1126/science.adg2114)",
+      "url": "https://doi.org/10.1126/science.adg2114",
+      "type": "paper"
+    }
+  ]
+}

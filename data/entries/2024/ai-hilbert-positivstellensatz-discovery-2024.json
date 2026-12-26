@@ -1,0 +1,64 @@
+{
+  "id": "ai-hilbert-positivstellensatz-discovery-2024",
+  "title": "AI-Hilbert: Algebraic-Geometry Positivstellensatz Optimization Discovers Physical Laws from Axioms and Data",
+  "shortTitle": "AI-Hilbert Positivstellensatz Discovery",
+  "date": "2024-07-14",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Symbolic Discovery",
+    "Real Algebraic Geometry",
+    "Neuro-Symbolic AI"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "AI-Hilbert (Putinar Positivstellensatz + Semidefinite Optimization)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Formulated scientific law discovery as sum-of-squares polynomial optimization via Putinar's Positivstellensatz—jointly synthesizing physical laws and formal derivation certificates from noisy data and incomplete or inconsistent axioms.",
+  "summary": "Published in Nature Communications (Vol. 15, Article 5922, July 14, 2024; DOI: 10.1038/s41467-024-50074-w), Ryan Cory-Wright, Cristina Cornelio, Sanjeeb Dash, Bachir El Khadir, and Lior Horesh (Imperial College London, Samsung AI, and IBM Thomas J. Watson Research Center) introduced AI-Hilbert, advancing beyond AI-Descartes (2023) by fusing background scientific theory and empirical data inside a single real-algebraic-geometry optimization problem. Encoding background laws as polynomial equalities and inequalities and invoking Putinar's Positivstellensatz via sum-of-squares semidefinite programming, AI-Hilbert simultaneously searches for the simplest physical law and its formal algebraic proof certificate—handling both incomplete axiom sets (needing data) and contradictory axiom sets (identifying consistent subsets). Evaluated on Hagen–Poiseuille fluid flow, radiated gravitational-wave power, and Einstein's relativistic time dilation, AI-Hilbert outperformed purely data-driven regressors (AI Feynman, PySR, Bayesian Machine Scientist) and filter-only AI-Descartes.",
+  "technicalHighlights": [
+    "Formulated theory-and-data scientific law discovery as mixed-integer semidefinite sum-of-squares optimization grounded in Putinar's Positivstellensatz.",
+    "Jointly outputs both the symbolic physical law and polynomial multiplier proof certificates, while handling inconsistent or incomplete background axioms.",
+    "Outperformed AI Feynman, PySR, Bayesian Machine Scientist, and AI-Descartes across physical benchmarks including Hagen–Poiseuille flow, gravitational-wave power, and relativistic time dilation."
+  ],
+  "caveats": "Limited to polynomial or polynomially reformulable background theories and fixed-degree search bounds; non-polynomial differential/integral operators require approximation extensions (later explored in AI-Noether).",
+  "contributors": [
+    "Ryan Cory-Wright",
+    "Cristina Cornelio",
+    "Sanjeeb Dash",
+    "Bachir El Khadir",
+    "Lior Horesh"
+  ],
+  "institutions": [
+    "IBM Research",
+    "Imperial College London",
+    "Samsung AI"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 81,
+    "verification": 93,
+    "velocity": 81
+  },
+  "scoreRationale": {
+    "foundational": "Established a mathematically rigorous Positivstellensatz framework unifying empirical regression and deductive algebraic proof generation in a single optimization problem.",
+    "ripple": "Advanced neuro-symbolic scientific discovery directly from AI-Descartes to AI-Noether, with open-source Julia/PolyJuMP implementation on GitHub.",
+    "verification": "Peer-reviewed in Nature Communications with formal algebraic sum-of-squares derivation certificates and comparative benchmarks.",
+    "velocity": "Dramatically reduces experimental data requirements by constraining hypothesis search with formal background theory."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Communications (2024) — Evolving scientific discovery by unifying data and background knowledge with AI Hilbert (DOI: 10.1038/s41467-024-50074-w)",
+      "url": "https://doi.org/10.1038/s41467-024-50074-w",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — IBM/AI-Hilbert (Open-Source Code & Benchmarks)",
+      "url": "https://github.com/IBM/AI-Hilbert",
+      "type": "code"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "uni-computational-pathology-foundation-2024",
+  "title": "UNI: General-Purpose Self-Supervised Foundation Model Pretrained on >100M Histopathology Tissue Patches",
+  "shortTitle": "UNI Pathology Foundation Model",
+  "date": "2024-03-19",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Computational Pathology",
+    "Medical AI",
+    "Self-Supervised Vision"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "UNI (DINOv2 ViT-L/16 Self-Supervised Pathology Foundation Model)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Harvard/Mass General Brigham’s UNI pretrained a DINOv2 ViT-L/16 on >100M tissue patches across >100K slides, outperforming prior models across 34 clinical pathology tasks including 108-class rare-cancer subtyping.",
+  "summary": "Published in Nature Medicine (Vol. 30, pp. 850–862, Mar 19, 2024; DOI: 10.1038/s41591-024-02857-3; alongside companion vision-language model CONCH), Richard J. Chen, Tong Ding, Ming Y. Lu, Drew F. K. Williamson, Guillaume Jaume, Faisal Mahmood, and colleagues at Harvard Medical School and Mass General Brigham introduced UNI, a general-purpose self-supervised vision foundation model for computational pathology. Pretrained via DINOv2 self-distillation on over 100 million tissue patches extracted from more than 100,000 diagnostic H&E whole-slide images spanning 20 major tissue types—without requiring manual clinical annotations—UNI outperformed previous state-of-the-art pathology encoders across 34 diverse clinical benchmarks, including label-efficient few-shot rare-cancer subtyping across up to 108 OncoTree classes, resolution-agnostic tissue segmentation, and organ transplant rejection assessment, establishing the modern pathology foundation-model benchmark.",
+  "technicalHighlights": [
+    "Pretrained a ViT-L/16 encoder using DINOv2 self-distillation on >100 million unannotated histopathology image tiles from >100,000 diagnostic whole-slide images across 20 tissue types.",
+    "Surpassed prior pathology models (CTransPath, REMEDIS) across 34 clinical tasks, including rare-cancer classification spanning 108 OncoTree tumor subtypes and few-shot learning.",
+    "Released open academic weights (followed by UNI2-h in 2025 on >200M tiles), becoming a standard clinical pathology backbone worldwide."
+  ],
+  "caveats": "Evaluated on retrospective multi-center cohorts rather than prospective clinical trials; H&E stain-protocol shifts and hospital scanner variations still require site-level calibration before clinical deployment.",
+  "contributors": [
+    "Richard J. Chen",
+    "Tong Ding",
+    "Ming Y. Lu",
+    "Drew F. K. Williamson",
+    "Guillaume Jaume",
+    "Andrew H. Song",
+    "Faisal Mahmood"
+  ],
+  "institutions": [
+    "Harvard Medical School",
+    "Mass General Brigham"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 88,
+    "verification": 93,
+    "velocity": 87
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrated that large-scale DINOv2 self-supervised pretraining on >100M pathology tiles yields a universal clinical histopathology representation without manual labels.",
+    "ripple": "Became one of the most widely adopted open-weight pathology foundation models globally, shaping subsequent clinical slide-level models (Prov-GigaPath, CHIEF, UNI2).",
+    "verification": "Peer-reviewed in Nature Medicine and externally validated across 34 clinical pathology benchmarks spanning 108 cancer subtypes.",
+    "velocity": "Enabled few-shot and label-efficient adaptation to rare cancers where collecting thousands of expert-annotated slides is infeasible."
+  },
+  "enables": [
+    "chief-pathology-foundation-2024",
+    "prov-gigapath-pathology-ai-2024"
+  ],
+  "sources": [
+    {
+      "label": "Nature Medicine (2024) — Towards a general-purpose foundation model for computational pathology (DOI: 10.1038/s41591-024-02857-3)",
+      "url": "https://doi.org/10.1038/s41591-024-02857-3",
+      "type": "paper"
+    }
+  ]
+}

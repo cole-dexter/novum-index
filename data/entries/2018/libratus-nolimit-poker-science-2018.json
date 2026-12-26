@@ -1,0 +1,57 @@
+{
+  "id": "libratus-nolimit-poker-science-2018",
+  "title": "Libratus: First Superhuman AI in Heads-Up No-Limit Texas Hold’em Poker",
+  "shortTitle": "Libratus No-Limit Poker AI",
+  "date": "2018-01-26",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Game Theory",
+    "Imperfect-Information Games",
+    "Counterfactual Regret Minimization"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Symbolic / Classical",
+  "aiSystem": "Libratus (Blueprint CFR + Nested Safe Subgame Solving + Self-Improver)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "First AI to decisively defeat top human professionals in heads-up no-limit Texas hold’em—an imperfect-information game with 10^161 decision points—via real-time nested subgame solving and automated self-improvement.",
+  "summary": "Published in Science (Vol. 359, pp. 418–424, Jan 26, 2018; online Dec 17, 2017; DOI: 10.1126/science.aao1733), Noam Brown and Tuomas Sandholm (Carnegie Mellon University) introduced Libratus, the first AI system to defeat top human professionals in heads-up no-limit Texas hold'em (HUNL)—a canonical benchmark for strategic reasoning under hidden information with over 10^161 decision points. Combining a precomputed Monte Carlo CFR blueprint strategy, real-time nested safe subgame solving during play, and an overnight self-improver that patched exploitable betting branches, Libratus defeated four elite human specialists over 120,000 hands in a 20-day match by a statistically overwhelming margin of 147 milli-big-blinds per hand ($1,766,250 in chips), directly paving the way for six-player Pluribus (2019) and Cicero (2022).",
+  "technicalHighlights": [
+    "Unified blueprint counterfactual regret minimization, real-time nested safe subgame solving for fine-grained bet sizing, and an automated overnight self-improver.",
+    "Defeated four top human HUNL professionals over 120,000 hands by 147 mbb/hand ($1,766,250 in chips, p < 0.0001) without any domain-specific human strategy rules.",
+    "Established real-time subgame solving in imperfect-information games, directly enabling multi-player Pluribus (2019) and language-grounded strategic agents like Cicero (2022)."
+  ],
+  "caveats": "Limited to two-player zero-sum imperfect-information games where Nash equilibrium guarantees non-exploitability, and required substantial supercomputing compute (15M core hours on Bridges) for blueprint and real-time solving.",
+  "contributors": [
+    "Noam Brown",
+    "Tuomas Sandholm"
+  ],
+  "institutions": [
+    "Carnegie Mellon University"
+  ],
+  "scores": {
+    "foundational": 87,
+    "ripple": 90,
+    "verification": 96,
+    "velocity": 84
+  },
+  "scoreRationale": {
+    "foundational": "Introduced nested safe subgame solving to conquer the flagship 10^161-state benchmark of two-player imperfect-information strategic reasoning.",
+    "ripple": "Directly enabled six-player Pluribus (2019), Diplomacy agent Cicero (2022), and modern real-time search in hidden-information domains.",
+    "verification": "Peer-reviewed in Science and validated in a 120,000-hand live match against four world-class human professionals with overwhelming statistical significance.",
+    "velocity": "Overnight self-improvement dynamically closed strategic leaks between match days faster than human experts could adapt."
+  },
+  "enables": [
+    "pluribus-six-player-poker-2019",
+    "cicero-diplomacy-strategic-lm-2022"
+  ],
+  "sources": [
+    {
+      "label": "Science (2018) — Superhuman AI for heads-up no-limit poker: Libratus beats top professionals (DOI: 10.1126/science.aao1733)",
+      "url": "https://doi.org/10.1126/science.aao1733",
+      "type": "paper"
+    }
+  ]
+}
