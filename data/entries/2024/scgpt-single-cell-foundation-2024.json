@@ -1,0 +1,64 @@
+{
+  "id": "scgpt-single-cell-foundation-2024",
+  "title": "scGPT: Generative Pretrained Transformer Foundation Model Across 33 Million Human Single Cells",
+  "shortTitle": "scGPT Single-Cell Foundation Model",
+  "date": "2024-02-26",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Single-Cell Genomics",
+    "Foundation Models",
+    "Systems Biology"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "scGPT (Generative Pretrained Transformer for Single-Cell Omics)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Pretrained a generative transformer on over 33 million human single cells, demonstrating unified transfer learning across cell-type annotation, multi-omic integration, genetic perturbation prediction, and gene-network inference.",
+  "summary": "Published in Nature Methods (Vol. 21, pp. 1470–1480, online Feb 26, 2024; DOI: 10.1038/s41592-024-02201-0), Haotian Cui, Chloe Wang, Hassaan Maan, Kuan Pang, Fengning Luo, Nan Duan, and Bo Wang (University of Toronto, Vector Institute, and University Health Network) introduced scGPT, a generative pretrained transformer trained on over 33 million human single-cell transcriptomes from CELLxGENE. Introducing specialized attention masking over non-sequential gene expression tokens and continuous expression binning, scGPT transferred effectively via fine-tuning to diverse downstream cellular biology tasks—including cell-type annotation, multi-batch and multi-omic integration (scRNA-seq + scATAC-seq + CITE-seq), in silico genetic perturbation prediction, and condition-specific gene regulatory network (GRN) inference. Alongside Geneformer (2023), scGPT catalyzed the global single-cell foundation-model and AI Virtual Cell movement.",
+  "technicalHighlights": [
+    "Pretrained a generative transformer on >33 million human single-cell RNA-seq profiles spanning 51 organs/tissues using specialized gene-token attention masking.",
+    "Demonstrated unified transfer learning across cell-type annotation, multi-batch/multi-omic integration, and genetic perturbation response prediction.",
+    "Open-sourced pretrained weights, fine-tuning pipelines, and benchmarks, becoming one of the most widely adopted baselines in cellular foundation modeling."
+  ],
+  "caveats": "Subsequent independent external benchmarks (including 2025–2026 Perturb-seq/ChIP-seq/DepMap audits) found that zero-shot perturbation and attention-derived gene regulatory network inference from first-generation single-cell transformers often match or lag simpler linear/classical baselines, motivating second-generation virtual-cell architectures.",
+  "contributors": [
+    "Haotian Cui",
+    "Chloe Wang",
+    "Hassaan Maan",
+    "Kuan Pang",
+    "Fengning Luo",
+    "Nan Duan",
+    "Bo Wang"
+  ],
+  "institutions": [
+    "University of Toronto",
+    "Vector Institute",
+    "University Health Network"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 89,
+    "verification": 89,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Established generative pretraining over tens of millions of single-cell transcriptomes as a unified representation paradigm for cellular biology.",
+    "ripple": "Became a foundational benchmark and catalyst for the AI Virtual Cell ecosystem (including Nicheformer, Arc State, and C2S-Scale).",
+    "verification": "Peer-reviewed in Nature Methods with extensive multi-task benchmarks, though later external audits highlighted limits in zero-shot GRN and perturbation generalization.",
+    "velocity": "Replaced task-specific single-cell bioinformatics models with a single reusable pretrained cellular foundation model."
+  },
+  "enables": [
+    "arc-state-virtual-cell-2025",
+    "c2s-scale-cancer-therapy-2025"
+  ],
+  "sources": [
+    {
+      "label": "Nature Methods (2024) — scGPT: toward building a foundation model for single-cell multi-omics using generative AI (DOI: 10.1038/s41592-024-02201-0)",
+      "url": "https://doi.org/10.1038/s41592-024-02201-0",
+      "type": "paper"
+    }
+  ]
+}

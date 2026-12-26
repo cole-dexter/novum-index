@@ -1,0 +1,66 @@
+{
+  "id": "deepmind-dqn-atari-nature-2015",
+  "title": "DeepMind DQN: Human-Level Control Across 49 Atari Games Through Deep Reinforcement Learning",
+  "shortTitle": "DeepMind DQN Deep Reinforcement Learning",
+  "date": "2015-02-26",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Deep Reinforcement Learning",
+    "Decision Making",
+    "Neural Function Approximation"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Deep Q-Network (DQN)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Unified deep convolutional networks with Q-learning via experience replay and target networks—achieving human-level control directly from raw pixels across 49 Atari games and launching modern deep reinforcement learning.",
+  "summary": "Published in Nature (Vol. 518, pp. 529–533, Feb 26, 2015; DOI: 10.1038/nature14236), Volodymyr Mnih, Koray Kavukcuoglu, David Silver, Andrei A. Rusu, Joel Veness, Marc G. Bellemare, Demis Hassabis, and colleagues at Google DeepMind solved the longstanding instability of combining nonlinear deep neural networks with reinforcement learning. Introducing experience replay to break temporal correlations and periodic target-network updates to stabilize Q-value bootstrapping, the Deep Q-Network (DQN) learned control policies end to end directly from raw high-dimensional screen pixels and game scores—matching or surpassing professional human players across the majority of 49 diverse Atari 2600 games using a single architecture and hyperparameter set. DQN laid the direct algorithmic foundation for AlphaGo (2016), AlphaZero (2018), MuZero (2020), AlphaTensor (2022), and modern autonomous scientific agents.",
+  "technicalHighlights": [
+    "Stabilized deep Q-learning with nonlinear convolutional function approximation via experience replay buffers and frozen target Q-networks.",
+    "Achieved >75% of professional human performance on 29 of 49 Atari 2600 games—and superhuman scores on titles like Breakout and Video Pinball—using only raw pixel inputs and scalar rewards.",
+    "Used a single unified neural architecture, learning algorithm, and hyperparameter set across all 49 games without domain-specific feature engineering."
+  ],
+  "caveats": "Struggled on sparse-reward, long-horizon exploration games such as Montezuma's Revenge and required millions of simulated environment frames, motivating subsequent advances in prioritized replay, exploration, and model-based planning.",
+  "contributors": [
+    "Volodymyr Mnih",
+    "Koray Kavukcuoglu",
+    "David Silver",
+    "Andrei A. Rusu",
+    "Joel Veness",
+    "Marc G. Bellemare",
+    "Martin Riedmiller",
+    "Shane Legg",
+    "Demis Hassabis"
+  ],
+  "institutions": [
+    "Google DeepMind"
+  ],
+  "scores": {
+    "foundational": 94,
+    "ripple": 98,
+    "verification": 97,
+    "velocity": 88
+  },
+  "scoreRationale": {
+    "foundational": "Overcame the classic instability barrier between deep neural networks and temporal-difference reinforcement learning, founding the field of deep RL.",
+    "ripple": "Directly enabled AlphaGo, AlphaZero, MuZero, tokamak plasma control, AlphaTensor, AlphaDev, and reinforcement-learning post-training for scientific reasoning models.",
+    "verification": "Peer-reviewed in Nature and independently reproduced across thousands of open-source implementations and benchmarks worldwide.",
+    "velocity": "Replaced hand-engineered game features with end-to-end pixel-to-action control across 49 distinct environments."
+  },
+  "enables": [
+    "alphago-go-mastery-2016",
+    "alphazero-general-selfplay-2018",
+    "muzero-learned-world-model-2020",
+    "deepmind-discorl-algorithm-discovery-2025"
+  ],
+  "sources": [
+    {
+      "label": "Nature (2015) — Human-level control through deep reinforcement learning (DOI: 10.1038/nature14236)",
+      "url": "https://doi.org/10.1038/nature14236",
+      "type": "paper"
+    }
+  ]
+}

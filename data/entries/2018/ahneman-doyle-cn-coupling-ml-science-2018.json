@@ -1,0 +1,61 @@
+{
+  "id": "ahneman-doyle-cn-coupling-ml-science-2018",
+  "title": "Doyle & Merck: Machine Learning Predicts Reaction Yields Across 3,955 Pd-Catalyzed C–N Cross-Couplings",
+  "shortTitle": "ML Yield Prediction for C–N Coupling",
+  "date": "2018-04-13",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Organic Synthesis",
+    "Catalysis",
+    "High-Throughput Experimentation"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Symbolic / Classical",
+  "aiSystem": "Random Forest + DFT Quantum-Chemical Descriptors",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Demonstrated that machine learning trained on nanomole-scale high-throughput experiments and DFT descriptors accurately predicts synthetic yields for unseen Buchwald–Hartwig C–N cross-coupling reactions.",
+  "summary": "Published in Science (Vol. 360, pp. 186–190, Apr 13, 2018; DOI: 10.1126/science.aar5169), Derek T. Ahneman, Jesús G. Estrada, Shishi Lin, Spencer D. Dreher, and Abigail G. Doyle (Princeton University and Merck Research Laboratories) introduced a landmark benchmark and methodology for predictive synthetic organic chemistry. Combining automated nanomole-scale high-throughput experimentation (3,955 palladium-catalyzed Buchwald–Hartwig aryl amination reactions across aryl halides, ligands, bases, and inhibitory isoxazole additives) with quantum-chemically calculated molecular, atomic, and vibrational DFT descriptors, their random forest model achieved R² = 0.92 (RMSE = 7.8% yield) and generalized accurately to out-of-sample heterocyclic additives and substrates. Beyond yield prediction, feature-importance analysis extracted interpretable steric and electronic mechanistic drivers, establishing the Doyle Buchwald–Hartwig dataset as the canonical benchmark for reaction-prediction AI.",
+  "technicalHighlights": [
+    "Generated a 3,955-reaction nanomole-scale high-throughput dataset spanning Pd-catalyzed Buchwald–Hartwig C–N cross-couplings with diverse heteroaryl halides, ligands, bases, and isoxazole additives.",
+    "Coupled quantum-chemical DFT descriptors with random forest regression, outperforming linear and neural baselines (R² = 0.92, RMSE = 7.8% yield) on out-of-sample additive and substrate splits.",
+    "Created the standard benchmark dataset for machine-learning reaction yield prediction and directly enabled closed-loop Bayesian reaction optimization (EDBO, 2021)."
+  ],
+  "caveats": "Subsequent community commentary noted that random-split performance is higher than hard out-of-domain substrate extrapolation and that dense HTE grids are costly to generate for every new reaction class—directly motivating sparse-data transfer methods (Doyle & Sigman, 2026).",
+  "contributors": [
+    "Derek T. Ahneman",
+    "Jesús G. Estrada",
+    "Shishi Lin",
+    "Spencer D. Dreher",
+    "Abigail G. Doyle"
+  ],
+  "institutions": [
+    "Princeton University",
+    "Merck Research Laboratories"
+  ],
+  "scores": {
+    "foundational": 85,
+    "ripple": 91,
+    "verification": 95,
+    "velocity": 84
+  },
+  "scoreRationale": {
+    "foundational": "Established quantitative reaction-yield prediction from quantum-chemical descriptors and high-throughput experimentation in modern synthetic organic chemistry.",
+    "ripple": "Created the most widely used benchmark dataset in reaction-prediction ML and catalyzed Bayesian reaction optimization and automated synthesis platforms.",
+    "verification": "Peer-reviewed in Science with full experimental validation across 3,955 measured reactions and open data release.",
+    "velocity": "Replaced trial-and-error screening of catalytic cross-coupling conditions with rapid in silico yield prediction."
+  },
+  "enables": [
+    "shields-doyle-bayesian-reaction-opt-nature-2021",
+    "transferable-enantioselectivity-sparse-2026"
+  ],
+  "sources": [
+    {
+      "label": "Science (2018) — Predicting reaction performance in C–N cross-coupling using machine learning (DOI: 10.1126/science.aar5169)",
+      "url": "https://doi.org/10.1126/science.aar5169",
+      "type": "paper"
+    }
+  ]
+}

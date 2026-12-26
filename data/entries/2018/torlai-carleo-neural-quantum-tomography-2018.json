@@ -1,0 +1,61 @@
+{
+  "id": "torlai-carleo-neural-quantum-tomography-2018",
+  "title": "Torlai, Melko & Carleo: Neural-Network Quantum State Tomography of Entangled Many-Body Systems",
+  "shortTitle": "Neural-Network Quantum State Tomography",
+  "date": "2018-02-26",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Quantum Information",
+    "Quantum Many-Body Physics",
+    "Neural Quantum States"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Restricted Boltzmann Machine Neural Quantum States",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Used generative restricted Boltzmann machines to reconstruct complex, entangled many-body quantum wavefunctions from limited experimental measurements, bypassing the exponential scaling wall of standard quantum tomography.",
+  "summary": "Published in Nature Physics (Vol. 14, pp. 447–450, online Feb 26, 2018; DOI: 10.1038/s41567-018-0048-5), Giacomo Torlai, Guglielmo Mazzola, Juan Carrasquilla, Matthias Troyer, Roger Melko, and Giuseppe Carleo (Perimeter Institute, University of Waterloo, ETH Zurich, and Flatiron Institute) extended neural quantum states from variational simulation to experimental quantum characterization. Standard quantum state tomography requires an exponentially growing number of measurements and parameters with qubit count, rendering it intractable beyond ~10 qubits. By training complex-valued restricted Boltzmann machines directly on projective measurement outcomes, the authors reconstructed highly entangled multi-qubit W states, 1D/2D transverse-field Ising and Heisenberg ground states, and entanglement entropies for up to 100 qubits with polynomial measurement scaling—launching machine-learning quantum state characterization for real Rydberg, trapped-ion, and superconducting processors.",
+  "technicalHighlights": [
+    "Reconstructed both amplitudes and phases of entangled multi-qubit quantum states from projective measurements using generative restricted Boltzmann machines.",
+    "Demonstrated accurate state reconstruction and entanglement-entropy estimation on systems up to 100 qubits, far beyond the ~10-qubit ceiling of full density-matrix tomography.",
+    "Validated robustness against finite experimental measurement budgets and noise across prototypical spin chains and 2D quantum magnets."
+  ],
+  "caveats": "Original RBM formulation targeted pure states with structured entanglement; reconstructing arbitrary noisy mixed states or volume-law-entangled states required later autoregressive, transformer, and classical-shadow extensions.",
+  "contributors": [
+    "Giacomo Torlai",
+    "Guglielmo Mazzola",
+    "Juan Carrasquilla",
+    "Matthias Troyer",
+    "Roger G. Melko",
+    "Giuseppe Carleo"
+  ],
+  "institutions": [
+    "Perimeter Institute for Theoretical Physics",
+    "University of Waterloo",
+    "ETH Zurich",
+    "Flatiron Institute"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 88,
+    "verification": 94,
+    "velocity": 87
+  },
+  "scoreRationale": {
+    "foundational": "Showed generative neural networks can solve the inverse problem of quantum many-body tomography from raw measurement statistics without exponential Hilbert-space overhead.",
+    "ripple": "Became a cornerstone method for characterizing experimental Rydberg-atom arrays, trapped ions, and superconducting quantum processors.",
+    "verification": "Peer-reviewed in Nature Physics and validated on both synthetic benchmarks and subsequent experimental quantum-simulator datasets.",
+    "velocity": "Compressed exponentially scaling quantum state reconstruction into polynomial-sample neural training."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Physics (2018) — Neural-network quantum state tomography (DOI: 10.1038/s41567-018-0048-5)",
+      "url": "https://doi.org/10.1038/s41567-018-0048-5",
+      "type": "paper"
+    }
+  ]
+}

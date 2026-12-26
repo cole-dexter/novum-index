@@ -1,0 +1,69 @@
+{
+  "id": "ren-mehta-metallic-glasses-ml-2018",
+  "title": "SLAC & Northwestern: Iterative ML + High-Throughput Sputtering Discovers Three New Metallic Glass Systems 200× Faster",
+  "shortTitle": "ML-Guided Discovery of Metallic Glasses",
+  "date": "2018-04-13",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Materials Discovery",
+    "Metallic Glasses",
+    "Active Learning"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Symbolic / Classical",
+  "aiSystem": "Stacked Random Forest + Combinatorial Synchrotron XRD Loop",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Coupled stacked random-forest models with combinatorial magnetron co-sputtering and synchrotron XRD in an iterative loop to discover three new ternary metallic glass systems >200× faster than 50 years of conventional metallurgy.",
+  "summary": "Published in Science Advances (Vol. 4, eaaq1566, Apr 13, 2018; DOI: 10.1126/sciadv.aaq1566), Fang Ren, Logan Ward, Travis Williams, Kevin J. Laws, Chris Wolverton, Jason Hattrick-Simpers, and Apurva Mehta (SLAC National Accelerator Laboratory, Stanford University, Northwestern University, NIST, and UNSW) demonstrated closed-loop iterative machine learning and high-throughput experimentation for synthesis-path-dependent inorganic materials. Training a stacked random-forest architecture on 6,780 melt-spinning and 411 sputtering literature entries (ROC-AUC 0.88), the model narrowed 2.38 million candidate compositions across 24 affordable elements to predict glass-forming ability in the previously unexplored Co–V–Zr ternary. Combinatorial magnetron co-sputtering (~1,000 compositions per wafer) and synchrotron high-throughput XRD experimentally confirmed metallic glass formation (and cast Co–V–Zr wedges up to 200 µm glassy thickness), while feeding both positive and negative experimental results back into a second-generation model slashed prediction log-loss 3–4× and guided the rapid discovery of two additional ternary metallic glass systems (Co–Ti–Zr, Co–Fe–Zr, Fe–Ti–Nb)—accelerating discovery by >200×.",
+  "technicalHighlights": [
+    "Built a synthesis-method-aware stacked random forest bridging 6,780 melt-spinning and 411 sputtering entries to screen 2.38M ternary alloy candidates across 24 affordable elements.",
+    "Validated predictions via combinatorial magnetron co-sputtering (~1,000 compositions/wafer) and synchrotron high-throughput XRD, plus bulk copper-wedge casting of Co–V–Zr up to 200 µm fully glassy thickness.",
+    "Iterative retraining with both positive and negative HiTp observations cut prediction log-loss 3–4× on unseen ternaries and accelerated metallic-glass system discovery >200×."
+  ],
+  "caveats": "Primary combinatorial screening measured thin-film sputtered glass-forming ability (high effective cooling rate) rather than millimeter-scale bulk casting diameter; mechanical and thermal properties were deferred to follow-up work.",
+  "contributors": [
+    "Fang Ren",
+    "Logan Ward",
+    "Travis Williams",
+    "Kevin J. Laws",
+    "Chris Wolverton",
+    "Jason Hattrick-Simpers",
+    "Apurva Mehta"
+  ],
+  "institutions": [
+    "SLAC National Accelerator Laboratory",
+    "Northwestern University",
+    "NIST",
+    "University of New South Wales"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 86,
+    "verification": 94,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrated that iterative ML + high-throughput experimental feedback loops can capture synthesis-path-dependent materials properties where physicochemical theory falls short.",
+    "ripple": "Became a foundational blueprint for closed-loop active learning in inorganic alloys, high-entropy alloys, and autonomous materials labs.",
+    "verification": "Peer-reviewed in Science Advances with combinatorial synthesis, synchrotron XRD across thousands of compositions, and wedge-cast validation.",
+    "velocity": "Compressed a 50-year trial-and-error metallic-glass discovery process by more than two orders of magnitude (>200×)."
+  },
+  "enables": [
+    "invar-high-entropy-alloys-2022"
+  ],
+  "sources": [
+    {
+      "label": "Science Advances (2018) — Accelerated discovery of metallic glasses through iteration of ML and high-throughput experiments (DOI: 10.1126/sciadv.aaq1566)",
+      "url": "https://doi.org/10.1126/sciadv.aaq1566",
+      "type": "paper"
+    },
+    {
+      "label": "PMC5898831 — Full open-access article (NIH PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5898831/",
+      "type": "paper"
+    }
+  ]
+}

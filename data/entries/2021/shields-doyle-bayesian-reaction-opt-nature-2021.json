@@ -1,0 +1,63 @@
+{
+  "id": "shields-doyle-bayesian-reaction-opt-nature-2021",
+  "title": "Doyle & Bristol-Myers Squibb: EDBO Bayesian Optimization Outperforms 50 Expert Human Chemists in Synthesis",
+  "shortTitle": "EDBO Bayesian Reaction Optimization",
+  "date": "2021-02-03",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Organic Synthesis",
+    "Bayesian Optimization",
+    "Catalysis"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Symbolic / Classical",
+  "aiSystem": "EDBO (Experimental Design via Bayesian Optimization)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Proved in a head-to-head benchmark against 50 expert human chemists that Bayesian optimization (EDBO) discovers higher-yielding catalytic reaction conditions faster and with far greater consistency.",
+  "summary": "Published in Nature (Vol. 590, pp. 89–96, Feb 3, 2021; DOI: 10.1038/s41586-021-03213-y), Benjamin J. Shields, Jason Stevens, Jun Li, Marvin Parasram, Farhan Damani, Jesus I. Martinez Alvarado, Jacob M. Janey, Ryan P. Adams, and Abigail G. Doyle (Princeton University and Bristol-Myers Squibb) introduced EDBO (Experimental Design via Bayesian Optimization), an open-source Bayesian optimization framework tailored for discrete-and-continuous chemical reaction spaces encoded with quantum-chemical DFT descriptors. In a landmark head-to-head game against 50 expert organic chemists from academia and pharma optimizing a Pd-catalyzed direct arylation reaction across 1,728 possible conditions, EDBO outperformed the average human decision-maker in both optimization efficiency and consistency—finding >99% yield conditions in far fewer experiments—and was further validated in the wet lab on real pharmaceutical Mitsunobu and deoxyfluorination reactions.",
+  "technicalHighlights": [
+    "Encoded categorical chemical choices (ligands, bases, solvents) via DFT descriptors inside a Gaussian-process Bayesian optimizer (EDBO) supporting parallel batch experimental proposals.",
+    "Outperformed 50 expert academic and pharmaceutical chemists in head-to-head optimization of a 1,728-condition Pd-catalyzed direct arylation space, achieving higher average yields with dramatically lower variance.",
+    "Experimentally validated in real pharmaceutical synthesis campaigns (Mitsunobu and deoxyfluorination reactions), discovering high-yielding conditions within 15–40 experiments."
+  ],
+  "caveats": "Single-objective yield optimization in its initial release (later extended to multi-objective EDBO+ for selectivity, cost, and green-chemistry metrics); assumes the candidate reagent/condition library is predefined by chemists.",
+  "contributors": [
+    "Benjamin J. Shields",
+    "Jason Stevens",
+    "Jun Li",
+    "Marvin Parasram",
+    "Farhan Damani",
+    "Jacob M. Janey",
+    "Ryan P. Adams",
+    "Abigail G. Doyle"
+  ],
+  "institutions": [
+    "Princeton University",
+    "Bristol-Myers Squibb"
+  ],
+  "scores": {
+    "foundational": 88,
+    "ripple": 92,
+    "verification": 96,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Established rigorous head-to-head evidence that Bayesian experimental design surpasses expert human chemical intuition on real multidimensional synthesis spaces.",
+    "ripple": "Open-source EDBO/EDBO+ became the de facto Bayesian optimization standard across academic organic chemistry, pharma process chemistry, and self-driving labs.",
+    "verification": "Peer-reviewed in Nature with a 50-chemist human benchmark and live wet-lab validation on two industrial pharmaceutical reactions.",
+    "velocity": "Located >99% yield optima across >1,700-condition reaction spaces in a few dozen experiments."
+  },
+  "enables": [
+    "transferable-enantioselectivity-sparse-2026"
+  ],
+  "sources": [
+    {
+      "label": "Nature (2021) — Bayesian reaction optimization as a tool for chemical synthesis (DOI: 10.1038/s41586-021-03213-y)",
+      "url": "https://doi.org/10.1038/s41586-021-03213-y",
+      "type": "paper"
+    }
+  ]
+}
