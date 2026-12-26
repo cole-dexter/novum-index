@@ -1,0 +1,66 @@
+{
+  "id": "placido-sander-pancreatic-cancer-ai-2023",
+  "title": "CancerRiskNet: Deep Learning on 9M Patient Records Predicts Pancreatic Cancer Up to 3 Years Before Diagnosis",
+  "shortTitle": "Pancreatic Cancer Trajectory AI",
+  "date": "2023-05-08",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Clinical AI",
+    "Oncology",
+    "Electronic Health Records"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "CancerRiskNet (Transformer / GRU Disease-Trajectory Model)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Trained on 6.2M Danish national health records and validated on 3M US Veterans Affairs patients, CancerRiskNet predicted pancreatic cancer risk up to 3 years before clinical diagnosis (AUROC 0.88).",
+  "summary": "Published in Nature Medicine (Vol. 29, pp. 1113–1122, May 8, 2023; DOI: 10.1038/s41591-023-02332-5), Davide Placido, Bo Yuan, Jessica X. Hjaltelin, Chunlei Zheng, Amalie D. Haue, Piotr J. Chmura, Søren Brunak, Chris Sander, and colleagues (Harvard Medical School and University of Copenhagen) trained sequence-based deep-learning models (Transformers and GRUs) on longitudinal electronic health records from 6.2 million Danish patients (23,985 pancreatic cancer cases) and externally validated them on 3 million US Veterans Affairs patients (3,864 cases). By learning temporal sequences of preceding clinical diagnoses rather than single-point biomarkers, the model achieved an AUROC of 0.88 for predicting pancreatic cancer within 36 months (and 0.83 excluding diagnoses within 3 months prior), identifying high-risk surveillance cohorts with relative risk >50× above baseline and directly inspiring multi-disease trajectory foundation models like Delphi-2M (2025).",
+  "technicalHighlights": [
+    "Trained longitudinal sequence deep-learning models on 41 years of Danish National Patient Registry records (6.2M patients, 23,985 pancreatic cancer cases).",
+    "Achieved AUROC = 0.88 for 3-year pancreatic cancer prediction in Denmark and generalized to an independent US Veterans Affairs cohort of 3M patients (AUROC = 0.71–0.78 after local retraining).",
+    "Demonstrated that temporal order of routine clinical diagnoses encodes actionable early cancer-risk signals years before late-stage presentation."
+  ],
+  "caveats": "Retrospective registry study requiring local healthcare-system fine-tuning due to ICD coding differences between Denmark and the US VA, and prospective clinical surveillance trials to confirm mortality reduction.",
+  "contributors": [
+    "Davide Placido",
+    "Bo Yuan",
+    "Jessica X. Hjaltelin",
+    "Chunlei Zheng",
+    "Søren Brunak",
+    "Chris Sander"
+  ],
+  "institutions": [
+    "Harvard Medical School",
+    "University of Copenhagen"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 87,
+    "verification": 93,
+    "velocity": 84
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrated population-scale deep learning on longitudinal disease trajectories can flag one of the deadliest, hardest-to-detect cancers years before clinical diagnosis.",
+    "ripple": "Directly paved the way for generative multi-disease population trajectory models such as Delphi-2M (2025) and clinical early-screening AI.",
+    "verification": "Peer-reviewed in Nature Medicine with cross-continental validation across 9.2 million patients in Denmark and the United States.",
+    "velocity": "Leveraged existing routine electronic health records to stratify millions of patients instantly without costly population-wide imaging or blood screening."
+  },
+  "enables": [
+    "delphi-2m-disease-trajectories-2025"
+  ],
+  "sources": [
+    {
+      "label": "Nature Medicine (2023) — A deep learning algorithm to predict risk of pancreatic cancer from disease trajectories (DOI: 10.1038/s41591-023-02332-5)",
+      "url": "https://doi.org/10.1038/s41591-023-02332-5",
+      "type": "paper"
+    },
+    {
+      "label": "PMC10202814 — Full open-access article (NIH PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202814/",
+      "type": "paper"
+    }
+  ]
+}

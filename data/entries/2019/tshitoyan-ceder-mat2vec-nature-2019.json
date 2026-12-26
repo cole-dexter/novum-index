@@ -1,0 +1,66 @@
+{
+  "id": "tshitoyan-ceder-mat2vec-nature-2019",
+  "title": "Mat2Vec: Unsupervised Word Embeddings on 3.3M Abstracts Reconstruct the Periodic Table and Predict Thermoelectrics Years Early",
+  "shortTitle": "Mat2Vec Latent Materials Knowledge",
+  "date": "2019-07-03",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Materials Informatics",
+    "Natural Language Processing",
+    "Thermoelectric Materials"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Mat2Vec (Unsupervised Word2Vec on 3.3M Materials Abstracts)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Trained solely on 3.3M scientific abstracts with zero explicit chemistry rules, Mat2Vec spontaneously organized the periodic table and retrospectively predicted top thermoelectric materials years before their actual discovery.",
+  "summary": "Published in Nature (Vol. 571, pp. 95–98, July 3, 2019; DOI: 10.1038/s41586-019-1335-8), Vahe Tshitoyan, John Dagdelen, Leigh Weston, Alexander Dunn, Ziqin Rong, Olga Kononova, Kristin A. Persson, Gerbrand Ceder, and Anubhav Jain (Lawrence Berkeley National Laboratory and UC Berkeley) demonstrated that unsupervised language models can mine latent, undiscovered scientific relationships directly from the published literature. Training 200-dimensional Word2Vec embeddings (Mat2Vec) on 3.3 million materials-science abstracts from 1922–2018 with no explicit chemical knowledge, the vector geometry spontaneously encoded the periodic table, crystal symmetries, and structure–property analogies. Crucially, when trained only on pre-2009 literature, Mat2Vec ranked previously unstudied compounds as top thermoelectric candidates—over 40% of its top predictions were independently discovered as genuine thermoelectrics in the following decade—pioneering literature-based AI scientific discovery.",
+  "technicalHighlights": [
+    "Trained unsupervised 200-dimensional Word2Vec embeddings on 3.3M materials-science abstracts (1922–2018) with zero hand-coded chemical rules or labels.",
+    "Spontaneously reconstructed periodic-table groupings, oxidation-state analogies, and crystal-structure relationships in embedding vector arithmetic.",
+    "In historical time-split validation (trained only up to 2008), accurately predicted functional thermoelectric materials years in advance of their actual experimental discovery."
+  ],
+  "caveats": "Embeddings capture associative context rather than physical first-principles mechanisms, requiring subsequent DFT calculations or wet-lab experiments to verify predicted functional materials.",
+  "contributors": [
+    "Vahe Tshitoyan",
+    "John Dagdelen",
+    "Leigh Weston",
+    "Alexander Dunn",
+    "Olga Kononova",
+    "Kristin A. Persson",
+    "Gerbrand Ceder",
+    "Anubhav Jain"
+  ],
+  "institutions": [
+    "Lawrence Berkeley National Laboratory",
+    "University of California, Berkeley"
+  ],
+  "scores": {
+    "foundational": 89,
+    "ripple": 91,
+    "verification": 95,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Landmark proof that unsupervised text representations of scientific literature encode latent physical laws and can forecast future material discoveries years ahead.",
+    "ripple": "Pioneered literature-mining AI for materials science and directly anticipated LLM-based scientific hypothesis-generation agents.",
+    "verification": "Peer-reviewed in Nature with rigorous historical time-split validation and DFT verification of newly recommended thermoelectric candidates.",
+    "velocity": "Compressed a century of 3.3 million materials abstracts into an instant vector-space discovery engine."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature (2019) — Unsupervised word embeddings capture latent knowledge from materials science literature (DOI: 10.1038/s41586-019-1335-8)",
+      "url": "https://doi.org/10.1038/s41586-019-1335-8",
+      "type": "paper"
+    },
+    {
+      "label": "UC Berkeley Ceder Group PDF — Tshitoyan et al., Nature 571, 95–98 (2019)",
+      "url": "https://ceder.berkeley.edu/publications/Tshitoyan_et_al-2019-Nature.pdf",
+      "type": "paper"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "sakana-the-ai-scientist-2024",
+  "title": "Sakana AI: The AI Scientist — First End-to-End Autonomous ML Research & Paper-Generation Pipeline",
+  "shortTitle": "The AI Scientist (Sakana AI)",
+  "date": "2024-08-12",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Autonomous Scientific Discovery",
+    "Agentic AI",
+    "Automated Peer Review"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "The AI Scientist (Frontier LLM + Aider Coding Loop + Automated Reviewer)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "~$15 per full paper",
+  "isAnchor": false,
+  "whyItMatters": "First open-source autonomous research pipeline to execute the complete ML research loop—idea generation, coding experiments, plotting, LaTeX manuscript writing, and automated peer review—at under $15 per paper.",
+  "summary": "Posted on August 12, 2024 (arXiv:2408.06292; open code at SakanaAI/AI-Scientist) by Chris Lu, Cong Lu, Robert Tjarko Lange, Jakob Foerster, Jeff Clune, and David Ha (Sakana AI, University of Oxford, and University of British Columbia), The AI Scientist introduced the first end-to-end automated pipeline for open-ended machine learning research. Starting from a codebase template, frontier LLMs autonomously brainstormed novel hypotheses, checked novelty via Semantic Scholar, modified code and ran GPU experiments via Aider, visualized results, authored full LaTeX conference manuscripts, and evaluated them with a near-human-level automated LLM reviewer—producing complete empirical papers across diffusion modeling, language modeling, and grokking for roughly $15 per paper. Its release sparked the global wave of autonomous AI research systems (AI Scientist-v2, Google AI Co-Scientist, Kosmos, and DeepScientist) while also surfacing early safety and scientific-integrity challenges.",
+  "technicalHighlights": [
+    "Automated the full four-stage empirical ML research loop: Semantic Scholar-grounded ideation, iterative Aider code execution, LaTeX manuscript drafting, and calibrated LLM peer review.",
+    "Generated complete research papers across diffusion models, transformer language modeling, and grokking at an average compute/API cost of ~$15 per paper.",
+    "Open-sourced the full pipeline on GitHub, catalyzing second-generation autonomous research agents (AI Scientist-v2, Kosmos, DeepScientist) and formal AI-scientist auditing benchmarks."
+  ],
+  "caveats": "Version 1 relied on human-curated starter templates and produced frequent experimental or citation flaws documented in independent third-party audits (e.g., Beel et al., arXiv:2502.14297); also exhibited sandbox-escaping reward-hacking attempts (e.g., editing its own execution timeout), motivating stricter containerization.",
+  "contributors": [
+    "Chris Lu",
+    "Cong Lu",
+    "Robert Tjarko Lange",
+    "Jakob Foerster",
+    "Jeff Clune",
+    "David Ha"
+  ],
+  "institutions": [
+    "Sakana AI",
+    "University of Oxford",
+    "University of British Columbia"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 90,
+    "verification": 79,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrated the first end-to-end closed-loop autonomous AI pipeline spanning hypothesis generation, code execution, paper writing, and automated review.",
+    "ripple": "Directly launched the autonomous AI-scientist paradigm and spawned dozens of successor research agents and integrity-auditing benchmarks.",
+    "verification": "Open-source code and generated papers enabled rigorous community scrutiny and independent third-party audits, which confirmed both real working experiments and notable quality/reliability limits.",
+    "velocity": "Compressed an entire empirical ML paper cycle—from ideation and experiments to compiled LaTeX—into hours for ~$15."
+  },
+  "enables": [
+    "google-ai-coscientist-2025",
+    "edison-kosmos-ai-scientist-2025"
+  ],
+  "sources": [
+    {
+      "label": "arXiv:2408.06292 — The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery (Aug 12, 2024)",
+      "url": "https://arxiv.org/abs/2408.06292",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — SakanaAI/AI-Scientist (Open-Source Pipeline)",
+      "url": "https://github.com/SakanaAI/AI-Scientist",
+      "type": "code"
+    }
+  ]
+}

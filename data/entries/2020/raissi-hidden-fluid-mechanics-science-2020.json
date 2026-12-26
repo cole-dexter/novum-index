@@ -1,0 +1,61 @@
+{
+  "id": "raissi-hidden-fluid-mechanics-science-2020",
+  "title": "Hidden Fluid Mechanics: Physics-Informed Deep Learning Infers 3D Velocity and Pressure Fields from Flow Visualizations",
+  "shortTitle": "Hidden Fluid Mechanics (PINNs in Science)",
+  "date": "2020-02-28",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Fluid Mechanics",
+    "Physics-Informed Neural Networks",
+    "Inverse Problems"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Hidden Fluid Mechanics (Navier–Stokes Physics-Informed Neural Networks)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Embedded the Navier–Stokes equations directly into deep neural networks to infer quantitative 3D velocity and pressure fields solely from passive dye/smoke flow visualizations—including blood flow inside a human cerebral aneurysm.",
+  "summary": "Published in Science (Vol. 367, pp. 1026–1030, Feb 28, 2020; DOI: 10.1126/science.aaw4741), Maziar Raissi, Alireza Yazdani, and George Em Karniadakis (Brown University and NVIDIA) introduced Hidden Fluid Mechanics (HFM), a flagship demonstration of physics-informed deep learning on ill-posed inverse fluid-dynamics problems. Given only qualitative spatiotemporal snapshots of a passive scalar concentration (such as dye, smoke, or medical contrast agent) in arbitrary complex domains—without boundary or initial conditions—HFM encodes the incompressible Navier–Stokes and transport equations via automatic differentiation inside a neural network loss, accurately reconstructing hidden 2D and 3D velocity vectors, pressure fields, and hemodynamic wall shear stresses in cylinder wakes, espresso-cup plumes, and a patient-specific 3D intracranial aneurysm.",
+  "technicalHighlights": [
+    "Encoded incompressible Navier–Stokes and passive-scalar transport PDEs via automatic differentiation to solve ill-posed fluid inverse problems from visual dye/smoke snapshots alone.",
+    "Reconstructed full quantitative 3D velocity and pressure fields without requiring known boundary conditions or complex computational meshes.",
+    "Demonstrated non-invasive biomedical hemodynamics reconstruction inside a realistic 3D human internal carotid artery aneurysm."
+  ],
+  "caveats": "Evaluated primarily on high-resolution DNS-generated concentration fields and smooth laminar/transitional flows; high-Reynolds-number turbulent regimes and noisy real-world optical videos remain harder for vanilla PINNs.",
+  "contributors": [
+    "Maziar Raissi",
+    "Alireza Yazdani",
+    "George Em Karniadakis"
+  ],
+  "institutions": [
+    "Brown University",
+    "NVIDIA"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 89,
+    "verification": 94,
+    "velocity": 85
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrated that physics-informed neural networks can extract unmeasured hidden physical fields (velocity, pressure) directly from passive visual observations.",
+    "ripple": "Catalyzed widespread adoption of PINNs across computational fluid dynamics, biomedical hemodynamics, and experimental flow diagnostics.",
+    "verification": "Peer-reviewed in Science with quantitative L2 error benchmarks against direct numerical simulations across 2D, 3D, and arterial-aneurysm geometries.",
+    "velocity": "Eliminated tedious 3D mesh generation and invasive pressure probes for inverse hemodynamic and aerodynamic flow reconstruction."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Science (2020) — Hidden fluid mechanics: Learning velocity and pressure fields from flow visualizations (DOI: 10.1126/science.aaw4741)",
+      "url": "https://doi.org/10.1126/science.aaw4741",
+      "type": "paper"
+    },
+    {
+      "label": "PMC7219083 — Open-access author manuscript (NIH PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7219083/",
+      "type": "paper"
+    }
+  ]
+}

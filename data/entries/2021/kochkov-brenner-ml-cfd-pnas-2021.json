@@ -1,0 +1,66 @@
+{
+  "id": "kochkov-brenner-ml-cfd-pnas-2021",
+  "title": "Google Research & Harvard: ML-Accelerated Computational Fluid Dynamics Achieves 40–80× Speedup on Coarse Grids",
+  "shortTitle": "ML-Accelerated CFD (JAX-CFD)",
+  "date": "2021-05-18",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Computational Fluid Dynamics",
+    "Turbulence Modeling",
+    "Differentiable Physics"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "JAX-CFD (End-to-End Differentiable Solver + Learned Interpolation)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Embedded learned neural interpolation inside a differentiable Navier–Stokes solver, achieving 40–80× faster 2D turbulence simulations on 8–10× coarser grids while generalizing to unseen Reynolds numbers and directly enabling NeuralGCM.",
+  "summary": "Published in PNAS (Vol. 118, e2101784118, May 18, 2021; DOI: 10.1073/pnas.2101784118), Dmitrii Kochkov, Jamie A. Smith, Ayya Alieva, Qing Wang, Michael P. Brenner, and Stephan Hoyer (Google Research and Harvard University) demonstrated how end-to-end differentiable physics solvers combined with deep learning can overcome the resolution bottleneck of turbulent fluid dynamics. Replacing the finite-volume interpolation stencils most degraded by grid coarsening with neural networks trained through multi-step JAX-CFD solver rollouts, their hybrid solver matched direct numerical simulation (DNS) accuracy on grids 8–10× coarser in each spatial dimension—yielding 40–80× end-to-end computational speedups while remaining stable over long horizons and generalizing out of distribution to new forcings and higher Reynolds numbers. This differentiable hybrid-solver architecture became the direct foundation for NeuralGCM (2024).",
+  "technicalHighlights": [
+    "Built an open-source differentiable CFD engine (JAX-CFD) training learned neural interpolation stencils end to end through unrolled Navier–Stokes PDE time steps.",
+    "Maintained pointwise DNS accuracy on 2D Kolmogorov turbulence at 8–10× coarser spatial resolution, achieving 40–80× wall-clock speedups over classical high-order solvers.",
+    "Generalized zero-shot to unseen external forcings, larger domains, and higher Reynolds numbers without blowing up over long-horizon rollouts."
+  ],
+  "caveats": "Demonstrated on 2D incompressible turbulent flows (DNS and LES) rather than complex 3D engineering boundary-layer geometries, though the differentiable hybrid paradigm scaled directly to global 3D atmospheric circulation in NeuralGCM (2024).",
+  "contributors": [
+    "Dmitrii Kochkov",
+    "Jamie A. Smith",
+    "Ayya Alieva",
+    "Qing Wang",
+    "Michael P. Brenner",
+    "Stephan Hoyer"
+  ],
+  "institutions": [
+    "Google Research",
+    "Harvard University"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 90,
+    "verification": 94,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Established end-to-end differentiable hybrid PDE solvers with learned subgrid operators that preserve physical stability and generalize out of distribution.",
+    "ripple": "Directly enabled NeuralGCM (2024) and catalyzed differentiable physics-ML solvers across climate modeling, astrophysics, and engineering.",
+    "verification": "Peer-reviewed in PNAS with open-source JAX-CFD code and quantitative benchmarks against high-resolution direct numerical simulations.",
+    "velocity": "Delivered 40–80× acceleration of turbulent Navier–Stokes simulations at equivalent accuracy."
+  },
+  "enables": [
+    "neuralgcm-hybrid-climate-2024"
+  ],
+  "sources": [
+    {
+      "label": "PNAS (2021) — Machine learning–accelerated computational fluid dynamics (DOI: 10.1073/pnas.2101784118)",
+      "url": "https://doi.org/10.1073/pnas.2101784118",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — google/jax-cfd (Open-Source Differentiable CFD Library)",
+      "url": "https://github.com/google/jax-cfd",
+      "type": "code"
+    }
+  ]
+}

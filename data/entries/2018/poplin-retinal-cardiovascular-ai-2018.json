@@ -1,0 +1,63 @@
+{
+  "id": "poplin-retinal-cardiovascular-ai-2018",
+  "title": "Google Research & Verily: Deep Learning Discovers Cardiovascular Risk Factors and Biological Sex from Retinal Photographs",
+  "shortTitle": "Retinal Cardiovascular Risk Discovery",
+  "date": "2018-02-19",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Medical AI",
+    "Ophthalmology",
+    "Cardiovascular Biomarkers"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Inception-v3 Deep Convolutional Neural Network",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Discovered that deep learning can infer biological sex (0.97 AUC), age, smoking status, blood pressure, and 5-year cardiac risk directly from standard retinal photos—signals invisible to human doctors.",
+  "summary": "Published in Nature Biomedical Engineering (Vol. 2, pp. 158–164, Feb 19, 2018; DOI: 10.1038/s41551-018-0195-0), Ryan Poplin, Avinash V. Varadarajan, Katy Blumer, Yun Liu, Michael V. McConnell, Greg S. Corrado, Lily Peng, and Dale R. Webster (Google Research and Verily Life Sciences) trained deep convolutional neural networks on retinal fundus photographs from 284,335 patients in UK Biobank and EyePACS and validated them on two independent cohorts totaling 13,025 patients. Beyond automating known eye-disease grading, the models discovered previously unrecognized systemic physiological signals encoded in the human retina—predicting biological sex (AUC 0.97), age (MAE 3.26 years), smoking status (AUC 0.71), systolic blood pressure (MAE 11.23 mmHg), and 5-year major adverse cardiac events (AUC 0.70, comparable to invasive clinical risk scores requiring blood draws)—launching the field of AI 'oculomics' and superhuman medical-image biomarker discovery.",
+  "technicalHighlights": [
+    "Trained deep CNNs on retinal fundus images from 284,335 UK Biobank and EyePACS patients and validated across two independent cohorts.",
+    "Discovered systemic signals previously invisible to ophthalmologists: biological sex (AUC 0.97), age (MAE 3.26 years), smoking status (AUC 0.71), and 5-year major adverse cardiac events (AUC 0.70).",
+    "Used soft-attention saliency maps to localize predictive anatomical features (optic disc, macula, and retinal microvasculature), launching the discipline of AI oculomics."
+  ],
+  "caveats": "Retrospective cohort study with relatively few MACE events in the UK Biobank validation split; clinical deployment required subsequent multi-ethnic prospective validation and regulatory trials.",
+  "contributors": [
+    "Ryan Poplin",
+    "Avinash V. Varadarajan",
+    "Katy Blumer",
+    "Yun Liu",
+    "Michael V. McConnell",
+    "Greg S. Corrado",
+    "Lily Peng",
+    "Dale R. Webster"
+  ],
+  "institutions": [
+    "Google Research",
+    "Verily Life Sciences"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 90,
+    "verification": 94,
+    "velocity": 85
+  },
+  "scoreRationale": {
+    "foundational": "Landmark proof that deep learning can extract genuinely new, clinically invisible physiological biomarkers from routine non-invasive medical imaging.",
+    "ripple": "Founded the field of AI oculomics and directly motivated retinal foundation models such as RETFound (2023) for systemic cardiovascular and neurological disease prediction.",
+    "verification": "Peer-reviewed in Nature Biomedical Engineering across 284,335 patients and independently replicated in dozens of international cohorts.",
+    "velocity": "Replaced invasive blood panels and multi-factor clinical scoring with a single rapid non-invasive retinal photograph."
+  },
+  "enables": [
+    "retfound-retinal-foundation-2023"
+  ],
+  "sources": [
+    {
+      "label": "Nature Biomedical Engineering (2018) — Prediction of cardiovascular risk factors from retinal fundus photographs via deep learning (DOI: 10.1038/s41551-018-0195-0)",
+      "url": "https://doi.org/10.1038/s41551-018-0195-0",
+      "type": "paper"
+    }
+  ]
+}
