@@ -1,0 +1,68 @@
+{
+  "id": "ruiz-gonzalez-krenn-pytheus-quantum-experiments-2023",
+  "title": "PyTheus: Digital Discovery of 100 Diverse Photonic Quantum Optics Experiments",
+  "shortTitle": "PyTheus: 100 AI Quantum Experiments",
+  "date": "2023-12-12",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Quantum Optics",
+    "Quantum Entanglement",
+    "Automated Experimental Design"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "PyTheus (Graph-Based Differentiable Quantum Experiment Discovery)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Open-source graph-based AI framework that autonomously discovered 100 interpretable photonic quantum optics experiments—spanning high-dimensional entanglement, Bell measurements, teleportation, and quantum gates.",
+  "summary": "Published in Quantum (December 12, 2023; Vol. 7, p. 1204; preprint arXiv:2210.09980), Carlos Ruiz-Gonzalez, Sören Arlt, Mario Krenn, and collaborators (Max Planck Institute for the Science of Light, University of Ottawa, and Griffith University) introduced PyTheus, an open-source, highly efficient digital discovery framework for photonic quantum optics. Representing linear-optical setups and nonlinear photon-pair sources as weighted colored graphs, PyTheus uses gradient-based optimization and topological simplification to autonomously invent interpretable experimental blueprints—successfully discovering 100 diverse quantum experiments across high-dimensional GHZ and W states, entanglement swapping, quantum teleportation, Bell-state measurements, quantum metrology, and multi-particle photonic gates. Studying PyTheus's simplified graph diagrams directly yielded new human-conceptualized physical building blocks (such as emulating multiparticle emitters using pair-sources) and later served as the physics engine for autonomous LLM quantum research agents.",
+  "technicalHighlights": [
+    "Autonomously discovered 100 diverse photonic quantum optics experiments spanning entangled state generation, quantum communication protocols, measurement schemes, and multi-particle gates.",
+    "Encoded optical circuits as weighted colored graphs optimized via differentiable search and pruned into minimal, human-interpretable topological diagrams.",
+    "Open-source framework directly produced novel physical concepts—including pair-source emulation of multiparticle emitters—and became the execution backbone for LLM-driven quantum discovery agents."
+  ],
+  "caveats": "Models idealized linear-optical components, probabilistic pair sources, and single-photon detectors; experimental realization of complex discovered blueprints still requires compensating for photon loss, imperfect mode matching, and detector inefficiencies.",
+  "contributors": [
+    "Carlos Ruiz-Gonzalez",
+    "Sören Arlt",
+    "Jan Petermann",
+    "Sharareh Sayyad",
+    "Tareq Jaouni",
+    "Ebrahim Karimi",
+    "Nora Tischler",
+    "Xuemei Gu",
+    "Mario Krenn"
+  ],
+  "institutions": [
+    "Max Planck Institute for the Science of Light",
+    "University of Ottawa",
+    "Griffith University"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 86,
+    "verification": 91,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Generalized automated quantum-experiment discovery into a unified, interpretable graph-representation framework capable of inventing novel photonic protocols.",
+    "ripple": "Widely adopted open-source platform that spawned both human-extracted quantum optics principles and autonomous LLM-plus-PyTheus physics agents.",
+    "verification": "Peer-reviewed in Quantum with exact analytical verification of all 100 discovered experimental setups and fully open-source code.",
+    "velocity": "Systematically explored combinatorial photonic-circuit spaces intractable to human intuition, producing 100 distinct blueprints in a single unified framework."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Quantum 7, 1204 (2023) — DOI: 10.22331/q-2023-12-12-1204",
+      "url": "https://doi.org/10.22331/q-2023-12-12-1204",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv:2210.09980 — Digital Discovery of 100 Diverse Quantum Experiments with PyTheus",
+      "url": "https://arxiv.org/abs/2210.09980",
+      "type": "paper"
+    }
+  ]
+}

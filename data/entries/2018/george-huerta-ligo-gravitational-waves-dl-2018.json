@@ -1,0 +1,60 @@
+{
+  "id": "george-huerta-ligo-gravitational-waves-dl-2018",
+  "title": "Deep Learning for Real-Time Gravitational Wave Detection and Parameter Estimation on Advanced LIGO Data",
+  "shortTitle": "Deep Filtering for LIGO Gravitational Waves",
+  "date": "2018-03-10",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Gravitational-Wave Astrophysics",
+    "Signal Processing",
+    "Computational Physics"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Deep Filtering (1D Deep Convolutional Neural Networks)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "Milliseconds per LIGO event",
+  "isAnchor": false,
+  "whyItMatters": "Demonstrated the first real-time deep learning detection and parameter estimation of binary black hole mergers directly on noisy Advanced LIGO strain data, running orders of magnitude faster than matched filtering.",
+  "summary": "Published in Physics Letters B (Vol. 778, pp. 64–70, March 2018; preprint arXiv:1711.03121), Daniel George and E. A. Huerta (University of Illinois at Urbana-Champaign / NCSA) introduced Deep Filtering, a 1D deep convolutional neural network framework for real-time gravitational-wave detection and parameter estimation directly from raw, non-stationary Advanced LIGO time-series strain data. Trained on simulated numerical-relativity waveforms embedded in real LIGO noise, Deep Filtering matched the sensitivity of standard matched-filtering pipelines for binary black hole mergers while estimating component masses in milliseconds on a single GPU—orders of magnitude faster than traditional template-bank searches and Bayesian MCMC inference. The paper demonstrated generalization to real LIGO observations (including GW150914) and robustness to transient instrumental glitches, pioneering the field of real-time AI multi-messenger astrophysics.",
+  "technicalHighlights": [
+    "First demonstration of end-to-end deep CNNs performing both gravitational-wave detection and continuous parameter estimation directly on real Advanced LIGO strain data.",
+    "Reduced detection and mass-estimation latency to milliseconds on a single GPU—orders of magnitude faster than traditional matched-filtering template banks and MCMC parameter estimation.",
+    "Generalized from simulated binary black hole waveforms to real LIGO detections while maintaining resilience against real non-Gaussian detector noise and transient glitches."
+  ],
+  "caveats": "Initial demonstration focused on non-spinning binary black hole mergers over a restricted mass range and did not replace full Bayesian posterior sampling for high-precision LIGO-Virgo-KAGRA catalog parameter estimation.",
+  "contributors": [
+    "Daniel George",
+    "E. A. Huerta"
+  ],
+  "institutions": [
+    "University of Illinois at Urbana-Champaign",
+    "National Center for Supercomputing Applications (NCSA)"
+  ],
+  "scores": {
+    "foundational": 80,
+    "ripple": 86,
+    "verification": 92,
+    "velocity": 89
+  },
+  "scoreRationale": {
+    "foundational": "Established deep learning as a viable real-time detection and inference paradigm for gravitational-wave astronomy.",
+    "ripple": "Catalyzed an entire subfield of AI-accelerated multi-messenger astrophysics, denoising, and simulation-based inference for LIGO, Virgo, and KAGRA.",
+    "verification": "Peer-reviewed in Physics Letters B and validated directly on real Advanced LIGO observational strain data.",
+    "velocity": "Compressed gravitational-wave detection and initial parameter estimation from minutes/hours of template-bank and MCMC computation down to milliseconds."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Physics Letters B 778 (2018), 64–70 — DOI: 10.1016/j.physletb.2017.12.053",
+      "url": "https://doi.org/10.1016/j.physletb.2017.12.053",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv:1711.03121 — Deep Learning for Real-time Gravitational Wave Detection and Parameter Estimation",
+      "url": "https://arxiv.org/abs/1711.03121",
+      "type": "paper"
+    }
+  ]
+}

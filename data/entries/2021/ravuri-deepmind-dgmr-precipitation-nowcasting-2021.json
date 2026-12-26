@@ -1,0 +1,69 @@
+{
+  "id": "ravuri-deepmind-dgmr-precipitation-nowcasting-2021",
+  "title": "DGMR: Skilful Precipitation Nowcasting Using Deep Generative Models of Radar",
+  "shortTitle": "DeepMind DGMR Radar Nowcasting",
+  "date": "2021-09-29",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Atmospheric Physics",
+    "Weather Forecasting",
+    "Generative Earth Modeling"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "DGMR (Deep Generative Model of Radar)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "Seconds per 90-minute radar forecast",
+  "isAnchor": true,
+  "whyItMatters": "First deep generative radar precipitation nowcasting model preferred over operational numerical weather prediction in 89% of blind evaluations by UK Met Office meteorologists for 5–90 minute extreme rain forecasts.",
+  "summary": "Published in Nature (September 29, 2021; Vol. 597, pp. 672–677), Suman Ravuri, Karel Lenc, Matthew Willson, Shakir Mohamed, and collaborators at DeepMind and the UK Met Office introduced DGMR (Deep Generative Model of Radar), a conditional spatio-temporal generative adversarial network for probabilistic short-range precipitation nowcasting (5–90 minute lead times) at 1 km spatial resolution. Unlike deterministic deep learning models that blur small-scale convective storms or operational advection/NWP systems that struggle with rapid storm initiation and decay, DGMR used dual spatial and temporal discriminators to generate sharp, physically realistic ensemble forecasts of heavy rainfall. In a blind operational assessment by 56 expert UK Met Office meteorologists, DGMR was ranked first for accuracy and usefulness in 89% of cases against competing statistical, optical-flow (PySTEPS), and deep learning baselines, establishing the generative AI paradigm for modern weather forecasting.",
+  "technicalHighlights": [
+    "Introduced a conditional spatio-temporal GAN with dual spatial and temporal discriminators trained on UK radar composites to produce sharp, probabilistic 5–90 minute rainfall ensembles at 1 km resolution.",
+    "Ranked #1 by 56 UK Met Office forecasters in 89% of blind operational evaluations against PySTEPS and deterministic deep learning models, while also generalizing to US radar data.",
+    "Solved the classic forecast-blurring failure mode of MSE-trained weather networks, accurately capturing convective storm intensity, location, and extreme precipitation tails."
+  ],
+  "caveats": "Limited to short-range (up to 90-minute) radar-based precipitation nowcasting rather than multi-day global atmospheric dynamics, and like GAN-based models required careful regularization against occasional convective artifacts.",
+  "contributors": [
+    "Suman Ravuri",
+    "Karel Lenc",
+    "Matthew Willson",
+    "Dmitry Kangin",
+    "Remi Lam",
+    "Piotr Mirowski",
+    "Megan Fitzsimons",
+    "Maria Athanassiadou",
+    "Sheleem Kashem",
+    "Shakir Mohamed"
+  ],
+  "institutions": [
+    "DeepMind",
+    "UK Met Office",
+    "University of Exeter"
+  ],
+  "scores": {
+    "foundational": 88,
+    "ripple": 92,
+    "verification": 96,
+    "velocity": 90
+  },
+  "scoreRationale": {
+    "foundational": "Proved deep generative models could outperform operational meteorological baselines on high-impact convective precipitation nowcasting without blurry averaging.",
+    "ripple": "Directly paved the way for DeepMind's GraphCast, GenCast, and NowcastNet, transforming operational AI weather and climate forecasting.",
+    "verification": "Peer-reviewed in Nature with quantitative radar verification (CSI, CRPS) plus a blind operational study by 56 UK Met Office meteorologists.",
+    "velocity": "Generated calibrated 1 km probabilistic rainfall ensembles in seconds, fast enough for real-time severe-weather flood and aviation warnings."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature 597 (2021), 672–677 — DOI: 10.1038/s41586-021-03854-z",
+      "url": "https://doi.org/10.1038/s41586-021-03854-z",
+      "type": "paper"
+    },
+    {
+      "label": "PubMed Central — PMC8481123 (Open Access Full Text)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8481123/",
+      "type": "paper"
+    }
+  ]
+}

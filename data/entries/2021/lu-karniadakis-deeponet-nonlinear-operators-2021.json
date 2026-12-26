@@ -1,0 +1,65 @@
+{
+  "id": "lu-karniadakis-deeponet-nonlinear-operators-2021",
+  "title": "DeepONet: Learning Nonlinear Operators via the Universal Approximation Theorem of Operators",
+  "shortTitle": "DeepONet: Deep Operator Networks",
+  "date": "2021-03-18",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Partial Differential Equations",
+    "Operator Learning",
+    "Scientific Machine Learning"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "DeepONet (Branch-Net & Trunk-Net Neural Operator)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Introduced DeepONet, extending the universal approximation theorem for operators to deep networks and launching neural operator learning for solving families of PDEs and dynamical systems.",
+  "summary": "Published in Nature Machine Intelligence (March 18, 2021; Vol. 3, pp. 218–229; preprint arXiv:1910.03193), Lu Lu, Pengzhan Jin, Guofei Pang, Zhongqiang Zhang, and George Em Karniadakis (MIT, Brown University, Chinese Academy of Sciences, and WPI) introduced Deep Operator Networks (DeepONets)—a foundational neural architecture for learning nonlinear mappings between infinite-dimensional function spaces rather than single PDE solutions. Grounded in an extension of the Chen–Chen universal approximation theorem for operators to deep neural networks, DeepONet pairs a branch network (encoding input functions at fixed sensor points) with a trunk network (encoding output query coordinates). Across 16 canonical dynamical systems and PDE benchmarks—including fractional derivatives, stochastic PDEs, and reaction-diffusion systems—DeepONet dramatically reduced generalization error compared to standard networks and exhibited polynomial-to-exponential error convergence with training set size.",
+  "technicalHighlights": [
+    "Extended the Chen–Chen universal approximation theorem for nonlinear continuous operators to deep neural networks via the decoupled branch-net and trunk-net architecture.",
+    "Learned entire PDE solution operators directly from scattered function observations, evaluating new initial/boundary conditions in milliseconds without retraining.",
+    "Demonstrated theoretically and empirically polynomial (half-order to fourth-order) and exponential error convergence rates across 16 dynamical-system and PDE benchmarks."
+  ],
+  "caveats": "Standard DeepONet requires fixed sensor locations for the branch-network input functions and can require large offline simulation datasets unless combined with physics-informed loss terms.",
+  "contributors": [
+    "Lu Lu",
+    "Pengzhan Jin",
+    "Guofei Pang",
+    "Zhongqiang Zhang",
+    "George Em Karniadakis"
+  ],
+  "institutions": [
+    "Massachusetts Institute of Technology",
+    "Brown University",
+    "Chinese Academy of Sciences",
+    "Worcester Polytechnic Institute"
+  ],
+  "scores": {
+    "foundational": 90,
+    "ripple": 94,
+    "verification": 94,
+    "velocity": 88
+  },
+  "scoreRationale": {
+    "foundational": "Established neural operator learning between infinite-dimensional function spaces as a rigorous pillar of scientific machine learning alongside PINNs and Fourier Neural Operators.",
+    "ripple": "Sparked thousands of follow-on papers across multiphysics surrogates, weather/climate modeling, acoustics, mechanics, and physics-informed operator networks.",
+    "verification": "Peer-reviewed in Nature Machine Intelligence with rigorous approximation-theory bounds and open-source code across 16 PDE benchmarks.",
+    "velocity": "Replaced repeated per-instance numerical PDE solves with amortized millisecond operator evaluations across entire parametric families."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Machine Intelligence 3 (2021), 218–229 — DOI: 10.1038/s42256-021-00302-5",
+      "url": "https://doi.org/10.1038/s42256-021-00302-5",
+      "type": "paper"
+    },
+    {
+      "label": "arXiv:1910.03193 — DeepONet: Learning Nonlinear Operators for Identifying Differential Equations",
+      "url": "https://arxiv.org/abs/1910.03193",
+      "type": "paper"
+    }
+  ]
+}

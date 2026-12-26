@@ -1,0 +1,67 @@
+{
+  "id": "ellis-dreamcoder-wake-sleep-library-learning-2021",
+  "title": "DreamCoder: Bootstrapping Inductive Program Synthesis and Scientific Law Discovery via Wake-Sleep Library Learning",
+  "shortTitle": "DreamCoder: Wake-Sleep Library Learning",
+  "date": "2021-06-20",
+  "discipline": "Computer Science & AI",
+  "subfields": [
+    "Program Synthesis",
+    "Neuro-Symbolic AI",
+    "Automated Scientific Discovery"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "DreamCoder (Wake-Sleep Bayesian Program & Library Learner)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Pioneered neuro-symbolic wake-sleep library learning that autonomously invents reusable abstractions—rediscovering classical physics laws, vector algebra, and functional programming primitives from scratch.",
+  "summary": "Published at ACM SIGPLAN PLDI 2021 (June 2021, pp. 835–850; extended in Philosophical Transactions of the Royal Society A, 2023), Kevin Ellis, Catherine Wong, Maxwell Nye, Armando Solar-Lezama, Joshua B. Tenenbaum, and collaborators at MIT CSAIL and Cornell introduced DreamCoder, an autonomous neuro-symbolic system that jointly learns a domain-specific language (library of reusable symbolic abstractions) and a neural recognition model guiding program search. Alternating between a 'wake' phase (solving tasks via neurally guided program synthesis) and two 'sleep' phases (abstraction compression via lambda-calculus refactoring and neural 'dreaming' on fantasized tasks), DreamCoder autonomously built human-interpretable conceptual hierarchies across eight domains—rediscovering Newton's laws, Coulomb's law, momentum and energy conservation, vector algebra, recursive list primitives (map/fold/filter), and generative drawing routines from minimal base primitives.",
+  "technicalHighlights": [
+    "Introduced a three-phase wake-sleep neuro-symbolic loop combining neurally guided program search, compression-based library abstraction, and self-supervised dreaming on synthetic programs.",
+    "Autonomously rediscovered ~60 classical physics equations (including Newton's second law, universal gravitation, Coulomb's law, and kinetic energy) by first inventing vector algebra primitives from basic arithmetic.",
+    "Bootstrapped functional programming concepts (map, fold, filter), regular-expression grammars, and geometric CAD routines across eight diverse synthesis domains without human-curated libraries."
+  ],
+  "caveats": "Evaluated on compact symbolic domains with clean input-output specifications; scaling compression-based library learning to noisy, large-scale real-world codebases and scientific datasets remained an open challenge later tackled with LLM-guided library learners.",
+  "contributors": [
+    "Kevin Ellis",
+    "Catherine Wong",
+    "Maxwell Nye",
+    "Mathias Sablé-Meyer",
+    "Lucas Morales",
+    "Luke Hewitt",
+    "Luc Cary",
+    "Armando Solar-Lezama",
+    "Joshua B. Tenenbaum"
+  ],
+  "institutions": [
+    "Massachusetts Institute of Technology (CSAIL)",
+    "Cornell University"
+  ],
+  "scores": {
+    "foundational": 89,
+    "ripple": 91,
+    "verification": 92,
+    "velocity": 85
+  },
+  "scoreRationale": {
+    "foundational": "Established wake-sleep neuro-symbolic library learning as a canonical paradigm for autonomous concept invention and interpretable program synthesis.",
+    "ripple": "Directly inspired a generation of LLM-augmented library-learning, lemma-invention, and automated theorem-proving agents that grow reusable skill libraries.",
+    "verification": "Peer-reviewed at PLDI 2021 (and Phil. Trans. R. Soc. A 2023) with open-source implementation and verified symbolic programs across eight domains.",
+    "velocity": "Reduced intractable combinatorial search spaces into tractable compositions by iteratively compressing discovered solutions into higher-level primitives."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "PLDI 2021 (pp. 835–850) — DOI: 10.1145/3453483.3454080",
+      "url": "https://doi.org/10.1145/3453483.3454080",
+      "type": "paper"
+    },
+    {
+      "label": "Phil. Trans. R. Soc. A 381 (2023) — DreamCoder Extended Study",
+      "url": "https://royalsocietypublishing.org/rsta/article/381/2251/20220050/112456/DreamCoder-growing-generalizable-interpretable",
+      "type": "paper"
+    }
+  ]
+}

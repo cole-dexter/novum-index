@@ -1,0 +1,68 @@
+{
+  "id": "campanella-clinical-computational-pathology-2019",
+  "title": "Clinical-Grade Computational Pathology via Weakly Supervised Deep Learning on 44,732 Whole-Slide Images",
+  "shortTitle": "Weakly Supervised Clinical Pathology AI",
+  "date": "2019-07-15",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Computational Pathology",
+    "Oncology",
+    "Medical Imaging AI"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "Multiple-Instance Learning CNN + RNN Whole-Slide Classifier",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Proved clinical-grade cancer diagnosis (AUC > 0.98) across 44,732 whole-slide biopsy images from 15,187 patients using only slide-level pathology report labels—eliminating pixel-level manual annotation.",
+  "summary": "Published in Nature Medicine (July 15, 2019; Vol. 25, pp. 1301–1309), Gabriele Campanella, Matthew G. Hanna, Luke Geneslaw, Thomas J. Fuchs, and colleagues at Memorial Sloan Kettering Cancer Center and Weill Cornell Medicine demonstrated the first clinical-grade computational pathology framework trained without any pixel-level manual annotations. Using multiple-instance learning (MIL) paired with a recurrent neural network aggregator on 44,732 uncurated whole-slide images from 15,187 patients—relying solely on routine slide-level pathology reports as weak supervision—the system achieved areas under the ROC curve (AUC) above 0.98 across prostate cancer, basal cell carcinoma, and breast cancer axillary lymph node metastases. The authors showed that deploying the system at 100% sensitivity could safely exclude 65%–75% of benign slides from manual review, establishing the weakly supervised MIL paradigm that underpins modern pathology foundation models and FDA-cleared digital pathology AI.",
+  "technicalHighlights": [
+    "Trained on 44,732 uncurated clinical whole-slide images from 15,187 patients across three cancer types using only slide-level diagnostic reports (zero manual pixel annotations).",
+    "Achieved clinical-grade accuracy (AUC > 0.98) across prostate cancer, basal cell carcinoma, and axillary lymph node breast cancer metastases, generalizing to external cohorts from 45 institutions.",
+    "Demonstrated that triaging slides at 100% sensitivity could remove 65%–75% of negative slides from pathologist workload without missing cancer cases."
+  ],
+  "caveats": "Achieving peak generalization required training scale above ~10,000 slides per organ system, and real-world clinical deployment still requires validation against stain, scanner, and institutional distribution shifts.",
+  "contributors": [
+    "Gabriele Campanella",
+    "Matthew G. Hanna",
+    "Luke Geneslaw",
+    "Allen Miraflor",
+    "Vitor Werneck Krauss Silva",
+    "Klaus J. Busam",
+    "Edi Brogi",
+    "Victor E. Reuter",
+    "David S. Klimstra",
+    "Thomas J. Fuchs"
+  ],
+  "institutions": [
+    "Memorial Sloan Kettering Cancer Center",
+    "Weill Cornell Medicine"
+  ],
+  "scores": {
+    "foundational": 87,
+    "ripple": 93,
+    "verification": 95,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "Broke the pixel-annotation bottleneck in gigapixel histopathology by proving weakly supervised MIL achieves clinical-grade performance at hospital scale.",
+    "ripple": "Cited nearly 3,000 times and directly enabled both FDA-cleared computational pathology workflows (Paige Prostate) and today's self-supervised pathology foundation models.",
+    "verification": "Peer-reviewed in Nature Medicine with large-scale uncurated clinical validation across 15,187 patients and 45 external institutions.",
+    "velocity": "Eliminated thousands of hours of expert pathologist pixel-level slide contouring by learning directly from routine diagnostic reports."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Medicine 25 (2019), 1301–1309 — DOI: 10.1038/s41591-019-0508-1",
+      "url": "https://doi.org/10.1038/s41591-019-0508-1",
+      "type": "paper"
+    },
+    {
+      "label": "PubMed Central — PMC7418463 (Open Access Full Text)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7418463/",
+      "type": "paper"
+    }
+  ]
+}
