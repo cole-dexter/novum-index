@@ -1,6 +1,81 @@
 {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-26",
   "audits": [
+    {
+      "id": "anthropic-golden-library-11-lean-audit-2026",
+      "title": "Anthropic & David Jordan: Statement-Fidelity Audit of 11 AI-Formalized Lean 4 Math Collections",
+      "shortTitle": "Anthropic 11-Library Lean Audit",
+      "date": "2026-12-23",
+      "domain": "AI-Generated Proofs",
+      "category": "Formal Verification Audit",
+      "aiSystem": "Anthropic Claude Opus 5.5 / 5.6 (Automated Statement-Fidelity Audit)",
+      "institutions": [
+        "Anthropic",
+        "University of Edinburgh (David Jordan)"
+      ],
+      "unitLabel": "theorems",
+      "scannedCount": 13605,
+      "formalizedCount": 13605,
+      "flaggedCount": 3916,
+      "confirmedErrors": 0,
+      "errorVerdict": "3,916 Flagged (~1% Sampled; Unconfirmed)",
+      "verdictTone": "caution",
+      "summary": "Spot-checked 13,605 theorems and definitions across 6 external AI-generated Lean 4 math libraries (~1% critical/major rate, range 0.2%–1.6%), then ran targeted statement-fidelity searches across 11 collections (including OpenAI, DeepMind, AxiomMath, Meta, Math Inc., and Anthropic-linked corpora), flagging 3,916 suspected serious mismatches (2,037 critical, 1,879 major) where coded Lean definitions diverge from the intended mathematics.",
+      "caveat": "No human mathematician has yet confirmed the 3,916 AI-flagged definition mismatches; lead auditor David Jordan discloses paid consulting for Anthropic while auditing both rival and Anthropic-linked Lean libraries.",
+      "linkedBreakthroughId": null,
+      "sourceLabel": "anthropic.com — Tools for a Golden Library (Dec 23, 2026)",
+      "sourceUrl": "https://www.anthropic.com/research/tools-for-a-golden-library"
+    },
+    {
+      "id": "cornell-berkeley-nature-fake-citations-audit-2026",
+      "title": "Cornell & UC Berkeley Nature Audit of AI-Fabricated Citations Across 2.5M Papers (5.5M Population)",
+      "shortTitle": "Nature 2.5M-Paper Citation Audit",
+      "date": "2026-12-23",
+      "domain": "Peer-Reviewed Literature",
+      "category": "Literature Audit",
+      "aiSystem": "Automated Bibliographic Verification Pipeline",
+      "institutions": [
+        "Cornell University",
+        "UC Berkeley (Haas School of Business)"
+      ],
+      "unitLabel": "papers",
+      "scannedCount": 2500000,
+      "formalizedCount": null,
+      "flaggedCount": 128193,
+      "confirmedErrors": 134,
+      "errorVerdict": "128,193 Est. Fake Citations (46% Survived Review)",
+      "verdictTone": "verified",
+      "summary": "Published in Nature (Dec 23, 2026; DOI: 10.1038/s41586-026-11457-9), researchers directly analyzed 2.5M papers across arXiv, bioRxiv, SSRN, and a 10% PubMed Central sample (extrapolating to a 5.5M-paper population), estimating 128,193 AI-fabricated 'ghost' citations entered 2025 research papers; in a hand-checked trace of 134 confirmed bioRxiv fakes to published journals, ~46% survived peer review.",
+      "caveat": "The 5.5M corpus figure extrapolates from a 10% PubMed Central sample (2.5M directly analyzed), and 128,193 represents an excess-rate population estimate across 2025 papers rather than individually hand-verified references.",
+      "linkedBreakthroughId": null,
+      "sourceLabel": "Nature (Dec 23, 2026) — DOI: 10.1038/s41586-026-11457-9",
+      "sourceUrl": "https://doi.org/10.1038/s41586-026-11457-9"
+    },
+    {
+      "id": "anchor-lean-kernel-verified-systems-audit-2026",
+      "title": "Anchor: LLM Feasibility Audit of 6 Verified OS Systems & First Verification of Lean 4’s C++ Kernel",
+      "shortTitle": "Anchor OS & Lean Kernel Audit",
+      "date": "2026-12-21",
+      "domain": "Formal Verifiers",
+      "category": "Verifier Audit",
+      "aiSystem": "Anchor (LLM Top-Down Proof & Feasibility Auditor)",
+      "institutions": [
+        "MIT CSAIL (Martin Rinard)",
+        "Shanghai Jiao Tong University"
+      ],
+      "unitLabel": "systems",
+      "scannedCount": 7,
+      "formalizedCount": 7,
+      "flaggedCount": 65,
+      "confirmedErrors": 65,
+      "errorVerdict": "56 Infeasible Specs + 9 Lean Kernel Bugs",
+      "verdictTone": "verified",
+      "summary": "Audited 5 published verified OS systems, 1 verified DHCP server, and Lean 4’s previously unverified C++ kernel via ghost-state-aware external-specification feasibility checks: uncovered 56 infeasible trusted external specs that invalidated all 6 prior system verifications (hiding crashes, resource leaks, and memory-safety bugs) plus 7 Lean kernel bugs and 2 top-level spec issues confirmed by Lean developers—enabling the first verification of Lean’s C++ kernel once fixed.",
+      "caveat": "Preprint (arXiv:2612.35716) awaiting peer review; 5 of the 7 confirmed Lean kernel bugs were already patched by Lean developers and 2 by the authors during verification.",
+      "linkedBreakthroughId": null,
+      "sourceLabel": "arXiv:2612.35716 — Anchor (Dec 21, 2026)",
+      "sourceUrl": "https://arxiv.org/abs/2612.35716"
+    },
     {
       "id": "mit-sutherland-openai-lean-audit-2026",
       "title": "MIT Multi-Kernel Audit of OpenAI Lean 4 Proofs (ERH, abc & Schanuel — 1.86M Lines)",
@@ -24,6 +99,30 @@
       "linkedBreakthroughId": "openai-erh-dedekind-hecke-artin-lean-2026",
       "sourceLabel": "math.mit.edu/~drew/{erh,abc,schanuel}",
       "sourceUrl": "https://math.mit.edu/~drew/abc/"
+    },
+    {
+      "id": "blacklight-1m-papers-rng-data-audit-2026",
+      "title": "Blacklight Sciences AI Screen of 1M+ Papers for Suspected RNG-Generated Experimental Data",
+      "shortTitle": "Blacklight 1M-Paper RNG Audit",
+      "date": "2026-12-10",
+      "domain": "Peer-Reviewed Literature",
+      "category": "Literature Audit",
+      "aiSystem": "Blacklight Automated Statistical & RNG Fingerprinting",
+      "institutions": [
+        "Blacklight Sciences (Derik Kauffman)"
+      ],
+      "unitLabel": "papers",
+      "scannedCount": 1000000,
+      "formalizedCount": null,
+      "flaggedCount": 500,
+      "confirmedErrors": 5,
+      "errorVerdict": "500 Flagged (5 Author-Confirmed Generated)",
+      "verdictTone": "mixed",
+      "summary": "Automated screening of 1M+ published scientific papers flagged 500 studies—including 168 in Nature Communications and a 2026 Nature paper co-authored by David Baker—whose reported values matched pseudo-random number generator outputs; by Dec 16, five author responses all confirmed computer-generated values.",
+      "caveat": "Most of the 500 flagged papers remain unreviewed by journals or independent sleuths; in early responses, some authors noted simulated panels were illustrative or did not affect core counts, and Blacklight withdrew one plotting claim.",
+      "linkedBreakthroughId": null,
+      "sourceLabel": "explainx.ai — Blacklight 500-Paper RNG Audit (Dec 12, 2026)",
+      "sourceUrl": "https://explainx.ai/blog/blacklight-500-papers-random-number-generator-data-december-2026"
     },
     {
       "id": "deepmind-formal-papers-2026",
@@ -193,6 +292,33 @@
       "linkedBreakthroughId": "openai-math-bulk-ugc-2026",
       "sourceLabel": "github.com/openai/math",
       "sourceUrl": "https://github.com/openai/math"
+    },
+    {
+      "id": "stanford-to-err-is-human-ai-papers-audit-2025",
+      "title": "To Err Is Human: Stanford GPT-5 Audit of 2,500 Published NeurIPS, ICLR & TMLR Papers",
+      "shortTitle": "Stanford 2,500-Paper AI Audit",
+      "date": "2025-12-05",
+      "domain": "Peer-Reviewed Literature",
+      "category": "Literature Audit",
+      "aiSystem": "OpenAI GPT-5 Paper Correctness Checker",
+      "institutions": [
+        "Stanford University",
+        "Together AI",
+        "NEC Labs America",
+        "Rutgers University"
+      ],
+      "unitLabel": "papers",
+      "scannedCount": 2500,
+      "formalizedCount": null,
+      "flaggedCount": 2481,
+      "confirmedErrors": 263,
+      "errorVerdict": "Avg 4.7 Mistakes/Paper (263/316 Confirmed)",
+      "verdictTone": "verified",
+      "summary": "Audited 2,500 published papers across ICLR (2018–2025), NeurIPS (2021–2025), and TMLR (2022–2025) with a GPT-5 Paper Correctness Checker, flagging objective mistakes in 2,481 papers (avg 4.66/paper; 54% math/formula errors, rising +55.3% at NeurIPS from 3.8 in 2021 to 5.9 in 2025); human experts verified 263 of 316 sampled flags (83.2% precision), with the checker proposing correct fixes for 75.8%.",
+      "caveat": "Most flagged issues are minor formula, notation, or cross-reference mistakes rather than headline-invalidating flaws, and human confirmation covered a 316-error validation sample rather than all ~11,650 flagged items.",
+      "linkedBreakthroughId": null,
+      "sourceLabel": "arXiv:2512.05925 — To Err Is Human (Dec 5, 2025)",
+      "sourceUrl": "https://arxiv.org/abs/2512.05925"
     }
   ]
 }
