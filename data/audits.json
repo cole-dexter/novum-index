@@ -52,6 +52,54 @@
       "sourceUrl": "https://doi.org/10.1038/s41586-026-11457-9"
     },
     {
+      "id": "anthropic-oss-scanner-594-projects-2026",
+      "title": "Anthropic OSS Scanner: Claude Vulnerability Audit Across 594 Open-Source Projects",
+      "shortTitle": "Anthropic OSS Scanner (594 Repos)",
+      "date": "2026-12-22",
+      "domain": "Scientific & Core Code",
+      "category": "Code Security Audit",
+      "aiSystem": "Anthropic Claude (OSS Scanner Frontier Red Team Pipeline)",
+      "institutions": [
+        "Anthropic (Frontier Red Team)"
+      ],
+      "unitLabel": "projects",
+      "scannedCount": 594,
+      "formalizedCount": null,
+      "flaggedCount": 85077,
+      "confirmedErrors": 21337,
+      "errorVerdict": "85,077 Reports (21,337 Patched by Maintainers)",
+      "verdictTone": "verified",
+      "summary": "Two-month assessment of Anthropic’s free opt-in Claude-powered vulnerability scanner across 594 enrolled open-source repositories (as of Dec 15, 2026): sent 85,077 vulnerability reports with suggested fixes, of which project maintainers confirmed and patched 21,337 (~25%).",
+      "caveat": "Unpatched reports reflect a mix of maintainer triage backlog, low-severity findings, and false positives; Anthropic highlighted maintainer review capacity as the primary bottleneck for AI-scaled vulnerability auditing.",
+      "linkedBreakthroughId": null,
+      "sourceLabel": "anthropic.com — OSS Scanner: Early Results (Dec 22, 2026)",
+      "sourceUrl": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    },
+    {
+      "id": "metascience-observatory-8m-pmc-audit-2026",
+      "title": "Metascience Observatory: AI Screen of ~8M PubMed Central Papers for Random-Number Data",
+      "shortTitle": "Metascience Observatory 8M PMC Audit",
+      "date": "2026-12-21",
+      "domain": "Peer-Reviewed Literature",
+      "category": "Literature Audit",
+      "aiSystem": "Anthropic Claude Sonnet 5.5 / Opus 5.5 + RNG Statistical Screen",
+      "institutions": [
+        "Metascience Observatory (Dan Elton)"
+      ],
+      "unitLabel": "papers",
+      "scannedCount": 8000000,
+      "formalizedCount": null,
+      "flaggedCount": 417,
+      "confirmedErrors": 44,
+      "errorVerdict": "417 Flagged (44 Human-Confirmed; 1 Retraction)",
+      "verdictTone": "mixed",
+      "summary": "Screened ~8 million PubMed Central papers (July–Nov 2026 snapshots) for data matching pseudo-random number generators at <1-in-17.6-trillion chance probability, then triaged 1,624 candidates with Claude Sonnet/Opus 5.5 (excluding 498 disclosed simulations and 442 plot-jitter cases) to publish 417 findings (170 overlapping with Blacklight, 247 new); 44 passed human review, yielding 367 author emails, 11 PubPeer comments, and 1 retraction.",
+      "caveat": "481 additional candidate findings remain unreviewed by humans, and the Observatory notes ~5% false positives in manual spot-checks (2 of 40 sampled); critics caution that RNG matches alone do not establish intent or misconduct.",
+      "linkedBreakthroughId": null,
+      "sourceLabel": "CASRAI — Metascience Observatory 8M PMC Screen (Dec 21, 2026)",
+      "sourceUrl": "https://casrai.org/news/ai-sleuths-fraud-lists-draw-pushback-blacklight-metascience-observatory-2026"
+    },
+    {
       "id": "anchor-lean-kernel-verified-systems-audit-2026",
       "title": "Anchor: LLM Feasibility Audit of 6 Verified OS Systems & First Verification of Lean 4’s C++ Kernel",
       "shortTitle": "Anchor OS & Lean Kernel Audit",
@@ -292,6 +340,30 @@
       "linkedBreakthroughId": "openai-math-bulk-ugc-2026",
       "sourceLabel": "github.com/openai/math",
       "sourceUrl": "https://github.com/openai/math"
+    },
+    {
+      "id": "sienicki-human-audit-openai-ten-advances-2026",
+      "title": "Sienicki & Sienicki: Human & Review-Record Audit of OpenAI’s Ten Advances in Math & TCS",
+      "shortTitle": "Audit of OpenAI Ten Advances",
+      "date": "2026-09-09",
+      "domain": "AI-Generated Proofs",
+      "category": "Literature Audit",
+      "aiSystem": "OpenAI Internal Math Model + 18 Human Chapter Reviews",
+      "institutions": [
+        "Independent Researchers (M. & K. Sienicki)"
+      ],
+      "unitLabel": "chapters",
+      "scannedCount": 10,
+      "formalizedCount": null,
+      "flaggedCount": 2,
+      "confirmedErrors": 0,
+      "errorVerdict": "0 Confirmed Principal Errors (Ch. 8 Incomplete)",
+      "verdictTone": "mixed",
+      "summary": "Audited 18 chapter-specific expert reviews, Lean formalizations, and follow-up literature covering OpenAI’s Aug 1, 2026 Ten Advances in Mathematics and Theoretical Computer Science: found no confirmed substantive mathematical error surviving in any principal result, with an apparent Chapter 6 polarity error withdrawn after recovering a PDF-dropped overbar, while Chapter 8 retained a major-revision reservation over compressed analytic arguments.",
+      "caveat": "Audits the public human-review and follow-up record rather than independently reconstructing all ten proofs from scratch; several follow-ups disclosed material AI assistance rather than purely human-independent verification.",
+      "linkedBreakthroughId": null,
+      "sourceLabel": "arXiv:2608.14673 — Human Audit of OpenAI Math Proofs (Sep 9, 2026)",
+      "sourceUrl": "https://arxiv.org/abs/2608.14673"
     },
     {
       "id": "stanford-to-err-is-human-ai-papers-audit-2025",
