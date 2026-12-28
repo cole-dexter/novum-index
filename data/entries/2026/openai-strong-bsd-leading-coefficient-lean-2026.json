@@ -1,0 +1,63 @@
+{
+  "id": "openai-strong-bsd-leading-coefficient-lean-2026",
+  "title": "OpenAI Claims Strong (Full) Birch and Swinnerton-Dyer Formula — Leading Coefficient Included — via Synthetic Arithmetic Cohomology & Lean 4",
+  "shortTitle": "Strong BSD Formula (OpenAI / Lean 4)",
+  "date": "2026-12-27",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Number Theory",
+    "Arithmetic Geometry",
+    "Formal Mathematics & Lean"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Unreleased Internal Math Model + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 61,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Six days after its weak-BSD rank proof, OpenAI released 8 manuscripts (2,478 pages) and 11 Lean Comparator statements claiming the full strong Birch and Swinnerton-Dyer leading-coefficient formula via synthetic arithmetic cohomology.",
+  "summary": "Dated December 25, 2026 and pushed to OpenAI's public openai/math repository on December 27, 2026 (06:53 UTC), OpenAI released eight new manuscripts totaling 2,478 pages alongside 11 Lean 4 Comparator statements claiming the strong (full) Birch and Swinnerton-Dyer conjecture—determining not only the Mordell–Weil rank but the exact leading Taylor coefficient of the L-function at s = 1 for every elliptic curve over ℚ and for every abelian variety over every number field. Building on a new 1,943-page four-part framework titled 'Synthetic arithmetic cohomology' (Parts I–IV) plus a 99-page main abelian-variety paper and dedicated elliptic-curve paper, the release extends OpenAI's December 19 weak-BSD proof by six days. The manuscripts and Lean developments were produced by an unreleased internal OpenAI model.",
+  "technicalHighlights": [
+    "Claims the strong Birch and Swinnerton-Dyer leading-coefficient formula for all elliptic curves over ℚ and abelian varieties over arbitrary number fields, going beyond the December 19 rank-only weak-BSD release.",
+    "Introduces a 1,943-page four-part theoretical framework ('Synthetic arithmetic cohomology', Parts I–IV) across eight manuscripts totaling 2,478 pages with rebuildable LaTeX sources.",
+    "Ships 11 Lean 4 Comparator challenge statements accompanying the December 25–27 release in the public openai/math repository."
+  ],
+  "caveats": "No independent third-party multi-kernel audit (such as Andrew Sutherland's verification of the Dec 19 weak-BSD release) has yet been published for the strong-form Lean files; OpenAI notes global meromorphic continuation of L-functions remains open in general for arbitrary abelian varieties, and Clay Millennium Prize rules require peer-reviewed publication and two-year community acceptance.",
+  "contributors": [
+    "OpenAI Mathematics Research Team"
+  ],
+  "institutions": [
+    "OpenAI"
+  ],
+  "scores": {
+    "foundational": 98,
+    "ripple": 95,
+    "verification": 68,
+    "velocity": 98
+  },
+  "scoreRationale": {
+    "foundational": "If independently verified, settling the full strong Birch and Swinnerton-Dyer leading-coefficient formula for all abelian varieties over number fields would rank among the deepest results in modern arithmetic geometry.",
+    "ripple": "Introduces a 1,943-page AI-developed 'synthetic arithmetic cohomology' theory and pushes AI-assisted mathematics straight from weak rank statements to exact arithmetic-volume formulas.",
+    "verification": "Scored at Preprint / Active Review (68) because—unlike the MIT-audited Dec 19 weak-BSD release—no independent kernel replay or human mathematical refereeing of the Dec 25 strong-BSD files has yet been completed.",
+    "velocity": "Progressed from weak BSD (Dec 19) to 2,478 pages of strong-BSD manuscripts and 11 Lean Comparator statements within one week."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "OpenAI Math Repository — History Log (Dec 25 / Pushed Dec 27, 2026)",
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "type": "code"
+    },
+    {
+      "label": "OpenAI Preprint — The Strong Birch and Swinnerton-Dyer Conjecture for Elliptic Curves over ℚ (Dec 25, 2026)",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf",
+      "type": "paper"
+    },
+    {
+      "label": "MLQ.ai — OpenAI Claims Full Birch and Swinnerton-Dyer Proof, Leading Term Included (Dec 27, 2026)",
+      "url": "https://mlq.ai/news/openai-claims-full-birch-and-swinnerton-dyer-proof-leading-term-included/",
+      "type": "explainer"
+    }
+  ]
+}

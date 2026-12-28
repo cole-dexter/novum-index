@@ -1,0 +1,58 @@
+{
+  "id": "erdos-939-powerful-sums-r4-disproof-lean-2026",
+  "title": "Erdős Problem #939: Lean 4 Disproof at r = 4 and Complete Exponent Classification via OpenAI’s Height Bound",
+  "shortTitle": "Erdős #939: Powerful Sums Classification",
+  "date": "2026-12-27",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Number Theory",
+    "Diophantine Equations",
+    "Formal Mathematics & Lean"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Math Model, GPT-5.5 Pro + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Disproves the Formal Conjectures statement of Erdős Problem #939 at r = 4 in Lean 4 atop OpenAI’s Beal height-bound library and classifies all exponents r ≥ 4 for sums of r-full integers.",
+  "summary": "Combining OpenAI's December 14, 2026 Lean 4 library ('Beal's conjecture and primes of order three', Corollary 7.3—which shows no primitive sum of three 4-full integers exists in ℤ) with independent constructions, mathematicians and AI systems settled the exponent classification of Erdős Problem #939 on coprime sums of r-full integers. In 'Powerful sums in Erdős problem 939' (December 15, 2026), Xiru An combined OpenAI's height bound with Stijn Cambie's r = 5 example and an extension of Liam Price's construction (discovered with GPT-5.5 Pro) to prove that (r − 2)-summand solutions are empty at r = 4, nonempty for r ≥ 5, and infinite for all r ≥ 6. Hong Haomiao (dumbjack/erdos-939-lean) formally proved ¬(∀ r ≥ 4, (Erdos939.Erdos939Sums r).Nonempty) in Lean 4 atop openai/math with standard axioms only, with the public CI run audited by Erdős Problem a Day on December 27, 2026.",
+  "technicalHighlights": [
+    "Disproves the Formal Conjectures formulation of Erdős Problem #939 at r = 4 in Lean 4 (dumbjack/erdos-939-lean) using Corollary 7.3 of OpenAI's Beal height-bound library with standard axioms only.",
+    "Establishes the full exponent classification for r ≥ 4: (r − 2)-summand r-full sums are empty at r = 4, nonempty at r = 5, and infinite for all r ≥ 6 (extending a GPT-5.5 Pro construction by Liam Price).",
+    "Demonstrates downstream composability of OpenAI's December 2026 Lean 4 Diophantine height library to rapidly settle additional open Erdős problems."
+  ],
+  "caveats": "While the r = 4 Lean 4 disproof builds cleanly on public CI under standard axioms, it inherits the unrefereed status of OpenAI's underlying December 14 spectral height library, and Erdős Problem a Day noted its Dec 27 audit checked public CI rather than a local rebuild.",
+  "contributors": [
+    "Xiru An",
+    "Hong Haomiao",
+    "Liam Price",
+    "Stijn Cambie",
+    "OpenAI Mathematics Research Team"
+  ],
+  "institutions": [
+    "OpenAI",
+    "Independent"
+  ],
+  "scores": {
+    "foundational": 77,
+    "ripple": 81,
+    "verification": 86,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Disproves the r = 4 case of Erdős Problem #939 and gives a complete classification across all exponents r ≥ 4 for sums of r-full integers.",
+    "ripple": "Illustrates how AI-generated Lean 4 Diophantine libraries (OpenAI's Beal/height-bound release) act as reusable proof infrastructure knocking down adjacent open problems within days.",
+    "verification": "Formalized in Lean 4 with standard axioms only and audited via public CI on Erdős Problem a Day, pending human peer review of the underlying height library.",
+    "velocity": "Transferred OpenAI's Dec 14 height-bound library to classify Erdős #939 and produce a formal Lean disproof within days."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Erdős Problem a Day — Audit of Erdős #939 Lean Disproof & Classification (Dec 27, 2026)",
+      "url": "https://erdosproblemaday.com/submission/pfmkv4",
+      "type": "formal-verification"
+    }
+  ]
+}

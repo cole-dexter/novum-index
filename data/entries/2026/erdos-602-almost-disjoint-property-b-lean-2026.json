@@ -1,0 +1,62 @@
+{
+  "id": "erdos-602-almost-disjoint-property-b-lean-2026",
+  "title": "Erdős Problem #602 (Refuting Komjáth’s 1989 Conjecture): AI-Generated Lean 4 Proof & Exposition for Property B",
+  "shortTitle": "Erdős #602: Property B (Lean 4)",
+  "date": "2026-12-23",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Set-Theoretic Combinatorics",
+    "Hypergraph Coloring",
+    "Formal Mathematics & Lean"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Left to Solve LLM Agents + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 39,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Resolves Erdős’s 1987 Problem #602 affirmatively—refuting Komjáth’s 1989 conjecture—via an AI-generated Lean 4 proof verified in public CI against DeepMind’s Formal Conjectures and transcribed into an elementary arXiv note.",
+  "summary": "In 1987, Paul Erdős asked (Problem #602) whether every family of countably infinite sets whose pairwise intersections are finite and never singletons admits a 2-coloring with no monochromatic member (Property B); in 1989, Péter Komjáth conjectured the answer was negative. Through the LLM-assisted Left to Solve platform, contributors @Cameron-Lyons, @fyremael, and @PetrouilFan merged an AI-generated Lean 4 proof (lefttosolve2/open-math-agents PR #43816) answering Erdős #602 affirmatively. On December 23, 2026, Jared León published a self-contained elementary mathematical exposition of the proof (arXiv:2612.39222), noting it also extends to countable families containing finite sets of size at least two. On December 27, 2026, Erdős Problem a Day audited the public CI leanchecker replay (run 51881837119), confirming the Lean 4 proof matches Google DeepMind's Formal Conjectures statement erdos_602 verbatim with zero sorry and only Lean's three standard axioms.",
+  "technicalHighlights": [
+    "Answers Erdős's 1987 Problem #602 affirmatively and refutes Komjáth's 1989 conjecture: every almost-disjoint family of countable sets (size ≥ 2) with no singleton pairwise intersections has Property B.",
+    "Public CI leanchecker replay verified the AI-generated Lean 4 proof verbatim against DeepMind's Formal Conjectures erdos_602 statement using only propext, Classical.choice, and Quot.sound.",
+    "Jared León extracted a short, self-contained human-readable exposition from the AI-generated Lean proof (arXiv:2612.39222, Dec 23, 2026)."
+  ],
+  "caveats": "Jared León's written exposition (arXiv:2612.39222) is currently an unrefereed preprint, and Erdős Problem a Day's Dec 27 audit verified the public CI build rather than performing an independent local rebuild.",
+  "contributors": [
+    "Jared León",
+    "@Cameron-Lyons",
+    "@fyremael",
+    "@PetrouilFan"
+  ],
+  "institutions": [
+    "Independent",
+    "Left to Solve"
+  ],
+  "scores": {
+    "foundational": 78,
+    "ripple": 79,
+    "verification": 91,
+    "velocity": 88
+  },
+  "scoreRationale": {
+    "foundational": "Settles a 39-year open question of Erdős (1987) in infinitary combinatorics and overturns Komjáth's 1989 negative conjecture.",
+    "ripple": "Notable workflow example where an AI-generated Lean proof was first machine-verified against Formal Conjectures and then distilled into an elementary human-readable arXiv paper.",
+    "verification": "Public CI leanchecker replay confirmed verbatim type equality with Formal Conjectures erdos_602 using only standard axioms, backed by an elementary written exposition.",
+    "velocity": "Closed a 39-year combinatorial set-theory problem via an automated LLM-plus-Lean agent pipeline."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.39222 — Almost Disjoint Families with No Singleton Intersections Have Property B (Jared León, Dec 23, 2026)",
+      "url": "https://arxiv.org/abs/2612.39222",
+      "type": "paper"
+    },
+    {
+      "label": "Erdős Problem a Day — Audit of Erdős #602 Lean Proof & CI Replay (Dec 27, 2026)",
+      "url": "https://erdosproblemaday.com/submission/vgzu8u",
+      "type": "formal-verification"
+    }
+  ]
+}
