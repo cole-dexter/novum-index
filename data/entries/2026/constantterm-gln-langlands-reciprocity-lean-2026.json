@@ -1,0 +1,72 @@
+{
+  "id": "constantterm-gln-langlands-reciprocity-lean-2026",
+  "title": "Claimed 18.1-Million-Line Lean 4 Proof of Langlands Reciprocity for GLₙ, Grand Riemann Hypothesis, Ramanujan & Selberg Conjectures (constantterm/gln)",
+  "shortTitle": "Langlands Reciprocity GLₙ (18.1M-Line Lean)",
+  "date": "2026-12-29",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Langlands Program",
+    "Number Theory",
+    "Formal Mathematics & Lean"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Unspecified Frontier LLM + Lean 4 Proving Harness (constantterm/gln)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 60,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "An anonymous 18.1M-line Lean 4 repository (constantterm/gln, signed '12/25/66–12/25/26') claims Langlands reciprocity for GLₙ, GRH, and the Ramanujan and Selberg conjectures—passing 6 of 8 MIT kernel checks with zero failures.",
+  "summary": "Uploaded anonymously to GitHub on December 29, 2026 (06:10 UTC) under the repository constantterm/gln with a README headed '12/25/66 – 12/25/26'—marking the 60th anniversary of Robert Langlands' Christmas 1966 spark—an 18.1-million-line Lean 4 archive claims formal proofs of major pillars of the Langlands program, including Langlands reciprocity for GLₙ over number fields, the Grand Riemann Hypothesis (via two disjoint proof paths), and the Ramanujan and Selberg conjectures. MIT mathematician Andrew Sutherland immediately initiated an independent, isolated audit (math.mit.edu/~drew/gln/), reporting 6 of 8 checks passed with zero rejections as of December 30, 2026 (15:40 UTC), including Comparator and Lean kernel acceptance with a modified memory-allocator setting. University of Waterloo number theorist Michael Rubinstein also published an early AI-assisted reading guide (using Claude Opus 5.5, Codex Astra 6.3, and Gemini Neon) to help mathematicians inspect the formal definitions and proof architecture.",
+  "technicalHighlights": [
+    "Contains ~18.1 million lines of Lean 4 code claiming formal proofs of Langlands reciprocity for GLₙ over number fields, the Grand Riemann Hypothesis, and the Ramanujan and Selberg conjectures.",
+    "Passed 6 of 8 independent MIT verification checks (including Comparator and Lean kernel acceptance) with zero failures as of Dec 30, 2026 (15:40 UTC) on Andrew Sutherland's isolated machines.",
+    "Sparked immediate community analysis—including an AI-assisted reading guide by Michael Rubinstein (U Waterloo) and commentary from number theorists such as Hector Pasten."
+  ],
+  "caveats": "Scored conservatively as Preprint / Active Review (74): the uploader remains anonymous with no confirmed AI lab or human author, 2 of MIT's 8 kernel/checker runs were not yet completed as of Dec 30, and—most critically—mathematicians have not yet completed a full human audit confirming that Challenge.lean's formal definitions faithfully encode the classical Langlands, GRH, Ramanujan, and Selberg conjectures without subtle mismatches.",
+  "contributors": [
+    "Anonymous Author (constantterm)",
+    "Andrew Sutherland (Independent MIT Audit)",
+    "Michael Rubinstein (Reading Guide)"
+  ],
+  "institutions": [
+    "Independent / Anonymous",
+    "MIT (Independent Audit)",
+    "University of Waterloo (Analysis)"
+  ],
+  "scores": {
+    "foundational": 100,
+    "ripple": 98,
+    "verification": 74,
+    "velocity": 98
+  },
+  "scoreRationale": {
+    "foundational": "Langlands reciprocity for GLₙ over number fields, together with GRH and the Ramanujan and Selberg conjectures, stands at the summit of modern number theory's 'grand unified theory.'",
+    "ripple": "If the formal statements pass human definition audits and full multi-kernel checks, it would unify vast swathes of arithmetic geometry, representation theory, and analytic number theory.",
+    "verification": "Passed 6 of 8 independent MIT checks (including Comparator) with zero failures as of Dec 30, 2026, but kept at Preprint / Active Review pending completion of all 8 checks and specialist audits of formal definitions.",
+    "velocity": "Delivered an unprecedented 18.1-million-line machine-checkable Lean 4 codebase targeting 60-year-old conjectures."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "MIT Mathematics (Andrew Sutherland) — Verification Files for constantterm/gln (Dec 30, 2026)",
+      "url": "https://math.mit.edu/~drew/gln/",
+      "type": "formal-verification"
+    },
+    {
+      "label": "University of Waterloo (Michael Rubinstein) — Reading Guide to constantterm/gln (Dec 29, 2026)",
+      "url": "https://www.math.uwaterloo.ca/~mrubinst/langlands_gln/",
+      "type": "explainer"
+    },
+    {
+      "label": "MLQ.ai — Anonymous Lean Proof Claims Part of Math's 'Grand Unified Theory' (Dec 29, 2026)",
+      "url": "https://mlq.ai/news/anonymous-lean-upload-claims-langlands-proof-as-mit-checks-pass-5-of-8/",
+      "type": "explainer"
+    },
+    {
+      "label": "GitHub — constantterm/gln (18.1M-Line Lean 4 Repository, Dec 29, 2026)",
+      "url": "https://github.com/constantterm/gln",
+      "type": "code"
+    }
+  ]
+}

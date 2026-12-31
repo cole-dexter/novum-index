@@ -1,0 +1,60 @@
+{
+  "id": "chen-ding-lu-quantum-gibbs-sampler-tfim-2026",
+  "title": "AI-Assisted Proof & Lean Check of Quantum Gibbs Sampler Mixing Across the Transverse-Field Ising Phase Transition",
+  "shortTitle": "Quantum Gibbs Sampler Mixing Phase Diagram",
+  "date": "2026-12-23",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Quantum Statistical Mechanics",
+    "Quantum Algorithms",
+    "Mathematical Physics"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "AI-Assisted Proof Tools + Lean 4 Verification",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Establishes the first complete non-perturbative mixing phase diagram for noncommuting quantum Gibbs samplers in d ≥ 2—O(log N) in the disordered phase, polynomial at criticality, and exp(Θ(√N)) in the ordered phase.",
+  "summary": "In arXiv:2612.38475 (December 23, 2026), Hongrui Chen, Zhiyan Ding, and Jianfeng Lu (Duke University) resolved how the mixing time of the Gaussian Chen–Kastoryano–Brandão–Gilyén (CKG, Nature 2025) Lindblad quantum Gibbs sampler behaves across the full finite-temperature phase diagram of the noncommuting ferromagnetic transverse-field Ising model (TFIM) at fixed transverse field g > 0. Whereas all prior rapid-mixing proofs for noncommuting Hamiltonians in two or more dimensions were perturbative (limited to high temperature or weak interactions), the authors prove a size-independent modified logarithmic Sobolev inequality (MLSI) throughout the entire disordered phase in every dimension d ≥ 2—yielding O(log N) rapid mixing for N spins—and complete the 2D phase diagram by proving polynomial mixing along the critical curve and slow mixing of order exp(Θ(√N)) throughout the ordered phase. The authors note the main results were obtained with AI assistance and accompanied by Lean 4 verification.",
+  "technicalHighlights": [
+    "Proves a system-size-independent modified logarithmic Sobolev inequality (MLSI) and O(log N) rapid mixing throughout the entire disordered phase of the noncommuting TFIM in all dimensions d ≥ 2.",
+    "Completes the exact 2D mixing phase diagram for Gaussian CKG Lindblad quantum Gibbs samplers: O(log N) disordered, polynomial on the critical curve, and exp(Θ(√N)) throughout the ordered phase.",
+    "Main mathematical arguments developed with AI tools and partially verified in Lean 4 (linked directly from Jianfeng Lu's Duke research repository)."
+  ],
+  "caveats": "Preprint (arXiv:2612.38475v1) awaiting peer review; Lean formalization checks parts of the proof rather than the entire manuscript end-to-end, and the complete three-regime phase diagram is proved for the ferromagnetic TFIM.",
+  "contributors": [
+    "Hongrui Chen",
+    "Zhiyan Ding",
+    "Jianfeng Lu"
+  ],
+  "institutions": [
+    "Duke University"
+  ],
+  "scores": {
+    "foundational": 85,
+    "ripple": 84,
+    "verification": 80,
+    "velocity": 86
+  },
+  "scoreRationale": {
+    "foundational": "First rigorous non-perturbative proof establishing the sharp transition from logarithmic to polynomial to exponential mixing for a noncommuting quantum Gibbs sampler across a finite-dimensional thermal phase transition.",
+    "ripple": "Clarifies fundamental algorithmic speed limits for thermal-state preparation in quantum simulation of materials and chemistry.",
+    "verification": "Authored by leading mathematical physicists with partial Lean 4 verification, scored at preprint level pending journal refereeing.",
+    "velocity": "Leveraged AI-assisted proof discovery and Lean checking to solve a major non-perturbative open problem shortly after the Nature 2025 CKG sampler."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.38475 — Mixing of Quantum Gibbs Samplers Across the Phase Transition of the Transverse-Field Ising Model (Dec 23, 2026)",
+      "url": "https://arxiv.org/abs/2612.38475",
+      "type": "paper"
+    },
+    {
+      "label": "Quantum Zeitgeist — AI-Assisted Proof Shows When a Quantum Sampler Runs Fast and When It Stalls (Dec 24, 2026)",
+      "url": "https://quantumzeitgeist.com/quantum-gibbs-samplers-logarithmic-mixing-time-dimensions/",
+      "type": "explainer"
+    }
+  ]
+}

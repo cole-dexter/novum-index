@@ -1,0 +1,58 @@
+{
+  "id": "huang-lieb-permanental-dominance-lean-2026",
+  "title": "Lean 4 Proof of Lieb’s 1966 Permanental Dominance Conjecture for Ordinary Immanants via ChatGPT & Codex",
+  "shortTitle": "Lieb Permanental Dominance in Lean 4",
+  "date": "2026-12-12",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Matrix Analysis",
+    "Representation Theory",
+    "Formal Mathematics & Lean"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "ChatGPT & OpenAI Codex + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 60,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Resolves the ordinary form of Elliott Lieb’s 1966 permanental dominance conjecture for all complex Hermitian PSD matrices (including singular ones) with full equality conditions, proved with ChatGPT/Codex and verified in Lean 4.",
+  "summary": "Posted December 12, 2026 (hexagon:2612.02127v1, 'Ordinary permanental dominance by exchange and Gaussian dilution') with public Lean 4 formalization and axiom audits, Junkun Huang proved the ordinary form of Elliott Lieb's 60-year-old permanental dominance conjecture (1966). The Lean-verified theorem establishes that for every complex Hermitian positive semidefinite matrix A of any finite order—including singular matrices—the permanent per(A) dominates the normalized immanant of every irreducible character of the full symmetric group Sₙ divided by its character degree, with strict inequality for nontrivial characters whenever all diagonal entries are positive and some off-diagonal entry is nonzero (equality holds precisely for the trivial representation, a diagonal matrix, or a zero diagonal entry). In the paper's AI disclosure, Huang states that while he directed the project and proposed the information-loss interpretation, ChatGPT and OpenAI Codex contributed substantially to the mathematical arguments, Lean 4 formalization, and testing.",
+  "technicalHighlights": [
+    "Proves the ordinary form of Lieb's 1966 permanental dominance conjecture for every finite-order complex Hermitian PSD matrix (including singular matrices) across all irreducible Sₙ characters.",
+    "Establishes the exact equality characterization: equality holds if and only if the character is trivial, the matrix is diagonal, or some diagonal entry vanishes.",
+    "Combines an exchange and Gaussian-dilution proof with public Lean 4 formalization and axiom audits developed substantially with ChatGPT and OpenAI Codex."
+  ],
+  "caveats": "Proves the ordinary (full symmetric group Sₙ) immanant form of Lieb's permanental dominance conjecture rather than the generalized subgroup character conjecture; while the Lean 4 statements are machine-checked, the Hexagon preprint exposition awaits traditional peer review.",
+  "contributors": [
+    "Junkun Huang"
+  ],
+  "institutions": [
+    "Independent"
+  ],
+  "scores": {
+    "foundational": 86,
+    "ripple": 80,
+    "verification": 89,
+    "velocity": 90
+  },
+  "scoreRationale": {
+    "foundational": "Settles the 60-year-old ordinary immanant form of Lieb's 1966 permanental dominance conjecture—a classic open problem in matrix analysis and symmetric-group representation theory.",
+    "ripple": "Demonstrates an AI-assisted exchange and Gaussian-dilution technique paired with Lean 4 formalization for deep multilinear matrix inequalities.",
+    "verification": "Public Lean 4 formalization with axiom audits covering the full ordinary immanant inequality and equality cases, pending human journal refereeing.",
+    "velocity": "Closed a 60-year-old matrix-analysis conjecture with a full formal proof via ChatGPT and OpenAI Codex."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Hexagon (hexagon:2612.02127v1) — Ordinary Permanental Dominance by Exchange and Gaussian Dilution (Dec 12, 2026)",
+      "url": "https://hexagonmath.org/pdf/2612.02127v1",
+      "type": "paper"
+    },
+    {
+      "label": "Lean Weekly — Junkun Huang Proves Lieb's Permanental Dominance Conjecture in Lean",
+      "url": "https://leanweekly.news/section/ai/",
+      "type": "explainer"
+    }
+  ]
+}

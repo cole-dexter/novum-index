@@ -1,0 +1,58 @@
+{
+  "id": "huang-kuramoto-critical-connectivity-lean-2026",
+  "title": "Exact Critical Connectivity Threshold (μ₀ ≈ 0.6929077) of Kuramoto Oscillator Networks via Codex & Lean 4",
+  "shortTitle": "Kuramoto Critical Connectivity (Lean 4)",
+  "date": "2026-12-16",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Nonlinear Dynamics",
+    "Synchronization Theory",
+    "Formal Mathematics & Lean"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Codex + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 14,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Pins down the exact critical minimum-degree density μ₀ ≈ 0.6929077 guaranteeing global synchronization in identical Kuramoto oscillator networks—discovered with OpenAI Codex and verified in Lean 4.",
+  "summary": "In arXiv:2612.29420 (December 16, 2026; v2 December 18), Peking University undergraduate Ting-Chun Huang (Yuanpei College) resolved the long-standing critical connectivity problem for homogeneous Kuramoto coupled-oscillator networks: determining the exact minimum-degree density threshold μ_c above which every finite simple graph globally synchronizes from almost all initial phases without becoming trapped in stable twisted or fragmented equilibria. Closing a decade-long sequence of upper bounds—Taylor (2012, 0.9375), Ling–Xu–Bandeira (2019, 0.7929), and Kassabov–Strogatz–Townsend (2021, 0.7500)—against empirical ~0.6875 constructions, Huang proved the exact threshold is μ₀ ≈ 0.6929077 via a seven-cluster lower-bound template and matching global upper bound, with core analytic inequalities formally verified in Lean 4. As documented by Lean Weekly, after attacking the problem with AI since September, OpenAI Codex produced the breakthrough paper proof overnight and compiled the Lean 4 formalization on December 13 (independently solved in parallel by Kevin P. O'Keeffe, arXiv:2612.25900).",
+  "technicalHighlights": [
+    "Establishes the exact critical connectivity threshold μ₀ ≈ 0.6929077 for global synchronization of identical Kuramoto oscillators on finite graphs, closing the gap between Kassabov–Strogatz–Townsend (0.75) and twisted-state lower bounds (~0.6875).",
+    "Combines an explicit seven-cluster local-minimum construction (lower bound) with a matching potential-energy Hessian analysis (upper bound), mechanically checked in Lean 4.",
+    "Breakthrough proof and Lean 4 formalization generated overnight with OpenAI Codex under undergraduate researcher direction; independently corroborated by Kevin P. O'Keeffe (arXiv:2612.25900)."
+  ],
+  "caveats": "Posted as an arXiv preprint (arXiv:2612.29420v2) awaiting formal journal peer review; applies to identical natural-frequency Kuramoto oscillators on unweighted undirected finite simple graphs.",
+  "contributors": [
+    "Ting-Chun Huang"
+  ],
+  "institutions": [
+    "Peking University (Yuanpei College)"
+  ],
+  "scores": {
+    "foundational": 84,
+    "ripple": 83,
+    "verification": 92,
+    "velocity": 91
+  },
+  "scoreRationale": {
+    "foundational": "Determines the exact sharp phase-synchronization density threshold μ₀ ≈ 0.6929077 for the canonical Kuramoto model of coupled oscillators.",
+    "ripple": "Directly informs power-grid stability, circadian/neural oscillatory synchronization, and thermodynamic computing hardware while demonstrating AI-plus-Lean research empowerment for undergraduates.",
+    "verification": "Mechanically verified in Lean 4 and independently corroborated in parallel by Kevin P. O'Keeffe (arXiv:2612.25900), noted by Steven Strogatz.",
+    "velocity": "Closed a 14-year analytical gap (from Taylor 2012 through Kassabov–Strogatz–Townsend 2021) via an overnight Codex proof and Lean formalization."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.29420 — A Formally Verified Proof of the Critical Connectivity of Kuramoto Networks (Dec 16, 2026)",
+      "url": "https://arxiv.org/abs/2612.29420",
+      "type": "paper"
+    },
+    {
+      "label": "Lean Weekly — Ting-Chun Huang Solves Kuramoto Critical Connectivity Problem with AI and Lean",
+      "url": "https://leanweekly.news/section/ai/",
+      "type": "explainer"
+    }
+  ]
+}

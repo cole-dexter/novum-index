@@ -1,0 +1,63 @@
+{
+  "id": "silver-lonely-runner-conjecture-20-lean-2026",
+  "title": "Lonely Runner Conjecture: AI-Generated Pure-Kernel Lean 4 Proofs up to 10 Runners & Verified Extension to 20 Runners",
+  "shortTitle": "Lonely Runner Conjecture to 20 Runners",
+  "date": "2026-12-20",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Diophantine Approximation",
+    "Combinatorics",
+    "Formal Mathematics & Lean"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "AI Coding Agents + Lean 4 & C++20",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 59,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "AI-generated code delivers pure-kernel Lean 4 proofs of the 1967 Lonely Runner Conjecture up to 10 runners (Palomar multi-kernel checked) and extends verified coverage to 20 runners via Lean-verified C++20 machinery.",
+  "summary": "In December 2026, David H. Silver released an AI-agent-generated proof suite pushing verified bounds on Wills's (1967) and Cusick's Lonely Runner Conjecture—which asserts that n runners starting together on a unit-circumference circular track at distinct constant speeds each eventually reach distance at least 1/n from every other runner—all the way to 20 runners. For 2 through 10 runners, Silver registered a self-contained pure-kernel Lean 4 (v4.36.0) and Mathlib formalization on the Palomar Registry (PALOMAR-2026-12-21-000065) reproducing Google DeepMind's Formal Conjectures statement verbatim and extending it from 5 to 10 runners with zero sorry, zero native_decide, and strictly Lean's three standard axioms, independently verified by Comparator, Lean's kernel, and the con-ron kernel. For 11 through 20 runners, the release pairs a Lean-verified reduction methodology with AI-generated C++20 computations.",
+  "technicalHighlights": [
+    "Extends unconditional pure-kernel Lean 4 verification of the Lonely Runner Conjecture from 5 to 10 runners (PALOMAR-2026-12-21-000065), matching DeepMind's Formal Conjectures definition verbatim with zero sorry and zero native_decide.",
+    "Mechanically verified by Comparator, Lean 4's kernel, and the independent con-ron kernel using strictly standard axioms (propext, Classical.choice, Quot.sound).",
+    "Extends coverage from 11 to 20 runners via AI-generated C++20 finite-case searches built atop a Lean-verified reduction framework."
+  ],
+  "caveats": "While cases n ≤ 10 are verified purely inside the Lean 4 and con-ron kernels, cases 11 through 20 rely on external C++20 computations rather than in-kernel proof replay, and the general conjecture for arbitrary n remains open.",
+  "contributors": [
+    "David H. Silver"
+  ],
+  "institutions": [
+    "Independent"
+  ],
+  "scores": {
+    "foundational": 77,
+    "ripple": 76,
+    "verification": 92,
+    "velocity": 90
+  },
+  "scoreRationale": {
+    "foundational": "Advances computational and formal verification of the 59-year-old Lonely Runner Conjecture through 10 runners purely in-kernel and 20 runners via verified reduction.",
+    "ripple": "Showcases AI-agent generation of massive, clean, zero-native_decide Lean 4 certificate modules (1,413 segment files) plus verified C++20 hybrid proving.",
+    "verification": "Pure-kernel Lean 4 + con-ron verification on Palomar for n ≤ 10 matching Formal Conjectures verbatim; cases 11–20 rely on external C++20 execution.",
+    "velocity": "Compressed years of incremental per-n lonely-runner casework into an AI-generated Lean + C++20 verification pipeline."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Palomar Registry — PALOMAR-2026-12-21-000065 (Lonely Runner Pure-Kernel Lean 4 up to 10 Runners)",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000065&version=1",
+      "type": "formal-verification"
+    },
+    {
+      "label": "GitHub — silverdavi/lonely-runner (Lean 4 & C++20 Proofs up to 20 Runners)",
+      "url": "https://github.com/silverdavi/lonely-runner",
+      "type": "code"
+    },
+    {
+      "label": "Lean Weekly — David H. Silver Releases Lonely Runner Proofs up to 20 Runners",
+      "url": "https://leanweekly.news/section/ai/",
+      "type": "explainer"
+    }
+  ]
+}
