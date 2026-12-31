@@ -1,0 +1,71 @@
+{
+  "id": "fusemap-agentic-spatial-brain-foundation-model-2026",
+  "title": "FuseMap: Peer-Reviewed Agentic AI Spatial Molecular Foundation Model of the Mouse Brain (Nature Methods)",
+  "shortTitle": "FuseMap Spatial Brain Foundation Model",
+  "date": "2026-12-21",
+  "discipline": "Biology & Medicine",
+  "subfields": [
+    "Spatial Transcriptomics",
+    "Neuroscience",
+    "Foundation Models"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neural / Deep Learning",
+  "aiSystem": "FuseMap (Self-Supervised Spatial Graph Foundation Model + Multi-Agent LLM System)",
+  "verificationStatus": "Peer-Reviewed",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "Published in Nature Methods, FuseMap integrates 7 spatial transcriptomics brain atlases (18.6M cells, 26,665 genes) into a unified coordinate framework paired with a multi-agent AI research system.",
+  "summary": "Published in Nature Methods on December 21, 2026 (DOI: 10.1038/s41592-026-03322-4), Yichun He, Hao Sheng, Mingze Yuan, Xiao Wang, and collaborators at the Broad Institute of MIT and Harvard, MIT, and Harvard University introduced FuseMap, a self-supervised deep learning foundation model for spatial transcriptomics paired with a four-agent LLM autonomous research system. By linking single-cell molecular identity and spatial microenvironment embeddings through cross-atlas gene co-expression rather than relying solely on overlapping gene panels, FuseMap harmonized seven heterogeneous mouse brain atlases that share only 23 common genes into a unified molecular common coordinate framework (molCCF) spanning 18,637,640 cells/spots, 26,665 genes, and 434 tissue sections. FuseMap achieved 94.7% cross-atlas cell-type annotation accuracy (89.1% on held-out sagittal sections), refined 38 STARmap PLUS cell types into 143 subtypes, identified novel molecular brain subregions (such as Rprm- and Penk-enriched subdivisions of piriform cortex layer 2), and generalized via its Supervisor–Research–Atlas–FuseMap agent architecture across Alzheimer's disease models, brain aging, marmoset and human cross-species comparisons, and embryonic multi-organ datasets.",
+  "technicalHighlights": [
+    "Integrates 7 heterogeneous spatial brain atlases sharing only 23 genes into a unified molCCF spanning 18,637,640 cells/spots, 26,665 genes, and 434 coronal and sagittal sections without pre-supplied annotations.",
+    "Achieves 94.7% cross-atlas cell-type annotation accuracy (89.1% on unseen sagittal slices), imputes unmeasured spatial gene expression validated against Allen Brain Atlas in situ hybridization, and outperforms baseline gene-panel selection across 134 cell subtypes.",
+    "Pairs the pretrained spatial foundation model with a four-agent LLM system (Supervisor, Research, Atlas, and FuseMap agents) for autonomous natural-language exploration across neurodegeneration, aging, cross-species, and multi-organ analyses."
+  ],
+  "caveats": "Currently limited to spatial transcriptomics without spatial proteomics or epigenomics; authors note that cross-platform normalization across differing panel sizes can introduce compositional bias and that agentic outputs require expert validation.",
+  "contributors": [
+    "Yichun He",
+    "Hao Sheng",
+    "Mingze Yuan",
+    "Yiming Zhou",
+    "Hailing Shi",
+    "Wendy Xueyi Wang",
+    "Zefang Tang",
+    "Zuwan Lin",
+    "Wenbo Wang",
+    "Na Li",
+    "Jia Liu",
+    "Xiao Wang"
+  ],
+  "institutions": [
+    "Broad Institute of MIT and Harvard",
+    "Massachusetts Institute of Technology",
+    "Harvard University"
+  ],
+  "scores": {
+    "foundational": 82,
+    "ripple": 86,
+    "verification": 91,
+    "velocity": 85
+  },
+  "scoreRationale": {
+    "foundational": "Creates the first unified transcriptome-wide molecular common coordinate framework (molCCF) bridging incompatible spatial transcriptomics platforms across 18.6M brain cells.",
+    "ripple": "Publicly released pretrained spatial foundation model, reference atlas, and multi-agent LLM interface transfer directly across disease models, aging, cross-species neuroscience, and multi-organ developmental biology.",
+    "verification": "Peer-reviewed and published in Nature Methods with quantitative cross-atlas benchmarks, held-out sagittal validation, and Allen Brain Atlas in situ hybridization verification.",
+    "velocity": "Replaces laborious manual cross-platform cell and tissue-region annotation with zero-shot transfer learning and autonomous multi-agent spatial omics analysis."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Nature Methods (2026) — An agentic AI spatial molecular foundation model of the brain (DOI: 10.1038/s41592-026-03322-4)",
+      "url": "https://doi.org/10.1038/s41592-026-03322-4",
+      "type": "paper"
+    },
+    {
+      "label": "Bioengineer.org — A Mouse Brain Model Integrates Seven Spatial Gene Atlases (Dec 29, 2026)",
+      "url": "https://bioengineer.org/a-mouse-brain-model-integrates-seven-spatial-gene-atlases/",
+      "type": "explainer"
+    }
+  ]
+}

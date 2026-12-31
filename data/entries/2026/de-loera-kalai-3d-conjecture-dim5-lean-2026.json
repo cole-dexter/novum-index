@@ -1,0 +1,72 @@
+{
+  "id": "de-loera-kalai-3d-conjecture-dim5-lean-2026",
+  "title": "De Loera et al. + Odin/Claude Opus 5.5: Short Certified Lean 4 Proof of Kalai's 3^d Conjecture in Dimension 5",
+  "shortTitle": "Kalai's 3^d Conjecture in Dimension 5",
+  "date": "2026-12-19",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Discrete Geometry",
+    "Polytope Combinatorics",
+    "Formal Mathematics & Lean"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Odin AI Research Agent + ChatGPT + GPT-6 Astra + Claude Opus 5.5 + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 37,
+  "aiTimeToSolve": "4 days Lean formalization (<$15)",
+  "isAnchor": false,
+  "whyItMatters": "Proves Gil Kalai's 1989 conjecture in dimension 5—every centrally symmetric 5-polytope has ≥243 faces, with equality iff Hanner—via AI discovery, human simplification, and a <$15 Claude Opus 5.5 Lean 4 proof.",
+  "summary": "In arXiv:2612.32282 (December 19, 2026), Jesús A. De Loera (UC Davis), Ethan Fang (Duke), Shengtao Guo, Junwei Lu (Harvard), Santiago Morales, Yuan Yao (Harvard), and Hailun Zheng (University of Hawai'i at Mānoa) proved Gil Kalai's 37-year-old 3^d conjecture in dimension five: every centrally symmetric five-dimensional convex polytope has at least 3^5 = 243 nonempty faces, with equality attained precisely for Hanner polytopes. Previously known only up to dimension four (Sanyal–Werner–Ziegler, 2009), the lower bound had initially been discovered by the team in July 2026 as a ~400-page proof using the Odin Automatic AI Research Agent (independently of Kitamura's October 2026 long AI-assisted proof). Rather than publish an opaque case-analysis proof, the authors collaborated iteratively with ChatGPT and their own analysis to distill a short, computation-free, human-readable proof that also settled the Hanner equality characterization. Planned with GPT-6 Astra and written by supervised Claude Opus 5.5 agents in roughly four days and 156 tasks (costing under $15 across both formalizations), their 111,000-line Lean 4/Mathlib formalization (PALOMAR-2026-12-19-000177) was checked against a 191-line Mathlib-only Challenge.lean by Lean's kernel plus independent kernels con-ron and nanoda.",
+  "technicalHighlights": [
+    "Settles Gil Kalai's 1989 3^d conjecture in dimension 5 (≥243 faces) AND proves the first full equality characterization in d = 5 (minimum attained if and only if the polytope is a Hanner polytope).",
+    "Demonstrates the full AI-to-human-to-formal workflow: initial 400-page discovery via Odin AI Research Agent (July 2026), distilled via ChatGPT and expert insight into a 22-page human-readable proof without computational certificates.",
+    "Supervised Claude Opus 5.5 agents (planned with GPT-6 Astra) formalized the short proof into 433 Lean 4 files (~111k lines, PALOMAR-2026-12-19-000177) in ~4 days and 156 tasks for under $15, verified by Lean, con-ron, and nanoda kernels."
+  ],
+  "caveats": "Kalai's 3^d conjecture remains open in dimensions d ≥ 6 (as the local 4-facet analysis does not immediately generalize); preprint awaits formal journal peer review, though both the short manuscript and 191-line Challenge.lean are verified by domain specialists and three Lean kernels.",
+  "contributors": [
+    "Jesús A. De Loera",
+    "Ethan X. Fang",
+    "Shengtao Guo",
+    "Junwei Lu",
+    "Santiago Morales",
+    "Yuan Yao",
+    "Hailun Zheng"
+  ],
+  "institutions": [
+    "University of California, Davis",
+    "Duke University",
+    "Harvard T.H. Chan School of Public Health",
+    "University of Hawai'i at Mānoa"
+  ],
+  "scores": {
+    "foundational": 85,
+    "ripple": 84,
+    "verification": 92,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Advances Gil Kalai's celebrated 1989 3^d conjecture to dimension 5—the first dimension jump in 17 years—while establishing the Hanner-polytope equality characterization.",
+    "ripple": "Serves as a widely cited template for distilling sprawling AI-discovered proofs into clean human-readable mathematics and certifying them in Lean 4 at negligible (<$15) agent cost.",
+    "verification": "Short human-verified proof by seven discrete geometry researchers plus a Mathlib-only Palomar Lean 4 certificate (PALOMAR-2026-12-19-000177) replayed across Lean, con-ron, and nanoda.",
+    "velocity": "AI agents discovered the initial 5D proof and later formally certified the entire 111,000-line short proof in ~4 days for under $15."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.32282 — A Short Certified Proof of Kalai's 3^d Conjecture in Dimension Five (De Loera et al., Dec 19, 2026)",
+      "url": "https://arxiv.org/abs/2612.32282",
+      "type": "paper"
+    },
+    {
+      "label": "Palomar Registry — PALOMAR-2026-12-19-000177 (Kalai's 3^d Conjecture in Dimension Five, Lean 4)",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000177&version=1",
+      "type": "formal-verification"
+    },
+    {
+      "label": "GitHub — smoralesduarte/kalai-d5-short (Lean 4 Formalization)",
+      "url": "https://github.com/smoralesduarte/kalai-d5-short",
+      "type": "code"
+    }
+  ]
+}

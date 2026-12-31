@@ -1,0 +1,65 @@
+{
+  "id": "enomoto-gorenstein-symmetry-conjecture-disproof-lean-2026",
+  "title": "Haruhisa Enomoto + GPT-6.3 Astra: All-Fields Lean 4 Counterexample to the 1991 Gorenstein Symmetry Conjecture",
+  "shortTitle": "Gorenstein Symmetry Conjecture Disproof",
+  "date": "2026-12-12",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Representation Theory",
+    "Homological Algebra",
+    "Formal Mathematics & Lean"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI Codex (GPT-6.3 Astra) + Google Gemini 4 Neon + Lean 4",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": 35,
+  "aiTimeToSolve": "<10 hours (GPT-6.3 Astra)",
+  "isAnchor": false,
+  "whyItMatters": "GPT-6.3 Astra found an all-fields counterexample to Auslander and Reiten's 1991 Gorenstein symmetry conjecture in under ten hours, verified across Lean, con-ron, and nanoda kernels on Palomar.",
+  "summary": "On December 12–13, 2026 (Hexagon 2612.01488v1), representation theorist Haruhisa Enomoto published an AI-discovered counterexample refuting the 35-year-old Gorenstein symmetry conjecture for Artin algebras (Auslander & Reiten, 1991). Over every field k, the proof constructs a finite-dimensional associative unital k-algebra A whose left regular module has finite injective dimension while its right regular module has infinite injective dimension (and whose left little finitistic dimension is finite while its right is infinite), built via a triangulated category with a left Serre functor, no right Serre functor, and a tilting object obtained through successive universal extensions. Enomoto transparently disclosed that the mathematical discovery was carried out almost entirely by AI: after five months of iterative attempts, OpenAI's GPT-6.3 Astra discovered the counterexample and proof in under ten hours and subsequently simplified it, while Gemini 4 Neon drafted the initial manuscript. On December 22–23, 2026, an AI-authored Lean 4 formalization of the all-fields refutation was verified on the Palomar Registry (PALOMAR-2026-12-23-000024) against a 46-line Mathlib-only Challenge.lean across Lean's kernel plus independent kernels con-ron and nanoda.",
+  "technicalHighlights": [
+    "Refutes Auslander and Reiten's 1991 Gorenstein symmetry conjecture over every field k, showing finite left self-injective dimension does not imply finite right self-injective dimension for finite-dimensional algebras.",
+    "Discovered and simplified by OpenAI Codex (GPT-6.3 Astra) in under 10 hours after five months of accumulating research notes, using a triangulated category with a one-sided Serre functor and a tilting object.",
+    "Registered on Palomar (PALOMAR-2026-12-23-000024, commit 367386c9e37a) against a concise 46-line Mathlib-only statement using standard axioms only, independently replayed by Lean, con-ron, and nanoda kernels."
+  ],
+  "caveats": "While the 46-line Mathlib-only all-fields theorem is mechanically verified across three independent Lean kernels, Enomoto notes in the Hexagon preprint that human conceptual understanding and full journal peer review of the broader proof text remain ongoing.",
+  "contributors": [
+    "Haruhisa Enomoto"
+  ],
+  "institutions": [
+    "Parakeet Inc. (Japan)",
+    "OpenAI (GPT-6.3 Astra)",
+    "Google DeepMind (Gemini 4 Neon)"
+  ],
+  "scores": {
+    "foundational": 88,
+    "ripple": 84,
+    "verification": 92,
+    "velocity": 95
+  },
+  "scoreRationale": {
+    "foundational": "Disproves the 1991 Gorenstein symmetry conjecture over every field—one of the central homological conjectures in the representation theory of Artin algebras.",
+    "ripple": "Clarifies the web of homological conjectures (linking one-sided Serre functors, tilting theory, and asymmetric finitistic dimension) and spurred immediate independent simplifications (Hexagon 2612.01633v2).",
+    "verification": "46-line Mathlib-only Challenge.lean verified across Lean's kernel plus independent kernels con-ron and nanoda on the Palomar Registry.",
+    "velocity": "GPT-6.3 Astra solved a 35-year open representation-theory conjecture in under ten hours once provided accumulated research notes."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "Palomar Registry — PALOMAR-2026-12-23-000024 (Gorenstein Symmetry Conjecture Counterexample, Lean 4)",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000024&version=1",
+      "type": "formal-verification"
+    },
+    {
+      "label": "Hexagon 2612.01488v1 — A counterexample to the Gorenstein symmetry conjecture (Haruhisa Enomoto, Dec 13, 2026)",
+      "url": "https://hexagonmath.org/2612.01488v1",
+      "type": "paper"
+    },
+    {
+      "label": "GitHub — haruhisa-enomoto/gorenstein-symmetry-counterexample",
+      "url": "https://github.com/haruhisa-enomoto/gorenstein-symmetry-counterexample",
+      "type": "code"
+    }
+  ]
+}

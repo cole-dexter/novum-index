@@ -1,0 +1,58 @@
+{
+  "id": "paternain-tensor-tomography-solenoidal-injectivity-lean-2026",
+  "title": "Gabriel P. Paternain + ChatGPT/Codex: Solenoidal Injectivity in Tensor Tomography for All Ranks & Dimensions",
+  "shortTitle": "Tensor Tomography Injectivity (All Ranks)",
+  "date": "2026-12-21",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Geometric Inverse Problems",
+    "Differential Geometry",
+    "Formal Mathematics & Lean"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI ChatGPT & Codex + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 32,
+  "aiTimeToSolve": null,
+  "isAnchor": true,
+  "whyItMatters": "Gabriel Paternain worked with ChatGPT and Codex to prove solenoidal injectivity of the geodesic X-ray transform on simple manifolds in every tensor rank and dimension, backed by Lean 4 certificates.",
+  "summary": "In arXiv:2612.35865 (December 21, 2026), University of Cambridge geometric analyst Gabriel P. Paternain—working extensively with OpenAI's ChatGPT and Codex—proved solenoidal injectivity of the geodesic X-ray transform on smooth simple Riemannian manifolds in every tensor rank m ≥ 0 and every dimension n ≥ 2. Previously established only for functions and 1-forms, for nonpositive sectional curvature (Pestov–Sharafutdinov, 1988), for 2D simple surfaces (Paternain–Salo–Uhlmann, 2013), or for generic simple metrics in higher dimensions (Stefanov–Uhlmann; Cekić–Lefeuvre), the full general tensor tomography problem had stood open for over three decades since Sharafutdinov's 1994 formulation. Paternain's proof reduces global solenoidal injectivity to two local theorems on the unit sphere bundle (Theorems A and B) excluding isolated points where a transport solution fails to admit a local tensor representation, while also proving solenoidal injectivity on compact nontrapping surfaces with conjugate points. ChatGPT and Codex assisted extensively in discovering and testing arguments, while Codex wrote and checked Lean 4 certificates for Theorems A, B, and the global n ≥ 3 ball-coordinate theorem whose formal statements Paternain personally verified.",
+  "technicalHighlights": [
+    "Resolves solenoidal injectivity of the geodesic X-ray transform on arbitrary smooth simple manifolds across all tensor ranks m ≥ 0 and all dimensions n ≥ 2, removing curvature and genericity restrictions.",
+    "Also establishes solenoidal injectivity on compact nontrapping surfaces with strictly convex boundary even in the presence of conjugate points, plus local injectivity modulo potentials near strictly convex boundary points in all dimensions.",
+    "Codex produced Lean 4 certificates verifying local Theorems A and B for every n ≥ 2, m ≥ 0 and the global Theorem 1.1 in ball coordinates for smooth tensors of every rank in dimensions n ≥ 3."
+  ],
+  "caveats": "Preprint undergoing community peer review; while Theorems A, B, and the global n ≥ 3 ball-coordinate theorem are Lean-certified, the reduction to ball coordinates, global surface case, and Section 3 results remain paper-only.",
+  "contributors": [
+    "Gabriel P. Paternain"
+  ],
+  "institutions": [
+    "University of Cambridge"
+  ],
+  "scores": {
+    "foundational": 91,
+    "ripple": 88,
+    "verification": 85,
+    "velocity": 92
+  },
+  "scoreRationale": {
+    "foundational": "Settles the central open conjecture of geometric tensor tomography—solenoidal injectivity on all simple manifolds in every tensor rank and dimension—open for over three decades.",
+    "ripple": "Two modular local unit-sphere-bundle theorems (plus companion Dec 25 lens-rigidity preprint arXiv:2612.40316) directly impact boundary rigidity, seismic imaging, and microlocal inverse problems.",
+    "verification": "Authored and checked by a foremost specialist in geometric inverse problems with Lean 4 certificates for the core local theorems and global n ≥ 3 ball-coordinate proof, pending journal peer review.",
+    "velocity": "Human–AI collaboration with ChatGPT and Codex compressed an intractable higher-dimensional geometric inverse problem into two clean, machine-certified local theorems."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.35865 — Tensor tomography from two local theorems (Gabriel P. Paternain, Dec 21, 2026)",
+      "url": "https://arxiv.org/abs/2612.35865",
+      "type": "paper"
+    },
+    {
+      "label": "Lean Weekly — Gabriel P. Paternain posts AI-assisted tensor tomography proof with Lean certificates",
+      "url": "https://leanweekly.news/",
+      "type": "explainer"
+    }
+  ]
+}

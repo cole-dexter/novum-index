@@ -1,0 +1,53 @@
+{
+  "id": "nie-list-hadwiger-221t-choices-astra-lean-2026",
+  "title": "Jiaxi Nie + ChatGPT Astra 6.3: 2.21t Choices Suffice for List-Coloring K_{t+1}-Minor-Free Graphs",
+  "shortTitle": "2.21t List-Hadwiger Coloring Bound",
+  "date": "2026-12-29",
+  "discipline": "Mathematics",
+  "subfields": [
+    "Graph Theory",
+    "Extremal Combinatorics",
+    "Formal Mathematics & Lean"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "OpenAI ChatGPT Astra 6.3 + Lean 4",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": 19,
+  "aiTimeToSolve": null,
+  "isAnchor": false,
+  "whyItMatters": "ChatGPT Astra 6.3 found a Lean-formalized proof that 2.21t choices suffice to list-color K_{t+1}-minor-free graphs—cutting the 34t bound over 15× and coming within 10.4% of Steiner's 2t lower bound.",
+  "summary": "In arXiv:2612.45991 (December 29, 2026), Georgia Tech combinatorialist Jiaxi Nie proved that for every η > 0 and all sufficiently large t, every graph containing no K_{t+1} minor has list chromatic number χ_ℓ(G) ≤ ((3 + √2)/2 + η)t, so 2.21t color choices suffice asymptotically. Following Kawarabayashi and Mohar's 2007 linear list-Hadwiger conjecture—recently established in asymptotic O(t) form by OpenAI and sharpened to 34t by Oum, Postle, and Wood—this result slashes the leading constant more than 15-fold, improves even Norin's 3t − 2 (and Wood's 3t − 4) upper bound for ordinary coloring of K_{t+1}-minor-free graphs for large t, and narrows the gap to Raphael Steiner's (2 − o(1))t lower bound to a factor of (3 + √2)/4 ≈ 1.1036. In an explicit AI disclosure, Nie reports that during a conversation he directed toward improving Norin's ordinary-coloring bound, ChatGPT Astra 6.3 discovered the stronger list-coloring proof via an asymptotic constant-preserving clique-contraction reduction and assisted with both manuscript preparation and a supplementary Lean 4 formalization of Theorem 1.1.",
+  "technicalHighlights": [
+    "Proves f_ℓ(t) ≤ ((3 + √2)/2 + o(1))t ≈ 2.2071t for graphs with no K_{t+1} minor—a >15× improvement over Oum–Postle–Wood's 34t list-coloring bound and strictly tighter than 3t − 2 even for ordinary coloring at large t.",
+    "Closes the upper-to-lower constant ratio against Steiner's (2 − o(1))t lower bound down to (3 + √2)/4 ≈ 1.1036.",
+    "ChatGPT Astra 6.3 obtained the proof during human-directed exploration and assisted in producing a Lean 4 formalization of Theorem 1.1 archived in the arXiv supplementary files."
+  ],
+  "caveats": "Posted on arXiv on December 29, 2026 and awaiting peer review and independent multi-kernel replay of the supplementary Lean 4 formalization; asymptotic constant holds for sufficiently large t rather than all finite t.",
+  "contributors": [
+    "Jiaxi Nie"
+  ],
+  "institutions": [
+    "Georgia Institute of Technology"
+  ],
+  "scores": {
+    "foundational": 85,
+    "ripple": 83,
+    "verification": 82,
+    "velocity": 93
+  },
+  "scoreRationale": {
+    "foundational": "Near-tightly pins down the asymptotic list-Hadwiger constant for K_{t+1}-minor-free graphs (2.2071t vs. 2t lower bound) while simultaneously improving the best asymptotic bound for ordinary coloring.",
+    "ripple": "Introduces an asymptotic constant-preserving reduction from small graphs to arbitrary minor-free graphs via exterior cliques, directly applicable across extremal graph coloring.",
+    "verification": "Reviewed and authored by an extremal-combinatorics specialist with a supplementary Lean 4 formalization on arXiv, pending independent kernel replay and journal peer review.",
+    "velocity": "AI unexpectedly produced a far stronger list-coloring theorem during a human-guided conversation aimed only at tightening ordinary coloring."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.45991 — 2.21t choices suffice (Jiaxi Nie, Dec 29, 2026)",
+      "url": "https://arxiv.org/abs/2612.45991",
+      "type": "paper"
+    }
+  ]
+}

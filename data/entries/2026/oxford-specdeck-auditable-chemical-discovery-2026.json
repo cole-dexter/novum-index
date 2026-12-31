@@ -1,0 +1,68 @@
+{
+  "id": "oxford-specdeck-auditable-chemical-discovery-2026",
+  "title": "Oxford SpecDeck: Auditable AI Agents for Experimental Chemistry & Discovery of Enzymatic Taxane C-7 Hydroxylation",
+  "shortTitle": "SpecDeck Auditable AI Chemistry Discovery",
+  "date": "2026-12-08",
+  "discipline": "Chemistry & Materials",
+  "subfields": [
+    "Analytical Chemistry",
+    "NMR Spectroscopy",
+    "Autonomous Chemical Discovery"
+  ],
+  "aiRole": "AI-Assisted",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "SpecDeck (Claude Opus 5.5, Claude Fable 5.2, GPT-6.2 Astra + Python/MCP)",
+  "verificationStatus": "Preprint / Active Review",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "22.8 ± 10.9 min per NMR task",
+  "isAnchor": false,
+  "whyItMatters": "Oxford's open-source SpecDeck agents solved 63/66 blind NMR structures across 593 raw spectra, mapped a 50-compound reaction network, and uncovered an unrecognized Taxol-like C-7 enzymatic hydroxylation.",
+  "summary": "In arXiv:2612.13505 (December 8, 2026; Oxford Department of Chemistry announcement December 18, 2026), Nicholas T. Runcie, Andrew S. Hackett, Jeremy Robertson, Angela J. Russell, Charlotte M. Deane, and Fergus Imrie at the University of Oxford introduced SpecDeck, an open-source workspace enabling frontier coding agents to analyze raw analytical chemistry measurements and link every structural claim directly to underlying spectral signals. Evaluated blindly across 593 previously unpublished raw experimental measurements (467 NMR, 62 MS, plus IR, UV–vis, cyclic voltammetry, magnetic susceptibility, and XRD) from over 100 sample preparations, Claude Opus 5.5 agents wrote 44,857 lines of custom signal-processing and quantum-mechanical spin-simulation code, correctly characterizing 63 of 66 structures (58/66 for GPT-6.2 Astra) and catching seven mislabelled, degraded, or mixture samples. In prospective laboratory follow-ups guided by SpecDeck, agents characterized dynamic tautomer exchange across 34 NMR spectra, resolved a reactive five-compound mixture into a proposed 50-compound reaction network (nine products experimentally confirmed), and revised a taxane structure from a 2017 thesis—revealing a previously unrecognized P450 BM3 enzymatic C-7 hydroxylation installing the 7β-hydroxyl orientation found in Taxol.",
+  "technicalHighlights": [
+    "Blindly elucidated 63 of 66 raw experimental NMR structures (58/66 with GPT-6.2 Astra) across 593 unpublished spectra at 22.8 ± 10.9 min and $8.53 ± $2.18 per task, correcting seven mislabelled or mischaracterized lab samples.",
+    "Resolved an unexpectedly reacting five-compound mixture over 8.3 hours of NMR/LC–MS monitoring, tracing solvent-derived methyls via DMSO-d₆ isotope shifts and proposing a 50-compound reaction network with nine products experimentally confirmed.",
+    "Revised a 2017 thesis taxane structure (6,13-diol to 7,13-diol) via 30 spectral observations, uncovering evidence of a previously unreported enzymatic C-7 hydroxylation installing Taxol's 7β-hydroxyl stereocenter."
+  ],
+  "caveats": "Remains an arXiv preprint awaiting journal peer review; while nine proposed reaction-network products and the revised taxane assignment were experimentally confirmed by the Oxford chemists, full isolation of all >50 proposed mixture species was not attempted.",
+  "contributors": [
+    "Nicholas T. Runcie",
+    "Andrew S. Hackett",
+    "Jeremy Robertson",
+    "Angela J. Russell",
+    "Charlotte M. Deane",
+    "Fergus Imrie"
+  ],
+  "institutions": [
+    "University of Oxford"
+  ],
+  "scores": {
+    "foundational": 83,
+    "ripple": 88,
+    "verification": 86,
+    "velocity": 90
+  },
+  "scoreRationale": {
+    "foundational": "Demonstrates end-to-end, traceable chemical discovery directly from raw multi-technique instrument files—including uncovering a novel Taxol-core enzymatic hydroxylation missed for nine years.",
+    "ripple": "Open-source BSD-3 framework (oxpig/SpecDeck) with MCP tools and public 593-spectrum Zenodo dataset can be deployed immediately in Claude Code and ChatGPT across synthetic and analytical chemistry labs.",
+    "verification": "Evaluated on 593 unpublished real-world measurements with prospective wet-lab confirmation of 9 reaction-network products, withheld NOESY checks, and expert re-verification of the taxane revision, pending peer review.",
+    "velocity": "Elucidated raw multi-dimensional NMR structures in ~23 minutes for ~$8.53—faster than spectrometer acquisition time—and resolved a nine-year-old structural misassignment."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.13505 — Open-ended and auditable chemical discovery with AI agents (Runcie et al., Dec 8, 2026)",
+      "url": "https://arxiv.org/abs/2612.13505",
+      "type": "paper"
+    },
+    {
+      "label": "University of Oxford Chemistry — New AI tool opens up opportunities for chemical discovery (Dec 18, 2026)",
+      "url": "https://www.chem.ox.ac.uk/article/new-ai-tool-opens-up-opportunities-for-chemical-discovery",
+      "type": "announcement"
+    },
+    {
+      "label": "GitHub — oxpig/SpecDeck (Open-Source Auditable Chemistry Agent Workspace)",
+      "url": "https://github.com/oxpig/SpecDeck",
+      "type": "code"
+    }
+  ]
+}

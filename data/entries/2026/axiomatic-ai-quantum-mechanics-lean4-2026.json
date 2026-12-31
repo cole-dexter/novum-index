@@ -1,0 +1,64 @@
+{
+  "id": "axiomatic-ai-quantum-mechanics-lean4-2026",
+  "title": "Axiomatic AI, MIT & ICFO: Fully Autonomous Axiomatic Lean 4 Formalization of Quantum Mechanics (Nielsen & Chuang)",
+  "shortTitle": "Autonomous Lean 4 Quantum Mechanics",
+  "date": "2026-12-01",
+  "discipline": "Physics & Quantum",
+  "subfields": [
+    "Quantum Information & Mechanics",
+    "Formal Physics & Lean",
+    "Autonomous Agents"
+  ],
+  "aiRole": "Autonomous AI",
+  "aiParadigm": "Neuro-Symbolic",
+  "aiSystem": "Axiomatic AI Multi-Agent System (Claude Opus 4.8 + Lean 4 Grounding Linters & Knowledge Graphs)",
+  "verificationStatus": "Formally Verified",
+  "yearsUnsolved": null,
+  "aiTimeToSolve": "1,525 agent-hours (~$46,000)",
+  "isAnchor": true,
+  "whyItMatters": "Axiomatic AI, MIT, and ICFO agents autonomously formalized 505 of 509 items in Nielsen & Chuang into Lean 4 under a six-postulate grounding layer, catching 24 textbook errors with zero human intervention.",
+  "summary": "In arXiv:2612.02353 (December 1, 2026), Weichen Winston Yin, Jacob M. Taylor, Dirk R. Englund, and Frank H. L. Koppens (Axiomatic AI, MIT, ICFO, and ICREA) demonstrated the first fully autonomous, textbook-scale autoformalization of a field of physics in Lean 4, enforcing a strict separation between mathematical machinery and physical postulates. After humans fixed only six foundational postulates of finite-dimensional quantum mechanics and deterministic Lean 'grounding linters' preventing agents from bypassing the postulate layer via raw matrix shortcuts, a multi-agent system powered by Claude Opus 4.8—coordinating parallel pull requests through live informal and formal knowledge graphs plus a three-judge AI review panel, without internet access or human intervention in any item—formalized 505 of 509 finite-dimensional items (99.2%) in Nielsen & Chuang's canonical textbook Quantum Computation and Quantum Information across 1,525 agent-hours (~$46,000). The autonomous run produced 7,708 theorems and 1,898 definitions (9,742 graph nodes, 84% median dependency sharing), formally caught and refuted 24 errors in Nielsen & Chuang (such as a conditional entropy inequality refuted on a GHZ state), and then served as the foundation for formalizing three downstream research papers and 28 landmark theorems beyond the book.",
+  "technicalHighlights": [
+    "Autonomously formalized 505 of 509 in-scope items (99.2%) from Nielsen & Chuang—7,708 theorems and 1,898 definitions using only Lean 4's standard axioms—with zero human intervention during the run and no web access.",
+    "Introduced deterministic Lean 4 'grounding linters' enforcing a six-postulate physical layer (states, observables, Born rule, collapse, unitary evolution, composite systems) so derived physics theorems cannot cheat via ungrounded matrix identities.",
+    "Autonomously uncovered and formally refuted 24 errors in Nielsen & Chuang (including conditional entropy and axis-orthogonality claims), then built atop the library to formalize 3 research papers and 28 landmark theorems."
+  ],
+  "caveats": "Preprint awaiting journal peer review; restricted to finite-dimensional quantum mechanics, and the authors' strict post-run audit graded 433 of 505 formalized items (86%) complete, 56 partial, and 16 borderline (the 4 unformalized items required a separate computational-cost model).",
+  "contributors": [
+    "Weichen Winston Yin",
+    "Jacob M. Taylor",
+    "Dirk R. Englund",
+    "Frank H. L. Koppens"
+  ],
+  "institutions": [
+    "Axiomatic AI",
+    "Massachusetts Institute of Technology",
+    "ICFO (Institut de Ciències Fotòniques)",
+    "ICREA"
+  ],
+  "scores": {
+    "foundational": 87,
+    "ripple": 89,
+    "verification": 86,
+    "velocity": 93
+  },
+  "scoreRationale": {
+    "foundational": "Establishes the first fully autonomous, textbook-scale formalization of a physical theory with a formally enforced postulate layer separating physics from pure mathematics.",
+    "ripple": "Architecture of live dependency knowledge graphs, deterministic grounding linters, and multi-agent PR review generalizes directly to thermodynamics, optics, mechanics, and verified quantum research.",
+    "verification": "All 7,708 theorems pass Lean 4's kernel with standard axioms only and deterministic grounding linters, backed by a transparent post-run completeness audit (86% full, 11% partial, 3% borderline), pending peer review.",
+    "velocity": "Compressed years of manual physics formalization into 1,525 autonomous agent-hours (~$45 median cost per textbook item) while discovering 24 textbook errors."
+  },
+  "enables": [],
+  "sources": [
+    {
+      "label": "arXiv:2612.02353 — Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations (Dec 1, 2026)",
+      "url": "https://arxiv.org/abs/2612.02353",
+      "type": "paper"
+    },
+    {
+      "label": "Quantum Zeitgeist — AI Builds A Quantum Library, Linking Physics To Its Mathematics (Dec 3, 2026)",
+      "url": "https://quantumzeitgeist.com/mit-quantum-library-linking-physics-mathematics/",
+      "type": "explainer"
+    }
+  ]
+}

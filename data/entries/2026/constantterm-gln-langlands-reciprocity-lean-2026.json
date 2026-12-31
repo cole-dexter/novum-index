@@ -19,11 +19,11 @@
   "whyItMatters": "An anonymous 18.1M-line Lean 4 repository (constantterm/gln, signed '12/25/66–12/25/26') claims Langlands reciprocity for GLₙ, GRH, and the Ramanujan and Selberg conjectures—passing 6 of 8 MIT kernel checks with zero failures.",
   "summary": "Uploaded anonymously to GitHub on December 29, 2026 (06:10 UTC) under the repository constantterm/gln with a README headed '12/25/66 – 12/25/26'—marking the 60th anniversary of Robert Langlands' Christmas 1966 spark—an 18.1-million-line Lean 4 archive claims formal proofs of major pillars of the Langlands program, including Langlands reciprocity for GLₙ over number fields, the Grand Riemann Hypothesis (via two disjoint proof paths), and the Ramanujan and Selberg conjectures. MIT mathematician Andrew Sutherland immediately initiated an independent, isolated audit (math.mit.edu/~drew/gln/), reporting 6 of 8 checks passed with zero rejections as of December 30, 2026 (15:40 UTC), including Comparator and Lean kernel acceptance with a modified memory-allocator setting. University of Waterloo number theorist Michael Rubinstein also published an early AI-assisted reading guide (using Claude Opus 5.5, Codex Astra 6.3, and Gemini Neon) to help mathematicians inspect the formal definitions and proof architecture.",
   "technicalHighlights": [
-    "Contains ~18.1 million lines of Lean 4 code claiming formal proofs of Langlands reciprocity for GLₙ over number fields, the Grand Riemann Hypothesis, and the Ramanujan and Selberg conjectures.",
-    "Passed 6 of 8 independent MIT verification checks (including Comparator and Lean kernel acceptance) with zero failures as of Dec 30, 2026 (15:40 UTC) on Andrew Sutherland's isolated machines.",
+    "Contains ~18.1 million lines of Lean 4 code (129,496 files) claiming formal proofs of Langlands reciprocity for GLₙ over number fields, the Grand Riemann Hypothesis, and the Ramanujan and Selberg conjectures.",
+    "Passed 6 of 8 independent MIT checks (challenge export, Comparator, con-leche --compare, Lean paranoid, nanoda, and con-leche) with zero rejections as of Dec 30, 2026 (15:40 UTC); con-ron hit its arena size cap on the 99.7 GB / 1.71B-line export after accepting the first 72% of declarations.",
     "Sparked immediate community analysis—including an AI-assisted reading guide by Michael Rubinstein (U Waterloo) and commentary from number theorists such as Hector Pasten."
   ],
-  "caveats": "Scored conservatively as Preprint / Active Review (74): the uploader remains anonymous with no confirmed AI lab or human author, 2 of MIT's 8 kernel/checker runs were not yet completed as of Dec 30, and—most critically—mathematicians have not yet completed a full human audit confirming that Challenge.lean's formal definitions faithfully encode the classical Langlands, GRH, Ramanujan, and Selberg conjectures without subtle mismatches.",
+  "caveats": "Scored conservatively as Preprint / Active Review (74): the uploader remains anonymous with no confirmed AI lab or human author, 2 of MIT's 8 checks (con-ron and con-ron --compare) returned no verdict because the 99.7 GB export exceeded con-ron's expression arena capacity after checking 72% of declarations, and—most critically—mathematicians have not yet completed a full human audit confirming that Challenge.lean's 37,779 lines of formal definitions faithfully encode the classical Langlands, GRH, Ramanujan, and Selberg conjectures without subtle mismatches.",
   "contributors": [
     "Anonymous Author (constantterm)",
     "Andrew Sutherland (Independent MIT Audit)",
@@ -43,7 +43,7 @@
   "scoreRationale": {
     "foundational": "Langlands reciprocity for GLₙ over number fields, together with GRH and the Ramanujan and Selberg conjectures, stands at the summit of modern number theory's 'grand unified theory.'",
     "ripple": "If the formal statements pass human definition audits and full multi-kernel checks, it would unify vast swathes of arithmetic geometry, representation theory, and analytic number theory.",
-    "verification": "Passed 6 of 8 independent MIT checks (including Comparator) with zero failures as of Dec 30, 2026, but kept at Preprint / Active Review pending completion of all 8 checks and specialist audits of formal definitions.",
+    "verification": "Passed 6 of 8 independent MIT checks (including Comparator, Lean paranoid, nanoda, and con-leche) with zero rejections as of Dec 30, 2026, with con-ron hitting a capacity limit at 72%; kept at Preprint / Active Review pending specialist audits of Challenge.lean's 37,779-line definitions.",
     "velocity": "Delivered an unprecedented 18.1-million-line machine-checkable Lean 4 codebase targeting 60-year-old conjectures."
   },
   "enables": [],
